@@ -1,0 +1,43 @@
+"""CULTURE_USAGE.md: where each asset can be used in corporate-culture visuals."""
+import json, collections
+from culture_tags import VALUES, PHASE
+R="/home/user/material_library"; A=R+"/assets"
+rows=json.load(open(A+"/catalog.json"))
+def L(r): return f"[`{r['file'].split('/')[-1][:48]}`](assets/{r['file']})"
+out=["# Corporate-culture usage guide\n",
+"These images are stock material for **corporate-culture visuals** shown in static or animated sequences (for example a login screen). Every asset carries metadata saying **where in the corporate culture it can be applied**; see `assets/catalog.csv` columns `culture_values`, `applications`, `scenarios`, `history_phase`, `login_screen_fit`, `orientation`, `aspect_ratio`, `animation_fit`, `terrain_hazard`, `culture_note` (also in `assets/culture_tags.jsonl`).\n",
+"The tags are rule-generated from each image's class, subject, features and tags (`tools/culture_tags.py`) and spot-checked by viewing; they are suggestions for designers, not approved brand guidance.\n",
+"## Scenarios\n",
+"| Scenario | Meaning | Assets |","|---|---|---|"]
+sc=collections.Counter(r["scenarios"] for r in rows)
+out.append(f"| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | {sc.get('corporate-culture',0)} |")
+out.append(f"| `risk-management;market-conditions` | Depicts hazardous terrain (mire, swamp, desert, precipitous cliff in fog, dangerous wetland wildlife): use for risk-management and market-condition scenes, such as risk dashboards, volatility reports and scenario planning | {sc.get('risk-management;market-conditions',0)} |")
+out+=["\n## Culture values and where they apply\n","| Value | Typical applications | Assets |","|---|---|---|"]
+cv=collections.Counter(v for r in rows for v in r["culture_values"].split(";") if v)
+for v,apps in VALUES.items(): out.append(f"| `{v}` | {', '.join(apps)} | {cv.get(v,0)} |")
+out.append("\n## Login-screen visuals: ancient Greek humanistic portraits\n")
+out.append("`login_screen_fit = primary` marks a humanistic portrait, bust, herm or philosopher scene scoring 7 or more and at least 1200 px on its long edge; `candidate` is a smaller or weaker match. `orientation`/`aspect_ratio` tell which layout fits: portrait images suit a side panel or centred card, landscape images a full-bleed background or slow pan (Ken Burns). Roman-period items outside the Greek theme are excluded.\n")
+prim=sorted([r for r in rows if r["login_screen_fit"]=="primary"],key=lambda r:(-r["quality_score"],-r["megapixels"]))
+out+=["| Score | Orientation | Subject | Values | File |","|---|---|---|---|---|"]
+for r in prim: out.append(f"| {r['quality_score']:g} | {r['orientation']} ({r['aspect_ratio']}) | {r['subject'].replace('|','/')} | {', '.join(r['culture_values'].split(';')[:3])} | {L(r)} |")
+cand=[r for r in rows if r["login_screen_fit"]=="candidate"]
+if cand:
+    out.append("\n**Candidates** (smaller or weaker): "+"; ".join(f"{r['subject'].split(' (')[0]}" for r in cand)+"\n")
+sec=[r for r in rows if r["login_screen_fit"]=="secondary"]
+out.append(f"\n`secondary` ({len(sec)} assets): human-figure statues and statuettes (kouroi, Tanagra figures, athletes) that work as supporting login or banner art; filter `login_screen_fit=secondary` in the CSV.\n")
+out.append("\n## Risk-management and market-condition scenes (hazardous terrain)\n")
+haz=sorted([r for r in rows if r["terrain_hazard"]],key=lambda r:-r["quality_score"])
+out+=["| Score | Terrain hazard | Subject | Suggested use | File |","|---|---|---|---|---|"]
+for r in haz: out.append(f"| {r['quality_score']:g} | {r['terrain_hazard']} | {r['subject'].replace('|','/')} | risk dashboard, volatility report, scenario planning | {L(r)} |")
+mire=[r for r in haz if r["terrain_hazard"] in("swamp","mire","bog","marsh","quicksand","wetland")]
+out.append(f"\nImages of a true swamp, mire or bog: **{len(mire)}**. Some images show marsh plants (for example a marsh geranium or marsh cinquefoil) but not the terrain; these are tagged as ordinary culture assets, not hazards. Add swamp/mire scenes when sourced.\n")
+out.append("\n## Company-history narrative (Greek chronology)\n\nThe Greek set follows a founding-to-legacy arc that maps to a corporate-history sequence (`history_phase`):\n")
+out+=["| Greek period | `history_phase` | Use as |","|---|---|---|"]
+for k,(ph,note) in PHASE.items(): out.append(f"| {k} | `{ph}` | {note.replace('company-history: ','')} |")
+out.append("\n## Top assets per value\n")
+for v in VALUES:
+    rs=sorted([r for r in rows if v in r["culture_values"].split(";")],key=lambda r:(-r["quality_score"],-r["megapixels"]))[:6]
+    if not rs: continue
+    out.append(f"\n**{v}**: "+"; ".join(f"{r['subject'].split(' (')[0][:48]} ({r['quality_score']:g})" for r in rs)+"\n")
+open(R+"/CULTURE_USAGE.md","w",encoding="utf-8").write("\n".join(out)+"\n")
+print("ok",len(prim),len(haz),len(mire))

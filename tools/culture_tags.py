@@ -1,0 +1,138 @@
+"""Corporate-culture application tags for every annotated asset -> assets/culture_tags.jsonl
+Rules are keyword/class based (see RULES); HAZARD_OVERRIDES holds visually confirmed decisions.
+Fields: culture_values, applications, history_phase, login_screen_fit, orientation, aspect_ratio,
+        animation_fit, scenarios, terrain_hazard, culture_note"""
+import json, re, os
+from PIL import Image
+A="/home/user/material_library/assets"
+man={}; 
+for l in open(A+"/manifest.jsonl"):
+    r=json.loads(l); man[r["file"]]=r
+ann={}
+for l in open(A+"/annotations.jsonl"):
+    a=json.loads(l); ann[a["file"]]=a
+
+def has(t,pat): return re.search(pat,t,re.I) is not None
+
+# value -> (label, applications)
+VALUES={
+ "wisdom-and-learning":["login-screen","learning-and-development-portal","onboarding-welcome","values-page"],
+ "integrity-and-ethics":["code-of-conduct-page","ethics-training","values-page"],
+ "dialogue-and-collaboration":["team-collaboration-page","town-hall-opener","workshop-slides"],
+ "leadership-and-vision":["leadership-message","annual-report-cover","keynote-opener"],
+ "craftsmanship-and-quality":["quality-and-product-page","brand-story","careers-page"],
+ "heritage-and-tradition":["about-us-history-timeline","anniversary-materials","brand-story"],
+ "trust-and-stability":["security-and-compliance-page","investor-relations-page","governance-slides"],
+ "excellence-and-achievement":["awards-and-recognition","sales-kickoff","milestone-celebration"],
+ "growth-and-renewal":["onboarding-welcome","new-year-message","sustainability-report","wellbeing-page"],
+ "resilience-and-endurance":["business-continuity-comms","change-management-sequence","long-service-recognition"],
+ "teamwork-and-community":["team-banner","internal-newsletter","volunteering-page"],
+ "transformation-and-change":["change-management-sequence","transformation-programme-intro"],
+ "creativity-and-arts":["innovation-lab-events","culture-and-events-page","employee-engagement-campaign"],
+ "innovation-and-curiosity":["innovation-programme","research-and-development-page","learning-and-development-portal"],
+ "trade-and-value":["finance-and-value-slides","market-overview-slides","procurement-and-partnership-page"],
+ "freedom-and-ambition":["careers-page","vision-statement-sequence","keynote-opener"],
+ "risk-awareness-and-resilience":["risk-management-dashboard","scenario-planning-slides","crisis-simulation-training","market-volatility-report"],
+ "sustainability-and-nature":["sustainability-report","esg-page","wellbeing-page"],
+}
+PHASE={"01_neolithic_early_bronze":("origins-and-foundations","company-history: founding era"),
+       "02_minoan":("origins-and-foundations","company-history: first organised enterprise"),
+       "03_mycenaean":("origins-and-foundations","company-history: consolidation of power and standards"),
+       "04_geometric_dark_age":("rebuilding-and-structure","company-history: rebuilding after disruption"),
+       "05_archaic":("emergence-and-institutions","company-history: institutions, rules and early markets"),
+       "06_classical":("peak-and-achievement","company-history: golden age and signature achievements"),
+       "07_hellenistic":("expansion-and-reach","company-history: global expansion and cultural exchange"),
+       "08_roman_greece":("legacy-and-continuity","company-history: legacy, adoption and continuity"),
+       "09_reception":("legacy-and-continuity","company-history: later influence of the founding ideas")}
+# terrain hazards confirmed by viewing the images (file substring -> type); None = viewed, NOT hazardous terrain
+HAZARD_OVERRIDES={
+ "Reinheimer_Teich":None, "Apis_mellifera_on_Potentilla_palustris":None, "Senecio_paludosus":None,
+ "Bruggetje_in_fietspad":None,
+ "Dead_Vlei_Sossusvlei":"arid-desert", "Dead_Vlei_Tree_central":"arid-desert", "Acacia_in_Ein_Khadra":"arid-desert",
+ "Bergtocht_van_Vens":"precipitous-cliff-in-fog",
+}
+HAZ_SCENE=re.compile(r"\b(swamp|mire|bog|quicksand|morass|bayou|mangrove|fen|marshland|marsh landscape|floodplain|sinkhole|glacier|avalanche|volcano|lava|crevasse|scree slope|storm|sandstorm)\b",re.I)
+DANGER_WATER=re.compile(r"(crocodil|alligator|caiman)",re.I)
+
+def culture(f):
+    a=ann[f]; r=man[f]; cp=a["class"]; parts=cp.split("/")
+    dom=parts[0]; cat=parts[1] if len(parts)>1 else ""; cls=parts[2] if len(parts)>2 else ""
+    T=" ".join([a["subject"],a["features"]," ".join(a["tags"]),cp]).lower()
+    vals=[]; note=[]
+    def add(v):
+        if v not in vals: vals.append(v)
+    login="none"
+    try:
+        im=Image.open(A+"/"+f); w,h=im.size
+    except Exception: w,h=r.get("width",0),r.get("height",0)
+    ar=round(w/h,2) if h else 0
+    orient="landscape" if ar>1.15 else ("portrait" if ar<0.87 else "square")
+    if dom=="greek":
+        add("heritage-and-tradition")
+        ph=PHASE.get(cat)
+        if has(cls,r"^portrait") or has(T,r"\b(head of (a |the )?(philosopher|man|woman|god|athena|zeus|apollo|herakles|hercules|dionysos|epik|socrates|a youth|an athlete|a woman)|bust|herm\b|portrait|philosopher|sokrates|socrates|plato|aristotle|epikouros|epicurus|diogenes|alexander the great|cameo)\b") and not has(T,r"head of (a |the )?(horse|lion|bull|satyr|elephant|antelope|gazelle)|animal|tetradrachm|stater|coin") and not has(cls,r"coin|jewel|gem|vase|pottery|lamp|stele"):
+            login="primary" if a["score"]>=7 else "candidate"
+            add("wisdom-and-learning")
+        if has(T,r"socrates|sokrates|hemlock|diogenes|cynic|stoic"): add("integrity-and-ethics"); add("wisdom-and-learning")
+        if has(T,r"symposium|school of athens|banquet|dialogue|companions|seated around"): add("dialogue-and-collaboration"); add("wisdom-and-learning")
+        if has(T,r"school of athens|plato|aristotle|euclid|geometr|astronom|diagram|slate"): add("wisdom-and-learning"); add("innovation-and-curiosity")
+        if has(T,r"papyrus|manuscript|inscription|greek-script|writing|letter|epigraph|linear b|tablet|book"): add("wisdom-and-learning")
+        if has(T,r"alexander|pericles|king\b|ruler|emperor|helmet|warrior|general|athena|zeus|chariot|parthenon|acropolis|propylaea"): add("leadership-and-vision")
+        if has(T,r"coin|stater|tetradrachm|oktadrachm|owl|trade|amphora handle|stamp|commerce"): add("trade-and-value")
+        if has(cls,r"pottery|vase|jewel|gem|seal|bronze|metalwork|glass|terracotta|figurine|sculpture|architectur|ring|lamp|ornament|ivory|gold|silver") or has(T,r"craft|granulation|polychrom|red-figure|black-figure"): add("craftsmanship-and-quality")
+        if has(T,r"column|temple|doric|ionic|corinthian|colonnade|architecture|entablature|propylaea|stoa|acropolis|parthenon|caryatid|lion gate|foundation|stele"): add("trust-and-stability")
+        if has(T,r"athlete|nike|victory|olympi|race|boxer|discus|stephanos|wreath|crown|winner"): add("excellence-and-achievement")
+        if has(T,r"dionys|satyr|maenad|music|harp|dance|theatre|theater|mask|komos|symposium|aulos|lyre"): add("creativity-and-arts")
+        if has(T,r"group|seated around|procession|choral|assembly|family|two figures|pair of|companions|hoplites|crowd"): add("teamwork-and-community")
+        if has(T,r"cycladic|abstract|geometric") and cat in("01_neolithic_early_bronze","04_geometric_dark_age"): add("innovation-and-curiosity")
+        if has(T,r"daguerreotype|photograph"): add("heritage-and-tradition")
+        if a["score"]>=9 and "excellence-and-achievement" not in vals: pass
+        if cat=="09_reception" and login=="none" and has(T,r"painting|print|engraving|drawing|etching|manuscript") and has(T,r"socrates|plato|aristotle|diogenes|school of athens"): login="primary" if a["score"]>=7 else "candidate"
+        if login=="none" and has(T,r"statue|statuette|kouros|kore|figure|youth|athlete|torso|goddess|maiden|boy|girl|woman|man\b|man seated|dancer|archer") and not has(cls,r"coin|vase|pottery|jewel|gem|lamp|stele|seal|architectural") and a["score"]>=7: login="secondary"
+        if "relevance:low" in a["tags"] and login!="none": login="none"; note.append("Roman-period, not Greek: not used as login portrait")
+        hist=ph
+    else: hist=None
+    # nature
+    if dom in("plants","animals"):
+        add("sustainability-and-nature")
+        if dom=="plants" and cat in("flowers","flowers_quality","grasses","other_plants") or has(T,r"seedling|blossom|spring|bud|sprout|young|bloom"): add("growth-and-renewal")
+        if has(T,r"oak|olive|old tree|ancient|dead-tree|winter|frost|mountain|rock|cliff|desert|tortoise|turtle|elephant|baobab|cedar|pine|resilien|survive"): add("resilience-and-endurance")
+        if has(T,r"\bbee|bumblebee|ant\b|flock|herd|colony|pollinat|pair|group|troop|school|mother carrying|family"): add("teamwork-and-community")
+        if has(T,r"butterfl|moth|metamorph|caterpillar|chrysalis|dragonfly"): add("transformation-and-change")
+        if has(T,r"eagle|falcon|raptor|lion|leopard|big-cat|puma|tiger|wolf|hawk|owl|giraffe"): add("leadership-and-vision")
+        if has(T,r"flight|flying|sky|soaring|sail|wing"): add("freedom-and-ambition")
+        if has(T,r"rose|orchid|lily|lotus|peony|gold|award|prize"): add("excellence-and-achievement")
+        if has(T,r"tree|forest|trunk|column|oak|cedar"): add("trust-and-stability")
+        if has(T,r"fruit|apple|cherry|harvest|grain|wheat|cereal|seed"): add("growth-and-renewal")
+        if has(T,r"colour|colorful|vivid|rainbow|bright|exotic|tropical"): add("creativity-and-arts")
+    # hazard terrain
+    haz=None; scen=["corporate-culture"]
+    ov=[v for k,v in HAZARD_OVERRIDES.items() if k in f]
+    if ov: haz=ov[0]
+    elif any(t.startswith("hazard:") for t in a["tags"]): haz=[t.split(":",1)[1] for t in a["tags"] if t.startswith("hazard:")][0]
+    elif DANGER_WATER.search(T) and has(T,r"water|pond|river|swamp|wetland|marsh|mud"): haz="wetland-wildlife"
+    if haz:
+        scen=["risk-management","market-conditions"]
+        vals=["risk-awareness-and-resilience"]+[v for v in vals if v in("resilience-and-endurance","sustainability-and-nature")]
+        login="none"
+    apps=[]
+    for v in vals:
+        for x in VALUES.get(v,[]):
+            if x not in apps: apps.append(x)
+    if login=="primary" and max(w,h)<1200: login="candidate"
+    if login in("primary","candidate"): apps.insert(0,"login-screen")
+    if login=="secondary" and "login-screen" not in apps: apps.insert(0,"login-screen-secondary")
+    long_edge=max(w,h)
+    anim="good" if long_edge>=1500 and a["score"]>=7 else ("ok" if long_edge>=1000 and a["score"]>=5 else "static-only")
+    if anim=="good": apps.append("animated-sequence")
+    if haz: note.append(f"terrain hazard: {haz}")
+    if login=="primary": note.append("humanistic portrait/figure suited to a login hero visual")
+    return {"file":f,"culture_values":vals[:5],"applications":apps[:8],"history_phase":(hist[0] if hist else ""),
+            "history_note":(hist[1] if hist else ""),"login_screen_fit":login,"orientation":orient,"aspect_ratio":ar,
+            "animation_fit":anim,"scenarios":scen,"terrain_hazard":haz or "","culture_note":"; ".join(note)}
+if __name__=="__main__":
+    out=[culture(f) for f in man if f in ann]
+    open(A+"/culture_tags.jsonl","w").writelines(json.dumps(o,ensure_ascii=False)+"\n" for o in out)
+    import collections
+    print(len(out)); print(collections.Counter(o["login_screen_fit"] for o in out)); print(collections.Counter(tuple(o["scenarios"]) for o in out))
+    print(collections.Counter(v for o in out for v in o["culture_values"]).most_common())
