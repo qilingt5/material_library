@@ -214,6 +214,16 @@ def culture(f):
         if has(tg,r"near-duplicate"): note.append("another impression or view of the same subject is in the library")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
         note.append(f"{r.get('artist','')} ({r.get('artist_years','')}), {r.get('date_text','')}".strip(" (),"))
+    elif dom=="scenes":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: places of learning, research and performance")
+        if cat=="library": add("wisdom-and-learning"); add("heritage-and-tradition")
+        elif cat=="concert-hall": add("creativity-and-arts"); add("teamwork-and-community")
+        else: add("innovation-and-curiosity"); add("wisdom-and-learning")
+        if has(T,r"students|class|orchestra|audience|crowd|readers|working"): add("teamwork-and-community"); add("dialogue-and-collaboration")
+        if has(T,r"precision|balance|research|experiment|apparatus"): add("trust-and-stability")
+        if a["score"]>=7 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan); not a portrait")
+        if has(tg,r"museum-label"): note.append("card, caption or archival border is part of the image: crop before use")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
     else: hist=None
     # nature
     if dom in("plants","animals"):

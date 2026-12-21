@@ -20,9 +20,9 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 16 | 66 | 0 | 109 |
-| Laboratory (`laboratory`) | 89 | 0 | 1 | 10 | 0 | 100 |
-| Library (`library`) | 110 | 0 | 2 | 9 | 0 | 121 |
-| Concert hall (`concert-hall`) | 46 | 0 | 0 | 2 | 0 | 48 |
+| Laboratory (`laboratory`) | 89 | 0 | 34 | 10 | 0 | 133 |
+| Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
+| Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
 
@@ -194,11 +194,16 @@ Scientists and their apparatus.
 | [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) | Sir John Herschel by Julia Margaret Cameron, carbon print | 9 |  |
 | [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) | Sir John Herschel, Cameron carbon print, grey tone | 9 |  |
 
-**backdrop** (top 1 of 1)
+**backdrop** (top 6 of 34)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`si_npg_074_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_074_alexander_graham_bell.jpg) | Bell opens the New York to Chicago line, 1892 | 6 |  |
+| [`wellcome_p2qsq2eq_alchemist_s_laboratory`](assets/scenes/laboratory/wellcome_p2qsq2eq_alchemist_s_laboratory_oil_painting.jpg) | Alchemist's laboratory (oil painting) | 8 |  |
+| [`wellcome_y3gxpwfd_design_for_a_general_c`](assets/scenes/laboratory/wellcome_y3gxpwfd_design_for_a_general_chemical_laboratory_1822.jpg) | Design for a general chemical laboratory, 1822 | 8 |  |
+| [`loc_2014646471_chemistry_laboratory_at_t`](assets/scenes/laboratory/loc_2014646471_chemistry_laboratory_at_tuskegee_institute_c_.jpg) | Chemistry laboratory at Tuskegee Institute, c.1902 | 8 |  |
+| [`loc_2001705795_howard_university_bacteri`](assets/scenes/laboratory/loc_2001705795_howard_university_bacteriology_class_c_1900.jpg) | Howard University bacteriology class, c.1900 | 8 |  |
+| [`wellcome_mqsypdkh_romantic_alchemist_s_s`](assets/scenes/laboratory/wellcome_mqsypdkh_romantic_alchemist_s_study_watercolour.jpg) | Romantic alchemist's study (watercolour) | 7.5 |  |
+| [`wellcome_csvyp2yw_chemical_laboratory_wi`](assets/scenes/laboratory/wellcome_csvyp2yw_chemical_laboratory_with_table_of_relations.jpg) | Chemical laboratory with table of relations | 7.5 |  |
 
 **prop** (top 6 of 10)
 
@@ -227,12 +232,16 @@ Writers and poets.
 | [`met_205459_voltaire_fran_ois_marie_aroue`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) | Voltaire, marble head against blue | 9 |  |
 | [`si_hmsg_033_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_033_walt_whitman_in_camden_n_j.jpg) | Walt Whitman in Camden, wide chair study (Eakins school) | 9 |  |
 
-**backdrop** (top 2 of 2)
+**backdrop** (top 6 of 31)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`met_683216_bust_of_schiller_from_the_ser`](assets/people/writers/friedrich_schiller/met_683216_bust_of_schiller_from_the_series_views_in_central_.jpg) | Bust of Schiller in a park, souvenir print | 4 |  |
-| [`met_720206_frontispiece_from_virgil.jpg`](assets/people/writers/virgil/met_720206_frontispiece_from_virgil.jpg) | Virgil frontispiece, pastoral scene | 3 |  |
+| [`loc_2016812243_new_york_public_library_m`](assets/scenes/library/loc_2016812243_new_york_public_library_main_reading_room.jpg) | New York Public Library main reading room | 8.5 |  |
+| [`wellcome_rjuws5u3_wellcome_library_main_`](assets/scenes/library/wellcome_rjuws5u3_wellcome_library_main_hall_with_galleries.jpg) | Wellcome Library main hall with galleries | 8 |  |
+| [`loc_2016809263_library_of_congress_main_`](assets/scenes/library/loc_2016809263_library_of_congress_main_reading_room_with_do.jpg) | Library of Congress Main Reading Room with dome | 8 |  |
+| [`loc_1621_george_peabody_library_atrium_b`](assets/scenes/library/loc_1621_george_peabody_library_atrium_baltimore.jpg) | George Peabody Library atrium, Baltimore | 8 |  |
+| [`wellcome_dud9y9sr_quiet_study_corner_in_`](assets/scenes/library/wellcome_dud9y9sr_quiet_study_corner_in_the_wellcome_library.jpg) | Quiet study corner in the Wellcome Library | 7.5 |  |
+| [`wellcome_grat4brw_wellcome_library_hall_`](assets/scenes/library/wellcome_grat4brw_wellcome_library_hall_with_gallery_and_statue.jpg) | Wellcome Library hall with gallery and statue | 7.5 |  |
 
 **prop** (top 6 of 9)
 
@@ -260,6 +269,17 @@ Composers and musicians.
 | [`loc_2016872659_johannes_brahms.jpg`](assets/people/musicians/johannes_brahms/loc_2016872659_johannes_brahms.jpg) | Johannes Brahms, bearded close portrait | 9 |  |
 | [`loc_97518323_louis_armstrong_head_and_sh`](assets/people/musicians/louis_armstrong/loc_97518323_louis_armstrong_head_and_shoulders_portrait_facing.jpg) | Louis Armstrong playing the trumpet, 1953 | 9 |  |
 | [`loc_2004671945_johann_sebastian_bach_168`](assets/people/musicians/johann_sebastian_bach/loc_2004671945_johann_sebastian_bach_1685_1750.jpg) | Johann Sebastian Bach, Haussmann-type portrait with score | 9 |  |
+
+**backdrop** (top 6 of 15)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`loc_2016819260_detroit_opera_house_audit`](assets/scenes/concert-hall/loc_2016819260_detroit_opera_house_auditorium.jpg) | Detroit Opera House auditorium | 8 |  |
+| [`loc_2002708424_vienna_opera_house_grand_`](assets/scenes/concert-hall/loc_2002708424_vienna_opera_house_grand_staircase.jpg) | Vienna Opera House grand staircase | 8 |  |
+| [`loc_2018700188_landmark_theatre_stage_cu`](assets/scenes/concert-hall/loc_2018700188_landmark_theatre_stage_curtain_syracuse.jpg) | Landmark Theatre stage curtain, Syracuse | 8 |  |
+| [`loc_2021756619_capitol_theatre_stage_wit`](assets/scenes/concert-hall/loc_2021756619_capitol_theatre_stage_with_magenta_curtains.jpg) | Capitol Theatre stage with magenta curtains | 8 |  |
+| [`loc_2023696972_eureka_opera_house_stage_`](assets/scenes/concert-hall/loc_2023696972_eureka_opera_house_stage_nevada.jpg) | Eureka Opera House stage, Nevada | 8 |  |
+| [`cma_167563_a_salon_concert_laura_deveria`](assets/scenes/concert-hall/cma_167563_a_salon_concert_laura_deveria_singing.jpg) | A salon concert: Laura Deveria singing | 7.5 |  |
 
 **prop** (top 2 of 2)
 

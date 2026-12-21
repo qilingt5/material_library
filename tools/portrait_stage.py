@@ -7,11 +7,13 @@ src, D = sys.argv[1], sys.argv[2]; os.makedirs(D, exist_ok=True)
 S=requests.Session(); S.headers["User-Agent"]="MaterialLibraryBot/1.0 (open-access asset collection)"
 C=[json.loads(l) for l in open(src)]
 def fetch(i):
-    try:
-        r=S.get(C[i]["img"],timeout=60)
-        if r.status_code!=200: return None
-        im=Image.open(io.BytesIO(r.content)).convert("RGB")
-    except Exception: return None
+    for k in range(3):
+        try:
+            r=S.get(C[i]["img"],timeout=60)
+            if r.status_code!=200: return None
+            im=Image.open(io.BytesIO(r.content)).convert("RGB"); break
+        except Exception: pass
+    else: return None
     C[i]["orig_width"],C[i]["orig_height"]=im.size
     im.thumbnail((1600,1600)); im.save(f"{D}/{i:03d}.jpg",quality=88); return i
 with ThreadPoolExecutor(3) as ex: ok=[i for i in ex.map(fetch,range(len(C))) if i is not None]
@@ -23,6 +25,6 @@ for s in range(0,len(ok),cols*rows):
     for k,i in enumerate(batch):
         x,y=(k%cols)*cw,(k//cols)*ch
         im=Image.open(f"{D}/{i:03d}.jpg"); im.thumbnail((cw-6,ch-30)); sheet.paste(im,(x+3+(cw-6-im.width)//2,y+27))
-        dr.text((x+4,y+1),f"{i} {C[i]['person'][:17]}",fill=(255,255,0),font=font)
+        dr.text((x+4,y+1),f"{i} {C[i].get('person',C[i].get('world',''))[:17]}",fill=(255,255,0),font=font)
     sheet.save(f"{D}/sheet{s//(cols*rows)}.jpg",quality=85)
 print("downloaded",len(ok),"of",len(C))

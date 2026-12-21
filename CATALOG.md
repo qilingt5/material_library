@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2024 annotated images** · mean score 7.22 · tiers A/B/C = 824/1007/193
+**2101 annotated images** · mean score 7.22 · tiers A/B/C = 837/1071/193
 
 ## Classification summary
 
@@ -472,6 +472,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | plants | trees | winter-forest | 2 | 8.5 |
 | plants | trees | winter-trees | 2 | 8.0 |
 | plants | trees | winter-twig | 1 | 8.0 |
+| scenes | concert-hall | exterior-photograph | 2 | 7.5 |
+| scenes | concert-hall | interior-drawing | 1 | 7.0 |
+| scenes | concert-hall | interior-painting | 1 | 7.5 |
+| scenes | concert-hall | interior-photograph | 5 | 7.4 |
+| scenes | concert-hall | interior-print | 1 | 7.0 |
+| scenes | concert-hall | stage-photograph | 5 | 7.5 |
+| scenes | laboratory | interior-painting | 7 | 7.4 |
+| scenes | laboratory | interior-photograph | 15 | 7.1 |
+| scenes | laboratory | interior-print | 11 | 7.2 |
+| scenes | library | interior-photograph | 27 | 7.1 |
+| scenes | library | interior-print | 2 | 7.0 |
 
 ## animals / amphibians
 
@@ -4999,3 +5010,144 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 8 (A) | 5.8 | Twig with buds encased in ice | Thin horizontal twig with icicles on white sky; minimalist high-key, crisp | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/trees/20210131_twig_withBuds_coveredByIce_DSC05404_PtrQs.jpg` |
+
+## scenes / concert-hall
+
+
+### scenes/concert-hall/exterior-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.9 | Curving steel concert hall exterior, Los Angeles | Silver curved planes against deep blue sky; exterior view | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2006675247_curving_steel_concert_hall_exterior_los_angel.jpg` |
+| 7.5 (B) | 7.5 | Gammage Auditorium exterior, Arizona | Circular arcaded hall on a lawn under a streaked sky | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2018702278_gammage_auditorium_exterior_arizona.jpg` |
+
+### scenes/concert-hall/interior-drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.9 | At the Concert Parisien (drawing) | Hazy tonal drawing of a lit cafe-concert seen over heads | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/cma_135341_at_the_concert_parisien_drawing.jpg` |
+
+### scenes/concert-hall/interior-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.2 | A salon concert: Laura Deveria singing | Watercolour of a singer at the piano with listeners in a salon | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/cma_167563_a_salon_concert_laura_deveria_singing.jpg` |
+
+### scenes/concert-hall/interior-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.3 | Vienna Opera House grand staircase | Coloured photochrom of a marble stair under a painted ceiling | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2002708424_vienna_opera_house_grand_staircase.jpg` |
+| 8 (A) | 3.1 | Detroit Opera House auditorium | Rows of seats and balconies seen from beside the stage | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2016819260_detroit_opera_house_auditorium.jpg` |
+| 7.5 (B) | 5.7 | Capitol Theatre auditorium ceiling and chandelier | Radiating gilded ceiling with a crystal chandelier | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2023697715_capitol_theatre_auditorium_ceiling_and_chande.jpg` |
+| 7 (B) | 5.1 | Landmark Theatre box seats and exit arch | Red velvet seats beside an ornate gilded doorway, low light | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2018700165_landmark_theatre_box_seats_and_exit_arch.jpg` |
+| 6.5 (B) | 6.8 | Boston Coliseum during the Peace Jubilee, 1869 | Huge draped hall packed with performers and audience; soft detail | creativity-and-arts, teamwork-and-community, dialogue-and-collaboration | `scenes/concert-hall/loc_2017652358_boston_coliseum_during_the_peace_jubilee_1869.jpg` |
+
+### scenes/concert-hall/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.3 | Brooklyn Academy of Music opening concert, 1861 | Engraving of orchestra, audience and tiered boxes | creativity-and-arts, teamwork-and-community, dialogue-and-collaboration | `scenes/concert-hall/loc_2004682222_brooklyn_academy_of_music_opening_concert_186.jpg` |
+
+### scenes/concert-hall/stage-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Landmark Theatre stage curtain, Syracuse | Gilded proscenium over a red curtain with painted dancers | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2018700188_landmark_theatre_stage_curtain_syracuse.jpg` |
+| 8 (A) | 3.7 | Capitol Theatre stage with magenta curtains | Lit stage with chandelier and deep pink drapes, wide view | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2021756619_capitol_theatre_stage_with_magenta_curtains.jpg` |
+| 8 (A) | 7.3 | Eureka Opera House stage, Nevada | Painted stage curtain, side stairs and tables in a restored hall | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2023696972_eureka_opera_house_stage_nevada.jpg` |
+| 7.5 (B) | 2.7 | Capitol Theatre dance floor and stage | Stage seen across a glossy wooden floor with lit centrepiece | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/loc_2021756620_capitol_theatre_dance_floor_and_stage.jpg` |
+| 6 (B) | 5.3 | Soldiers' concert party on stage, 1918 | Performer in a dress on a small draped stage; postcard | creativity-and-arts, teamwork-and-community | `scenes/concert-hall/wellcome_c7f54hzt_soldiers_concert_party_on_stage_1918.jpg` |
+
+## scenes / laboratory
+
+
+### scenes/laboratory/interior-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.3 | Alchemist's laboratory (oil painting) | Warm candlelit workshop with books, vessels and red drapery | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_p2qsq2eq_alchemist_s_laboratory_oil_painting.jpg` |
+| 7.5 (B) | 6.7 | Romantic alchemist's study (watercolour) | Bearded reader among armour, skull and books | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_mqsypdkh_romantic_alchemist_s_study_watercolour.jpg` |
+| 7.5 (B) | 3.3 | Alchemist at a window desk, after Teniers | Smiling scholar with vessels, workshop seen behind | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_tyv5tzjy_alchemist_at_a_window_desk_after_teniers.jpg` |
+| 7.5 (B) | 6.3 | Alchemist at his furnace, follower of Teniers | Colourful upright scene with jars, furnace and assistants | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_unvmmt7s_alchemist_at_his_furnace_follower_of_teniers.jpg` |
+| 7.5 (B) | 4.0 | Alchemist reading beside a globe, after Teniers | Close scene of reader, globe and flasks | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_z6evjvm3_alchemist_reading_beside_a_globe_after_tenier.jpg` |
+| 7 (B) | 4.9 | Alchemist at his table, after Teniers | Upright scene with stove, shelf and fallen books | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_q32fbcnu_alchemist_at_his_table_after_teniers.jpg` |
+| 7 (B) | 2.4 | Alchemist with book, after Teniers | Dark vaulted room, open book and scattered vessels | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_utmt5rpj_alchemist_with_book_after_teniers.jpg` |
+
+### scenes/laboratory/interior-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.6 | Howard University bacteriology class, c.1900 | Students at microscopes along a long bench, very sharp | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/loc_2001705795_howard_university_bacteriology_class_c_1900.jpg` |
+| 8 (A) | 6.0 | Chemistry laboratory at Tuskegee Institute, c.1902 | Students at long benches lined with bottles; wide room view | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/loc_2014646471_chemistry_laboratory_at_tuskegee_institute_c_.jpg` |
+| 7.5 (B) | 6.8 | Edison Laboratories balance room | Precision balances on tables beside shelves; archival border | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/loc_1220_edison_laboratories_balance_room.jpg` |
+| 7.5 (B) | 6.1 | Edison Laboratories machine shop | Deep workshop of benches and belt-driven machines; archival border | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/loc_1221_edison_laboratories_machine_shop.jpg` |
+| 7.5 (B) | 5.9 | Wellcome research laboratory, second floor | Benches with glassware under hanging lamps; plate caption | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_pcakp5pp_wellcome_research_laboratory_second_floor.jpg` |
+| 7.5 (B) | 6.0 | Wellcome research laboratory, first floor | Island bench with shelves of reagent bottles; plate caption | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_t79xmnfw_wellcome_research_laboratory_first_floor.jpg` |
+| 7.5 (B) | 5.4 | Wellcome research laboratory, third floor | Long benches with apparatus, bright and sharp; plate caption | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_ud5pegpr_wellcome_research_laboratory_third_floor.jpg` |
+| 7 (B) | 6.2 | Inside the Bevatron, Berkeley | Radiating steel structure of a particle accelerator | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/loc_2289_inside_the_bevatron_berkeley.jpg` |
+| 7 (B) | 4.6 | Young man at a laboratory bench | Silhouetted experimenter among glass tubing, warm toning | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_dq3mz8fv_young_man_at_a_laboratory_bench.jpg` |
+| 7 (B) | 2.6 | Pasteur Institute laboratory, Kasauli, c.1910 | Long window-lit room with scientists at benches | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_rtfpre5n_pasteur_institute_laboratory_kasauli_c_1910.jpg` |
+| 6.5 (B) | 6.8 | Chemistry class at Western High School, benches | Students working among glassware on long benches; small scan | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/loc_2001699126_chemistry_class_at_western_high_school_benche.jpg` |
+| 6.5 (B) | 7.3 | Chemistry class at Western High School, experiment | Three students at apparatus in a school laboratory; small scan | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/loc_2001699127_chemistry_class_at_western_high_school_experi.jpg` |
+| 6.5 (B) | 6.0 | Hampton Institute insect study laboratory | Teacher and students around tables of specimens; small scan | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/loc_2001703885_hampton_institute_insect_study_laboratory.jpg` |
+| 6.5 (B) | 3.4 | French chemist in his laboratory, 1880s | Faded sepia view of a man among benches and flasks | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_bef6hu9b_french_chemist_in_his_laboratory_1880s.jpg` |
+| 6.5 (B) | 6.3 | Field laboratory in India | Scientists at microscopes in a rough thatched room | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_yrybmwqk_field_laboratory_in_india.jpg` |
+
+### scenes/laboratory/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.8 | Design for a general chemical laboratory, 1822 | Clear perspective etching of an empty, fully equipped room | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_y3gxpwfd_design_for_a_general_chemical_laboratory_1822.jpg` |
+| 7.5 (B) | 6.5 | The Lick telescope in its dome | Lithograph of the great refractor under a domed roof | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/loc_2013645277_the_lick_telescope_in_its_dome.jpg` |
+| 7.5 (B) | 6.7 | Chemical laboratory with table of relations | Engraved workshop above a grid of alchemical symbols | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_csvyp2yw_chemical_laboratory_with_table_of_relations.jpg` |
+| 7.5 (B) | 7.3 | Workers in an 18th-century chemical laboratory | Wide etching of furnaces, shelves and busy assistants | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_cvuqzz4r_workers_in_an_18th_century_chemical_laborator.jpg` |
+| 7.5 (B) | 7.3 | Four chemists around a furnace (engraving) | Vignette of a shelf-lined laboratory lit from a window | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_r4wznww5_four_chemists_around_a_furnace_engraving.jpg` |
+| 7.5 (B) | 7.1 | Large laboratory full of distilling apparatus | Engraving crowded with furnaces, retorts and vessels | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/wellcome_stvagjch_large_laboratory_full_of_distilling_apparatus.jpg` |
+| 7 (B) | 6.6 | Lavoisier conducting a respiration experiment | Figures and apparatus in a vaulted room, sepia wash | innovation-and-curiosity, wisdom-and-learning, trust-and-stability | `scenes/laboratory/wellcome_dz6tqgas_lavoisier_conducting_a_respiration_experiment.jpg` |
+| 7 (B) | 6.2 | Liebig's analytical laboratory in Giessen | Line lithograph of a busy arched laboratory | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_ppxznddd_liebig_s_analytical_laboratory_in_giessen.jpg` |
+| 7 (B) | 7.3 | Chemistry class at MIT | Engraving of women and men working at benches | innovation-and-curiosity, wisdom-and-learning, teamwork-and-community | `scenes/laboratory/wellcome_w8tyjhjx_chemistry_class_at_mit.jpg` |
+| 6.5 (B) | 7.3 | Godfrey's distilling room (etching) | Very wide row of stills, jars and workers | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_r77zf7fc_godfrey_s_distilling_room_etching.jpg` |
+| 6.5 (B) | 4.3 | Ambrose Godfrey's chemical laboratory | Very wide pale etching of benches and shelving | innovation-and-curiosity, wisdom-and-learning | `scenes/laboratory/wellcome_yedm6u3f_ambrose_godfrey_s_chemical_laboratory.jpg` |
+
+## scenes / library
+
+
+### scenes/library/interior-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.8 | New York Public Library main reading room | Vast coffered hall with rows of long tables and arched windows | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2016812243_new_york_public_library_main_reading_room.jpg` |
+| 8 (A) | 6.7 | George Peabody Library atrium, Baltimore | Five tiers of gilded iron galleries under a skylight, full colour | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_1621_george_peabody_library_atrium_baltimore.jpg` |
+| 8 (A) | 7.2 | Library of Congress Main Reading Room with dome | Coffered dome over concentric reading desks; rich detail | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2016809263_library_of_congress_main_reading_room_with_do.jpg` |
+| 8 (A) | 7.0 | Wellcome Library main hall with galleries | Symmetrical galleried hall with display cases and patterned carpet | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_rjuws5u3_wellcome_library_main_hall_with_galleries.jpg` |
+| 7.5 (B) | 6.1 | Library of Congress book stack aisle | Long aisle between tall shelves with a man reading; strong perspective | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2005681088_library_of_congress_book_stack_aisle.jpg` |
+| 7.5 (B) | 7.4 | Library of Congress Main Reading Room, from above | Circular desk ringed by arches and columns, warm print tone | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2005694712_library_of_congress_main_reading_room_from_ab.jpg` |
+| 7.5 (B) | 5.6 | General reading room with oak book stacks | Columned reading room with tables and chairs; caption below | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2007682648_general_reading_room_with_oak_book_stacks.jpg` |
+| 7.5 (B) | 5.6 | Quiet study corner in the Wellcome Library | Window-lit desk surrounded by full shelves | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_dud9y9sr_quiet_study_corner_in_the_wellcome_library.jpg` |
+| 7.5 (B) | 7.7 | Wellcome Library hall with gallery and statue | Card cabinets, upper gallery and a tall statue at right | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_grat4brw_wellcome_library_hall_with_gallery_and_statue.jpg` |
+| 7.5 (B) | 6.7 | Wellcome Library gallery with readers | Readers working between bright book-lined piers | wisdom-and-learning, heritage-and-tradition, teamwork-and-community | `scenes/library/wellcome_s5228vud_wellcome_library_gallery_with_readers.jpg` |
+| 7.5 (B) | 6.9 | Wellcome Library stacks in the Hall of Statuary | High view over rows of dark shelving and card cabinets | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_tj8tmxur_wellcome_library_stacks_in_the_hall_of_statua.jpg` |
+| 7 (B) | 5.9 | Library at Claflin University | Readers at tables below a wide arch lined with shelves | wisdom-and-learning, heritage-and-tradition, teamwork-and-community | `scenes/library/loc_2001705889_library_at_claflin_university.jpg` |
+| 7 (B) | 5.2 | Providence Public Library stack house | Iron book stacks in receding bays, sepia tones | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2007684761_providence_public_library_stack_house.jpg` |
+| 7 (B) | 5.6 | Rotunda library, University of Virginia | Circular room ringed by tall columns and galleries | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2014650183_rotunda_library_university_of_virginia.jpg` |
+| 7 (B) | 5.7 | Detroit Public Library mural hall | White hall with arched murals, hanging lamps and display cases | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2016817315_detroit_public_library_mural_hall.jpg` |
+| 7 (B) | 5.8 | Old Congressional Library main hall | Iron-galleried hall piled with books under a skylight | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2017646701_old_congressional_library_main_hall.jpg` |
+| 7 (B) | 5.5 | Library of Congress corridor | Vaulted, ornamented corridor with empty marble floor | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2022654475_library_of_congress_corridor.jpg` |
+| 7 (B) | 4.3 | Main Reading Room circular desk under construction | Curved wooden desks around the central station | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_90715635_main_reading_room_circular_desk_under_constru.jpg` |
+| 7 (B) | 7.5 | Wellcome reading room with a reader | Free-standing shelves and a figure at a window desk | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_hhhryaae_wellcome_reading_room_with_a_reader.jpg` |
+| 7 (B) | 6.4 | Wellcome Library curved gallery | Dramatic high angle on curved shelves and piled volumes | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_uj7v3uj5_wellcome_library_curved_gallery.jpg` |
+| 7 (B) | 7.1 | Wellcome Historical Medical Museum library room | Panelled room lined with books under globe lamps | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_xsjkvx4d_wellcome_historical_medical_museum_library_ro.jpg` |
+| 6.5 (B) | 5.7 | Beethoven statue in the reading room gallery | Statue on a ledge beside carved capitals; detail view | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2013646344_beethoven_statue_in_the_reading_room_gallery.jpg` |
+| 6.5 (B) | 3.7 | Marriott Library stairwell, University of Utah | Modern warm wood stairwell with recessed lighting | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2024630389_marriott_library_stairwell_university_of_utah.jpg` |
+| 6 (B) | 7.0 | Library of Congress interior (stereo card) | Two-tier hall with readers, shown as a stereo pair on a card | wisdom-and-learning, heritage-and-tradition, teamwork-and-community | `scenes/library/loc_2010646112_library_of_congress_interior_stereo_card.jpg` |
+| 6 (B) | 7.5 | Forsyth Library, Bessie Tift College | Domestic-scale library room with shelves and long table; small scan | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_2012647936_forsyth_library_bessie_tift_college.jpg` |
+| 6 (B) | 7.0 | Old Congressional Library, north wing | Tall atrium of iron galleries crowded with books; small scan | wisdom-and-learning, heritage-and-tradition, teamwork-and-community | `scenes/library/loc_2017646702_old_congressional_library_north_wing.jpg` |
+| 6 (B) | 6.8 | Smithsonian stack in the Library of Congress | Galleries of iron shelving filled with bound volumes | wisdom-and-learning, heritage-and-tradition | `scenes/library/loc_89712639_smithsonian_stack_in_the_library_of_congress.jpg` |
+
+### scenes/library/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.3 | Bodleian Library interior (Loggan engraving) | Two panoramic engraved views of long galleried halls | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_dm4vncd8_bodleian_library_interior_loggan_engraving.jpg` |
+| 7 (B) | 7.5 | Scholar in a library (engraving) | Large covered table with globes before walls of books | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_wfkx3dq6_scholar_in_a_library_engraving.jpg` |
