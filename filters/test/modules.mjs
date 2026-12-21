@@ -77,7 +77,9 @@ const a = tl.renderFrame(9), b = tl.renderFrame(11); assert.ok(!same(a, b)); ok(
 const { presets, applyPreset, recommend, listPresets } = await import('../presets.js');
 for (const id of Object.keys(presets)) { const r = applyPreset(id, src, { frame: 3, seed: 2, brand: { shadow: '#102040', highlight: '#ffcc00', palette: ['#000000', '#336699', '#ffffff'] } }); assert.equal(r.width > 0, true, id); }
 assert.equal(listPresets().length, Object.keys(presets).length);
-assert.ok(!same(applyPreset('innovation-glitch', src, { frame: 1, seed: 5 }), applyPreset('innovation-glitch', src, { frame: 9, seed: 5 })), 'animated preset changes with frame');
+const gl = Array.from({ length: 30 }, (_, f) => applyPreset('innovation-glitch', src, { frame: f, seed: 5 }));   // bursty: some frames are clean by design
+assert.ok(gl.some((g) => !same(g, src)), 'glitch preset glitches in some frames');
+assert.ok(gl.some((g, i) => i && !same(g, gl[i - 1])), 'animated preset changes with frame');
 assert.equal(recommend({ scenarios: 'risk-management;market-conditions', terrain_hazard: 'swamp' })[0].id.startsWith('tech') || recommend({ scenarios: 'risk-management' })[0].id.startsWith('risk'), true);
 assert.ok(recommend({ culture_values: 'heritage-and-tradition', login_screen_fit: 'primary', domain: 'greek' }, { limit: 3 }).length === 3);
 assert.throws(() => applyPreset('nope', src));
