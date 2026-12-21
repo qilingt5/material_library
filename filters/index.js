@@ -10,8 +10,9 @@ import * as pixelate from './pixelate.js';
 import * as posterize from './posterize.js';
 import * as vignette from './vignette.js';
 import * as comic from './comic.js';
+import * as glitch from './glitch.js';
 
-export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic };
+export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch };
 
 /** [{ name, description, defaults }, ...] */
 export function listFilters() {
@@ -32,6 +33,17 @@ export function applyFilter(name, img, options = {}) {
   const f = filters[name];
   if (!f) throw new Error(`Unknown filter "${name}". Available: ${Object.keys(filters).join(', ')}`);
   return f.apply(img, options);
+}
+
+/**
+ * Generator for animation: yields one filtered image per frame, passing `frame` (and any per-frame
+ * options from `perFrame(frame)`) to the filter. Works with any filter; glitch is the one that uses `frame`.
+ *   for (const img of frames('glitch', src, { seed: 7, burstChance: 0.5 }, 60)) draw(img);
+ */
+export function* frames(name, img, options = {}, count = 30, { start = 0, perFrame = null } = {}) {
+  for (let f = start; f < start + count; f++) {
+    yield applyFilter(name, img, { ...options, frame: f, ...(perFrame ? perFrame(f) : {}) });
+  }
 }
 
 // ---- Browser helpers (use canvas; not needed in Node) ----

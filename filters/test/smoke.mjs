@@ -33,5 +33,20 @@ for (const [n, o] of [['halftone', { mode: 'cmyk', misregistration: 0.2 }], ['bl
   try { applyFilter(n, src, o); console.log(`ok   ${n} ${JSON.stringify(o)}`); } catch (e) { failures++; console.error(`FAIL ${n}: ${e.message}`); }
 }
 try { applyFilter(['sepia', { name: 'vignette', options: { strength: 0.8 } }], src); console.log('ok   chain'); } catch (e) { failures++; console.error('FAIL chain', e.message); }
+// glitch: frame-driven, seeded, randomisable
+{
+  const g = (o) => applyFilter('glitch', src, o);
+  const same = (a, b) => a.data.every((v, i) => v === b.data[i]);
+  assert.ok(same(g({ seed: 4, frame: 3 }), g({ seed: 4, frame: 3 })), 'same seed+frame must repeat');
+  assert.ok(!same(g({ seed: 4, frame: 0 }), g({ seed: 4, frame: 9 })), 'different frames must differ');
+  assert.ok(!same(g({ seed: 4 }), g({ seed: 5 })), 'different seeds must differ');
+  assert.ok(same(g({ intensity: 0 }), src), 'intensity 0 returns the source pixels');
+  assert.ok(same(g({ burstChance: 0, idle: 0 }), src), 'a closed burst window leaves frames clean');
+  const rnd = (await import('../glitch.js')).randomize;
+  assert.deepEqual(rnd(9), rnd(9)); assert.notDeepEqual(rnd(9), rnd(10));
+  for (let s = 1; s <= 20; s++) applyFilter('glitch', src, { ...rnd(s), frame: s });
+  assert.equal([...(await import('../index.js')).frames('glitch', src, {}, 5)].length, 5);
+  console.log('ok   glitch (frames, seeds, burst, randomize)');
+}
 assert.throws(() => applyFilter('nope', src), /Unknown filter/);
 process.exit(failures ? 1 : 0);

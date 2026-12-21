@@ -21,6 +21,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 | `pixelate.js` | `pixelate` | Pixel-art mosaic, optional colour reduction | `blockSize`, `levels` |
 | `posterize.js` | `posterize` | Flat luminance bands that keep hue (screen-print look) | `levels`, `saturation`, `contrast` |
 | `comic.js` | `comic` | Flat colour bands with bold black ink outlines | `levels`, `saturation`, `outline`, `outlineThreshold` |
+| `glitch.js` | `glitch` | Short-video digital glitch: RGB split, slice tearing, block corruption, VHS wobble, channel swaps, inverted bands, static, scanlines, flicker, tint. Frame-driven, seeded, bursty | see below |
 | `vignette.js` | `vignette` | Darkened/tinted corners; useful behind login or title text | `strength`, `radius`, `softness`, `color` |
 
 Every module exports `name`, `description`, `defaults`, `apply(img, options)` and a default object with the same fields,
@@ -31,6 +32,44 @@ All options are optional; every filter also accepts `seed` where it uses randomn
 `autoTone()` (2nd–98th percentile stretch plus a mild gamma lift) first. Dark museum photos and paintings therefore
 come out readable. Turn it off with `autoTone: false` (`autoLevels: false` for halftone). `autoTone` is exported from
 `utils.js` if you want to apply it before the tone-preserving filters (`sepia`, `duotone`, `blackWhite`).
+
+## Glitch (animation-ready)
+
+`glitch` is built to be randomised and combined into animations. Each effect has its own 0..1 amount, so effects can be
+mixed freely, and `intensity` scales all of them at once. **`frame`** drives time: the same `(seed, frame)` always produces
+the same picture, so an animation is repeatable and can be re-rendered or scrubbed.
+
+| Group | Parameters |
+|---|---|
+| Timing | `seed`, `frame`, `hold` (frames a pattern is held, for stutter), `burstChance` (0..1 chance a window is "on"), `burstLength` (frames per window), `idle` (intensity kept between bursts) |
+| Master | `intensity` (0 = untouched, up to ~2) |
+| Colour split | `rgbSplit`, `rgbSplitMax`, `rgbAngle`, `rgbJitter` |
+| Tearing | `slices`, `sliceCount`, `sliceShift`; `blocks`, `blockCount`, `blockSize`; `wobble`, `wobbleFreq` |
+| Colour tricks | `channelSwap`, `invert`, `posterBands`, `tint`, `tintColor` |
+| Finish | `noise`, `scanlines`, `scanlineGap`, `flicker` |
+
+```js
+import { frames, applyFilter } from './filters/index.js';
+import { randomize } from './filters/glitch.js';
+
+// 1) a randomised look from a seed (different seed = different glitch recipe)
+const look = randomize(42, { amount: 0.7 });                  // amount 0..1 = how wild
+const look2 = randomize(42, { only: ['rgbSplit', 'slices'] }); // restrict to chosen effects
+
+// 2) animate: one image per frame; bursts of glitch with clean frames in between
+for (const img of frames('glitch', src, { ...look, burstChance: 0.5 }, 90)) draw(img);
+
+// 3) fade a glitch in and out over an animation, by changing parameters per frame
+for (const img of frames('glitch', src, { seed: 7 }, 60, { perFrame: (f) => ({ intensity: Math.sin((f / 60) * Math.PI) }) })) draw(img);
+
+// 4) combine with other filters: restyle first, glitch last (or the reverse)
+const styled = applyFilter('duotone', src, { shadow: '#10002b', highlight: '#00f5d4' });
+const out = applyFilter('glitch', styled, { ...look, frame: 12 });
+```
+
+`burstLevel(options)` tells you whether a given frame falls in a glitch burst, which is useful for triggering a sound
+effect in sync. Open `glitch-demo.html` for a live preview with a slider per parameter and a re-roll button for random seeds.
+The glitch only moves and recolours existing pixels, so it works on any asset.
 
 ## Use in the browser
 

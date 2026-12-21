@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Glitch demo</title>
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; background: #15171c; color: #e8e8ec; }
+  header, section { padding: 10px 16px; }
+  h2 { font-size: 13px; color: #9aa; margin: 8px 0; font-weight: 600; }
+  .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  canvas { width: 100%; display: block; border-radius: 4px; background: #000; }
+  figure { margin: 0; } figcaption { font-size: 11px; color: #899; padding-top: 3px; }
+  #live { max-width: 420px; }
+  label { margin-right: 12px; font-size: 12px; } input[type=range] { vertical-align: middle; width: 110px; }
+</style>
+</head>
+<body>
+<header>
+  <label>Image <input id="url" size="60"></label>
+  <button id="play">Play / pause</button>
+  <button id="reroll">New random seed</button>
+  <span id="seed"></span>
+  <div id="controls"></div>
+</header>
+<section><h2>Live animation (frame-driven; each slider is one parameter)</h2><canvas id="live"></canvas></section>
+<section><h2>Consecutive frames, same seed (burstChance 0.5, hold 2)</h2><div class="row" id="strip"></div></section>
+<section><h2>Randomised presets: randomize(seed)</h2><div class="row" id="rand"></div></section>
+<script type="module">
+import { loadImageData, drawToCanvas, applyFilter } from './index.js';
+import { defaults, randomize } from './glitch.js';
+
+const url = new URLSearchParams(location.search).get('img') || '../assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg';
+document.getElementById('url').value = url;
+const src = await loadImageData(url, 480);
+
+const sliders = ['intensity', 'rgbSplit', 'slices', 'blocks', 'wobble', 'channelSwap', 'invert', 'posterBands', 'noise', 'scanlines', 'flicker', 'tint', 'burstChance'];
+const opts = { ...defaults, seed: 7, burstChance: 1 };
+const ctl = document.getElementById('controls');
+for (const k of sliders) {
+  const l = document.createElement('label');
+  const inp = Object.assign(document.createElement('input'), { type: 'range', min: 0, max: k === 'intensity' ? 2 : 1, step: 0.01, value: opts[k] });
+  inp.oninput = () => { opts[k] = +inp.value; };
+  l.append(k + ' ', inp); ctl.append(l);
+}
+const live = document.getElementById('live');
+let frame = 0, playing = true;
+function tick() { if (playing) { drawToCanvas(live, applyFilter('glitch', src, { ...opts, frame: frame++ })); } setTimeout(tick, 1000 / 24); }
+tick();
+document.getElementById('play').onclick = () => { playing = !playing; };
+
+const add = (parent, img, label) => { const f = document.createElement('figure'), c = document.createElement('canvas'); drawToCanvas(c, img); const cap = document.createElement('figcaption'); cap.textContent = label; f.append(c, cap); parent.append(f); };
+for (let f = 0; f < 8; f++) add(document.getElementById('strip'), applyFilter('glitch', src, { seed: 21, frame: f * 3, burstChance: 0.5, burstLength: 3 }), `frame ${f * 3}`);
+function fillRandom() {
+  const box = document.getElementById('rand'); box.textContent = '';
+  const base = (window.__base = (window.__base || 100) + 0);
+  for (let s = base; s < base + 8; s++) add(box, applyFilter('glitch', src, { ...randomize(s, { amount: 0.7 }), burstChance: 1, frame: 2 }), `randomize(${s})`);
+}
+fillRandom();
+document.getElementById('reroll').onclick = () => { window.__base += 8; fillRandom(); document.getElementById('seed').textContent = 'seeds ' + window.__base + '+'; };
+window.__done = true;
+</script>
+</body>
+</html>
