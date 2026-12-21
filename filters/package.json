@@ -1,12 +1,13 @@
 {
   "name": "material-library-filters",
   "version": "1.0.0",
-  "description": "Dependency-free image filters (sketch, black-and-white, cyberpunk, parchment, halftone newspaper, ...) for browser canvas and Node",
+  "description": "Image filters, layout, motion, presets, WebGL2 renderer and a batch CLI for the material library (browser canvas and Node)",
   "type": "module",
   "main": "index.js",
   "license": "CC0-1.0",
   "scripts": {
-    "test": "node test/smoke.mjs && node test/modules.mjs"
+    "test": "node test/smoke.mjs && node test/modules.mjs",
+    "test:browser": "node test/browser.mjs"
   },
   "optionalDependencies": {
     "jpeg-js": "^0.4.4",

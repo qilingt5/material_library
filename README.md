@@ -6,7 +6,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Image filters
 
-`filters/` holds dependency-free JavaScript modules (browser and Node) that restyle any asset: hand-drawn sketch, black-and-white, cyberpunk, parchment, halftone newspaper (mono and CMYK), sepia, duotone, pixelate, posterize, comic and vignette. See [`filters/README.md`](filters/README.md) for usage, options and a demo page.
+`filters/` is a dependency-free JavaScript toolkit (browser and Node) for restyling and animating any asset: 28 looks (hand-drawn sketch, black-and-white, cyberpunk, parchment, halftone newspaper, glitch, oil paint, watercolour, engraving, Greek vase painting, gold/bronze/marble, ...), login-screen layout with a text-contrast guarantee, subject cutout, Ken Burns / parallax / transitions / timelines, 25 presets tied to the culture metadata, a WebGL2 renderer and a batch CLI that writes attribution files. See [`filters/README.md`](filters/README.md).
 
 ## Contents
 

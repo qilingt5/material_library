@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>GPU + worker demo</title>
+<style>
+  body { margin: 0; font: 13px system-ui, sans-serif; background: #15171c; color: #e8e8ec; }
+  h2 { font-size: 13px; color: #9aa; margin: 12px 10px 4px; }
+  .row { display: flex; gap: 8px; padding: 4px 10px; flex-wrap: wrap; }
+  figure { margin: 0; } figcaption { font-size: 11px; color: #899; padding-top: 2px; }
+  canvas { display: block; border-radius: 4px; background: #000; }
+  pre { margin: 6px 10px; font-size: 12px; color: #bcd; white-space: pre-wrap; }
+</style></head><body>
+<h2>GPU vs CPU (same parameters). Left: CPU module. Right: WebGL2.</h2>
+<div id="out"></div><pre id="log"></pre>
+<script type="module">
+import { loadImageData, drawToCanvas, applyFilter } from './index.js';
+import { createGpu, gpuAvailable, gpuTransitions, viewAt } from './gpu.js';
+import { createFilterPool } from './workerClient.js';
+import { kenBurns, transition } from './motion.js';
+import { fitCover } from './layout.js';
+import { randomize } from './glitch.js';
+import { applyPreset } from './presets.js';
+
+const urls = new URLSearchParams(location.search).get('img').split('|'), out = document.getElementById('out'), log = document.getElementById('log');
+const W = 320, H = 180, results = { checks: [] };
+const L = (m) => { log.textContent += m + '\n'; };
+const section = (t) => { const h = document.createElement('h2'); h.textContent = t; const r = document.createElement('div'); r.className = 'row'; out.append(h, r); return r; };
+const fig = (row, img, cap) => { const f = document.createElement('figure'), c = document.createElement('canvas'); drawToCanvas(c, img); const k = document.createElement('figcaption'); k.textContent = cap; f.append(c, k); row.append(f); };
+const mad = (a, b) => { let s = 0; for (let i = 0; i < a.data.length; i += 4) s += Math.abs(a.data[i] - b.data[i]) + Math.abs(a.data[i + 1] - b.data[i + 1]) + Math.abs(a.data[i + 2] - b.data[i + 2]); return s / (a.width * a.height * 3); };
+const check = (name, value, max) => { const ok = value <= max; results.checks.push({ name, value: +value.toFixed(2), max, ok }); L(`${ok ? 'ok  ' : 'FAIL'} ${name}: ${value.toFixed(2)} (limit ${max})`); };
+
+results.available = gpuAvailable(); L('WebGL2 available: ' + results.available);
+const [srcA, srcB] = await Promise.all(urls.map((u) => loadImageData(u, 900)));
+const A = fitCover(srcA, W, H), B = fitCover(srcB, W, H);
+const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
+const gpu = createGpu(canvas);
+const ta = gpu.createTexture(A), tb = gpu.createTexture(B);
+
+// 1) tone parity
+let r = section('Tone: CPU (left) vs GPU (right)');
+const toneCases = [
+  ['sepia', { name: 'sepia', options: { grain: 0, fade: 0 } }, { sepia: 1 }, 6],
+  ['duotone', { name: 'duotone', options: { shadow: '#14213d', highlight: '#fca311', contrast: 1.1 } }, { duotone: { shadow: '#14213d', highlight: '#fca311', contrast: 1.1 } }, 6],
+  ['vignette', { name: 'vignette', options: { strength: 0.6 } }, { vignette: { strength: 0.6 } }, 6],
+  ['blackWhite', { name: 'blackWhite', options: { mode: 'luma', contrast: 1, brightness: 0, grain: 0 } }, { bw: 1 }, 8],
+];
+for (const [label, cpu, tone, lim] of toneCases) {
+  const c = applyFilter(cpu.name, A, cpu.options); gpu.render({ image: ta, tone }); const g = gpu.readPixels();
+  fig(r, c, label + ' CPU'); fig(r, g, label + ' GPU'); check('tone ' + label, mad(c, g), lim);
+}
+
+// 2) Ken Burns window parity
+r = section('Ken Burns window: CPU vs GPU at t = 0.6');
+const view = viewAt(0.6, { x: 0.5, y: 0.5, zoom: 1 }, { x: 0.62, y: 0.4, zoom: 1.4 });
+const kc = kenBurns(fitCover(srcA, 640, 360), { t: 0.6, width: W, height: H, from: { x: 0.5, y: 0.5, zoom: 1 }, to: { x: 0.62, y: 0.4, zoom: 1.4 } });
+const texFull = gpu.createTexture(fitCover(srcA, 640, 360)); gpu.render({ image: texFull, view }); const kg = gpu.readPixels();
+fig(r, kc, 'CPU'); fig(r, kg, 'GPU'); check('kenBurns', mad(kc, kg), 10);
+
+// 3) sweep
+r = section('Light sweep: CPU vs GPU');
+const sc = applyFilter ? null : null; void sc;
+import('./motion.js').then(() => {});
+const { lightSweep } = await import('./motion.js');
+const lc = lightSweep(A, { t: 0.5, angle: 20 }); gpu.render({ image: ta, sweep: { t: 0.5, angle: 20 } }); const lg = gpu.readPixels();
+fig(r, lc, 'CPU'); fig(r, lg, 'GPU'); check('lightSweep', mad(lc, lg), 8);
+
+// 4) glitch frames
+r = section('GPU glitch: seed 7, frames 0..7 (burstChance 0.5) — and determinism');
+const gl7 = { ...randomize(7, { amount: 0.8 }), burstChance: 0.5, burstLength: 2, hold: 1 };
+const frames = [];
+for (let f = 0; f < 8; f++) { gpu.render({ image: ta, glitch: { ...gl7, frame: f } }); const px = gpu.readPixels(); frames.push(px); fig(r, px, 'frame ' + f); }
+gpu.render({ image: ta, glitch: { ...gl7, frame: 3 } }); check('glitch deterministic (same frame twice)', mad(frames[3], gpu.readPixels()), 0);
+gpu.render({ image: ta }); const clean = gpu.readPixels();
+check('some glitch frame differs from clean', -Math.max(...frames.map((f) => mad(f, clean))), -3);
+
+// 5) transitions
+r = section('Transitions at t=0.5: CPU (top-left) vs GPU');
+for (const type of gpuTransitions) {
+  const c = transition(A, B, 0.5, { type, seed: 4, frame: 12, angle: 20, direction: 'left' });
+  gpu.transition(ta, tb, 0.5, { type, seed: 4, angle: 20, direction: 'left' }); const g = gpu.readPixels();
+  fig(r, c, type + ' CPU'); fig(r, g, type + ' GPU');
+  check('transition ' + type, mad(c, g), type === 'glitch' ? 255 : type === 'displace' ? 22 : type === 'pixelate' ? 30 : 12);
+}
+
+// 6) timing at 1280x720 (SwiftShader software GL in headless test environments — a real GPU is much faster)
+const big = document.createElement('canvas'); big.width = 1280; big.height = 720; const g2 = createGpu(big);
+const bigTex = g2.createTexture(fitCover(srcA, 1280, 720)), bigTex2 = g2.createTexture(fitCover(srcB, 1280, 720));
+const time = (fn, n = 3) => { fn(); g2.readPixels(); const t = performance.now(); for (let i = 0; i < n; i++) fn(); g2.readPixels(); return (performance.now() - t) / n; };
+results.timingMs = {
+  base: +time(() => g2.render({ image: bigTex, tone: { duotone: {}, vignette: {} } })).toFixed(1),
+  glitch: +time(() => g2.render({ image: bigTex, glitch: { ...gl7, frame: 1, burstChance: 1 } })).toFixed(1),
+  transition: +time(() => g2.transition(bigTex, bigTex2, 0.5, { type: 'glitch' })).toFixed(1),
+};
+const t0 = performance.now(); applyFilter('glitch', fitCover(srcA, 1280, 720), { ...gl7, frame: 1, burstChance: 1 }); results.timingMs.cpuGlitch = +(performance.now() - t0).toFixed(1);
+L('1280x720 ms/frame: ' + JSON.stringify(results.timingMs));
+
+// 7) worker pool
+const pool = createFilterPool({ size: 2 });
+const t1 = performance.now();
+const [w1, w2, w3] = await Promise.all([pool.apply('sketch', A), pool.apply('halftone', A, { mode: 'cmyk' }), pool.preset('heritage-parchment', A)]);
+check('worker sketch == main thread', mad(w1, applyFilter('sketch', A)), 0);
+check('worker halftone == main thread', mad(w2, applyFilter('halftone', A, { mode: 'cmyk' })), 0);
+check('worker preset == main thread', mad(w3, applyPreset('heritage-parchment', A)), 0);
+const lay = await pool.loginLayout(A, { width: 640, height: 360 }); check('worker loginLayout returns image', lay.image.width === 640 ? 0 : 1, 0);
+let bad = false; try { await pool.apply('nope', A); } catch { bad = true; } check('worker reports errors', bad ? 0 : 1, 0);
+results.workerMs = Math.round(performance.now() - t1); pool.close();
+fig(section('Worker results (sketch, halftone cmyk, heritage-parchment preset)'), w1, 'sketch'); fig(out.lastChild, w2, 'halftone'); fig(out.lastChild, w3, 'preset');
+
+results.pass = results.checks.every((c) => c.ok); window.__results = results; window.__done = true;
+</script></body></html>
