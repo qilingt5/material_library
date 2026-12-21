@@ -1,6 +1,6 @@
 # Ancient Greece — chronological image library
 
-**502 images**, ordered from the earliest period to the latest. Within each period images are sorted by date (earliest first); 19th-century photographs and drawings *of* ancient sites are listed at the end of the period of the monument, marked `image:`. Most are **CC0** objects from The Metropolitan Museum of Art Open Access collection (no attribution legally required; source pages kept in `assets/manifest.jsonl`); the 7 older items in period 09 come from Wikimedia Commons and are licensed as listed in `assets/ATTRIBUTION.md`.
+**503 images**, ordered from the earliest period to the latest. Within each period images are sorted by date (earliest first); 19th-century photographs and drawings *of* ancient sites are listed at the end of the period of the monument, marked `image:`. Most are **CC0** objects from The Metropolitan Museum of Art Open Access collection (no attribution legally required; source pages kept in `assets/manifest.jsonl`); the 7 older items in period 09 come from Wikimedia Commons and are licensed as listed in `assets/ATTRIBUTION.md`.
 
 Scores are visual quality scores (1–10, tiers A ≥ 8, B 6–7.5, C < 6). The *period* is assigned by the object's date. Portrait heads of philosophers and rulers (e.g. Epicurus) are filed by the era in which the **copy** was made but named for the person depicted; see their `class_path` and notes.
 
@@ -15,7 +15,7 @@ Scores are visual quality scores (1–10, tiers A ≥ 8, B 6–7.5, C < 6). The 
 | 05 | Archaic period | c. 700 – 480 BCE | 72 | 7.0 | `assets/greek/05_archaic/` |
 | 06 | Classical period | c. 480 – 323 BCE | 123 | 7.4 | `assets/greek/06_classical/` |
 | 07 | Hellenistic period | 323 – 31 BCE | 74 | 7.0 | `assets/greek/07_hellenistic/` |
-| 08 | Roman Greece | 31 BCE – 4th c. CE | 49 | 7.3 | `assets/greek/08_roman_greece/` |
+| 08 | Roman Greece | 31 BCE – 4th c. CE | 50 | 7.4 | `assets/greek/08_roman_greece/` |
 | 09 | Later reception of Greek thought | post-antique | 22 | 7.0 | `assets/greek/09_reception/` |
 
 
@@ -535,6 +535,7 @@ Greece under Rome: Roman copies of Greek masterpieces, Greek-style portraiture, 
 | 1st century CE | 7 | Bronze statuette of a satyr with an amphora (1st c. CE, Roman) | bronze | Green-patinated dynamic dancing satyr, white-blue backdrop; crisp | [`met_247970_Bronze_statuette_of_a_satyr_w`](assets/greek/08_roman_greece/bronze/met_247970_Bronze_statuette_of_a_satyr_with_an_amphora.jpg) |
 | 1st–2nd century CE | 7 | Bronze herm (1st–2nd c. CE, Roman) | bronze | Dark bearded herm head with cap and square-cut beard; heavy patina, fairly sharp | [`met_250735_Bronze_herm.jpg`](assets/greek/08_roman_greece/bronze/met_250735_Bronze_herm.jpg) |
 | 1st–2nd century CE | 8 | Bronze statuette of Hermes seated on a rock (1st–2nd c. CE, Roman) | bronze | Nude seated god after Lysippan type, dark bronze against light background; well exposed | [`met_250955_Bronze_statuette_of_Hermes_se`](assets/greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg) |
+|  | 8 | Roman mosaic of doves drinking from a bowl (Naples museum) | mosaic | Framed mosaic photograph, symmetrical composition with vivid tesserae; Roman art, misfiled under birds | [`cc0_MANNapoli_114281_birds_drinking_mosa`](assets/greek/08_roman_greece/mosaic/cc0_MANNapoli_114281_birds_drinking_mosaic.jpg) |
 | 1st century CE | 5 | Marble statuette of Aphrodite Anadyomene (1st c. CE) | sculpture | Black-and-white archive photo of a torso on a stand, tilted scan with dark borders | [`met_248145_Marble_statuette_of_Aphrodite`](assets/greek/08_roman_greece/sculpture/met_248145_Marble_statuette_of_Aphrodite_Anadyomene_rising.jpg) |
 | 1st or 2nd century CE | 7 | Marble statue of Herakles seated on a rock (1st–2nd c. CE, Roman) | sculpture | Fragmentary seated torso on rocky base, grey backdrop; low contrast but readable | [`met_248473_Marble_statue_of_Herakles_sea`](assets/greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg) |
 | 1st or 2nd century CE | 8 | Marble head of Herakles (1st–2nd c. CE, Roman) | sculpture | Heavily bearded heroic head with curls, warm grey backdrop; strong 3/4 view | [`met_250678_Marble_head_of_Herakles.jpg`](assets/greek/08_roman_greece/sculpture/met_250678_Marble_head_of_Herakles.jpg) |

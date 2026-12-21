@@ -2,56 +2,56 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**864 annotated images** · mean score 7.02 · tiers A/B/C = 363/363/138
+**896 annotated images** · mean score 7.13 · tiers A/B/C = 406/378/112
 
 ## Classification summary
 
 | Domain | Category | Class | Images | Mean score |
 |---|---|---|---|---|
-| animals | amphibians | frog | 7 | 6.7 |
-| animals | amphibians | salamander | 4 | 5.5 |
-| animals | amphibians | toad | 2 | 6.0 |
+| animals | amphibians | frog | 6 | 7.0 |
+| animals | amphibians | salamander | 2 | 6.0 |
+| animals | amphibians | toad | 1 | 7.0 |
 | animals | amphibians | treefrog | 2 | 7.5 |
-| animals | birds | dove-pigeon | 2 | 6.5 |
-| animals | birds | gamebird | 2 | 7.5 |
-| animals | birds | ground-bird | 1 | 5.0 |
-| animals | birds | raptor | 1 | 7.0 |
-| animals | birds | seabird | 4 | 6.5 |
-| animals | birds | shorebird | 5 | 6.8 |
-| animals | birds | songbird | 23 | 6.6 |
-| animals | birds | wading-bird | 4 | 6.5 |
-| animals | birds | waterbird | 2 | 5.5 |
-| animals | birds | waterfowl | 4 | 8.0 |
-| animals | birds | woodpecker | 3 | 6.3 |
+| animals | birds | dove-pigeon | 6 | 7.5 |
+| animals | birds | gamebird | 4 | 8.0 |
+| animals | birds | ground-bird | 1 | 9.0 |
+| animals | birds | hummingbird | 5 | 8.4 |
+| animals | birds | raptor | 3 | 8.0 |
+| animals | birds | seabird | 6 | 7.0 |
+| animals | birds | shorebird | 4 | 8.2 |
+| animals | birds | songbird | 27 | 7.4 |
+| animals | birds | wading-bird | 12 | 8.0 |
+| animals | birds | waterbird | 3 | 7.0 |
+| animals | birds | waterfowl | 11 | 7.8 |
+| animals | birds | woodpecker | 2 | 7.0 |
 | animals | insects | bee | 5 | 7.4 |
 | animals | insects | beetle | 1 | 8.0 |
 | animals | insects | bumblebee | 4 | 8.0 |
 | animals | insects | butterfly | 8 | 8.1 |
+| animals | insects | cicada | 1 | 5.0 |
 | animals | insects | fly | 1 | 6.0 |
 | animals | insects | hoverfly | 1 | 7.0 |
 | animals | insects | locust | 1 | 6.0 |
 | animals | insects | spider | 1 | 8.0 |
 | animals | mammals | anteater | 1 | 8.0 |
-| animals | mammals | antelope | 4 | 7.0 |
+| animals | mammals | antelope | 3 | 7.7 |
 | animals | mammals | bat | 1 | 7.0 |
 | animals | mammals | canid | 1 | 7.0 |
 | animals | mammals | carnivore | 2 | 7.5 |
-| animals | mammals | cetacean | 1 | 5.0 |
-| animals | mammals | deer | 1 | 5.0 |
 | animals | mammals | elephant | 1 | 7.0 |
 | animals | mammals | felid | 3 | 7.7 |
 | animals | mammals | giraffe | 1 | 7.0 |
 | animals | mammals | goat-antelope | 1 | 7.0 |
 | animals | mammals | insectivore | 1 | 7.0 |
-| animals | mammals | marsupial | 1 | 7.0 |
-| animals | mammals | primate | 5 | 7.0 |
-| animals | mammals | rodent | 7 | 6.3 |
+| animals | mammals | marsupial | 4 | 6.0 |
+| animals | mammals | primate | 4 | 7.5 |
+| animals | mammals | rodent | 5 | 6.8 |
 | animals | mammals | seal | 2 | 7.5 |
-| animals | reptiles | crocodilian | 3 | 6.3 |
+| animals | reptiles | crocodilian | 2 | 7.0 |
 | animals | reptiles | gecko | 1 | 6.0 |
-| animals | reptiles | lizard | 7 | 5.9 |
-| animals | reptiles | snake | 5 | 5.8 |
-| animals | reptiles | turtle | 4 | 6.2 |
+| animals | reptiles | lizard | 4 | 6.5 |
+| animals | reptiles | snake | 2 | 7.0 |
+| animals | reptiles | turtle | 3 | 6.7 |
 | art | painting | — | 2 | 6.5 |
 | greek | 01_neolithic_early_bronze | cycladic-figurine | 13 | 7.8 |
 | greek | 01_neolithic_early_bronze | cycladic-pottery | 6 | 7.3 |
@@ -151,6 +151,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 08_roman_greece | gold | 1 | 8.0 |
 | greek | 08_roman_greece | ivory-and-bone | 2 | 6.5 |
 | greek | 08_roman_greece | lamps | 2 | 6.5 |
+| greek | 08_roman_greece | mosaic | 1 | 8.0 |
 | greek | 08_roman_greece | portrait | 4 | 8.5 |
 | greek | 08_roman_greece | portrait-epicurus | 1 | 10.0 |
 | greek | 08_roman_greece | sculpture | 23 | 7.5 |
@@ -197,6 +198,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | plants | flowers | hyacinth-family | 1 | 6.0 |
 | plants | flowers | kangaroo-paw | 1 | 7.0 |
 | plants | flowers | legume | 5 | 7.0 |
+| plants | flowers | lehua | 1 | 6.0 |
 | plants | flowers | lily-anatomy | 2 | 5.0 |
 | plants | flowers | lily-family | 1 | 7.0 |
 | plants | flowers | lily-of-the-valley-family | 1 | 5.0 |
@@ -250,6 +252,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | plants | landscapes | frost | 1 | 7.0 |
 | plants | landscapes | lone-tree | 2 | 6.0 |
 | plants | landscapes | reeds | 1 | 8.0 |
+| plants | landscapes | swamp | 9 | 6.3 |
+| plants | landscapes | wetland-park | 2 | 7.0 |
 | plants | off-topic | architecture | 1 | 4.0 |
 | plants | other | bulb-sprout | 1 | 6.0 |
 | plants | other | microscopy | 1 | 7.0 |
@@ -292,2326 +296,2378 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 ### animals/amphibians/frog
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.2 | Dorsal sugar-cane frog (Afrixalus dorsalis), Congo | Frog sharp on a green leaf, large eye and toe pads detailed, good colour contrast, subject fills frame | `animals/amphibians/gbif_2813985517_Afrixalus_dorsalis.jpg` |
-| 7 (B) | 2.8 | Larut torrent frog (Amolops larutensis), Malaysia | Mottled frog on rock at night, flash lit with black background; subject clear, slightly harsh | `animals/amphibians/gbif_3784938416_Amolops_larutensis.jpg` |
-| 7 (B) | 3.8 | Indian marbled balloon frog (Uperodon variegatus), India | Plump mottled frog on granite, sharp flash exposure, good pattern detail | `animals/amphibians/gbif_5168313240_Uperodon_variegatus.jpg` |
-| 7 (B) | 7.2 | Kottigehar dancing frog (Micrixalus kottigeharensis), India | Small reddish frog on a serrated leaf, decent detail, slightly dark | `animals/amphibians/gbif_6869022020_Micrixalus_kottigeharensis.jpg` |
-| 7 (B) | 4.7 | Argus reed frog (Hyperolius argus), South Africa | Pale frog with yellow spots on a wooden surface, vivid pattern, crop tight | `animals/amphibians/gbif_6919171645_Hyperolius_argus.jpg` |
-| 6 (B) | 6.4 | Black-spotted pond frog (Pelophylax nigromaculatus), Japan | Spotted frog among vine leaves, subject clear but photo cluttered | `animals/amphibians/gbif_6334976333_Pelophylax_nigromaculatus.jpg` |
-| 5 (C) | 7.0 | Pig frog (Lithobates grylio), USA | Close head view held against fabric, sharp but unusual angle | `animals/amphibians/gbif_6147373301_Lithobates_grylio.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.2 | Dorsal sugar-cane frog (Afrixalus dorsalis), Congo | Frog sharp on a green leaf, large eye and toe pads detailed, good colour contrast, subject fills frame | sustainability-and-nature, creativity-and-arts | `animals/amphibians/gbif_2813985517_Afrixalus_dorsalis.jpg` |
+| 7 (B) | 2.8 | Larut torrent frog (Amolops larutensis), Malaysia | Mottled frog on rock at night, flash lit with black background; subject clear, slightly harsh | sustainability-and-nature, resilience-and-endurance | `animals/amphibians/gbif_3784938416_Amolops_larutensis.jpg` |
+| 7 (B) | 3.8 | Indian marbled balloon frog (Uperodon variegatus), India | Plump mottled frog on granite, sharp flash exposure, good pattern detail | sustainability-and-nature | `animals/amphibians/gbif_5168313240_Uperodon_variegatus.jpg` |
+| 7 (B) | 7.2 | Kottigehar dancing frog (Micrixalus kottigeharensis), India | Small reddish frog on a serrated leaf, decent detail, slightly dark | sustainability-and-nature | `animals/amphibians/gbif_6869022020_Micrixalus_kottigeharensis.jpg` |
+| 7 (B) | 4.7 | Argus reed frog (Hyperolius argus), South Africa | Pale frog with yellow spots on a wooden surface, vivid pattern, crop tight | sustainability-and-nature, creativity-and-arts | `animals/amphibians/gbif_6919171645_Hyperolius_argus.jpg` |
+| 6 (B) | 6.4 | Black-spotted pond frog (Pelophylax nigromaculatus), Japan | Spotted frog among vine leaves, subject clear but photo cluttered | sustainability-and-nature | `animals/amphibians/gbif_6334976333_Pelophylax_nigromaculatus.jpg` |
 
 ### animals/amphibians/salamander
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.4 | Black-bellied slender salamander (Batrachoseps nigriventris), USA | Pale thread-like salamander on bark, sharp and clear body line but low colour interest | `animals/amphibians/gbif_6130943152_Batrachoseps_nigriventris.jpg` |
-| 6 (B) | 4.9 | Small-mouthed salamander (Ambystoma texanum), USA | Dark salamander held in hand against green background, sharp and clear | `animals/amphibians/gbif_6188620541_Ambystoma_texanum.jpg` |
-| 5 (C) | 7.6 | Dusky salamander (Desmognathus orestes), USA | Small salamander among moss and soil, cluttered scene, subject small | `animals/amphibians/gbif_4102746080_Desmognathus_orestes.jpg` |
-| 5 (C) | 5.0 | Southern red-backed salamander (Plethodon serratus), USA | Salamander in palm, small and soft | `animals/amphibians/gbif_6918594658_Plethodon_serratus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.4 | Black-bellied slender salamander (Batrachoseps nigriventris), USA | Pale thread-like salamander on bark, sharp and clear body line but low colour interest | sustainability-and-nature, creativity-and-arts | `animals/amphibians/gbif_6130943152_Batrachoseps_nigriventris.jpg` |
+| 6 (B) | 4.9 | Small-mouthed salamander (Ambystoma texanum), USA | Dark salamander held in hand against green background, sharp and clear | sustainability-and-nature | `animals/amphibians/gbif_6188620541_Ambystoma_texanum.jpg` |
 
 ### animals/amphibians/toad
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 3.6 | Arizona toad / Western toad group (Anaxyrus speciosus), USA | Pale greenish toad held between fingers, sharp, clear warts and eye | `animals/amphibians/gbif_6251845761_Anaxyrus_speciosus.jpg` |
-| 5 (C) | 6.3 | Common square-marked toad (Schismaderma carens), Zimbabwe | Dark toad held in an open hand, clear shape, dull tones | `animals/amphibians/gbif_6159436029_Schismaderma_carens.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 3.6 | Arizona toad / Western toad group (Anaxyrus speciosus), USA | Pale greenish toad held between fingers, sharp, clear warts and eye | sustainability-and-nature, teamwork-and-community | `animals/amphibians/gbif_6251845761_Anaxyrus_speciosus.jpg` |
 
 ### animals/amphibians/treefrog
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 2.3 | Smilisca sordida (Hylidae), Costa Rica | Orange frog resting on a glossy green leaf, strong colour, clean flash, sharp eye | `animals/amphibians/gbif_6519767062_Smilisca_sordida.jpg` |
-| 7 (B) | 2.6 | Malabar gliding frog (Rhacophorus malabaricus), India | Bright green tree frog with red eye on wet leaf, night flash, good colour | `animals/amphibians/gbif_6178663785_Rhacophorus_malabaricus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.3 | Smilisca sordida (Hylidae), Costa Rica | Orange frog resting on a glossy green leaf, strong colour, clean flash, sharp eye | sustainability-and-nature, trust-and-stability, creativity-and-arts | `animals/amphibians/gbif_6519767062_Smilisca_sordida.jpg` |
+| 7 (B) | 2.6 | Malabar gliding frog (Rhacophorus malabaricus), India | Bright green tree frog with red eye on wet leaf, night flash, good colour | sustainability-and-nature, trust-and-stability, creativity-and-arts | `animals/amphibians/gbif_6178663785_Rhacophorus_malabaricus.jpg` |
 
 ## animals / birds
 
 
 ### animals/birds/dove-pigeon
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.8 | Crested pigeon (Ocyphaps lophotes) | Grey pigeon with crest on dry ground in dappled light, reasonably sharp | `animals/birds/gbif_6130657084_Ocyphaps_lophotes.jpg` |
-| 6 (B) | 3.6 | Eurasian collared dove (Streptopelia decaocto) | Dove perched in a tree against blue sky, backlit, soft detail | `animals/birds/gbif_5938117439_Streptopelia_decaocto.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.6 | Rock dove (Columba livia) on a branch against blue sky | Iridescent neck feathers, orange eye, saturated sky, sharp | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `animals/birds/cc0_Felsentaube_M_rz_2026.jpg` |
+| 8 (A) | 5.1 | Mourning collared dove (Streptopelia decipiens) | Dove on stones with clear black collar and red eye, sharp, earth tones | sustainability-and-nature | `animals/birds/cc0_Mourning_collared_dove_Streptopelia_decipiens.jpg` |
+| 8 (A) | 7.2 | Common wood pigeon (Columba palumbus) on a perch | Grey-pink pigeon with white neck patch, blue-green bokeh, sharp | sustainability-and-nature | `animals/birds/cc0_Ringeltaube_April_2025.jpg` |
+| 8 (A) | 8.2 | Common wood pigeon (Columba palumbus) on a wooden rail | Pigeon in green setting with crisp plumage and red bill | sustainability-and-nature | `animals/birds/cc0_Ringeltaube_Juni_2026.jpg` |
+| 7 (B) | 4.8 | Crested pigeon (Ocyphaps lophotes) | Grey pigeon with crest on dry ground in dappled light, reasonably sharp | sustainability-and-nature, growth-and-renewal | `animals/birds/gbif_6130657084_Ocyphaps_lophotes.jpg` |
+| 6 (B) | 3.6 | Eurasian collared dove (Streptopelia decaocto) | Dove perched in a tree against blue sky, backlit, soft detail | sustainability-and-nature, freedom-and-ambition, trust-and-stability | `animals/birds/gbif_5938117439_Streptopelia_decaocto.jpg` |
 
 ### animals/birds/gamebird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.1 | Red junglefowl rooster and hen (Gallus gallus) | Rooster with iridescent tail and red comb beside hen on shore; vivid colour, sharp | `animals/birds/gbif_5938437334_Gallus_gallus.jpg` |
-| 7 (B) | 4.0 | Hen pheasant (Phasianus colchicus) in snow | Brown barred bird on snow, good pattern, side view | `animals/birds/gbif_5938387639_Phasianus_colchicus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.2 | Indian peafowl (Pavo cristatus) male portrait, Venezuela | Brilliant blue neck and crest against warm bokeh, very sharp eye | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/cc0_Pavo_Real_Venezolano.jpg` |
+| 8 (A) | 6.7 | Rooster head close-up, Margarita Island | Large red comb and wattle through a fence, vivid colour, very sharp eye | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Big_Cock_in_Margarita_Island.jpg` |
+| 8 (A) | 7.1 | Red junglefowl rooster and hen (Gallus gallus) | Rooster with iridescent tail and red comb beside hen on shore; vivid colour, sharp | sustainability-and-nature, leadership-and-vision, creativity-and-arts | `animals/birds/gbif_5938437334_Gallus_gallus.jpg` |
+| 7 (B) | 4.0 | Hen pheasant (Phasianus colchicus) in snow | Brown barred bird on snow, good pattern, side view | sustainability-and-nature, teamwork-and-community | `animals/birds/gbif_5938387639_Phasianus_colchicus.jpg` |
 
 ### animals/birds/ground-bird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 6.8 | Greater roadrunner (Geococcyx californianus) | Bird walking on a paved path, distant, strong shape | `animals/birds/gbif_5938382631_Geococcyx_californianus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.0 | Common ostrich (Struthio camelus) head portrait, Curitiba | Close portrait with large eye and pink bill against green background, sharp | sustainability-and-nature | `animals/birds/cc0_Struthio_camelus_captive_in_Jardim_Zool_gico_de_Curitiba.jpg` |
+
+### animals/birds/hummingbird
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.6 | Violet-crowned hummingbird / Eugenes spectabilis hovering, Costa Rica | Hovering bird with wings blurred and iridescent body sharp against green bokeh | sustainability-and-nature, freedom-and-ambition | `animals/birds/cc0_Eugenes_spectabilis_in_Costa_Rica_01.jpg` |
+| 9 (A) | 6.7 | Velvet-purple coronet (Boissonneaua jardini) on a red ginger flower | Iridescent bird perched on a vivid flower, creamy green bokeh, superb colour | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Velvet_purple_coronet_Boissonneaua_jardini.jpg` |
+| 8 (A) | 6.1 | Talamanca hummingbird (Eugenes spectabilis) perched | Perched on mossy twig, green bokeh, good detail | sustainability-and-nature | `animals/birds/cc0_Eugenes_spectabilis_in_Costa_Rica_03.jpg` |
+| 8 (A) | 6.0 | Talamanca hummingbird (Eugenes spectabilis) on a branch | Side view on a bare twig, soft background, sharp iridescence | sustainability-and-nature | `animals/birds/cc0_Eugenes_spectabilis_in_Costa_Rica_04.jpg` |
+| 8 (A) | 4.0 | Hummingbird (Leucippus fallax) on a bare twig | Pale buff bird perched against clean grey background, sharp | sustainability-and-nature | `animals/birds/cc0_Leucippus_fallax.jpg` |
 
 ### animals/birds/raptor
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 3.3 | Bald eagle (Haliaeetus leucocephalus) in flight | Eagle with spread wings against saturated blue sky; subject small but clear, slightly soft | `animals/birds/gbif_5938134824_Haliaeetus_leucocephalus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.4 | Bearded vulture / lammergeier (Gypaetus barbatus), Innsbruck | Large raptor perched on rock with detailed head, bristles and orange chest, sharp, dark green background | sustainability-and-nature, resilience-and-endurance, leadership-and-vision | `animals/birds/cc0_Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg` |
+| 8 (A) | 9.9 | Eurasian eagle-owl (Bubo bubo), Almaty | Owl on a wooden stump on lawn, sharp ear tufts and orange eye, shrubs behind | sustainability-and-nature, leadership-and-vision | `animals/birds/cc0_Eurasian_eagle_owl_Almaty_01.jpg` |
+| 7 (B) | 3.3 | Bald eagle (Haliaeetus leucocephalus) in flight | Eagle with spread wings against saturated blue sky; subject small but clear, slightly soft | sustainability-and-nature, leadership-and-vision, freedom-and-ambition | `animals/birds/gbif_5938134824_Haliaeetus_leucocephalus.jpg` |
 
 ### animals/birds/seabird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.4 | Brown pelican (Pelecanus occidentalis), Mexico | Pelican on a rock before breaking waves, bill silhouette clear, slightly backlit | `animals/birds/gbif_5938061438_Pelecanus_occidentalis.jpg` |
-| 7 (B) | 4.5 | Murrelet (Synthliboramphus/Brachyramphus) on the sea | Black-and-white auk swimming in deep-blue swell, clear subject | `animals/birds/gbif_6129823619_Uria_aalge.jpg` |
-| 6 (B) | 3.8 | Magnificent frigatebird (Fregata magnificens) | Dark silhouette of gliding bird against blue sky; shape clear, no detail | `animals/birds/gbif_5938194920_Fregata_magnificens.jpg` |
-| 6 (B) | 3.4 | American white pelicans (Pelecanus erythrorhynchos) | Group at lakeshore, upright pelican sharp, date stamp present | `animals/birds/gbif_5938319896_Pelecanus_erythrorhynchos.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.8 | Brown pelican (Pelecanus occidentalis) in mangrove lagoon | Pelican afloat in calm water with reflections, sharp plumage | sustainability-and-nature | `animals/birds/cc0_Pelican_in_mangroves_of_the_Restinga_Lagoon_3.jpg` |
+| 8 (A) | 9.6 | Royal terns (Thalasseus maximus) on a driftwood perch, Tárcoles River | Six terns on branches over river, sharp, good group scene | sustainability-and-nature, teamwork-and-community | `animals/birds/cc0_Royal_terns_in_T_rcoles_River_01.jpg` |
+| 7 (B) | 4.4 | Brown pelican (Pelecanus occidentalis), Mexico | Pelican on a rock before breaking waves, bill silhouette clear, slightly backlit | sustainability-and-nature, resilience-and-endurance | `animals/birds/gbif_5938061438_Pelecanus_occidentalis.jpg` |
+| 7 (B) | 4.5 | Murrelet (Synthliboramphus/Brachyramphus) on the sea | Black-and-white auk swimming in deep-blue swell, clear subject | sustainability-and-nature | `animals/birds/gbif_6129823619_Uria_aalge.jpg` |
+| 6 (B) | 3.8 | Magnificent frigatebird (Fregata magnificens) | Dark silhouette of gliding bird against blue sky; shape clear, no detail | sustainability-and-nature, freedom-and-ambition | `animals/birds/gbif_5938194920_Fregata_magnificens.jpg` |
+| 6 (B) | 3.4 | American white pelicans (Pelecanus erythrorhynchos) | Group at lakeshore, upright pelican sharp, date stamp present | sustainability-and-nature, teamwork-and-community | `animals/birds/gbif_5938319896_Pelecanus_erythrorhynchos.jpg` |
 
 ### animals/birds/shorebird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.3 | Long-billed curlew (Numenius americanus), USA | Curlew with long decurved bill walking on sand, sharp and well exposed | `animals/birds/gbif_5938036848_Numenius_americanus.jpg` |
-| 8 (A) | 2.5 | Masked lapwing (Vanellus miles) | Bird with yellow wattles standing on sand, side view, sharp and clean | `animals/birds/gbif_6129831676_Vanellus_miles.jpg` |
-| 8 (A) | 3.7 | Lesser yellowlegs (Tringa flavipes) | Wader feeding in shallow brown water before reeds, yellow legs, sharp | `animals/birds/gbif_6133545886_Tringa_flavipes.jpg` |
-| 5 (C) | 2.1 | Wilson's snipe in snowy reeds | Camouflaged bird half hidden, vignette corner | `animals/birds/gbif_5938507220_Gallinago_gallinago.jpg` |
-| 5 (C) | 4.8 | Solitary sandpiper at the water's edge | Bird small among rocks and weeds | `animals/birds/gbif_6130240540_Tringa_glareola.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | Eurasian oystercatcher (Haematopus ostralegus) feeding | Black-and-white wader with bright orange bill in shallows, crisp, clean blue background | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Eurasian_oystercatcher_Haematopus_ostralegus.jpg` |
+| 8 (A) | 3.3 | Long-billed curlew (Numenius americanus), USA | Curlew with long decurved bill walking on sand, sharp and well exposed | sustainability-and-nature | `animals/birds/gbif_5938036848_Numenius_americanus.jpg` |
+| 8 (A) | 2.5 | Masked lapwing (Vanellus miles) | Bird with yellow wattles standing on sand, side view, sharp and clean | sustainability-and-nature, freedom-and-ambition | `animals/birds/gbif_6129831676_Vanellus_miles.jpg` |
+| 8 (A) | 3.7 | Lesser yellowlegs (Tringa flavipes) | Wader feeding in shallow brown water before reeds, yellow legs, sharp | sustainability-and-nature, leadership-and-vision | `animals/birds/gbif_6133545886_Tringa_flavipes.jpg` |
 
 ### animals/birds/songbird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.6 | Red-crested cardinal (Paroaria coronata) | Bright red head against green leaves, sharp plumage and strong colour; well framed | `animals/birds/gbif_5938093123_Paroaria_coronata.jpg` |
-| 8 (A) | 4.9 | Great kiskadee (Pitangus sulphuratus), Belize | Yellow-breasted flycatcher on a branch, vivid colour and sharp detail | `animals/birds/gbif_5938070339_Pitangus_sulphuratus.jpg` |
-| 8 (A) | 3.7 | Hawfinch (Coccothraustes coccothraustes) | Stout-billed finch in snowy branches, good colour and detail | `animals/birds/gbif_5938226310_Coccothraustes_coccothraustes.jpg` |
-| 8 (A) | 3.4 | Red crossbill (Loxia curvirostra) | Orange-yellow finch perched on a stem against clean blue sky, crossed bill visible, good colour | `animals/birds/gbif_5938279111_Loxia_curvirostra.jpg` |
-| 8 (A) | 3.8 | Painted bunting (Passerina ciris), female | Close-up of green bird on a feeder, sharp eye and bill, rich colour | `animals/birds/gbif_5938605884_Passerina_ciris.jpg` |
-| 8 (A) | 3.5 | Tropical kingbird (Tyrannus melancholicus) | Yellow-bellied flycatcher on a twig against saturated blue sky, sharp, balanced composition | `animals/birds/gbif_6129825261_Tyrannus_melancholicus.jpg` |
-| 8 (A) | 4.1 | House wren (Troglodytes aedon) | Wren perched on stone, side view, green creamy bokeh, sharp | `animals/birds/gbif_6130367923_Troglodytes_musculus.jpg` |
-| 8 (A) | 3.8 | Red tanager (Piranga) among green leaves | Vivid red bird against leaves and blue sky, sharp | `animals/birds/gbif_6195272339_Piranga_olivacea.jpg` |
-| 7 (B) | 5.2 | Common myna (Acridotheres tristis) | Myna walking on grass, sharp yellow eye patch, orange legs, slightly cluttered | `animals/birds/gbif_5938078996_Acridotheres_tristis.jpg` |
-| 7 (B) | 3.9 | Blue-grey tanager (Thraupis episcopus) | Pale blue bird on a branch with large green leaves, pleasant colour, small | `animals/birds/gbif_5938233978_Thraupis_episcopus.jpg` |
-| 7 (B) | 6.3 | Chestnut-backed chickadee in flight | Bird caught mid-flight among green conifer branches, dynamic, slight blur | `animals/birds/gbif_6130624545_Poecile_rufescens.jpg` |
-| 6 (B) | 1.3 | Tufted titmouse (Baeolophus bicolor), USA | Titmouse perched on a hand with sunflower seeds, centred, snowy background | `animals/birds/gbif_5938062283_Baeolophus_bicolor.jpg` |
-| 6 (B) | 3.7 | Red-winged blackbird (Agelaius phoeniceus) | Male perched on dry twigs showing shoulder patch, brown background | `animals/birds/gbif_5938195857_Agelaius_phoeniceus.jpg` |
-| 6 (B) | 4.7 | Mountain chickadee (Poecile gambeli) | Bird on bare twigs, clear head pattern, soft grey background | `animals/birds/gbif_5938270883_Poecile_gambeli.jpg` |
-| 6 (B) | 2.9 | Warbler clinging to reeds | Olive-yellow warbler among reed stems, soft | `animals/birds/gbif_5938464202_Phylloscopus_collybita.jpg` |
-| 6 (B) | 3.6 | Sparrow among thin branches (Peucaea/Ammospiza group) | Streaked sparrow with olive face, green background, moderately sharp | `animals/birds/gbif_6130182829_Melospiza_georgiana.jpg` |
-| 5 (C) | 3.3 | American crow (Corvus brachyrhynchos), USA | Black crow on a chain-link fence, cluttered urban background | `animals/birds/gbif_5938038543_Corvus_brachyrhynchos.jpg` |
-| 5 (C) | 3.5 | Northern mockingbird (Mimus polyglottos), USA | Bird on a bare branch, soft focus, grey scene | `animals/birds/gbif_5938058541_Mimus_polyglottos.jpg` |
-| 5 (C) | 3.1 | Common redpoll (Acanthis flammea) | Streaky finch on a thin twig, pale background, soft | `animals/birds/gbif_5938142776_Acanthis_flammea.jpg` |
-| 5 (C) | 4.4 | European stonechat (Saxicola rubicola) | Small bird on barbed wire, distant and grey | `animals/birds/gbif_5938263999_Saxicola_rubicola.jpg` |
-| 5 (C) | 5.6 | Great-tailed grackle (Quiscalus mexicanus) | Black bird on grey ice, dark and flat | `animals/birds/gbif_5938444823_Quiscalus_mexicanus.jpg` |
-| 5 (C) | 3.9 | Field sparrow (Spizella pusilla) | Sparrow among tangled twigs, soft | `animals/birds/gbif_5938499719_Spizella_pusilla.jpg` |
-| 5 (C) | 3.7 | Bird on a bare twig against blue sky | Small streaked bird, clean sky, tall crop | `animals/birds/gbif_6179154334_Emberiza_calandra.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.4 | Blue-capped cordonbleu (Uraeginthus cyanocephalus), Serengeti | Bright blue finch in grass, extremely sharp and vivid | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Blue_capped_cordonbleu_Uraeginthus_cyanocephalus_Serengeti_Tanzania.jpg` |
+| 9 (A) | 6.6 | Red-crested cardinal (Paroaria coronata) | Bright red head against green leaves, sharp plumage and strong colour; well framed | sustainability-and-nature, creativity-and-arts | `animals/birds/gbif_5938093123_Paroaria_coronata.jpg` |
+| 8 (A) | 7.6 | Blue tit (Cyanistes caeruleus) among autumn foliage | Yellow-and-blue bird amid red leaves, rich colour, sharp | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Blaumeise_April_2026_1.jpg` |
+| 8 (A) | 7.7 | Chestnut sparrow (Passer eminibey) | Rusty male on a thorny twig with creamy bokeh, high detail | sustainability-and-nature | `animals/birds/cc0_Chestnut_sparrow_Passer_eminibey.jpg` |
+| 8 (A) | 6.1 | Common chiffchaff (Phylloscopus collybita) in reeds | Small warbler on twig with warm golden bokeh, sharp | sustainability-and-nature, excellence-and-achievement | `animals/birds/cc0_Laubs_nger_M_rz_2025_1.jpg` |
+| 8 (A) | 7.4 | Northern white-crowned shrikes (Eurocephalus rueppelli) perched pair | Two birds huddled on a branch, characterful, sharp, warm background | sustainability-and-nature, teamwork-and-community | `animals/birds/cc0_Northern_white_crowned_shrike.jpg` |
+| 8 (A) | 7.6 | Dunnock (Prunella modularis) singing on a bramble | Brown bird in profile, soft bokeh, sharp feather detail | sustainability-and-nature | `animals/birds/cc0_The_dunnock_Prunella_modularis.jpg` |
+| 8 (A) | 7.4 | Tropical kingbird (Tyrannus melancholicus) on a branch | Yellow breast, grey head, nest material on branch, dark green background, sharp | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Tropical_Kingbird_Tyrannus_melancholicus.jpg` |
+| 8 (A) | 7.9 | White-rumped shrike (Eurocephalus ruppelli), Serengeti | Bird in profile on a twig, dramatic pattern, soft green background | sustainability-and-nature | `animals/birds/cc0_White_rumped_shrike_Eurocephalus_ruppelli_Serengeti_National_Park.jpg` |
+| 8 (A) | 4.9 | Great kiskadee (Pitangus sulphuratus), Belize | Yellow-breasted flycatcher on a branch, vivid colour and sharp detail | sustainability-and-nature, creativity-and-arts | `animals/birds/gbif_5938070339_Pitangus_sulphuratus.jpg` |
+| 8 (A) | 3.7 | Hawfinch (Coccothraustes coccothraustes) | Stout-billed finch in snowy branches, good colour and detail | sustainability-and-nature, resilience-and-endurance, creativity-and-arts | `animals/birds/gbif_5938226310_Coccothraustes_coccothraustes.jpg` |
+| 8 (A) | 3.4 | Red crossbill (Loxia curvirostra) | Orange-yellow finch perched on a stem against clean blue sky, crossed bill visible, good colour | sustainability-and-nature, freedom-and-ambition, creativity-and-arts | `animals/birds/gbif_5938279111_Loxia_curvirostra.jpg` |
+| 8 (A) | 3.8 | Painted bunting (Passerina ciris), female | Close-up of green bird on a feeder, sharp eye and bill, rich colour | sustainability-and-nature, creativity-and-arts | `animals/birds/gbif_5938605884_Passerina_ciris.jpg` |
+| 8 (A) | 3.5 | Tropical kingbird (Tyrannus melancholicus) | Yellow-bellied flycatcher on a twig against saturated blue sky, sharp, balanced composition | sustainability-and-nature, freedom-and-ambition, creativity-and-arts | `animals/birds/gbif_6129825261_Tyrannus_melancholicus.jpg` |
+| 8 (A) | 4.1 | House wren (Troglodytes aedon) | Wren perched on stone, side view, green creamy bokeh, sharp | sustainability-and-nature | `animals/birds/gbif_6130367923_Troglodytes_musculus.jpg` |
+| 8 (A) | 3.8 | Red tanager (Piranga) among green leaves | Vivid red bird against leaves and blue sky, sharp | sustainability-and-nature, freedom-and-ambition, creativity-and-arts | `animals/birds/gbif_6195272339_Piranga_olivacea.jpg` |
+| 7 (B) | 8.0 | Eurasian blackcap (Sylvia atricapilla) on a bare branch against deep blue sky | Small bird on thin branch, saturated sky, subject small but sharp | sustainability-and-nature, freedom-and-ambition | `animals/birds/cc0_M_nchsgrasm_cke_April_2025_4.jpg` |
+| 7 (B) | 9.6 | Eurasian blackcap among blossoming twigs | Bird partly screened by blossom and thin stems, soft focus on twigs | sustainability-and-nature, growth-and-renewal | `animals/birds/cc0_M_nchsgrasm_cke_April_2026.jpg` |
+| 7 (B) | 5.2 | Common myna (Acridotheres tristis) | Myna walking on grass, sharp yellow eye patch, orange legs, slightly cluttered | sustainability-and-nature | `animals/birds/gbif_5938078996_Acridotheres_tristis.jpg` |
+| 7 (B) | 3.9 | Blue-grey tanager (Thraupis episcopus) | Pale blue bird on a branch with large green leaves, pleasant colour, small | sustainability-and-nature, teamwork-and-community, creativity-and-arts | `animals/birds/gbif_5938233978_Thraupis_episcopus.jpg` |
+| 7 (B) | 6.3 | Chestnut-backed chickadee in flight | Bird caught mid-flight among green conifer branches, dynamic, slight blur | sustainability-and-nature, freedom-and-ambition | `animals/birds/gbif_6130624545_Poecile_rufescens.jpg` |
+| 6 (B) | 8.1 | European robin (Erithacus rubecula) on a tree trunk | Tiny robin small in a big frame with blue sky, sharp but distant | sustainability-and-nature, teamwork-and-community, freedom-and-ambition | `animals/birds/cc0_Rotkehlchen_April_2025_1.jpg` |
+| 6 (B) | 1.3 | Tufted titmouse (Baeolophus bicolor), USA | Titmouse perched on a hand with sunflower seeds, centred, snowy background | sustainability-and-nature, resilience-and-endurance, growth-and-renewal | `animals/birds/gbif_5938062283_Baeolophus_bicolor.jpg` |
+| 6 (B) | 3.7 | Red-winged blackbird (Agelaius phoeniceus) | Male perched on dry twigs showing shoulder patch, brown background | sustainability-and-nature, freedom-and-ambition | `animals/birds/gbif_5938195857_Agelaius_phoeniceus.jpg` |
+| 6 (B) | 4.7 | Mountain chickadee (Poecile gambeli) | Bird on bare twigs, clear head pattern, soft grey background | sustainability-and-nature, resilience-and-endurance | `animals/birds/gbif_5938270883_Poecile_gambeli.jpg` |
+| 6 (B) | 2.9 | Warbler clinging to reeds | Olive-yellow warbler among reed stems, soft | sustainability-and-nature, resilience-and-endurance | `animals/birds/gbif_5938464202_Phylloscopus_collybita.jpg` |
+| 6 (B) | 3.6 | Sparrow among thin branches (Peucaea/Ammospiza group) | Streaked sparrow with olive face, green background, moderately sharp | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `animals/birds/gbif_6130182829_Melospiza_georgiana.jpg` |
 
 ### animals/birds/wading-bird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.9 | Great blue heron (Ardea herodias), Canada | Grey heron standing in dry reeds, sharp body and bill, well framed | `animals/birds/gbif_5938029860_Ardea_herodias.jpg` |
-| 7 (B) | 3.7 | Greater flamingo (Phoenicopterus roseus) | Single pink flamingo feeding in grey water, clean minimalist composition, soft | `animals/birds/gbif_5938233653_Phoenicopterus_roseus.jpg` |
-| 6 (B) | 2.4 | Green heron (Butorides virescens) | Heron crouched in branches, bill sharp, date stamp visible | `animals/birds/gbif_5938132409_Butorides_virescens.jpg` |
-| 5 (C) | 7.8 | American white ibis (Eudocimus albus) | Ibises on lawn, bright and clear but small | `animals/birds/gbif_5938485226_Eudocimus_albus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Grey heron (Ardea cinerea) in flight over blue water | Wings spread in clean mid-flight shot, sharp, strong colour contrast | sustainability-and-nature, freedom-and-ambition, creativity-and-arts | `animals/birds/cc0_Ardea_cinerea_in_flight.jpg` |
+| 9 (A) | 8.6 | Striated heron (Butorides striata) on a stone ledge, Petrópolis | Side portrait with yellow-green bokeh background, sharp plumage and eye | sustainability-and-nature | `animals/birds/cc0_Butorides_striata_striata_in_Petr_polis_Rio_de_Janeiro_Brazil_08.jpg` |
+| 9 (A) | 4.4 | American flamingo (Phoenicopterus ruber), São Paulo Zoo | Vivid red-orange neck and black-tipped bill against dark leaves, extremely sharp | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Phoenicopterus_ruber_in_S_o_Paulo_Zoo.jpg` |
+| 9 (A) | 6.8 | Snowy egret (Egretta thula) wading, Tárcoles River | Elegant white egret with yellow feet, reflections, sharp, clean tones | sustainability-and-nature, teamwork-and-community | `animals/birds/cc0_Snowy_egret_in_T_rcoles_River.jpg` |
+| 8 (A) | 7.6 | Bare-throated tiger heron (Tigrisoma mexicanum), Costa Rica | Full-body side view on dark volcanic sand, crisp detail, calm background | sustainability-and-nature, leadership-and-vision | `animals/birds/cc0_Bare_throated_tiger_heron_Tigrisoma_mexicanum_Costa_Rica.jpg` |
+| 8 (A) | 9.7 | Striated heron (Butorides striata) with reflection, Brazil | Heron at a pool edge with mirror image, crisp, natural tones | sustainability-and-nature | `animals/birds/cc0_Butorides_striata_in_Bosque_Alemao.jpg` |
+| 8 (A) | 7.0 | Juvenile flamingo wading in clear water | Brown-grey young bird with reflection in blue ripples, sharp | sustainability-and-nature, growth-and-renewal | `animals/birds/cc0_Flamingo_black.jpg` |
+| 8 (A) | 7.0 | Yellow-crowned night heron (Nyctanassa violacea) | Crested heron on rock by water, sharp feather detail, dark background | sustainability-and-nature, resilience-and-endurance | `animals/birds/cc0_Yellow_crowned_night_heron_Nyctanassa_violacea.jpg` |
+| 8 (A) | 7.9 | Great blue heron (Ardea herodias), Canada | Grey heron standing in dry reeds, sharp body and bill, well framed | sustainability-and-nature | `animals/birds/gbif_5938029860_Ardea_herodias.jpg` |
+| 7 (B) | 5.3 | Juvenile flamingo with reflection | Tall narrow frame, bird slim and reflected in dark water, soft | sustainability-and-nature | `animals/birds/cc0_Rosaflamingo_juvenil.jpg` |
+| 7 (B) | 3.7 | Greater flamingo (Phoenicopterus roseus) | Single pink flamingo feeding in grey water, clean minimalist composition, soft | sustainability-and-nature, excellence-and-achievement | `animals/birds/gbif_5938233653_Phoenicopterus_roseus.jpg` |
+| 6 (B) | 2.4 | Green heron (Butorides virescens) | Heron crouched in branches, bill sharp, date stamp visible | sustainability-and-nature | `animals/birds/gbif_5938132409_Butorides_virescens.jpg` |
 
 ### animals/birds/waterbird
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 3.8 | Little grebe (Tachybaptus ruficollis) | Grebe swimming in rippled blue water, interesting reflections, moderately sharp | `animals/birds/gbif_5938101768_Tachybaptus_ruficollis.jpg` |
-| 5 (C) | 7.6 | Cormorant drying wings | Bird on bank among reeds, wings spread, small | `animals/birds/gbif_6130447930_Microcarbo_melanoleucos.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.3 | Anhinga (Anhinga anhinga) perched in foliage, Costa Rica | Sharp bird on a pale branch among green leaves, high resolution | sustainability-and-nature, creativity-and-arts | `animals/birds/cc0_Anhinga_in_Costa_Rica.jpg` |
+| 7 (B) | 9.6 | Eurasian coot (Fulica atra), German Blässhuhn | Dark coot standing on gravel on one leg, sharp, plain background | sustainability-and-nature | `animals/birds/cc0_Bl_sshuhn_April_2025_2.jpg` |
+| 6 (B) | 3.8 | Little grebe (Tachybaptus ruficollis) | Grebe swimming in rippled blue water, interesting reflections, moderately sharp | sustainability-and-nature | `animals/birds/gbif_5938101768_Tachybaptus_ruficollis.jpg` |
 
 ### animals/birds/waterfowl
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 3.7 | Common eider (Somateria mollissima), drake | Black-and-white duck with green nape on deep-blue water, close, sharp, strong colour contrast | `animals/birds/gbif_6129989007_Somateria_mollissima.jpg` |
-| 8 (A) | 6.1 | Mandarin duck pair (Aix galericulata) | Colourful drake beside female in dark water with icy edge, vivid colour | `animals/birds/gbif_5938384315_Aix_galericulata.jpg` |
-| 8 (A) | 7.8 | Cinnamon teal pair (Spatula cyanoptera) | Reddish drake and brown duck on rippled water, good colour, sharp heads | `animals/birds/gbif_6133162156_Spatula_cyanoptera.jpg` |
-| 7 (B) | 6.8 | Mallard (Anas platyrhynchos), female, USA | Brown mottled duck on snowy plank, sharp plumage pattern, good colour contrast | `animals/birds/gbif_5938027743_Anas_platyrhynchos.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | Whooper swans (Cygnus cygnus) in flight, Oulu | Two white swans against saturated blue sky, wings fully spread, clean composition | sustainability-and-nature, leadership-and-vision, freedom-and-ambition | `animals/birds/cc0_Cygnus_cygnus_Oulu_20170417_02.jpg` |
+| 9 (A) | 3.7 | Common eider (Somateria mollissima), drake | Black-and-white duck with green nape on deep-blue water, close, sharp, strong colour contrast | sustainability-and-nature, leadership-and-vision, creativity-and-arts | `animals/birds/gbif_6129989007_Somateria_mollissima.jpg` |
+| 8 (A) | 5.6 | Muscovy duck (Cairina moschata) head | Extreme close-up of red caruncled face, sharp eye, soft white background plumage | sustainability-and-nature, leadership-and-vision | `animals/birds/cc0_Cairina_moschata_momelanotus_head.jpg` |
+| 8 (A) | 6.9 | Mute swan (Cygnus olor) drinking | White swan on rippled water, elegant neck, clean background, sharp | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/cc0_Mute_swan_drinking_4.jpg` |
+| 8 (A) | 9.0 | Mute swan (Cygnus olor) foraging on grass | White swan on green lawn, strong colour contrast, sharp, slightly flat light | sustainability-and-nature, leadership-and-vision, creativity-and-arts | `animals/birds/cc0_Mute_swan_foraging_grass_4.jpg` |
+| 8 (A) | 9.1 | Snow geese flock covering a reservoir | Thousands of geese on blue water under sunny sky, strong teamwork imagery, sharp | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/cc0_Parc_du_r_servoir_Beaudet.jpg` |
+| 8 (A) | 6.1 | Mandarin duck pair (Aix galericulata) | Colourful drake beside female in dark water with icy edge, vivid colour | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/gbif_5938384315_Aix_galericulata.jpg` |
+| 8 (A) | 7.8 | Cinnamon teal pair (Spatula cyanoptera) | Reddish drake and brown duck on rippled water, good colour, sharp heads | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/gbif_6133162156_Spatula_cyanoptera.jpg` |
+| 7 (B) | 10.0 | Snow geese flock on a reservoir, panorama (Parc du réservoir Beaudet) | Wide panorama of thousands of white geese on water, strong sense of scale, very wide crop | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/cc0_Pano_du_Parc_du_r_servoir_Beaudet.jpg` |
+| 7 (B) | 6.8 | Mallard (Anas platyrhynchos), female, USA | Brown mottled duck on snowy plank, sharp plumage pattern, good colour contrast | sustainability-and-nature, resilience-and-endurance, leadership-and-vision | `animals/birds/gbif_5938027743_Anas_platyrhynchos.jpg` |
+| 6 (B) | 9.4 | Domestic geese swimming in a line (Chinese geese) | Five geese on blue water, clean but ordinary snapshot composition, tilted frame | sustainability-and-nature, teamwork-and-community, leadership-and-vision | `animals/birds/cc0_2780.jpg` |
 
 ### animals/birds/woodpecker
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.3 | Great spotted woodpecker (Dendrocopos major) | Woodpecker on trunk with red vent, crisp and well coloured, soft background | `animals/birds/gbif_5938208533_Dendrocopos_major.jpg` |
-| 6 (B) | 3.8 | Hairy woodpecker (Leuconotopicus villosus) | Woodpecker on bare tree, tall crop, moderate sharpness | `animals/birds/gbif_5938222108_Leuconotopicus_villosus.jpg` |
-| 5 (C) | 3.7 | Ladder-backed woodpecker (Dryobates scalaris) | Woodpecker at a suet feeder on a post, small | `animals/birds/gbif_5938175244_Dryobates_scalaris.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.3 | Great spotted woodpecker (Dendrocopos major) | Woodpecker on trunk with red vent, crisp and well coloured, soft background | sustainability-and-nature, trust-and-stability, creativity-and-arts | `animals/birds/gbif_5938208533_Dendrocopos_major.jpg` |
+| 6 (B) | 3.8 | Hairy woodpecker (Leuconotopicus villosus) | Woodpecker on bare tree, tall crop, moderate sharpness | sustainability-and-nature, trust-and-stability | `animals/birds/gbif_5938222108_Leuconotopicus_villosus.jpg` |
 
 ## animals / insects
 
 
 ### animals/insects/bee
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.1 | Honey bee (Apis mellifera) on bird cherry blossom | Bee in flight beside white blossoms against blue sky, wings and hairs crisp; dynamic action macro | `plants/flowers/Apis_mellifera_Prunus_padus_Keila.jpg` |
-| 8 (A) | 6.4 | Little flower-bee (Anthophora bimaculata) on sheep's bit (Jasione montana) | Female bee with green eyes on a blue pincushion flower; detailed macro, warm bokeh; bee and flower share focus | `plants/flowers/Anthophora_bimaculata_Jasione_montana_Tallinn.jpg` |
-| 8 (A) | 6.3 | Honey bee on fen ragwort (Senecio paludosus) | Bee collecting pollen on bright yellow daisy-like flower, vivid colour, shallow depth of field | `plants/flowers/Apis_mellifera_Senecio_paludosus_Keila.jpg` |
-| 7 (B) | 6.6 | European honey bee on marsh cinquefoil (Potentilla palustris) | Bee probing dark-red marsh cinquefoil, green bokeh, good detail | `plants/flowers_quality/Apis_mellifera_on_Potentilla_palustris.jpg` |
-| 5 (C) | 4.3 | Little giant honey bee (Apis florea) on Asteraceae | Bee on large yellow daisy, subject partly soft, low sharpness | `plants/flowers_quality/Apis_florea_on_Astreaceae_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.1 | Honey bee (Apis mellifera) on bird cherry blossom | Bee in flight beside white blossoms against blue sky, wings and hairs crisp; dynamic action macro | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Apis_mellifera_Prunus_padus_Keila.jpg` |
+| 8 (A) | 6.4 | Little flower-bee (Anthophora bimaculata) on sheep's bit (Jasione montana) | Female bee with green eyes on a blue pincushion flower; detailed macro, warm bokeh; bee and flower share focus | sustainability-and-nature, teamwork-and-community | `plants/flowers/Anthophora_bimaculata_Jasione_montana_Tallinn.jpg` |
+| 8 (A) | 6.3 | Honey bee on fen ragwort (Senecio paludosus) | Bee collecting pollen on bright yellow daisy-like flower, vivid colour, shallow depth of field | sustainability-and-nature, teamwork-and-community, creativity-and-arts | `plants/flowers/Apis_mellifera_Senecio_paludosus_Keila.jpg` |
+| 7 (B) | 6.6 | European honey bee on marsh cinquefoil (Potentilla palustris) | Bee probing dark-red marsh cinquefoil, green bokeh, good detail | sustainability-and-nature, teamwork-and-community | `plants/flowers_quality/Apis_mellifera_on_Potentilla_palustris.jpg` |
+| 5 (C) | 4.3 | Little giant honey bee (Apis florea) on Asteraceae | Bee on large yellow daisy, subject partly soft, low sharpness | sustainability-and-nature, teamwork-and-community | `plants/flowers_quality/Apis_florea_on_Astreaceae_1.jpg` |
 
 ### animals/insects/beetle
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.7 | Darkling beetle on Hottentot fig flower (Carpobrotus edulis) | Dark beetle with red thorax on large pale-yellow ice-plant flower; sharp macro, high contrast | `plants/flowers_quality/Alleculinae_sp.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Darkling beetle on Hottentot fig flower (Carpobrotus edulis) | Dark beetle with red thorax on large pale-yellow ice-plant flower; sharp macro, high contrast | sustainability-and-nature, teamwork-and-community | `plants/flowers_quality/Alleculinae_sp.jpg` |
 
 ### animals/insects/bumblebee
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.0 | Red-tailed bumblebee on prickly sow-thistle (Bombus lapidarius) | Frontal macro of black bumblebee with orange tail amid bright yellow flower; extremely sharp hairs, strong colour | `plants/flowers/Bombus_lapidarius_Sonchus_asper_Keila.jpg` |
-| 8 (A) | 6.7 | Cryptic bumblebee on goldenrod (Bombus cryptarum) | Fuzzy bumblebee feeding on yellow goldenrod, rich warm tones, sharp subject | `plants/flowers/Bombus_cryptarum_Solidago_virgaurea_Keila.jpg` |
-| 8 (A) | 6.4 | Sand bumblebee on spear thistle (Bombus veteranus) | Bee atop pink thistle bloom with green bokeh, good detail, pleasing composition | `plants/flowers/Bombus_veteranus_Cirsium_vulgare_Keila1.jpg` |
-| 7 (B) | 5.4 | Large earth bumblebee (Bombus terrestris) on lavender | Bee on purple lavender spikes, soft green background, moderately sharp | `plants/flowers/Bumblebee_on_Lavender_Blossom.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.0 | Red-tailed bumblebee on prickly sow-thistle (Bombus lapidarius) | Frontal macro of black bumblebee with orange tail amid bright yellow flower; extremely sharp hairs, strong colour | sustainability-and-nature, teamwork-and-community, creativity-and-arts | `plants/flowers/Bombus_lapidarius_Sonchus_asper_Keila.jpg` |
+| 8 (A) | 6.7 | Cryptic bumblebee on goldenrod (Bombus cryptarum) | Fuzzy bumblebee feeding on yellow goldenrod, rich warm tones, sharp subject | sustainability-and-nature, teamwork-and-community, excellence-and-achievement | `plants/flowers/Bombus_cryptarum_Solidago_virgaurea_Keila.jpg` |
+| 8 (A) | 6.4 | Sand bumblebee on spear thistle (Bombus veteranus) | Bee atop pink thistle bloom with green bokeh, good detail, pleasing composition | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Bombus_veteranus_Cirsium_vulgare_Keila1.jpg` |
+| 7 (B) | 5.4 | Large earth bumblebee (Bombus terrestris) on lavender | Bee on purple lavender spikes, soft green background, moderately sharp | sustainability-and-nature, teamwork-and-community | `plants/flowers/Bumblebee_on_Lavender_Blossom.jpg` |
 
 ### animals/insects/butterfly
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.2 | High brown fritillary (Argynnis adippe) on brown knapweed | Orange-spotted butterfly perched on purple knapweed, green meadow background, sharp subject, strong colour contrast | `plants/flowers/Argynnis_adippe_auf_Centaurea_jacea_01.jpg` |
-| 9 (A) | 7.6 | Black-veined white (Aporia crataegi) on thistle | White butterfly with black veins on vivid magenta thistle, very sharp and contrasty | `plants/flowers_quality/Aporia_crataegi.jpg` |
-| 8 (A) | 9.6 | Ringlet butterfly (Aphantopus hyperantus) on oregano flowers | Brown butterfly with eyespots, wings closed, feeding on pink flower clusters; sharp subject, green bokeh; filed under flowers but primary subject is an animal | `plants/flowers/2014_07_14_15_Machern_Schornsteinfeger.jpg` |
-| 8 (A) | 9.5 | Autumn leaf butterfly (Doleschallia bisaltide), Bali | Orange leaf-like butterfly on pink lantana flowers, green background; sharp, saturated colours | `plants/flowers/Autumn_leaf_Doleschallia_bisaltide_Bali_I.jpg` |
-| 8 (A) | 8.2 | Berger's clouded yellow (Colias sareptensis) on purple flower | Pale-yellow butterfly with wings closed perched on violet blossom, soft olive background, sharp wing detail | `plants/flowers/Berger_s_Clouded_Yellow_Colias_sareptensis_03.jpg` |
-| 8 (A) | 7.6 | Mating Bolkar blue butterflies (Polyommatus molleti) | Two pale-blue butterflies on grass seedhead, neutral grey-green backdrop, sharp wing patterns | `plants/flowers/Bolkar_Blue_Polyommatus_molleti.jpg` |
-| 8 (A) | 6.6 | Alpine clouded yellow (Colias phicomone) on mountain arnica | Pale butterfly feeding on bright yellow Arnica montana flower, green bokeh; sharp | `plants/flowers_quality/Alpen_Gelbling_Colias_phicomone_Arnica_montana_1.jpg` |
-| 7 (B) | 5.8 | Orange tip butterfly (Anthocharis cardamines) on cuckooflower | White butterfly with wing underside visible on pale lilac flowers; soft lighting, moderately sharp | `plants/flowers_quality/Anthocharis_cardamines.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.2 | High brown fritillary (Argynnis adippe) on brown knapweed | Orange-spotted butterfly perched on purple knapweed, green meadow background, sharp subject, strong colour contrast | sustainability-and-nature, transformation-and-change, creativity-and-arts | `plants/flowers/Argynnis_adippe_auf_Centaurea_jacea_01.jpg` |
+| 9 (A) | 7.6 | Black-veined white (Aporia crataegi) on thistle | White butterfly with black veins on vivid magenta thistle, very sharp and contrasty | sustainability-and-nature, transformation-and-change, creativity-and-arts | `plants/flowers_quality/Aporia_crataegi.jpg` |
+| 8 (A) | 9.6 | Ringlet butterfly (Aphantopus hyperantus) on oregano flowers | Brown butterfly with eyespots, wings closed, feeding on pink flower clusters; sharp subject, green bokeh; filed under flowers but primary subject is an animal | sustainability-and-nature, transformation-and-change, freedom-and-ambition | `plants/flowers/2014_07_14_15_Machern_Schornsteinfeger.jpg` |
+| 8 (A) | 9.5 | Autumn leaf butterfly (Doleschallia bisaltide), Bali | Orange leaf-like butterfly on pink lantana flowers, green background; sharp, saturated colours | sustainability-and-nature, transformation-and-change, creativity-and-arts | `plants/flowers/Autumn_leaf_Doleschallia_bisaltide_Bali_I.jpg` |
+| 8 (A) | 8.2 | Berger's clouded yellow (Colias sareptensis) on purple flower | Pale-yellow butterfly with wings closed perched on violet blossom, soft olive background, sharp wing detail | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Berger_s_Clouded_Yellow_Colias_sareptensis_03.jpg` |
+| 8 (A) | 7.6 | Mating Bolkar blue butterflies (Polyommatus molleti) | Two pale-blue butterflies on grass seedhead, neutral grey-green backdrop, sharp wing patterns | sustainability-and-nature, teamwork-and-community, transformation-and-change | `plants/flowers/Bolkar_Blue_Polyommatus_molleti.jpg` |
+| 8 (A) | 6.6 | Alpine clouded yellow (Colias phicomone) on mountain arnica | Pale butterfly feeding on bright yellow Arnica montana flower, green bokeh; sharp | sustainability-and-nature, resilience-and-endurance, transformation-and-change | `plants/flowers_quality/Alpen_Gelbling_Colias_phicomone_Arnica_montana_1.jpg` |
+| 7 (B) | 5.8 | Orange tip butterfly (Anthocharis cardamines) on cuckooflower | White butterfly with wing underside visible on pale lilac flowers; soft lighting, moderately sharp | sustainability-and-nature, growth-and-renewal, transformation-and-change | `plants/flowers_quality/Anthocharis_cardamines.jpg` |
+
+### animals/insects/cicada
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 6.4 | Swamp cicada (Neotibicen), Durham NC | Phone close-up of green-and-black cicada on asphalt | sustainability-and-nature | `plants/hazard_terrain/cc0_Swamp_Cicada_Durham_NC.jpg` |
 
 ### animals/insects/fly
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 9.3 | Black soldier fly (Hermetia illucens) on a rose | Dark fly on bright pink wild rose with golden stamens; museum-style macro, fly is subject, strong colour | `plants/flowers/Hermetia_illucens_MHNT_Fronton.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 9.3 | Black soldier fly (Hermetia illucens) on a rose | Dark fly on bright pink wild rose with golden stamens; museum-style macro, fly is subject, strong colour | sustainability-and-nature, excellence-and-achievement, creativity-and-arts | `plants/flowers/Hermetia_illucens_MHNT_Fronton.jpg` |
 
 ### animals/insects/hoverfly
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.1 | Hoverfly (Sphaerophoria scripta) on yellow chamomile | Hoverfly perched on large golden daisy, sharp, bright colour | `plants/flowers_quality/Anthemis_april_2013_3.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.1 | Hoverfly (Sphaerophoria scripta) on yellow chamomile | Hoverfly perched on large golden daisy, sharp, bright colour | sustainability-and-nature, excellence-and-achievement, creativity-and-arts | `plants/flowers_quality/Anthemis_april_2013_3.jpg` |
 
 ### animals/insects/locust
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.7 | Tree locust on Begonia flower | Grey locust clinging to pink begonia flowers amid dark foliage; dark, slightly cluttered | `plants/flowers_quality/Anacridium_melanorhodon_arabafrum_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.7 | Tree locust on Begonia flower | Grey locust clinging to pink begonia flowers amid dark foliage; dark, slightly cluttered | sustainability-and-nature, trust-and-stability | `plants/flowers_quality/Anacridium_melanorhodon_arabafrum_2.jpg` |
 
 ### animals/insects/spider
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.4 | Crab spider (Misumena vatia) eating hoverfly (Episyrphus balteatus) on rose | Dramatic predation macro on bright magenta petals, sharp pale spider and hoverfly; saturated colour | `plants/flowers/Misumena_vatia_Vs_Episyrphus_balteatus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.4 | Crab spider (Misumena vatia) eating hoverfly (Episyrphus balteatus) on rose | Dramatic predation macro on bright magenta petals, sharp pale spider and hoverfly; saturated colour | sustainability-and-nature, excellence-and-achievement, creativity-and-arts | `plants/flowers/Misumena_vatia_Vs_Episyrphus_balteatus.jpg` |
 
 ## animals / mammals
 
 
 ### animals/mammals/anteater
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.0 | Southern tamandua (Tamandua tetradactyla) | Long-snouted head in profile among green leaves, sharp, rich colour | `animals/mammals/gbif_6481378696_Tamandua_mexicana.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.0 | Southern tamandua (Tamandua tetradactyla) | Long-snouted head in profile among green leaves, sharp, rich colour | sustainability-and-nature, creativity-and-arts | `animals/mammals/gbif_6481378696_Tamandua_mexicana.jpg` |
 
 ### animals/mammals/antelope
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.2 | Gemsbok with calves (Oryx gazella) | Adult with long straight horns and calves on golden grass, good light and depth | `animals/mammals/gbif_6130722770_Oryx_gazella.jpg` |
-| 8 (A) | 7.0 | Klipspringer (Oreotragus oreotragus) | Small antelope standing on granite boulders, alert and sharp, warm tones | `animals/mammals/gbif_6159169715_Oreotragus_oreotragus.jpg` |
-| 7 (B) | 2.8 | Common eland pair (Taurotragus oryx) | Two large antelopes on green grass, clear and framed, slightly distant | `animals/mammals/gbif_6130652847_Taurotragus_oryx.jpg` |
-| 5 (C) | 3.4 | Red hartebeest (Alcelaphus buselaphus caama) | Antelope walking in scrub, soft focus | `animals/mammals/gbif_6273354054_Alcelaphus_caama.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.2 | Gemsbok with calves (Oryx gazella) | Adult with long straight horns and calves on golden grass, good light and depth | sustainability-and-nature, teamwork-and-community, excellence-and-achievement | `animals/mammals/gbif_6130722770_Oryx_gazella.jpg` |
+| 8 (A) | 7.0 | Klipspringer (Oreotragus oreotragus) | Small antelope standing on granite boulders, alert and sharp, warm tones | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `animals/mammals/gbif_6159169715_Oreotragus_oreotragus.jpg` |
+| 7 (B) | 2.8 | Common eland pair (Taurotragus oryx) | Two large antelopes on green grass, clear and framed, slightly distant | sustainability-and-nature, teamwork-and-community | `animals/mammals/gbif_6130652847_Taurotragus_oryx.jpg` |
 
 ### animals/mammals/bat
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.7 | Bat roosting on a tree trunk | Dark bat hanging on pale bark, strong contrast, clear body | `animals/mammals/gbif_6934990707_Saccopteryx_bilineata.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.7 | Bat roosting on a tree trunk | Dark bat hanging on pale bark, strong contrast, clear body | sustainability-and-nature, trust-and-stability | `animals/mammals/gbif_6934990707_Saccopteryx_bilineata.jpg` |
 
 ### animals/mammals/canid
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.3 | Bat-eared foxes (Otocyon megalotis) | Pair standing on red soil with large ears, clear, modest sharpness | `animals/mammals/gbif_6131120267_Otocyon_megalotis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.3 | Bat-eared foxes (Otocyon megalotis) | Pair standing on red soil with large ears, clear, modest sharpness | sustainability-and-nature, teamwork-and-community | `animals/mammals/gbif_6131120267_Otocyon_megalotis.jpg` |
 
 ### animals/mammals/carnivore
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.0 | Dwarf mongoose (Helogale) emerging from a termite mound | Close portrait with warm eyes and speckled fur, sharp | `animals/mammals/gbif_6441137970_Herpestes_smithii.jpg` |
-| 7 (B) | 4.7 | Mongoose in grass | Small mongoose looking sideways in tall grass, sharp head, soft background | `animals/mammals/gbif_5176549244_Galerella_pulverulenta.jpg` |
-
-### animals/mammals/cetacean
-
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 3.0 | Whale dorsal fin at sea | Fin and long back visible on a calm sea, distant | `animals/mammals/gbif_6170943367_Balaenoptera_borealis.jpg` |
-
-### animals/mammals/deer
-
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 7.7 | Spotted deer fawn in undergrowth | Partly screened by bushes | `animals/mammals/gbif_6162856518_Equus_asinus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.0 | Dwarf mongoose (Helogale) emerging from a termite mound | Close portrait with warm eyes and speckled fur, sharp | sustainability-and-nature | `animals/mammals/gbif_6441137970_Herpestes_smithii.jpg` |
+| 7 (B) | 4.7 | Mongoose in grass | Small mongoose looking sideways in tall grass, sharp head, soft background | sustainability-and-nature | `animals/mammals/gbif_5176549244_Galerella_pulverulenta.jpg` |
 
 ### animals/mammals/elephant
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.7 | African elephant (Loxodonta africana) | Elephant at forest edge with tusk visible, clear but cluttered with branches | `animals/mammals/gbif_6159168476_Loxodonta_africana.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.7 | African elephant (Loxodonta africana) | Elephant at forest edge with tusk visible, clear but cluttered with branches | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `animals/mammals/gbif_6159168476_Loxodonta_africana.jpg` |
 
 ### animals/mammals/felid
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.9 | Leopard (Panthera pardus) | Spotted leopard walking along a branch in dappled light, striking pattern, very sharp | `animals/mammals/gbif_6400801397_Panthera_pardus.jpg` |
-| 8 (A) | 7.1 | Lioness (Panthera leo) | Close view of a crouching lioness on grass, clear and sharp, warm tone | `animals/mammals/gbif_6413078711_Panthera_leo.jpg` |
-| 6 (B) | 5.0 | Puma (Puma concolor) resting | Big cat lying on leaf litter, looks to camera; circular binocular vignette | `animals/mammals/gbif_6163345663_Puma_concolor.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.9 | Leopard (Panthera pardus) | Spotted leopard walking along a branch in dappled light, striking pattern, very sharp | sustainability-and-nature, leadership-and-vision, trust-and-stability | `animals/mammals/gbif_6400801397_Panthera_pardus.jpg` |
+| 8 (A) | 7.1 | Lioness (Panthera leo) | Close view of a crouching lioness on grass, clear and sharp, warm tone | sustainability-and-nature, leadership-and-vision | `animals/mammals/gbif_6413078711_Panthera_leo.jpg` |
+| 6 (B) | 5.0 | Puma (Puma concolor) resting | Big cat lying on leaf litter, looks to camera; circular binocular vignette | sustainability-and-nature, leadership-and-vision | `animals/mammals/gbif_6163345663_Puma_concolor.jpg` |
 
 ### animals/mammals/giraffe
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.2 | Reticulated giraffes (Giraffa reticulata) | Two giraffes among acacia, clear pattern, tall crop | `animals/mammals/gbif_6451651951_Giraffa_camelopardalis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Reticulated giraffes (Giraffa reticulata) | Two giraffes among acacia, clear pattern, tall crop | sustainability-and-nature, leadership-and-vision | `animals/mammals/gbif_6451651951_Giraffa_camelopardalis.jpg` |
 
 ### animals/mammals/goat-antelope
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.4 | Mountain goat (Oreamnos americanus) | White goat moving across grey scree, clear but distant | `animals/mammals/gbif_6234901773_Oreamnos_americanus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.4 | Mountain goat (Oreamnos americanus) | White goat moving across grey scree, clear but distant | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `animals/mammals/gbif_6234901773_Oreamnos_americanus.jpg` |
 
 ### animals/mammals/insectivore
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.2 | Gibbs' shrew-mole (Neurotrichus gibbsii) | Close view of a velvety dark shrew-mole on gravel, sharp fur detail | `animals/mammals/gbif_6479143373_Neurotrichus_gibbsii.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.2 | Gibbs' shrew-mole (Neurotrichus gibbsii) | Close view of a velvety dark shrew-mole on gravel, sharp fur detail | sustainability-and-nature | `animals/mammals/gbif_6479143373_Neurotrichus_gibbsii.jpg` |
 
 ### animals/mammals/marsupial
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.0 | Virginia opossum (Didelphis virginiana) | Opossum on brick patio facing camera, clear and well framed, snapshot lighting | `animals/mammals/gbif_5938082838_Didelphis_virginiana.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.0 | Virginia opossum (Didelphis virginiana) | Opossum on brick patio facing camera, clear and well framed, snapshot lighting | sustainability-and-nature | `animals/mammals/gbif_5938082838_Didelphis_virginiana.jpg` |
+| 6 (B) | 9.2 | Swamp wallaby (Wallabia bicolor), Edinburgh Zoo | Wallaby sitting on bright lawn, sharp, saturated green | sustainability-and-nature, creativity-and-arts | `plants/hazard_terrain/cc0_Swamp_wallaby_in_Edinburgh_Zoo_01.jpg` |
+| 6 (B) | 9.4 | Swamp wallaby, Edinburgh Zoo (second view) | Wallaby facing camera on lawn, sharp | sustainability-and-nature | `plants/hazard_terrain/cc0_Swamp_wallaby_in_Edinburgh_Zoo_02.jpg` |
+| 5 (C) | 9.6 | Two swamp wallabies, Edinburgh Zoo | Pair on lawn, small subjects | sustainability-and-nature, teamwork-and-community | `plants/hazard_terrain/cc0_Swamp_wallaby_in_Edinburgh_Zoo_03.jpg` |
 
 ### animals/mammals/primate
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.0 | Toque macaque (Macaca sinica) | Seated monkey on a boulder with hand at mouth, clear expression, good colour and sharpness | `animals/mammals/gbif_6185920673_Macaca_sinica.jpg` |
-| 8 (A) | 3.5 | White-headed capuchin (Cebus capucinus) | Capuchin on banana leaves, clear face, vivid greens | `animals/mammals/gbif_6187975128_Cebus_capucinus.jpg` |
-| 8 (A) | 5.6 | Ring-tailed lemur (Lemur catta) | Seated lemur on a boulder, striped tail, green background, clear | `animals/mammals/gbif_6431623908_Lemur_catta.jpg` |
-| 6 (B) | 7.2 | Capuchin monkey mother carrying baby | Walking across lawn, modest sharpness, good natural scene | `animals/mammals/gbif_6178394131_Sapajus_nigritus.jpg` |
-| 5 (C) | 4.6 | Green monkey (Chlorocebus sabaeus) in a nest of sticks | Dark golden scene, monkey partly in shadow | `animals/mammals/gbif_6178296011_Chlorocebus_sabaeus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.0 | Toque macaque (Macaca sinica) | Seated monkey on a boulder with hand at mouth, clear expression, good colour and sharpness | sustainability-and-nature, resilience-and-endurance, creativity-and-arts | `animals/mammals/gbif_6185920673_Macaca_sinica.jpg` |
+| 8 (A) | 3.5 | White-headed capuchin (Cebus capucinus) | Capuchin on banana leaves, clear face, vivid greens | sustainability-and-nature, creativity-and-arts | `animals/mammals/gbif_6187975128_Cebus_capucinus.jpg` |
+| 8 (A) | 5.6 | Ring-tailed lemur (Lemur catta) | Seated lemur on a boulder, striped tail, green background, clear | sustainability-and-nature | `animals/mammals/gbif_6431623908_Lemur_catta.jpg` |
+| 6 (B) | 7.2 | Capuchin monkey mother carrying baby | Walking across lawn, modest sharpness, good natural scene | sustainability-and-nature, teamwork-and-community, transformation-and-change | `animals/mammals/gbif_6178394131_Sapajus_nigritus.jpg` |
 
 ### animals/mammals/rodent
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.2 | Columbian ground squirrel (Urocitellus columbianus) | Squirrel facing left on short grass, sharp and cleanly framed | `animals/mammals/gbif_6333906124_Urocitellus_columbianus.jpg` |
-| 7 (B) | 5.0 | Tree squirrel on a trunk | Squirrel clinging to a tree with bushy tail, blurred soft background, sharp subject | `animals/mammals/gbif_6147653946_Callosciurus_finlaysonii.jpg` |
-| 7 (B) | 5.2 | Ground squirrel standing upright | Alert squirrel on bare earth, clear shape, soft grass background | `animals/mammals/gbif_6870921062_Xerus_inauris.jpg` |
-| 6 (B) | 5.7 | Yellow-footed rock-wallaby / hyrax in rock shelter | Animal under a ledge on dry leaves, dim but readable | `animals/mammals/gbif_6320094113_Petrogale_mareeba.jpg` |
-| 6 (B) | 5.9 | Capybara/agouti on a dirt road | Rodent sitting on gravel, soft light | `animals/mammals/gbif_6451939935_Dasyprocta_azarae.jpg` |
-| 5 (C) | 4.7 | Vole in snowy undergrowth | Small brown rodent partly hidden | `animals/mammals/gbif_6131030799_Myodes_gapperi.jpg` |
-| 5 (C) | 7.7 | House mouse on a gloved hand | Mouse on cloth, cute but cluttered | `animals/mammals/gbif_6335000340_Reithrodontomys_megalotis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.2 | Columbian ground squirrel (Urocitellus columbianus) | Squirrel facing left on short grass, sharp and cleanly framed | sustainability-and-nature | `animals/mammals/gbif_6333906124_Urocitellus_columbianus.jpg` |
+| 7 (B) | 5.0 | Tree squirrel on a trunk | Squirrel clinging to a tree with bushy tail, blurred soft background, sharp subject | sustainability-and-nature, trust-and-stability | `animals/mammals/gbif_6147653946_Callosciurus_finlaysonii.jpg` |
+| 7 (B) | 5.2 | Ground squirrel standing upright | Alert squirrel on bare earth, clear shape, soft grass background | sustainability-and-nature | `animals/mammals/gbif_6870921062_Xerus_inauris.jpg` |
+| 6 (B) | 5.7 | Yellow-footed rock-wallaby / hyrax in rock shelter | Animal under a ledge on dry leaves, dim but readable | sustainability-and-nature, resilience-and-endurance | `animals/mammals/gbif_6320094113_Petrogale_mareeba.jpg` |
+| 6 (B) | 5.9 | Capybara/agouti on a dirt road | Rodent sitting on gravel, soft light | sustainability-and-nature | `animals/mammals/gbif_6451939935_Dasyprocta_azarae.jpg` |
 
 ### animals/mammals/seal
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.4 | Leopard seal (Hydrurga leptonyx) head above water | Dramatic close view of the head and dark eye above waves, sharp | `animals/mammals/gbif_6943309794_Hydrurga_leptonyx.jpg` |
-| 7 (B) | 4.3 | Weddell seals resting on snow | Two seals on white snow, clear and bright, slightly soft | `animals/mammals/gbif_6943135405_Leptonychotes_weddellii.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.4 | Leopard seal (Hydrurga leptonyx) head above water | Dramatic close view of the head and dark eye above waves, sharp | sustainability-and-nature, leadership-and-vision | `animals/mammals/gbif_6943309794_Hydrurga_leptonyx.jpg` |
+| 7 (B) | 4.3 | Weddell seals resting on snow | Two seals on white snow, clear and bright, slightly soft | sustainability-and-nature, creativity-and-arts | `animals/mammals/gbif_6943135405_Leptonychotes_weddellii.jpg` |
 
 ## animals / reptiles
 
 
 ### animals/reptiles/crocodilian
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 3.4 | Crocodile with open jaws at the water's edge | Teeth visible, clear action, pale tones, small crop | `animals/reptiles/gbif_5938086063_Crocodylus_acutus.jpg` |
-| 7 (B) | 8.0 | Caiman on a red dirt track | Dark caiman against red soil and green scrub, clear profile | `animals/reptiles/gbif_5938100003_Caiman_yacare.jpg` |
-| 5 (C) | 7.2 | American alligator in a green pond | Head just above duckweed, cluttered | `animals/reptiles/gbif_6162765747_Melanosuchus_niger.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 3.4 | Crocodile with open jaws at the water's edge | Teeth visible, clear action, pale tones, small crop | **risk-management / market-conditions** (wetland-wildlife) | `animals/reptiles/gbif_5938086063_Crocodylus_acutus.jpg` |
+| 7 (B) | 8.0 | Caiman on a red dirt track | Dark caiman against red soil and green scrub, clear profile | sustainability-and-nature | `animals/reptiles/gbif_5938100003_Caiman_yacare.jpg` |
 
 ### animals/reptiles/gecko
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 7.7 | Spotted gecko on pink rock | Small gecko with banded tail, clear but with intrusive object | `animals/reptiles/gbif_6130116425_Hemidactylus_turcicus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 7.7 | Spotted gecko on pink rock | Small gecko with banded tail, clear but with intrusive object | sustainability-and-nature, resilience-and-endurance | `animals/reptiles/gbif_6130116425_Hemidactylus_turcicus.jpg` |
 
 ### animals/reptiles/lizard
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.3 | Striped lizard on a timber plank | Slim striped lizard clear on wood, neat composition | `animals/reptiles/gbif_5938658728_Holcosus_quadrilineatus.jpg` |
-| 7 (B) | 3.0 | Chameleon on a flowering stem | Small chameleon with soft creamy bokeh, delicate | `animals/reptiles/gbif_6566537907_Chamaeleo_dilepis.jpg` |
-| 6 (B) | 7.7 | Lizards sunning on a wooden rail | Two overlapping lizards, soft grey-brown | `animals/reptiles/gbif_6147482271_Urosaurus_ornatus.jpg` |
-| 6 (B) | 7.9 | Five-lined skink on grass | Striped skink on lawn from above, clear | `animals/reptiles/gbif_6188530459_Trachylepis_margaritifera.jpg` |
-| 5 (C) | 4.4 | Broad-headed skink (Plestiodon laticeps) held in hand | Skink in fingers over leaf litter, sharp but handheld snapshot | `animals/reptiles/gbif_6178479165_Plestiodon_laticeps.jpg` |
-| 5 (C) | 6.5 | Blue-bellied lizard held in hand | Lizard in fingers against a trunk, soft | `animals/reptiles/gbif_6185874895_Sceloporus_consobrinus.jpg` |
-| 5 (C) | 7.0 | Wall lizard on a tree trunk | Slender lizard on pale bark, sharp but small in frame | `animals/reptiles/gbif_6519152360_Podarcis_vaucheri.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.3 | Striped lizard on a timber plank | Slim striped lizard clear on wood, neat composition | sustainability-and-nature | `animals/reptiles/gbif_5938658728_Holcosus_quadrilineatus.jpg` |
+| 7 (B) | 3.0 | Chameleon on a flowering stem | Small chameleon with soft creamy bokeh, delicate | sustainability-and-nature | `animals/reptiles/gbif_6566537907_Chamaeleo_dilepis.jpg` |
+| 6 (B) | 7.7 | Lizards sunning on a wooden rail | Two overlapping lizards, soft grey-brown | sustainability-and-nature | `animals/reptiles/gbif_6147482271_Urosaurus_ornatus.jpg` |
+| 6 (B) | 7.9 | Five-lined skink on grass | Striped skink on lawn from above, clear | sustainability-and-nature | `animals/reptiles/gbif_6188530459_Trachylepis_margaritifera.jpg` |
 
 ### animals/reptiles/snake
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 2.4 | Cat-eyed snake (Leptodeira) close-up | Head of banded snake with large vertical pupil, sharp macro, warm tones | `animals/reptiles/gbif_5292285032_Leptodeira_septentrionalis.jpg` |
-| 6 (B) | 1.3 | Green snake at night | Neon-green body in torch light on dark ground, flash glare | `animals/reptiles/gbif_6320258477_Trimeresurus_insularis.jpg` |
-| 5 (C) | 7.6 | Pale snake in leaf litter | Patterned snake across dry leaves, tall narrow frame | `animals/reptiles/gbif_6133260482_Thamnophis_sirtalis.jpg` |
-| 5 (C) | 7.1 | Snake in dry grass | Dark snake among straw, partly hidden | `animals/reptiles/gbif_6235453703_Carinascincus_metallicus.jpg` |
-| 5 (C) | 7.4 | Brown snake in leaf litter | Coiled snake camouflaged on leaves | `animals/reptiles/gbif_6236195521_Anguis_colchica.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.4 | Cat-eyed snake (Leptodeira) close-up | Head of banded snake with large vertical pupil, sharp macro, warm tones | sustainability-and-nature | `animals/reptiles/gbif_5292285032_Leptodeira_septentrionalis.jpg` |
+| 6 (B) | 1.3 | Green snake at night | Neon-green body in torch light on dark ground, flash glare | sustainability-and-nature | `animals/reptiles/gbif_6320258477_Trimeresurus_insularis.jpg` |
 
 ### animals/reptiles/turtle
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.4 | Turtle on a log with neck stretched | Orange-necked turtle basking among leaves, sharp, vivid | `animals/reptiles/gbif_5938206413_Rhinoclemmys_funerea.jpg` |
-| 6 (B) | 4.2 | Freshwater turtle basking on a boulder | Small turtle on rock in water, moderately distant | `animals/reptiles/gbif_5889665102_Graptemys_versa.jpg` |
-| 6 (B) | 6.9 | Tortoise on white sand | Shell patterns visible from above, bright sand | `animals/reptiles/gbif_6185122648_Malaclemys_terrapin.jpg` |
-| 5 (C) | 4.9 | Turtle in a pond with water plants | Head above water among leaves, reflective | `animals/reptiles/gbif_6130635392_Heosemys_annandalii.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.4 | Turtle on a log with neck stretched | Orange-necked turtle basking among leaves, sharp, vivid | sustainability-and-nature, resilience-and-endurance, creativity-and-arts | `animals/reptiles/gbif_5938206413_Rhinoclemmys_funerea.jpg` |
+| 6 (B) | 4.2 | Freshwater turtle basking on a boulder | Small turtle on rock in water, moderately distant | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `animals/reptiles/gbif_5889665102_Graptemys_versa.jpg` |
+| 6 (B) | 6.9 | Tortoise on white sand | Shell patterns visible from above, bright sand | sustainability-and-nature, resilience-and-endurance, creativity-and-arts | `animals/reptiles/gbif_6185122648_Malaclemys_terrapin.jpg` |
 
 ## art / painting
 
 
 ### art/painting/
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 8.4 | Leighton "God Speed!" (1900) painting with roses | Pre-Raphaelite painting of a lady handing a rose to departing knight; rich colour, high-resolution reproduction; roses are minor element | `plants/flowers/Leighton_God_Speed.jpg` |
-| 6 (B) | 7.2 | Portrait of Mary I of England holding a rose (Antonis Mor, 1554) | Dark Tudor court portrait with ornate dress and a rose in hand; high detail scan, low brightness; art not botanical | `plants/flowers/Maria_Tudor1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.4 | Leighton "God Speed!" (1900) painting with roses | Pre-Raphaelite painting of a lady handing a rose to departing knight; rich colour, high-resolution reproduction; roses are minor element |  | `plants/flowers/Leighton_God_Speed.jpg` |
+| 6 (B) | 7.2 | Portrait of Mary I of England holding a rose (Antonis Mor, 1554) | Dark Tudor court portrait with ornate dress and a rose in hand; high detail scan, low brightness; art not botanical |  | `plants/flowers/Maria_Tudor1.jpg` |
 
 ## greek / 01_neolithic_early_bronze
 
 
 ### greek/01_neolithic_early_bronze/cycladic-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.5 | Marble female figure, Cycladic (2700–2500 BCE) | Slender folded-arm figure with sculpted nose, standing on soft grey gradient; elegant minimalist form, sharp and well lit | `greek/01_neolithic_early_bronze/sculpture/met_253423_Marble_female_figure.jpg` |
-| 9 (A) | 3.6 | Marble seated harp player, Cycladic (2800–2700 BCE) | Seated figure playing a harp on chair; famous musician type, sharp museum photo with soft gradient backdrop | `greek/01_neolithic_early_bronze/sculpture/met_254587_Marble_seated_harp_player.jpg` |
-| 8 (A) | 3.6 | Marble female figure, Cycladic (3200–2800 BCE) | Early violin-like figure with long neck and wide hips; clear form, slightly flat lighting | `greek/01_neolithic_early_bronze/sculpture/met_254533_Marble_female_figure.jpg` |
-| 8 (A) | 4.7 | Marble head from a female figure, Cycladic | Large abstract head with ridge nose and traces of wear; strong sculptural form, even lighting | `greek/01_neolithic_early_bronze/sculpture/met_255176_Marble_head_from_the_figure_of_a_woman.jpg` |
-| 8 (A) | 3.9 | Marble female figure, Cycladic (2600–2400 BCE) | Warm terracotta-toned folded-arm figure on grey; vertical, good detail | `greek/01_neolithic_early_bronze/sculpture/met_255275_Marble_female_figure.jpg` |
-| 8 (A) | 4.8 | Marble female figure, Cycladic (2700–2600 BCE) | Folded-arm figure with swelling hips, crisp shadow on grey; clean museum shot | `greek/01_neolithic_early_bronze/sculpture/met_255415_Marble_female_figure.jpg` |
-| 8 (A) | 3.5 | Marble female figure, Cycladic (2300–2200 BCE) | Angular figure with triangular body and long head, elegantly lit, sharp | `greek/01_neolithic_early_bronze/sculpture/met_255595_Marble_female_figure.jpg` |
-| 8 (A) | 5.7 | Marble violin-type female figure, Cycladic (c.3200–2700 BCE) | Flat violin-shaped idol with narrow neck; iconic early type, sharp | `greek/01_neolithic_early_bronze/sculpture/met_910528_Marble_female_figure.jpg` |
-| 7 (B) | 6.0 | Head and neck of a marble figure, Cycladic | Fragment with shield-shaped head and nose ridge; pale, simple, clean | `greek/01_neolithic_early_bronze/sculpture/met_255280_Head_and_neck_from_a_marble_figure.jpg` |
-| 7 (B) | 3.4 | Marble male figure, Cycladic (c.2400–2300 BCE) | Rare male figure with belted torso; detailed, slightly darker backdrop | `greek/01_neolithic_early_bronze/sculpture/met_255416_Marble_male_figure.jpg` |
-| 7 (B) | 5.6 | Head and neck of marble figure, Cycladic | Broken head with flat face and ridge nose, soft gradient background; clear and clean | `greek/01_neolithic_early_bronze/sculpture/met_329996_Head_and_neck_from_a_marble_figure.jpg` |
-| 7 (B) | 5.3 | Head and neck from a Cycladic marble figure | Abstract face with long nose on neck stump, grey gradient background; good light | `greek/01_neolithic_early_bronze/sculpture/met_329997_Head_and_neck_from_a_marble_figure.jpg` |
-| 7 (B) | 6.1 | Head and neck of a marble figure, Cycladic | Broader shield-like head with nose ridge; slightly weathered surface, even light | `greek/01_neolithic_early_bronze/sculpture/met_330001_Head_and_neck_of_a_marble_figure.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.5 | Marble female figure, Cycladic (2700–2500 BCE) | Slender folded-arm figure with sculpted nose, standing on soft grey gradient; elegant minimalist form, sharp and well lit | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/sculpture/met_253423_Marble_female_figure.jpg` |
+| 9 (A) | 3.6 | Marble seated harp player, Cycladic (2800–2700 BCE) | Seated figure playing a harp on chair; famous musician type, sharp museum photo with soft gradient backdrop | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/sculpture/met_254587_Marble_seated_harp_player.jpg` |
+| 8 (A) | 3.6 | Marble female figure, Cycladic (3200–2800 BCE) | Early violin-like figure with long neck and wide hips; clear form, slightly flat lighting | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_254533_Marble_female_figure.jpg` |
+| 8 (A) | 4.7 | Marble head from a female figure, Cycladic | Large abstract head with ridge nose and traces of wear; strong sculptural form, even lighting | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/01_neolithic_early_bronze/sculpture/met_255176_Marble_head_from_the_figure_of_a_woman.jpg` |
+| 8 (A) | 3.9 | Marble female figure, Cycladic (2600–2400 BCE) | Warm terracotta-toned folded-arm figure on grey; vertical, good detail | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_255275_Marble_female_figure.jpg` |
+| 8 (A) | 4.8 | Marble female figure, Cycladic (2700–2600 BCE) | Folded-arm figure with swelling hips, crisp shadow on grey; clean museum shot | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_255415_Marble_female_figure.jpg` |
+| 8 (A) | 3.5 | Marble female figure, Cycladic (2300–2200 BCE) | Angular figure with triangular body and long head, elegantly lit, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/sculpture/met_255595_Marble_female_figure.jpg` |
+| 8 (A) | 5.7 | Marble violin-type female figure, Cycladic (c.3200–2700 BCE) | Flat violin-shaped idol with narrow neck; iconic early type, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/sculpture/met_910528_Marble_female_figure.jpg` |
+| 7 (B) | 6.0 | Head and neck of a marble figure, Cycladic | Fragment with shield-shaped head and nose ridge; pale, simple, clean | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_255280_Head_and_neck_from_a_marble_figure.jpg` |
+| 7 (B) | 3.4 | Marble male figure, Cycladic (c.2400–2300 BCE) | Rare male figure with belted torso; detailed, slightly darker backdrop | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_255416_Marble_male_figure.jpg` |
+| 7 (B) | 5.6 | Head and neck of marble figure, Cycladic | Broken head with flat face and ridge nose, soft gradient background; clear and clean | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_329996_Head_and_neck_from_a_marble_figure.jpg` |
+| 7 (B) | 5.3 | Head and neck from a Cycladic marble figure | Abstract face with long nose on neck stump, grey gradient background; good light | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_329997_Head_and_neck_from_a_marble_figure.jpg` |
+| 7 (B) | 6.1 | Head and neck of a marble figure, Cycladic | Broader shield-like head with nose ridge; slightly weathered surface, even light | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_330001_Head_and_neck_of_a_marble_figure.jpg` |
 
 ### greek/01_neolithic_early_bronze/cycladic-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.0 | Terracotta kernos for multiple offerings, Cycladic (c.2300–1900 BCE) | Ring of many small cups on a flared pedestal with painted lines; unique form, crisp, strong visual interest | `greek/01_neolithic_early_bronze/vases/met_256548_Terracotta_kernos_vase_for_multiple_offerings.jpg` |
-| 8 (A) | 6.4 | Collared jar with four lug handles on foot, Cycladic | Chalice-like jar on pedestal foot with lug handles, warm clay tone; well composed | `greek/01_neolithic_early_bronze/vases/met_257692_Terracotta_collared_jar_with_four_lug_handles.jpg` |
-| 7 (B) | 4.4 | Terracotta pyxis box, Cycladic (c.3200–2800 BCE) | Cylindrical box with incised herringbone decoration, grey backdrop; good texture | `greek/01_neolithic_early_bronze/vases/met_256227_Terracotta_box_of_a_pyxis.jpg` |
-| 7 (B) | 5.4 | Collared jar with lug handles, Cycladic | Rounded jar with lug handles and weathered surface; good detail, light backdrop | `greek/01_neolithic_early_bronze/vases/met_257670_Terracotta_collared_jar_with_four_lug_handles.jpg` |
-| 7 (B) | 6.3 | Spouted jug, Cycladic or Cretan (c.2700–2300 BCE) | Elegant long-spouted jug with handle and cracks; sharp, grey gradient | `greek/01_neolithic_early_bronze/vases/met_257671_Terracotta_spouted_jug.jpg` |
-| 6 (B) | 6.6 | Terracotta pyxis box, Cycladic (c.3000–2800 BCE) | Heavy cylindrical box with cracked rim; dark tone, plain | `greek/01_neolithic_early_bronze/vases/met_632258_Terracotta_box_of_a_pyxis_small_box.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Terracotta kernos for multiple offerings, Cycladic (c.2300–1900 BCE) | Ring of many small cups on a flared pedestal with painted lines; unique form, crisp, strong visual interest | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_256548_Terracotta_kernos_vase_for_multiple_offerings.jpg` |
+| 8 (A) | 6.4 | Collared jar with four lug handles on foot, Cycladic | Chalice-like jar on pedestal foot with lug handles, warm clay tone; well composed | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_257692_Terracotta_collared_jar_with_four_lug_handles.jpg` |
+| 7 (B) | 4.4 | Terracotta pyxis box, Cycladic (c.3200–2800 BCE) | Cylindrical box with incised herringbone decoration, grey backdrop; good texture | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_256227_Terracotta_box_of_a_pyxis.jpg` |
+| 7 (B) | 5.4 | Collared jar with lug handles, Cycladic | Rounded jar with lug handles and weathered surface; good detail, light backdrop | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_257670_Terracotta_collared_jar_with_four_lug_handles.jpg` |
+| 7 (B) | 6.3 | Spouted jug, Cycladic or Cretan (c.2700–2300 BCE) | Elegant long-spouted jug with handle and cracks; sharp, grey gradient | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/vases/met_257671_Terracotta_spouted_jug.jpg` |
+| 6 (B) | 6.6 | Terracotta pyxis box, Cycladic (c.3000–2800 BCE) | Heavy cylindrical box with cracked rim; dark tone, plain | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_632258_Terracotta_box_of_a_pyxis_small_box.jpg` |
 
 ### greek/01_neolithic_early_bronze/helladic-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.2 | Terracotta sauceboat, Early Helladic II | Dark burnished beaked sauceboat on grey gradient, good shape; thick black frame edge | `greek/01_neolithic_early_bronze/vases/met_252902_Terracotta_sauceboat.jpg` |
-| 7 (B) | 4.4 | Small terracotta jug, Early Helladic II | Pale jug with strap handle and spout, soft lighting, sharp | `greek/01_neolithic_early_bronze/vases/met_252903_Small_terracotta_jug.jpg` |
-| 7 (B) | 4.3 | Collar-necked two-handled jar, Early Helladic II | Rounded jar with two small handles, pinkish clay; sharp, black frame edge | `greek/01_neolithic_early_bronze/vases/met_252909_Terracotta_collar_necked_jar_with_two_handles.jpg` |
-| 6 (B) | 4.4 | Terracotta bowl, Early Helladic II | Shallow red-slipped bowl, repaired cracks visible; plain composition | `greek/01_neolithic_early_bronze/vases/met_252912_Terracotta_bowl.jpg` |
-| 6 (B) | 4.4 | Terracotta bowl, Early Helladic II | Wide bowl with repaired breaks, clear lighting; modest visual interest | `greek/01_neolithic_early_bronze/vases/met_252913_Terracotta_bowl.jpg` |
-| 5 (C) | 3.2 | Terracotta saucer, Early Helladic II | Small shallow saucer in empty frame; subject small, minimal | `greek/01_neolithic_early_bronze/vases/met_252915_Terracotta_saucer.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.2 | Terracotta sauceboat, Early Helladic II | Dark burnished beaked sauceboat on grey gradient, good shape; thick black frame edge | heritage-and-tradition, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/vases/met_252902_Terracotta_sauceboat.jpg` |
+| 7 (B) | 4.4 | Small terracotta jug, Early Helladic II | Pale jug with strap handle and spout, soft lighting, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/vases/met_252903_Small_terracotta_jug.jpg` |
+| 7 (B) | 4.3 | Collar-necked two-handled jar, Early Helladic II | Rounded jar with two small handles, pinkish clay; sharp, black frame edge | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/01_neolithic_early_bronze/vases/met_252909_Terracotta_collar_necked_jar_with_two_handles.jpg` |
+| 6 (B) | 4.4 | Terracotta bowl, Early Helladic II | Shallow red-slipped bowl, repaired cracks visible; plain composition | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/vases/met_252912_Terracotta_bowl.jpg` |
+| 6 (B) | 4.4 | Terracotta bowl, Early Helladic II | Wide bowl with repaired breaks, clear lighting; modest visual interest | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/vases/met_252913_Terracotta_bowl.jpg` |
+| 5 (C) | 3.2 | Terracotta saucer, Early Helladic II | Small shallow saucer in empty frame; subject small, minimal | heritage-and-tradition, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/vases/met_252915_Terracotta_saucer.jpg` |
 
 ### greek/01_neolithic_early_bronze/metalwork
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 3.1 | Silver bowl, Cycladic (c.3200–2200 BCE) | Shallow silver bowl with incised herringbone decoration, side view on grey studio ground; even lighting, crisp edges, hint of tarnish | `greek/01_neolithic_early_bronze/gold_silver_ivory/met_254541_Silver_bowl.jpg` |
-| 7 (B) | 4.4 | Silver bowl, Cycladic (c.3200–2200 BCE) | Second silver bowl with incised lines, elevated 3/4 view; clean museum photograph, slightly dark corner vignette | `greek/01_neolithic_early_bronze/gold_silver_ivory/met_255463_Silver_bowl.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 3.1 | Silver bowl, Cycladic (c.3200–2200 BCE) | Shallow silver bowl with incised herringbone decoration, side view on grey studio ground; even lighting, crisp edges, hint of tarnish | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/gold_silver_ivory/met_254541_Silver_bowl.jpg` |
+| 7 (B) | 4.4 | Silver bowl, Cycladic (c.3200–2200 BCE) | Second silver bowl with incised lines, elevated 3/4 view; clean museum photograph, slightly dark corner vignette | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/01_neolithic_early_bronze/gold_silver_ivory/met_255463_Silver_bowl.jpg` |
 
 ### greek/01_neolithic_early_bronze/neolithic-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.3 | Marble female figure, early Cycladic/Neolithic (4500–4000 BCE) | Rounded, steatopygous figure with crossed arms – oldest type in set; soft grey gradient, good form | `greek/01_neolithic_early_bronze/sculpture/met_255417_Marble_female_figure.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.3 | Marble female figure, early Cycladic/Neolithic (4500–4000 BCE) | Rounded, steatopygous figure with crossed arms – oldest type in set; soft grey gradient, good form | heritage-and-tradition, craftsmanship-and-quality, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_255417_Marble_female_figure.jpg` |
 
 ### greek/01_neolithic_early_bronze/other
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.0 | Shell pestle/polisher, Cycladic | Small fluted spondylus shell cylinder on grey; subject small, soft detail | `greek/01_neolithic_early_bronze/other/met_631226_Shell_pestle_polisher.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.0 | Shell pestle/polisher, Cycladic | Small fluted spondylus shell cylinder on grey; subject small, soft detail | heritage-and-tradition, innovation-and-curiosity | `greek/01_neolithic_early_bronze/other/met_631226_Shell_pestle_polisher.jpg` |
 
 ### greek/01_neolithic_early_bronze/stone-tool
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.9 | Small stone axe, Greek Neolithic | Smooth polished greenstone axe head with rounded cutting edge; clean isolation, accurate colour | `greek/01_neolithic_early_bronze/other/met_248461_Small_stone_axe.jpg` |
-| 6 (B) | 4.3 | Small jadeitite axe, Cretan Neolithic | Polished green stone axe with drilled hole on white ground; clean, vivid green | `greek/01_neolithic_early_bronze/other/met_252421_Small_jadeitite_axe.jpg` |
-| 6 (B) | 5.4 | Obsidian leaf-shaped point, Cycladic Neolithic | Glossy black leaf-shaped tanged point on pale ground; crisp and high contrast, small | `greek/01_neolithic_early_bronze/other/met_632284_Obsidian_leaf_shaped_and_tanged_point.jpg` |
-| 6 (B) | 4.3 | Flint arrowhead (4th millennium BCE or later, Cretan) | Pink-translucent pressure-flaked point on white, sharp and clean; small but clear | `greek/01_neolithic_early_bronze/stone-tools/met_254552_Flint_arrowhead.jpg` |
-| 5 (C) | 4.5 | Fragmentary stone axe, Greek Neolithic | Dark green-grey polished stone fragment on light ground; plain, low interest as a visual asset but historically relevant | `greek/01_neolithic_early_bronze/other/met_248457_Fragmentary_stone_axe.jpg` |
-| 5 (C) | 4.2 | Flint arrowhead, Greek Neolithic | Dark obsidian-like point against light ground, very small in frame | `greek/01_neolithic_early_bronze/sculpture/met_248463_Flint_arrowhead.jpg` |
-| 5 (C) | 8.0 | Stone axehead, Greek Neolithic (c.5000–4000 BCE) | Pale weathered stone blade, large in frame; texture visible but monotone | `greek/01_neolithic_early_bronze/sculpture/met_257673_Stone_axehead.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.9 | Small stone axe, Greek Neolithic | Smooth polished greenstone axe head with rounded cutting edge; clean isolation, accurate colour | heritage-and-tradition | `greek/01_neolithic_early_bronze/other/met_248461_Small_stone_axe.jpg` |
+| 6 (B) | 4.3 | Small jadeitite axe, Cretan Neolithic | Polished green stone axe with drilled hole on white ground; clean, vivid green | heritage-and-tradition | `greek/01_neolithic_early_bronze/other/met_252421_Small_jadeitite_axe.jpg` |
+| 6 (B) | 5.4 | Obsidian leaf-shaped point, Cycladic Neolithic | Glossy black leaf-shaped tanged point on pale ground; crisp and high contrast, small | heritage-and-tradition, innovation-and-curiosity | `greek/01_neolithic_early_bronze/other/met_632284_Obsidian_leaf_shaped_and_tanged_point.jpg` |
+| 6 (B) | 4.3 | Flint arrowhead (4th millennium BCE or later, Cretan) | Pink-translucent pressure-flaked point on white, sharp and clean; small but clear | heritage-and-tradition, creativity-and-arts | `greek/01_neolithic_early_bronze/stone-tools/met_254552_Flint_arrowhead.jpg` |
+| 5 (C) | 4.5 | Fragmentary stone axe, Greek Neolithic | Dark green-grey polished stone fragment on light ground; plain, low interest as a visual asset but historically relevant | heritage-and-tradition | `greek/01_neolithic_early_bronze/other/met_248457_Fragmentary_stone_axe.jpg` |
+| 5 (C) | 4.2 | Flint arrowhead, Greek Neolithic | Dark obsidian-like point against light ground, very small in frame | heritage-and-tradition | `greek/01_neolithic_early_bronze/sculpture/met_248463_Flint_arrowhead.jpg` |
+| 5 (C) | 8.0 | Stone axehead, Greek Neolithic (c.5000–4000 BCE) | Pale weathered stone blade, large in frame; texture visible but monotone | heritage-and-tradition | `greek/01_neolithic_early_bronze/sculpture/met_257673_Stone_axehead.jpg` |
 
 ### greek/01_neolithic_early_bronze/stone-vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.5 | Marble bowl, Cycladic (c.2700–2200 BCE) | Wide shallow marble bowl with grey veining on gradient backdrop; good shape and lighting | `greek/01_neolithic_early_bronze/other/met_253424_Marble_bowl.jpg` |
-| 6 (B) | 3.0 | Marble palette and pestle, Cycladic | Flat rectangular palette beside a small pestle; calm, plain composition, small subjects | `greek/01_neolithic_early_bronze/other/met_256853_Marble_pestle.jpg` |
-| 6 (B) | 5.7 | Marble palette, Cycladic (c.3200–2800 BCE) | Flat rectangular palette with two holes, side view on gradient; simple | `greek/01_neolithic_early_bronze/vases/met_643579_Marble_palette.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.5 | Marble bowl, Cycladic (c.2700–2200 BCE) | Wide shallow marble bowl with grey veining on gradient backdrop; good shape and lighting | heritage-and-tradition, trade-and-value, innovation-and-curiosity | `greek/01_neolithic_early_bronze/other/met_253424_Marble_bowl.jpg` |
+| 6 (B) | 3.0 | Marble palette and pestle, Cycladic | Flat rectangular palette beside a small pestle; calm, plain composition, small subjects | heritage-and-tradition, innovation-and-curiosity | `greek/01_neolithic_early_bronze/other/met_256853_Marble_pestle.jpg` |
+| 6 (B) | 5.7 | Marble palette, Cycladic (c.3200–2800 BCE) | Flat rectangular palette with two holes, side view on gradient; simple | heritage-and-tradition, innovation-and-curiosity | `greek/01_neolithic_early_bronze/vases/met_643579_Marble_palette.jpg` |
 
 ### greek/01_neolithic_early_bronze/vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.3 | Marble bowl, Cycladic (2700–2400 BCE) | Wide shallow marble bowl in side view with warm stone tone; simple and clear | `greek/01_neolithic_early_bronze/sculpture/met_257782_Marble_bowl.jpg` |
-| 5 (C) | 5.0 | Marble bowl, Cycladic (c.2800–2500 BCE) | Tiny shallow bowl with traces of red pigment, centred in wide empty frame; low subject size | `greek/01_neolithic_early_bronze/other/met_631232_Marble_bowl.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.3 | Marble bowl, Cycladic (2700–2400 BCE) | Wide shallow marble bowl in side view with warm stone tone; simple and clear | heritage-and-tradition, trade-and-value, innovation-and-curiosity | `greek/01_neolithic_early_bronze/sculpture/met_257782_Marble_bowl.jpg` |
+| 5 (C) | 5.0 | Marble bowl, Cycladic (c.2800–2500 BCE) | Tiny shallow bowl with traces of red pigment, centred in wide empty frame; low subject size | heritage-and-tradition, trade-and-value, excellence-and-achievement | `greek/01_neolithic_early_bronze/other/met_631232_Marble_bowl.jpg` |
 
 ## greek / 02_minoan
 
 
 ### greek/02_minoan/bronze-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 4 (C) | 2.4 | Fragmentary bronze statuette of a male votary, Minoan | Tiny damaged bronze figure floating in large empty frame; small subject | `greek/02_minoan/bronze/met_254555_Fragmentary_bronze_statuette_of_a_male_votary.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4 (C) | 2.4 | Fragmentary bronze statuette of a male votary, Minoan | Tiny damaged bronze figure floating in large empty frame; small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/bronze/met_254555_Fragmentary_bronze_statuette_of_a_male_votary.jpg` |
 
 ### greek/02_minoan/bronze-tool
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Bronze double-ax on shaft, Minoan (c.1700–1450 BCE) | Complete votive double-axe with long handle, green patina, centred; good form and sharp | `greek/02_minoan/bronze/met_253596_Bronze_double_ax.jpg` |
-| 7 (B) | 5.3 | Bronze double-ax on shaft, Minoan (c.1700–1450 BCE) | Another double-axe with handle, rotated; well lit, good detail | `greek/02_minoan/bronze/met_253598_Bronze_double_ax.jpg` |
-| 6 (B) | 3.0 | Group of bronze double-ax heads, Minoan (c.1700–1450 BCE) | Four small double-axe heads stacked vertically, dark green patina on grey; symbolic labrys form, clear | `greek/02_minoan/bronze/met_252389_Bronze_double_ax_head.jpg` |
-| 6 (B) | 2.7 | Bronze double-ax heads with red paint traces, Minoan | Four double-axe heads showing red pigment traces; similar to #2 but varied colour | `greek/02_minoan/bronze/met_252433_Bronze_double_ax_head.jpg` |
-| 4 (C) | 2.4 | Bronze chisel, Minoan (c.2900–2200 BCE) | Slim greenish bronze bar on pale ground; very plain, wide empty frame | `greek/02_minoan/bronze/met_247621_Bronze_chisel.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Bronze double-ax on shaft, Minoan (c.1700–1450 BCE) | Complete votive double-axe with long handle, green patina, centred; good form and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/02_minoan/bronze/met_253596_Bronze_double_ax.jpg` |
+| 7 (B) | 5.3 | Bronze double-ax on shaft, Minoan (c.1700–1450 BCE) | Another double-axe with handle, rotated; well lit, good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/bronze/met_253598_Bronze_double_ax.jpg` |
+| 6 (B) | 3.0 | Group of bronze double-ax heads, Minoan (c.1700–1450 BCE) | Four small double-axe heads stacked vertically, dark green patina on grey; symbolic labrys form, clear | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/02_minoan/bronze/met_252389_Bronze_double_ax_head.jpg` |
+| 6 (B) | 2.7 | Bronze double-ax heads with red paint traces, Minoan | Four double-axe heads showing red pigment traces; similar to #2 but varied colour | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/02_minoan/bronze/met_252433_Bronze_double_ax_head.jpg` |
+| 4 (C) | 2.4 | Bronze chisel, Minoan (c.2900–2200 BCE) | Slim greenish bronze bar on pale ground; very plain, wide empty frame | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/bronze/met_247621_Bronze_chisel.jpg` |
 
 ### greek/02_minoan/bronze-weapon
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 3.4 | Bronze dagger, Minoan (c.1750–1450 BCE) | Riveted dagger blade with green-silver patina on gradient; clear detail, plain | `greek/02_minoan/bronze/met_252405_Bronze_dagger.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 3.4 | Bronze dagger, Minoan (c.1750–1450 BCE) | Riveted dagger blade with green-silver patina on gradient; clear detail, plain | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/bronze/met_252405_Bronze_dagger.jpg` |
 
 ### greek/02_minoan/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 2.2 | Gold pendant of two rampant lions, Minoan/Mycenaean (c.1400–1200 BCE) | Compact gold pendant with confronted lions, pale ground; crisp detail and strong subject | `greek/02_minoan/gold_silver_ivory/met_252348_Gold_pendant_in_the_form_of_two_rampant_lions.jpg` |
-| 7 (B) | 3.3 | Gold leaf ornaments, Minoan (c.2300–2100 BCE) | Set of gold leaves, flower, pins and a pendant laid out on grey; delicate, symmetrical composition, good colour | `greek/02_minoan/gold_silver_ivory/met_252341_Gold_leaf.jpg` |
-| 7 (B) | 4.3 | Rock crystal figure-of-eight shield bead, Minoan (c.2200 BCE) | Translucent crystal bead in Aegean shield motif with red traces; elegant, delicate | `greek/02_minoan/sculpture/met_252332_Rock_crystal_bead_in_the_form_of_a_figure_of_eight_shield.jpg` |
-| 5 (C) | 2.0 | Gold bead, Minoan (c.2300–2100 BCE) | Single ribbed gold bead centred on pale ground; warm colour, small subject | `greek/02_minoan/gold_silver_ivory/met_252430_Gold_bead.jpg` |
-| 5 (C) | 4.4 | Serpentine pendant fragments, Minoan | Two ribbed brown pendant fragments stacked on pale ground; small, modest | `greek/02_minoan/other/met_252316_Serpentine_pendant_fragments_with_transverse_grooves.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.2 | Gold pendant of two rampant lions, Minoan/Mycenaean (c.1400–1200 BCE) | Compact gold pendant with confronted lions, pale ground; crisp detail and strong subject | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gold_silver_ivory/met_252348_Gold_pendant_in_the_form_of_two_rampant_lions.jpg` |
+| 7 (B) | 3.3 | Gold leaf ornaments, Minoan (c.2300–2100 BCE) | Set of gold leaves, flower, pins and a pendant laid out on grey; delicate, symmetrical composition, good colour | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gold_silver_ivory/met_252341_Gold_leaf.jpg` |
+| 7 (B) | 4.3 | Rock crystal figure-of-eight shield bead, Minoan (c.2200 BCE) | Translucent crystal bead in Aegean shield motif with red traces; elegant, delicate | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/02_minoan/sculpture/met_252332_Rock_crystal_bead_in_the_form_of_a_figure_of_eight_shield.jpg` |
+| 5 (C) | 2.0 | Gold bead, Minoan (c.2300–2100 BCE) | Single ribbed gold bead centred on pale ground; warm colour, small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gold_silver_ivory/met_252430_Gold_bead.jpg` |
+| 5 (C) | 4.4 | Serpentine pendant fragments, Minoan | Two ribbed brown pendant fragments stacked on pale ground; small, modest | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/other/met_252316_Serpentine_pendant_fragments_with_transverse_grooves.jpg` |
 
 ### greek/02_minoan/minoan-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.5 | Bridge-spouted jar, Kamares ware (c.1900–1600 BCE) | Black-ground jar with white, orange and red scrolls and spirals; Kamares polychrome style, excellent detail and colour | `greek/02_minoan/vases/met_248511_Terracotta_bridge_spouted_jar.jpg` |
-| 9 (A) | 5.7 | Three-handled jar with spiral decoration, Late Minoan IB (c.1525–1490 BCE) | Large amphora-like jar covered in sweeping dark spirals on buff ground, handles and neck intact; superb form, lighting and sharpness | `greek/02_minoan/vases/met_251248_Terracotta_jar_with_three_handles.jpg` |
-| 8 (A) | 4.5 | Side-spouted terracotta jug, Early Minoan (c.2600–2400 BCE) | Red-slipped jug with long spout and loop handle on pedestal foot; strong shape, sharp | `greek/02_minoan/vases/met_247632_Terracotta_side_spouted_jug.jpg` |
-| 8 (A) | 7.1 | Bridge-spouted jar with spirals, Middle/Late Minoan (c.1600–1450 BCE) | Cylindrical jar with ring-and-spiral decoration and loop handles; some restoration visible, good detail | `greek/02_minoan/vases/met_247640_Terracotta_bridge_spouted_jar.jpg` |
-| 8 (A) | 6.5 | Stemmed cup (kylix) with murex decoration, Late Helladic/Mycenaean (c.1400–1300 BCE) | Tall goblet with painted murex shell motif and banded stem; elegant shape, sharp, balanced | `greek/02_minoan/vases/met_248676_Terracotta_stemmed_cup_with_murex_decoration.jpg` |
-| 7 (B) | 4.7 | Side-spouted terracotta jug, Early Minoan | Smaller red jug with beaked spout and handle; clean museum lighting | `greek/02_minoan/vases/met_247635_Terracotta_side_spouted_jug.jpg` |
-| 7 (B) | 5.3 | One-handled cup/bowl with painted motifs, Minoan | Wide shallow cup with two handles and dark painted zigzags; sharp, good shape | `greek/02_minoan/vases/met_247650_Terracotta_one_handled_cup.jpg` |
-| 7 (B) | 5.2 | One-handled cup, white-on-dark ware, Minoan (c.2200–1900 BCE) | Dark cup with white dot and line decoration and high handle; good detail | `greek/02_minoan/vases/met_248863_Terracotta_one_handled_cup_white_on_dark_ware.jpg` |
-| 6 (B) | 4.8 | One-handled cup, Late Minoan I (c.1600–1450 BCE) | Peach-toned cup with loop handle and faint decoration; plain, partly restored | `greek/02_minoan/vases/met_247649_Terracotta_one_handled_cup.jpg` |
-| 6 (B) | 4.6 | Small trefoil-mouthed jug, Minoan (c.1950–1900 BCE) | Plain buff jug with pinched trefoil spout; simple but clear | `greek/02_minoan/vases/met_248866_Small_terracotta_trefoil_mouthed_jug.jpg` |
-| 5 (C) | 4.8 | Cup rim fragment with spirals and band, Minoan | Sherd showing white spiral scroll on dark ground; attractive motif but fragmentary | `greek/02_minoan/vases/met_248543_Terracotta_rim_of_a_cup_with_spirals_and_band.jpg` |
-| 5 (C) | 4.0 | Terracotta conical cup, Early/Middle Minoan (c.2200–1900 BCE) | Simple buff conical cup with chipped rim; plain but clean | `greek/02_minoan/vases/met_251152_Terracotta_conical_cup.jpg` |
-| 4 (C) | 4.5 | Rim fragment of a cup with polychrome motifs, Minoan | Dark sherd with red band and cream cross motifs on white ground; documentation-type sherd | `greek/02_minoan/vases/met_248539_Terracotta_rim_of_a_cup_with_polychrome_motifs.jpg` |
-| 4 (C) | 3.9 | Rim fragment of a cup with polychrome motifs, Minoan | Dark sherd with red disks and bands on white ground; documentation-type sherd | `greek/02_minoan/vases/met_248542_Terracotta_rim_of_a_cup_with_polychrome_motifs.jpg` |
-| 4 (C) | 3.0 | Vase rim fragment with dots in circles, Minoan | Small sherd with ring-dot pattern on pale ground | `greek/02_minoan/vases/met_248558_Terracotta_rim_from_a_vase_with_bands_and_dots_in_circles.jpg` |
-| 4 (C) | 4.4 | Terracotta conical cup (broken), Minoan | Red broken cup, partial profile; low interest | `greek/02_minoan/vases/met_251153_Terracotta_conical_cup.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.5 | Bridge-spouted jar, Kamares ware (c.1900–1600 BCE) | Black-ground jar with white, orange and red scrolls and spirals; Kamares polychrome style, excellent detail and colour | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248511_Terracotta_bridge_spouted_jar.jpg` |
+| 9 (A) | 5.7 | Three-handled jar with spiral decoration, Late Minoan IB (c.1525–1490 BCE) | Large amphora-like jar covered in sweeping dark spirals on buff ground, handles and neck intact; superb form, lighting and sharpness | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/02_minoan/vases/met_251248_Terracotta_jar_with_three_handles.jpg` |
+| 8 (A) | 4.5 | Side-spouted terracotta jug, Early Minoan (c.2600–2400 BCE) | Red-slipped jug with long spout and loop handle on pedestal foot; strong shape, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/02_minoan/vases/met_247632_Terracotta_side_spouted_jug.jpg` |
+| 8 (A) | 7.1 | Bridge-spouted jar with spirals, Middle/Late Minoan (c.1600–1450 BCE) | Cylindrical jar with ring-and-spiral decoration and loop handles; some restoration visible, good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_247640_Terracotta_bridge_spouted_jar.jpg` |
+| 8 (A) | 6.5 | Stemmed cup (kylix) with murex decoration, Late Helladic/Mycenaean (c.1400–1300 BCE) | Tall goblet with painted murex shell motif and banded stem; elegant shape, sharp, balanced | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/02_minoan/vases/met_248676_Terracotta_stemmed_cup_with_murex_decoration.jpg` |
+| 7 (B) | 4.7 | Side-spouted terracotta jug, Early Minoan | Smaller red jug with beaked spout and handle; clean museum lighting | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_247635_Terracotta_side_spouted_jug.jpg` |
+| 7 (B) | 5.3 | One-handled cup/bowl with painted motifs, Minoan | Wide shallow cup with two handles and dark painted zigzags; sharp, good shape | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/02_minoan/vases/met_247650_Terracotta_one_handled_cup.jpg` |
+| 7 (B) | 5.2 | One-handled cup, white-on-dark ware, Minoan (c.2200–1900 BCE) | Dark cup with white dot and line decoration and high handle; good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248863_Terracotta_one_handled_cup_white_on_dark_ware.jpg` |
+| 6 (B) | 4.8 | One-handled cup, Late Minoan I (c.1600–1450 BCE) | Peach-toned cup with loop handle and faint decoration; plain, partly restored | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_247649_Terracotta_one_handled_cup.jpg` |
+| 6 (B) | 4.6 | Small trefoil-mouthed jug, Minoan (c.1950–1900 BCE) | Plain buff jug with pinched trefoil spout; simple but clear | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248866_Small_terracotta_trefoil_mouthed_jug.jpg` |
+| 5 (C) | 4.8 | Cup rim fragment with spirals and band, Minoan | Sherd showing white spiral scroll on dark ground; attractive motif but fragmentary | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248543_Terracotta_rim_of_a_cup_with_spirals_and_band.jpg` |
+| 5 (C) | 4.0 | Terracotta conical cup, Early/Middle Minoan (c.2200–1900 BCE) | Simple buff conical cup with chipped rim; plain but clean | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_251152_Terracotta_conical_cup.jpg` |
+| 4 (C) | 4.5 | Rim fragment of a cup with polychrome motifs, Minoan | Dark sherd with red band and cream cross motifs on white ground; documentation-type sherd | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248539_Terracotta_rim_of_a_cup_with_polychrome_motifs.jpg` |
+| 4 (C) | 3.9 | Rim fragment of a cup with polychrome motifs, Minoan | Dark sherd with red disks and bands on white ground; documentation-type sherd | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248542_Terracotta_rim_of_a_cup_with_polychrome_motifs.jpg` |
+| 4 (C) | 3.0 | Vase rim fragment with dots in circles, Minoan | Small sherd with ring-dot pattern on pale ground | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_248558_Terracotta_rim_from_a_vase_with_bands_and_dots_in_circles.jpg` |
+| 4 (C) | 4.4 | Terracotta conical cup (broken), Minoan | Red broken cup, partial profile; low interest | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/vases/met_251153_Terracotta_conical_cup.jpg` |
 
 ### greek/02_minoan/ritual-vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 3.9 | Bull's-head rhyton, Late Minoan (c.1450–1400 BCE) | Terracotta bull-head libation vessel with spotted coat, curving horns and big eyes; striking expressive object, crisp light | `greek/02_minoan/vases/met_255506_Terracotta_vase_in_the_form_of_a_bull_s_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.9 | Bull's-head rhyton, Late Minoan (c.1450–1400 BCE) | Terracotta bull-head libation vessel with spotted coat, curving horns and big eyes; striking expressive object, crisp light | heritage-and-tradition, leadership-and-vision | `greek/02_minoan/vases/met_255506_Terracotta_vase_in_the_form_of_a_bull_s_head.jpg` |
 
 ### greek/02_minoan/seals
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.8 | Carnelian lentoid seal and impression, Minoan (c.1400–1375 BCE) | Red carnelian disc beside black impression showing an animal; inch scale, informative | `greek/02_minoan/gems_seals/met_252197_Carnelian_Lentoid.jpg` |
-| 5 (C) | 5.2 | Bone stamp seal with impression, Minoan (c.2600–2000 BCE) | Seal and its impression with inch scale; documentation photo, subject small | `greek/02_minoan/gems_seals/met_252015_Bone_Stamp_Seal.jpg` |
-| 5 (C) | 4.8 | Steatite triangular prism seal, Minoan (c.1900–1750 BCE) | Small prism seal with scale bar; orange-brown with carved motifs, low subject size | `greek/02_minoan/gems_seals/met_252086_Steatite_triangular_prism.jpg` |
-| 5 (C) | 4.7 | Jasper triangular prism seal with impression, Minoan | Red-brown jasper seal with visible carved face; scale bar, small subject | `greek/02_minoan/gems_seals/met_252113_Jasper_triangular_prism.jpg` |
-| 5 (C) | 5.6 | Sapphirine chalcedony rectangular prism seal, Minoan | Pale blue-white carved prism on dark grey; fine but tiny, scale bar present | `greek/02_minoan/gems_seals/met_252122_Sapphirine_chalcedony_rectangular_prism.jpg` |
-| 5 (C) | 4.1 | Sard seal with figure motif, Minoan | Round orange sard disc with engraved figure, scale bar; small | `greek/02_minoan/gems_seals/met_252205_Seal.jpg` |
-| 4 (C) | 4.6 | Steatite seal (rosette), Minoan | Tiny green-grey rosette-shaped seal with ruler scale in frame; subject small | `greek/02_minoan/gems_seals/met_251985_Seal.jpg` |
-| 4 (C) | 5.1 | Steatite seal with cross-hatched carving, Minoan | Dark round seal with incised pattern next to scale; tiny subject | `greek/02_minoan/gems_seals/met_252150_Seal.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.8 | Carnelian lentoid seal and impression, Minoan (c.1400–1375 BCE) | Red carnelian disc beside black impression showing an animal; inch scale, informative | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252197_Carnelian_Lentoid.jpg` |
+| 5 (C) | 5.2 | Bone stamp seal with impression, Minoan (c.2600–2000 BCE) | Seal and its impression with inch scale; documentation photo, subject small | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252015_Bone_Stamp_Seal.jpg` |
+| 5 (C) | 4.8 | Steatite triangular prism seal, Minoan (c.1900–1750 BCE) | Small prism seal with scale bar; orange-brown with carved motifs, low subject size | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252086_Steatite_triangular_prism.jpg` |
+| 5 (C) | 4.7 | Jasper triangular prism seal with impression, Minoan | Red-brown jasper seal with visible carved face; scale bar, small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252113_Jasper_triangular_prism.jpg` |
+| 5 (C) | 5.6 | Sapphirine chalcedony rectangular prism seal, Minoan | Pale blue-white carved prism on dark grey; fine but tiny, scale bar present | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252122_Sapphirine_chalcedony_rectangular_prism.jpg` |
+| 5 (C) | 4.1 | Sard seal with figure motif, Minoan | Round orange sard disc with engraved figure, scale bar; small | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252205_Seal.jpg` |
+| 4 (C) | 4.6 | Steatite seal (rosette), Minoan | Tiny green-grey rosette-shaped seal with ruler scale in frame; subject small | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_251985_Seal.jpg` |
+| 4 (C) | 5.1 | Steatite seal with cross-hatched carving, Minoan | Dark round seal with incised pattern next to scale; tiny subject | heritage-and-tradition, craftsmanship-and-quality | `greek/02_minoan/gems_seals/met_252150_Seal.jpg` |
 
 ### greek/02_minoan/stone-tool
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.5 | Steatite spindle whorl with circle decoration, Minoan | Conical green-grey whorl carved with ring-and-dot motifs; compact, sharp | `greek/02_minoan/other/met_252014_Steatite_spindle_whorl.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.5 | Steatite spindle whorl with circle decoration, Minoan | Conical green-grey whorl carved with ring-and-dot motifs; compact, sharp | heritage-and-tradition, creativity-and-arts | `greek/02_minoan/other/met_252014_Steatite_spindle_whorl.jpg` |
 
 ### greek/02_minoan/stone-vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.9 | Banded marble handleless cup, Minoan (c.2000–1700 BCE) | Elegant flaring cup of grey banded stone, well lit; strong form and texture | `greek/02_minoan/other/met_251555_Marble_handleless_cup.jpg` |
-| 7 (B) | 6.9 | Diorite carinated bowl, Minoan (c.2000–1800 BCE) | Speckled dark stone bowl with angular profile; attractive texture, crisp | `greek/02_minoan/other/met_251936_Diorite_carinated_bowl.jpg` |
-| 6 (B) | 4.2 | Serpentine pyxis lid, Minoan (c.2600–1900 BCE) | Marbled grey-green stone lid with knob, grey gradient; natural veining, clear | `greek/02_minoan/other/met_248875_Stone_lid_of_a_pyxis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.9 | Banded marble handleless cup, Minoan (c.2000–1700 BCE) | Elegant flaring cup of grey banded stone, well lit; strong form and texture | heritage-and-tradition | `greek/02_minoan/other/met_251555_Marble_handleless_cup.jpg` |
+| 7 (B) | 6.9 | Diorite carinated bowl, Minoan (c.2000–1800 BCE) | Speckled dark stone bowl with angular profile; attractive texture, crisp | heritage-and-tradition, trade-and-value | `greek/02_minoan/other/met_251936_Diorite_carinated_bowl.jpg` |
+| 6 (B) | 4.2 | Serpentine pyxis lid, Minoan (c.2600–1900 BCE) | Marbled grey-green stone lid with knob, grey gradient; natural veining, clear | heritage-and-tradition | `greek/02_minoan/other/met_248875_Stone_lid_of_a_pyxis.jpg` |
 
 ## greek / 03_mycenaean
 
 
 ### greek/03_mycenaean/bronze-pin
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 2.2 | Bronze eyelet-type pin with ribbed head, Mycenaean | Pin with ribbed globular head and eyelet, green patina; slightly more detail | `greek/03_mycenaean/bronze/met_244408_Bronze_eyelet_type_pin.jpg` |
-| 5 (C) | 1.5 | Bronze eyelet-type pin with spearhead finial, Mycenaean | Pin with diamond-shaped head and red catalogue number; small subject | `greek/03_mycenaean/bronze/met_244409_Bronze_eyelet_type_pin.jpg` |
-| 4 (C) | 1.3 | Bronze eyelet-type pin, Mycenaean (14th c. BCE) | Thin bronze pin lying horizontally on white; very low visual interest | `greek/03_mycenaean/bronze/met_244402_Bronze_eyelet_type_pin.jpg` |
-| 4 (C) | 1.4 | Bronze eyelet-type pin, Mycenaean | Slim pin with small swelling on white ground; tiny in frame | `greek/03_mycenaean/bronze/met_244403_Bronze_eyelet_type_pin.jpg` |
-| 4 (C) | 2.1 | Bronze eyelet-type pin, Mycenaean | Pin with knobbed head on white; plain | `greek/03_mycenaean/bronze/met_244410_Bronze_eyelet_type_pin.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 2.2 | Bronze eyelet-type pin with ribbed head, Mycenaean | Pin with ribbed globular head and eyelet, green patina; slightly more detail | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/bronze/met_244408_Bronze_eyelet_type_pin.jpg` |
+| 5 (C) | 1.5 | Bronze eyelet-type pin with spearhead finial, Mycenaean | Pin with diamond-shaped head and red catalogue number; small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/bronze/met_244409_Bronze_eyelet_type_pin.jpg` |
+| 4 (C) | 1.3 | Bronze eyelet-type pin, Mycenaean (14th c. BCE) | Thin bronze pin lying horizontally on white; very low visual interest | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/bronze/met_244402_Bronze_eyelet_type_pin.jpg` |
+| 4 (C) | 1.4 | Bronze eyelet-type pin, Mycenaean | Slim pin with small swelling on white ground; tiny in frame | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/bronze/met_244403_Bronze_eyelet_type_pin.jpg` |
+| 4 (C) | 2.1 | Bronze eyelet-type pin, Mycenaean | Pin with knobbed head on white; plain | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/bronze/met_244410_Bronze_eyelet_type_pin.jpg` |
 
 ### greek/03_mycenaean/glass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.0 | Glass ornaments with recumbent deer, Mycenaean (c.1370–1200 BCE) | Four turquoise moulded glass plaques with fluted bodies and tiny deer; vivid colour, clean layout | `greek/03_mycenaean/glass/met_251251_Glass_ornaments_with_recumbent_deer.jpg` |
-| 7 (B) | 6.6 | Glass ornaments and necklace layout, Mycenaean | Arrangement of blue and white glass plaques forming a necklace on grey; delicate, many tiny parts | `greek/03_mycenaean/glass/met_251393_Glass_ornaments.jpg` |
-| 6 (B) | 4.0 | Glass ornament plaques on linen, Mycenaean | Rows of blue-white glass plaques on cloth backdrop; documentation-style, fine detail | `greek/03_mycenaean/glass/met_251808_Glass_ornaments.jpg` |
-| 5 (C) | 3.0 | Glass heart and rosette ornaments on cloth, Mycenaean | Two rows of small heart and bead ornaments on cloth strip; small and pale | `greek/03_mycenaean/glass/met_252340_Glass_ornaments.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Glass ornaments with recumbent deer, Mycenaean (c.1370–1200 BCE) | Four turquoise moulded glass plaques with fluted bodies and tiny deer; vivid colour, clean layout | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/glass/met_251251_Glass_ornaments_with_recumbent_deer.jpg` |
+| 7 (B) | 6.6 | Glass ornaments and necklace layout, Mycenaean | Arrangement of blue and white glass plaques forming a necklace on grey; delicate, many tiny parts | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/glass/met_251393_Glass_ornaments.jpg` |
+| 6 (B) | 4.0 | Glass ornament plaques on linen, Mycenaean | Rows of blue-white glass plaques on cloth backdrop; documentation-style, fine detail | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/glass/met_251808_Glass_ornaments.jpg` |
+| 5 (C) | 3.0 | Glass heart and rosette ornaments on cloth, Mycenaean | Two rows of small heart and bead ornaments on cloth strip; small and pale | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/glass/met_252340_Glass_ornaments.jpg` |
 
 ### greek/03_mycenaean/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.2 | Gold pin, Mycenaean (c.1400–1300 BCE) | Slim gold pin with ribbed head, vertical on white; elegant but small | `greek/03_mycenaean/gold_silver_ivory/met_254800_Gold_pin.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.2 | Gold pin, Mycenaean (c.1400–1300 BCE) | Slim gold pin with ribbed head, vertical on white; elegant but small | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/gold_silver_ivory/met_254800_Gold_pin.jpg` |
 
 ### greek/03_mycenaean/metalwork
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 4.1 | Gold kantharos with two high handles, Mycenaean | Two-handled gold cup with ribbed body and lifted loop handles on grey gradient; beautiful warm gold, sharp and elegantly lit | `greek/03_mycenaean/gold_silver_ivory/met_248002_Gold_kantharos_drinking_cup_with_two_high_vertical_handles.jpg` |
-| 8 (A) | 3.1 | Gold cup, Mycenaean (c.1550–1500 BCE) | Conical hammered gold cup on grey gradient, soft lustre; clean and simple | `greek/03_mycenaean/gold_silver_ivory/met_255110_Gold_cup.jpg` |
-| 3 (C) | 5.7 | Pair of electrum handles from a kantharos (archive photo) | Black-and-white archival photo of corroded fragments with scale; documentation only, low appeal | `greek/03_mycenaean/gold_silver_ivory/met_248004_Pair_of_electrum_handles_from_a_kantharos_drinking_cup_with_two_high_v.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.1 | Gold kantharos with two high handles, Mycenaean | Two-handled gold cup with ribbed body and lifted loop handles on grey gradient; beautiful warm gold, sharp and elegantly lit | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/03_mycenaean/gold_silver_ivory/met_248002_Gold_kantharos_drinking_cup_with_two_high_vertical_handles.jpg` |
+| 8 (A) | 3.1 | Gold cup, Mycenaean (c.1550–1500 BCE) | Conical hammered gold cup on grey gradient, soft lustre; clean and simple | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/gold_silver_ivory/met_255110_Gold_cup.jpg` |
+| 3 (C) | 5.7 | Pair of electrum handles from a kantharos (archive photo) | Black-and-white archival photo of corroded fragments with scale; documentation only, low appeal | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/03_mycenaean/gold_silver_ivory/met_248004_Pair_of_electrum_handles_from_a_kantharos_drinking_cup_with_two_high_v.jpg` |
 
 ### greek/03_mycenaean/mycenaean-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.8 | Stirrup jar with octopus, Late Helladic IIIC (c.1200–1100 BCE) | Globular stirrup jar with octopus tentacles winding around body and flower motifs; classic Mycenaean marine style, very sharp | `greek/03_mycenaean/mycenaean-pottery/met_254779_Terracotta_stirrup_jar_with_octopus.jpg` |
-| 9 (A) | 7.0 | Chariot krater, Late Helladic (c.1375–1350 BCE) | Two-handled krater with painted chariot and horses scene; narrative decoration, excellent detail and colour | `greek/03_mycenaean/vases/met_240552_Terracotta_chariot_krater.jpg` |
-| 9 (A) | 5.2 | Krater with octopus, Mycenaean (13th c. BCE) | Footed two-handled krater with painted octopus; sharp, striking marine motif | `greek/03_mycenaean/vases/met_247176_Terracotta_krater.jpg` |
-| 8 (A) | 5.0 | Stirrup jar, Mycenaean (c.1300–1190 BCE) | Globular jar with stirrup handle and banded decoration, tall foot; textbook form, sharp | `greek/03_mycenaean/vases/met_240335_Terracotta_stirrup_jar.jpg` |
-| 8 (A) | 6.8 | Stirrup jar, Mycenaean (c.1375–1300 BCE) | Squat stirrup jar with false neck and banded body; well lit | `greek/03_mycenaean/vases/met_240347_Terracotta_stirrup_jar.jpg` |
-| 8 (A) | 6.6 | Pithoid jar with animals, Mycenaean (13th c. BCE) | Small jar with painted birds/ibex motifs and dark base; fine linear detail | `greek/03_mycenaean/vases/met_240351_Terracotta_pithoid_jar.jpg` |
-| 8 (A) | 5.9 | Stirrup jar, Mycenaean (c.1325–1200 BCE) | Elegant stirrup jar with warm red bands, minor cracks; sharp | `greek/03_mycenaean/vases/met_244728_Terracotta_stirrup_jar.jpg` |
-| 8 (A) | 4.5 | Pithoid jar with spirals, Mycenaean (c.1400–1325 BCE) | Spiral panel and bands on warm clay with three handles; attractive motif | `greek/03_mycenaean/vases/met_244778_Terracotta_pithoid_jar.jpg` |
-| 8 (A) | 4.1 | Basket vase with lid, Mycenaean (c.1400–1300 BCE) | Tripod vessel with arched basket handle and lid, incised ridges; unusual form, sharp, good detail | `greek/03_mycenaean/vases/met_247177_Terracotta_basket_vase.jpg` |
-| 8 (A) | 5.7 | Pithoid jar, Mycenaean (c.1375–1325 BCE) | Elegant jar with bands and scrolls, foot and three handles; very sharp | `greek/03_mycenaean/vases/met_247962_Terracotta_pithoid_jar.jpg` |
-| 8 (A) | 2.9 | Kylix with whorl shells, Mycenaean (c.1300–1190 BCE) | Tall-stemmed goblet with painted whorl-shell motifs; classic, bright, black frame edge | `greek/03_mycenaean/vases/met_252905_Terracotta_kylix_drinking_cup_with_whorl_shells.jpg` |
-| 8 (A) | 3.9 | Stemmed cup with murex decoration, Mycenaean (c.1400–1300 BCE) | Goblet with banded stem and painted murex shells; elegant, well lit | `greek/03_mycenaean/vases/met_255448_Terracotta_stemmed_cup_with_murex_decoration.jpg` |
-| 7 (B) | 5.5 | Pithoid jar, Mycenaean (c.1300–1190 BCE) | Three-handled storage jar with painted bands and collar; catalogue number visible | `greek/03_mycenaean/vases/met_240331_Terracotta_pithoid_jar.jpg` |
-| 7 (B) | 4.9 | Stirrup jar, Mycenaean (c.1300–1200 BCE) | Broader stirrup jar with banded decoration; good form | `greek/03_mycenaean/vases/met_244776_Terracotta_stirrup_jar.jpg` |
-| 7 (B) | 6.1 | Stirrup jar, Mycenaean (c.1400–1300 BCE) | Squat banded stirrup jar with a crack; clear, balanced | `greek/03_mycenaean/vases/met_247877_Terracotta_stirrup_jar.jpg` |
-| 6 (B) | 4.3 | Terracotta scuttle, Mycenaean (c.1400–1190 BCE) | Ladle-like scuttle with long handle on grey gradient; simple, clear | `greek/03_mycenaean/terracotta/met_252907_Terracotta_scuttle.jpg` |
-| 6 (B) | 6.5 | Squat alabastron, Mycenaean (13th c. BCE) | Wide low jar with wavy decoration; plain and soft | `greek/03_mycenaean/vases/met_244726_Terracotta_squat_alabastron_jar.jpg` |
-| 6 (B) | 5.1 | Terracotta jug, Mycenaean (c.1400–1190 BCE) | Plain orange jug with strap handle; simple and clean | `greek/03_mycenaean/vases/met_252904_Terracotta_jug.jpg` |
-| 6 (B) | 4.7 | Deep bowl with two handles, Mycenaean | Plain peach bowl with vertical handles; frame edge dark; simple | `greek/03_mycenaean/vases/met_252908_Terracotta_deep_bowl_with_two_vertical_handles.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.8 | Stirrup jar with octopus, Late Helladic IIIC (c.1200–1100 BCE) | Globular stirrup jar with octopus tentacles winding around body and flower motifs; classic Mycenaean marine style, very sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/03_mycenaean/mycenaean-pottery/met_254779_Terracotta_stirrup_jar_with_octopus.jpg` |
+| 9 (A) | 7.0 | Chariot krater, Late Helladic (c.1375–1350 BCE) | Two-handled krater with painted chariot and horses scene; narrative decoration, excellent detail and colour | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_240552_Terracotta_chariot_krater.jpg` |
+| 9 (A) | 5.2 | Krater with octopus, Mycenaean (13th c. BCE) | Footed two-handled krater with painted octopus; sharp, striking marine motif | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_247176_Terracotta_krater.jpg` |
+| 8 (A) | 5.0 | Stirrup jar, Mycenaean (c.1300–1190 BCE) | Globular jar with stirrup handle and banded decoration, tall foot; textbook form, sharp | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_240335_Terracotta_stirrup_jar.jpg` |
+| 8 (A) | 6.8 | Stirrup jar, Mycenaean (c.1375–1300 BCE) | Squat stirrup jar with false neck and banded body; well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_240347_Terracotta_stirrup_jar.jpg` |
+| 8 (A) | 6.6 | Pithoid jar with animals, Mycenaean (13th c. BCE) | Small jar with painted birds/ibex motifs and dark base; fine linear detail | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_240351_Terracotta_pithoid_jar.jpg` |
+| 8 (A) | 5.9 | Stirrup jar, Mycenaean (c.1325–1200 BCE) | Elegant stirrup jar with warm red bands, minor cracks; sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/03_mycenaean/vases/met_244728_Terracotta_stirrup_jar.jpg` |
+| 8 (A) | 4.5 | Pithoid jar with spirals, Mycenaean (c.1400–1325 BCE) | Spiral panel and bands on warm clay with three handles; attractive motif | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_244778_Terracotta_pithoid_jar.jpg` |
+| 8 (A) | 4.1 | Basket vase with lid, Mycenaean (c.1400–1300 BCE) | Tripod vessel with arched basket handle and lid, incised ridges; unusual form, sharp, good detail | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/03_mycenaean/vases/met_247177_Terracotta_basket_vase.jpg` |
+| 8 (A) | 5.7 | Pithoid jar, Mycenaean (c.1375–1325 BCE) | Elegant jar with bands and scrolls, foot and three handles; very sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/03_mycenaean/vases/met_247962_Terracotta_pithoid_jar.jpg` |
+| 8 (A) | 2.9 | Kylix with whorl shells, Mycenaean (c.1300–1190 BCE) | Tall-stemmed goblet with painted whorl-shell motifs; classic, bright, black frame edge | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_252905_Terracotta_kylix_drinking_cup_with_whorl_shells.jpg` |
+| 8 (A) | 3.9 | Stemmed cup with murex decoration, Mycenaean (c.1400–1300 BCE) | Goblet with banded stem and painted murex shells; elegant, well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_255448_Terracotta_stemmed_cup_with_murex_decoration.jpg` |
+| 7 (B) | 5.5 | Pithoid jar, Mycenaean (c.1300–1190 BCE) | Three-handled storage jar with painted bands and collar; catalogue number visible | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_240331_Terracotta_pithoid_jar.jpg` |
+| 7 (B) | 4.9 | Stirrup jar, Mycenaean (c.1300–1200 BCE) | Broader stirrup jar with banded decoration; good form | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_244776_Terracotta_stirrup_jar.jpg` |
+| 7 (B) | 6.1 | Stirrup jar, Mycenaean (c.1400–1300 BCE) | Squat banded stirrup jar with a crack; clear, balanced | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_247877_Terracotta_stirrup_jar.jpg` |
+| 6 (B) | 4.3 | Terracotta scuttle, Mycenaean (c.1400–1190 BCE) | Ladle-like scuttle with long handle on grey gradient; simple, clear | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_252907_Terracotta_scuttle.jpg` |
+| 6 (B) | 6.5 | Squat alabastron, Mycenaean (13th c. BCE) | Wide low jar with wavy decoration; plain and soft | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_244726_Terracotta_squat_alabastron_jar.jpg` |
+| 6 (B) | 5.1 | Terracotta jug, Mycenaean (c.1400–1190 BCE) | Plain orange jug with strap handle; simple and clean | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_252904_Terracotta_jug.jpg` |
+| 6 (B) | 4.7 | Deep bowl with two handles, Mycenaean | Plain peach bowl with vertical handles; frame edge dark; simple | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/03_mycenaean/vases/met_252908_Terracotta_deep_bowl_with_two_vertical_handles.jpg` |
 
 ### greek/03_mycenaean/seals
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.7 | Red jasper lentoid seal with impression (c.1500–1400 BCE) | Dark red seal and black impression showing animals, with inch scale; informative, modest visual appeal | `greek/03_mycenaean/gems_seals/met_251371_Jasper_Lentoid.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.7 | Red jasper lentoid seal with impression (c.1500–1400 BCE) | Dark red seal and black impression showing animals, with inch scale; informative, modest visual appeal | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/gems_seals/met_251371_Jasper_Lentoid.jpg` |
 
 ### greek/03_mycenaean/terracotta-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.1 | Mycenaean female figurine (13th c. BCE) | Phi-type terracotta goddess/worshipper with upraised arms and crescent head; strong iconic Mycenaean form, clear | `greek/03_mycenaean/terracotta/met_241096_Mycenaean_female_figurine.jpg` |
-| 8 (A) | 6.7 | Female figure in three-legged chair, Mycenaean (13th c. BCE) | Painted terracotta enthroned figure with striped decoration; rare furniture-type piece, dark backdrop, detailed | `greek/03_mycenaean/terracotta/met_241266_Terracotta_female_figure_in_three_legged_chair.jpg` |
-| 8 (A) | 4.7 | Three terracotta female figures, Mycenaean (c.1400–1300 BCE) | Three stylised painted figures (phi, psi and tau types) side by side; shows type variety, soft grey backdrop | `greek/03_mycenaean/terracotta/met_253494_Terracotta_female_figure.jpg` |
-| 8 (A) | 3.6 | Terracotta bull, Mycenaean (c.1400–1300 BCE) | Dark-striped bull with curved horns, three-quarter view; charming and clear | `greek/03_mycenaean/terracotta/met_253510_Terracotta_bull.jpg` |
-| 8 (A) | 4.3 | Gilt terracotta goat statuette, Mycenaean (14th c. BCE) | Slender goat/deer with traces of gilding on grey; graceful, well lit | `greek/03_mycenaean/terracotta/met_253573_Gilt_terracotta_statuette_of_a_goat.jpg` |
-| 8 (A) | 5.4 | Terracotta sheep or bull with painted markings, Mycenaean | Sturdy animal with painted X and line decoration; charming and sharp | `greek/03_mycenaean/terracotta/met_255018_Terracotta_sheep_or_bull.jpg` |
-| 7 (B) | 5.1 | Phi/psi-type female figure, Mycenaean (c.1300–1200 BCE) | Cream terracotta figure with upraised arms and ribbed pattern; white ground, clean | `greek/03_mycenaean/terracotta/met_251166_Terracotta_female_figure.jpg` |
-| 7 (B) | 7.1 | Painted terracotta female figure, Mycenaean (c.1400–1300 BCE) | Bell-bodied figure with vertical stripes and bird-like head; softly lit, vertical | `greek/03_mycenaean/terracotta/met_330054_Terracotta_female_figure.jpg` |
-| 6 (B) | 4.3 | Terracotta animal figurine, Mycenaean | Wavy-striped animal figurine lying horizontally on white, slightly cropped form | `greek/03_mycenaean/terracotta/met_252448_Terracotta_animal_figurine.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.1 | Mycenaean female figurine (13th c. BCE) | Phi-type terracotta goddess/worshipper with upraised arms and crescent head; strong iconic Mycenaean form, clear | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_241096_Mycenaean_female_figurine.jpg` |
+| 8 (A) | 6.7 | Female figure in three-legged chair, Mycenaean (13th c. BCE) | Painted terracotta enthroned figure with striped decoration; rare furniture-type piece, dark backdrop, detailed | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_241266_Terracotta_female_figure_in_three_legged_chair.jpg` |
+| 8 (A) | 4.7 | Three terracotta female figures, Mycenaean (c.1400–1300 BCE) | Three stylised painted figures (phi, psi and tau types) side by side; shows type variety, soft grey backdrop | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/03_mycenaean/terracotta/met_253494_Terracotta_female_figure.jpg` |
+| 8 (A) | 3.6 | Terracotta bull, Mycenaean (c.1400–1300 BCE) | Dark-striped bull with curved horns, three-quarter view; charming and clear | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_253510_Terracotta_bull.jpg` |
+| 8 (A) | 4.3 | Gilt terracotta goat statuette, Mycenaean (14th c. BCE) | Slender goat/deer with traces of gilding on grey; graceful, well lit | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/03_mycenaean/terracotta/met_253573_Gilt_terracotta_statuette_of_a_goat.jpg` |
+| 8 (A) | 5.4 | Terracotta sheep or bull with painted markings, Mycenaean | Sturdy animal with painted X and line decoration; charming and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/03_mycenaean/terracotta/met_255018_Terracotta_sheep_or_bull.jpg` |
+| 7 (B) | 5.1 | Phi/psi-type female figure, Mycenaean (c.1300–1200 BCE) | Cream terracotta figure with upraised arms and ribbed pattern; white ground, clean | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_251166_Terracotta_female_figure.jpg` |
+| 7 (B) | 7.1 | Painted terracotta female figure, Mycenaean (c.1400–1300 BCE) | Bell-bodied figure with vertical stripes and bird-like head; softly lit, vertical | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_330054_Terracotta_female_figure.jpg` |
+| 6 (B) | 4.3 | Terracotta animal figurine, Mycenaean | Wavy-striped animal figurine lying horizontally on white, slightly cropped form | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_252448_Terracotta_animal_figurine.jpg` |
 
 ### greek/03_mycenaean/terracotta-funerary
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.1 | Terracotta larnax (chest coffin), Late Bronze Age (mid-13th c. BCE) | Footed chest-shaped coffin with checkerboard and wave panels and lid; rich pattern, full object, excellent lighting | `greek/03_mycenaean/terracotta/met_256844_Terracotta_larnax_chest_shaped_coffin.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Terracotta larnax (chest coffin), Late Bronze Age (mid-13th c. BCE) | Footed chest-shaped coffin with checkerboard and wave panels and lid; rich pattern, full object, excellent lighting | heritage-and-tradition, craftsmanship-and-quality | `greek/03_mycenaean/terracotta/met_256844_Terracotta_larnax_chest_shaped_coffin.jpg` |
 
 ## greek / 04_geometric_dark_age
 
 
 ### greek/04_geometric_dark_age/bronze-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.0 | Bronze man and centaur, Greek (c.750 BCE) | Famous Geometric group of warrior and centaur on a base; iconic early narrative sculpture, excellent detail | `greek/04_geometric_dark_age/bronze/met_249228_Bronze_man_and_centaur.jpg` |
-| 9 (A) | 4.8 | Bronze horse, Corinthian (8th c. BCE) | Elegant stylised horse with long neck on openwork plinth, green patina; sharp, quintessential Geometric horse | `greek/04_geometric_dark_age/bronze/met_251050_Bronze_horse.jpg` |
-| 8 (A) | 6.8 | Bronze bird (cock) on disc, Greek (c.750–700 BCE) | Rooster with large fanned tail on round base, green patina; charming and sharp | `greek/04_geometric_dark_age/bronze/met_253491_Bronze_bird.jpg` |
-| 8 (A) | 3.8 | Bronze man seated on a ball, Greek (c.725–700 BCE) | Tiny figure perched on a spherical vessel stand; unusual design, sharp | `greek/04_geometric_dark_age/bronze/met_254580_Bronze_man_seated_on_a_ball.jpg` |
-| 8 (A) | 5.1 | Bronze horse, Greek (750–725 BCE) | Slender horse on rectangular stand, pale green patina; very clean | `greek/04_geometric_dark_age/bronze/met_255291_Bronze_horse.jpg` |
-| 8 (A) | 6.1 | Bronze horse on block, Greek (late 8th c. BCE) | Sturdy horse in profile, green patina, white support block; sharp, clear | `greek/04_geometric_dark_age/bronze/met_255361_Bronze_horse.jpg` |
-| 8 (A) | 5.2 | Bronze horse, Greek (mid-8th c. BCE) | Horse with long neck on round pierced base; beautifully lit, crisp | `greek/04_geometric_dark_age/bronze/met_255362_Bronze_horse.jpg` |
-| 8 (A) | 4.7 | Bronze team of horses, Greek (8th c. BCE) | Two harnessed horses on pierced plate, three-quarter view; rare group, well lit | `greek/04_geometric_dark_age/bronze/met_255369_Bronze_statuette_of_a_team_of_horses.jpg` |
-| 8 (A) | 3.9 | Bronze mare and foal, Greek (late 8th c. BCE) | Mare with a foal beneath on openwork base; tender subject, sharp, soft grey | `greek/04_geometric_dark_age/bronze/met_256325_Bronze_mare_and_foal.jpg` |
-| 7 (B) | 2.2 | Bronze statuette of a man, Greek (8th c. BCE) | Slim standing male bronze figure on a plinth; clear Geometric style, soft background | `greek/04_geometric_dark_age/bronze/met_244455_Statuette_of_a_man.jpg` |
-| 7 (B) | 5.2 | Bronze warrior, Greek (c.750–700 BCE) | Slim hoplite-like figure with raised arm, framed photo with scale at base; slender, textured patina | `greek/04_geometric_dark_age/bronze/met_253512_Bronze_warrior.jpg` |
-| 7 (B) | 5.7 | Bronze horse, Greek (mid-8th c. BCE) | Horse with brown-gold patina and openwork base; slightly darker tones | `greek/04_geometric_dark_age/bronze/met_255293_Bronze_horse.jpg` |
-| 7 (B) | 2.5 | Bronze statuette of a horse, Greek (8th c. BCE) | Compact stylised horse on rectangular stand, dark patina; clean and sharp | `greek/04_geometric_dark_age/bronze/met_255368_Bronze_statuette_of_a_horse.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Bronze man and centaur, Greek (c.750 BCE) | Famous Geometric group of warrior and centaur on a base; iconic early narrative sculpture, excellent detail | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_249228_Bronze_man_and_centaur.jpg` |
+| 9 (A) | 4.8 | Bronze horse, Corinthian (8th c. BCE) | Elegant stylised horse with long neck on openwork plinth, green patina; sharp, quintessential Geometric horse | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_251050_Bronze_horse.jpg` |
+| 8 (A) | 6.8 | Bronze bird (cock) on disc, Greek (c.750–700 BCE) | Rooster with large fanned tail on round base, green patina; charming and sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_253491_Bronze_bird.jpg` |
+| 8 (A) | 3.8 | Bronze man seated on a ball, Greek (c.725–700 BCE) | Tiny figure perched on a spherical vessel stand; unusual design, sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_254580_Bronze_man_seated_on_a_ball.jpg` |
+| 8 (A) | 5.1 | Bronze horse, Greek (750–725 BCE) | Slender horse on rectangular stand, pale green patina; very clean | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255291_Bronze_horse.jpg` |
+| 8 (A) | 6.1 | Bronze horse on block, Greek (late 8th c. BCE) | Sturdy horse in profile, green patina, white support block; sharp, clear | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255361_Bronze_horse.jpg` |
+| 8 (A) | 5.2 | Bronze horse, Greek (mid-8th c. BCE) | Horse with long neck on round pierced base; beautifully lit, crisp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255362_Bronze_horse.jpg` |
+| 8 (A) | 4.7 | Bronze team of horses, Greek (8th c. BCE) | Two harnessed horses on pierced plate, three-quarter view; rare group, well lit | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255369_Bronze_statuette_of_a_team_of_horses.jpg` |
+| 8 (A) | 3.9 | Bronze mare and foal, Greek (late 8th c. BCE) | Mare with a foal beneath on openwork base; tender subject, sharp, soft grey | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_256325_Bronze_mare_and_foal.jpg` |
+| 7 (B) | 2.2 | Bronze statuette of a man, Greek (8th c. BCE) | Slim standing male bronze figure on a plinth; clear Geometric style, soft background | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_244455_Statuette_of_a_man.jpg` |
+| 7 (B) | 5.2 | Bronze warrior, Greek (c.750–700 BCE) | Slim hoplite-like figure with raised arm, framed photo with scale at base; slender, textured patina | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_253512_Bronze_warrior.jpg` |
+| 7 (B) | 5.7 | Bronze horse, Greek (mid-8th c. BCE) | Horse with brown-gold patina and openwork base; slightly darker tones | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255293_Bronze_horse.jpg` |
+| 7 (B) | 2.5 | Bronze statuette of a horse, Greek (8th c. BCE) | Compact stylised horse on rectangular stand, dark patina; clean and sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_255368_Bronze_statuette_of_a_horse.jpg` |
 
 ### greek/04_geometric_dark_age/bronze-object
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 2.2 | Bronze bit/wheeled votive, early 1st millennium BCE | Pair of spoked wheels with axle in green patina; unusual shape, sharp | `greek/04_geometric_dark_age/bronze/met_246763_Bronze_bit.jpg` |
-| 6 (B) | 7.1 | Bronze ring handle, Greek (late 8th c. BCE) | Large decorated ring with notched edge on grey; simple graphic form | `greek/04_geometric_dark_age/bronze/met_254728_Bronze_ring_handle.jpg` |
-| 4 (C) | 2.2 | Bronze nail, Laconian (c.1100–700 BCE) | Single bronze nail on grey; very low interest | `greek/04_geometric_dark_age/bronze/met_251782_Nail.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 2.2 | Bronze bit/wheeled votive, early 1st millennium BCE | Pair of spoked wheels with axle in green patina; unusual shape, sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_246763_Bronze_bit.jpg` |
+| 6 (B) | 7.1 | Bronze ring handle, Greek (late 8th c. BCE) | Large decorated ring with notched edge on grey; simple graphic form | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_254728_Bronze_ring_handle.jpg` |
+| 4 (C) | 2.2 | Bronze nail, Laconian (c.1100–700 BCE) | Single bronze nail on grey; very low interest | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_251782_Nail.jpg` |
 
 ### greek/04_geometric_dark_age/geometric-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.9 | Bowl on a high openwork stand, Attic (late 8th c. BCE) | Tall pedestal bowl covered in meander and hatching; rare, intricate form, excellent detail | `greek/04_geometric_dark_age/vases/met_248290_Terracotta_bowl_on_a_high_stand.jpg` |
-| 8 (A) | 6.3 | Skyphos, Euboean (c.750 BCE) | Deep two-handled cup with geometric panels and checker pattern; strong pattern, clean | `greek/04_geometric_dark_age/vases/met_240175_Terracotta_skyphos_deep_drinking_cup.jpg` |
-| 8 (A) | 6.8 | Oinochoe, Attic Geometric (800–750 BCE) | Small jug with zigzag and band decoration in orange and brown; well lit | `greek/04_geometric_dark_age/vases/met_247178_Terracotta_oinochoe_jug.jpg` |
-| 8 (A) | 6.5 | Oinochoe with lid and concentric circles, Attic (c.700 BCE) | Orange jug with lid and circle motifs, tall slender neck; well lit and sharp | `greek/04_geometric_dark_age/vases/met_248659_Terracotta_oinochoe_jug.jpg` |
-| 8 (A) | 5.5 | Tankard, Attic (late 9th c. BCE) | Black-and-cream tankard with bands, stars and chevrons; strong geometric pattern, sharp | `greek/04_geometric_dark_age/vases/met_253169_Terracotta_tankard.jpg` |
-| 8 (A) | 4.7 | Juglet with triangular motif, Attic (8th c. BCE) | Flared juglet in orange with bold triangles; bright and crisp | `greek/04_geometric_dark_age/vases/met_253171_Terracotta_juglet.jpg` |
-| 8 (A) | 4.9 | Oinochoe, Attic Protogeometric/Geometric (c.900 BCE) | Dark jug with concentric semicircle panel and banding; crisp, well lit | `greek/04_geometric_dark_age/vases/met_253173_Terracotta_oinochoe_jug.jpg` |
-| 8 (A) | 4.8 | Skyphos with fine geometric bands, Attic (late 8th c. BCE) | Low two-handled cup with elaborate triangles and bands; delicate detail, crisp | `greek/04_geometric_dark_age/vases/met_253193_Terracotta_skyphos_deep_drinking_cup.jpg` |
-| 7 (B) | 6.2 | Tankard, Attic (late 8th c. BCE) | Short cup with cross-and-lozenge panels and chipped rim; good pattern | `greek/04_geometric_dark_age/vases/met_253157_Terracotta_tankard.jpg` |
-| 7 (B) | 6.5 | Cup with dotted lozenges, Attic (c.800–750 BCE) | Flaring cup with long handle and vertical dotted bands, grey gradient; good shape | `greek/04_geometric_dark_age/vases/met_253490_Terracotta_cup.jpg` |
-| 6 (B) | 2.5 | Bowl with vertical stripes, Attic (c.800 BCE) | Black-and-white archival-style photo of a two-handled bowl with striped decoration; documentation tone | `greek/04_geometric_dark_age/vases/met_240195_Bowl.jpg` |
-| 6 (B) | 6.8 | Miniature jug, Attic (late 9th c. BCE) | Tiny broken-handled jug with zigzag band; small, charming | `greek/04_geometric_dark_age/vases/met_253137_Miniature_terracotta_jug.jpg` |
-| 6 (B) | 4.2 | One-handled cup, Attic (late 8th c. BCE) | Dark red-brown cup with long handle; simple, clear | `greek/04_geometric_dark_age/vases/met_253174_Terracotta_one_handled_cup.jpg` |
-| 6 (B) | 4.4 | One-handled cup with chevron decoration, Attic (late 8th c. BCE) | Cup with dark base and painted chevron branch; chipped rim | `greek/04_geometric_dark_age/vases/met_253180_Terracotta_one_handled_cup.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.9 | Bowl on a high openwork stand, Attic (late 8th c. BCE) | Tall pedestal bowl covered in meander and hatching; rare, intricate form, excellent detail | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_248290_Terracotta_bowl_on_a_high_stand.jpg` |
+| 8 (A) | 6.3 | Skyphos, Euboean (c.750 BCE) | Deep two-handled cup with geometric panels and checker pattern; strong pattern, clean | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_240175_Terracotta_skyphos_deep_drinking_cup.jpg` |
+| 8 (A) | 6.8 | Oinochoe, Attic Geometric (800–750 BCE) | Small jug with zigzag and band decoration in orange and brown; well lit | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_247178_Terracotta_oinochoe_jug.jpg` |
+| 8 (A) | 6.5 | Oinochoe with lid and concentric circles, Attic (c.700 BCE) | Orange jug with lid and circle motifs, tall slender neck; well lit and sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_248659_Terracotta_oinochoe_jug.jpg` |
+| 8 (A) | 5.5 | Tankard, Attic (late 9th c. BCE) | Black-and-cream tankard with bands, stars and chevrons; strong geometric pattern, sharp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253169_Terracotta_tankard.jpg` |
+| 8 (A) | 4.7 | Juglet with triangular motif, Attic (8th c. BCE) | Flared juglet in orange with bold triangles; bright and crisp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253171_Terracotta_juglet.jpg` |
+| 8 (A) | 4.9 | Oinochoe, Attic Protogeometric/Geometric (c.900 BCE) | Dark jug with concentric semicircle panel and banding; crisp, well lit | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253173_Terracotta_oinochoe_jug.jpg` |
+| 8 (A) | 4.8 | Skyphos with fine geometric bands, Attic (late 8th c. BCE) | Low two-handled cup with elaborate triangles and bands; delicate detail, crisp | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253193_Terracotta_skyphos_deep_drinking_cup.jpg` |
+| 7 (B) | 6.2 | Tankard, Attic (late 8th c. BCE) | Short cup with cross-and-lozenge panels and chipped rim; good pattern | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253157_Terracotta_tankard.jpg` |
+| 7 (B) | 6.5 | Cup with dotted lozenges, Attic (c.800–750 BCE) | Flaring cup with long handle and vertical dotted bands, grey gradient; good shape | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253490_Terracotta_cup.jpg` |
+| 6 (B) | 2.5 | Bowl with vertical stripes, Attic (c.800 BCE) | Black-and-white archival-style photo of a two-handled bowl with striped decoration; documentation tone | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_240195_Bowl.jpg` |
+| 6 (B) | 6.8 | Miniature jug, Attic (late 9th c. BCE) | Tiny broken-handled jug with zigzag band; small, charming | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253137_Miniature_terracotta_jug.jpg` |
+| 6 (B) | 4.2 | One-handled cup, Attic (late 8th c. BCE) | Dark red-brown cup with long handle; simple, clear | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253174_Terracotta_one_handled_cup.jpg` |
+| 6 (B) | 4.4 | One-handled cup with chevron decoration, Attic (late 8th c. BCE) | Cup with dark base and painted chevron branch; chipped rim | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_253180_Terracotta_one_handled_cup.jpg` |
 
 ### greek/04_geometric_dark_age/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.6 | Bronze fibula, Greek (8th c. BCE) | Large arched brooch with knobbed bow, green patina on white; crisp and well lit | `greek/04_geometric_dark_age/bronze/met_852284_Fibula.jpg` |
-| 7 (B) | 6.3 | Pair of bronze bracelets, Greek (8th c. BCE) | Two heavy bracelets with ribbed terminals and green patina, white backdrop; good detail | `greek/04_geometric_dark_age/bronze/met_256258_Pair_of_bronze_bracelets.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.6 | Bronze fibula, Greek (8th c. BCE) | Large arched brooch with knobbed bow, green patina on white; crisp and well lit | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_852284_Fibula.jpg` |
+| 7 (B) | 6.3 | Pair of bronze bracelets, Greek (8th c. BCE) | Two heavy bracelets with ribbed terminals and green patina, white backdrop; good detail | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/bronze/met_256258_Pair_of_bronze_bracelets.jpg` |
 
 ### greek/04_geometric_dark_age/protogeometric-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 5.1 | Deep skyphos, Cretan (11th–9th c. BCE) | Plain buff two-handled cup with crack on pedestal; Dark Age style, simple | `greek/04_geometric_dark_age/vases/met_248867_Terracotta_deep_skyphos_drinking_cup.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 5.1 | Deep skyphos, Cretan (11th–9th c. BCE) | Plain buff two-handled cup with crack on pedestal; Dark Age style, simple | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/vases/met_248867_Terracotta_deep_skyphos_drinking_cup.jpg` |
 
 ### greek/04_geometric_dark_age/seals
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.9 | Steatite scaraboid seal with animal scene, Greek (8th c. BCE) | Oval green-grey seal with engraved figures and scale bar; small but readable | `greek/04_geometric_dark_age/gems_seals/met_254446_Steatite_scaraboid_seal.jpg` |
-| 5 (C) | 6.5 | Steatite octagonal/lozenge seal, Greek (8th c. BCE) | Dark lozenge seal with engraved motif and metric scale; small | `greek/04_geometric_dark_age/gems_seals/met_253707_Steatite_octagonal_seal.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.9 | Steatite scaraboid seal with animal scene, Greek (8th c. BCE) | Oval green-grey seal with engraved figures and scale bar; small but readable | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/gems_seals/met_254446_Steatite_scaraboid_seal.jpg` |
+| 5 (C) | 6.5 | Steatite octagonal/lozenge seal, Greek (8th c. BCE) | Dark lozenge seal with engraved motif and metric scale; small | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/gems_seals/met_253707_Steatite_octagonal_seal.jpg` |
 
 ### greek/04_geometric_dark_age/terracotta-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Terracotta figure in an armchair, Attic (8th c. BCE) | Seated figure flanked by tall painted chair back; early funerary/votive type, delicate | `greek/04_geometric_dark_age/terracotta/met_253346_Terracotta_figure_in_an_armchair.jpg` |
-| 6 (B) | 5.3 | Terracotta horse head, Greek (c.11th–8th c. BCE) | Buff terracotta horse head with ridged mane on grey; simple, clear | `greek/04_geometric_dark_age/terracotta/met_252377_Terracotta_head_of_a_horse.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Terracotta figure in an armchair, Attic (8th c. BCE) | Seated figure flanked by tall painted chair back; early funerary/votive type, delicate | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/terracotta/met_253346_Terracotta_figure_in_an_armchair.jpg` |
+| 6 (B) | 5.3 | Terracotta horse head, Greek (c.11th–8th c. BCE) | Buff terracotta horse head with ridged mane on grey; simple, clear | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/04_geometric_dark_age/terracotta/met_252377_Terracotta_head_of_a_horse.jpg` |
 
 ## greek / 05_archaic
 
 
 ### greek/05_archaic/architectural-terracotta
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.7 | Antefix with head of Medusa, West Greek (6th c. BCE) | Semicircular tile with painted gorgon face and bared tongue, red traces; vivid and expressive | `greek/05_archaic/terracotta/met_250578_Antefix_head_of_Medusa.jpg` |
-| 7 (B) | 8.2 | Terracotta antefix (roof tile), South Italian Greek (c.625–600 BCE) | Head with banded wig-like hair, damaged; dark grey backdrop, strong early Daedalic style | `greek/05_archaic/terracotta/met_251229_Terracotta_antefix_roof_tile.jpg` |
-| 7 (B) | 6.4 | Terracotta lion head, Greek (6th c. BCE) | Expressive snarling lion mask with open mouth; grey backdrop | `greek/05_archaic/terracotta/met_255158_Terracotta_head_of_a_lion.jpg` |
-| 7 (B) | 4.0 | Antefix with lion's head, East Greek (late 6th c. BCE) | Lion head over wave border on black ground; monochrome documentation, strong relief | `greek/05_archaic/terracotta/met_256128_Terracotta_antefix_with_lion_s_head.jpg` |
-| 7 (B) | 4.2 | Terracotta revetment with a griffin, East Greek (6th c. BCE) | Orange fragment showing a winged griffin in relief; good colour, fragmentary | `greek/05_archaic/terracotta/met_257520_Terracotta_revetment_with_a_griffin.jpg` |
-| 6 (B) | 3.7 | Antefix with lion's head (second view), East Greek | Near-identical view of the same type as previous; redundant | `greek/05_archaic/terracotta/met_256129_Terracotta_antefix_with_lion_s_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Antefix with head of Medusa, West Greek (6th c. BCE) | Semicircular tile with painted gorgon face and bared tongue, red traces; vivid and expressive | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/terracotta/met_250578_Antefix_head_of_Medusa.jpg` |
+| 7 (B) | 8.2 | Terracotta antefix (roof tile), South Italian Greek (c.625–600 BCE) | Head with banded wig-like hair, damaged; dark grey backdrop, strong early Daedalic style | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_251229_Terracotta_antefix_roof_tile.jpg` |
+| 7 (B) | 6.4 | Terracotta lion head, Greek (6th c. BCE) | Expressive snarling lion mask with open mouth; grey backdrop | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/terracotta/met_255158_Terracotta_head_of_a_lion.jpg` |
+| 7 (B) | 4.0 | Antefix with lion's head, East Greek (late 6th c. BCE) | Lion head over wave border on black ground; monochrome documentation, strong relief | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_256128_Terracotta_antefix_with_lion_s_head.jpg` |
+| 7 (B) | 4.2 | Terracotta revetment with a griffin, East Greek (6th c. BCE) | Orange fragment showing a winged griffin in relief; good colour, fragmentary | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_257520_Terracotta_revetment_with_a_griffin.jpg` |
+| 6 (B) | 3.7 | Antefix with lion's head (second view), East Greek | Near-identical view of the same type as previous; redundant | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_256129_Terracotta_antefix_with_lion_s_head.jpg` |
 
 ### greek/05_archaic/architecture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.4 | Marble cavetto capital, Attic (mid-6th c. BCE) | Pillar capital with carved palmette/volute in Hymettian marble, grey backdrop; clear and architectural | `greek/05_archaic/sculpture/met_250544_Marble_cavetto_capital.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.4 | Marble cavetto capital, Attic (mid-6th c. BCE) | Pillar capital with carved palmette/volute in Hymettian marble, grey backdrop; clear and architectural | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/sculpture/met_250544_Marble_cavetto_capital.jpg` |
 
 ### greek/05_archaic/arms-armor
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.2 | Corinthian-type bronze helmet, Greek (c.600–575 BCE) | Classic hoplite helmet with eye and nose openings, green patina; iconic, high detail, framed edge | `greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Corinthian-type bronze helmet, Greek (c.600–575 BCE) | Classic hoplite helmet with eye and nose openings, green patina; iconic, high detail, framed edge | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg` |
 
 ### greek/05_archaic/attic-black-figure
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.7 | Neck-amphora, Attic black-figure (c.510 BCE) | Orange-ground amphora with three black figures in procession and ornamental bands; intact, excellent colour and detail | `greek/05_archaic/vases/met_247252_Terracotta_neck_amphora_jar.jpg` |
-| 9 (A) | 9.2 | Kylix lip-cup with eagle tondo, Attic (c.560–550 BCE) | Top-down view of a lip-cup showing a bird in a radial pattern inside; striking composition, sharp | `greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg` |
-| 8 (A) | 6.1 | Kyathos (cup-shaped ladle), Attic (c.520–510 BCE) | Ladle with tall handle and eye-and-figure decoration, orange and black; rare shape, sharp | `greek/05_archaic/vases/met_251470_Terracotta_kyathos_cup_shaped_ladle.jpg` |
-| 8 (A) | 6.9 | Lekythos (oil flask), Attic black-figure (c.550–530 BCE) | Slender jug with frieze of processing figures; good detail, grey gradient | `greek/05_archaic/vases/met_253348_Terracotta_lekythos_oil_flask.jpg` |
-| 8 (A) | 4.2 | Neck-amphora, Attic (c.500 BCE) | Amphora with warrior and shield scene, lotus-palmette neck; thick black frame edge, sharp | `greek/05_archaic/vases/met_254410_Neck_amphora.jpg` |
-| 7 (B) | 5.6 | Eye-cup (kylix), Attic (late 6th c. BCE) | Black-and-white archive photo of a drinking cup with big eyes and a warrior tondo; shows decoration clearly, low-res | `greek/05_archaic/vases/met_246743_Kylix_eye_cup.jpg` |
-| 7 (B) | 4.2 | Kylix band-cup, Attic (3rd quarter 6th c. BCE) | Elegant black stemmed cup with thin decorated band; archive-style black-and-white photo | `greek/05_archaic/vases/met_254244_Kylix_band_cup.jpg` |
-| 6 (B) | 2.1 | Kylix with animal frieze, Attic (late 6th c. BCE) | Overhead black-and-white view of a cup interior with animal ring; documentation photo | `greek/05_archaic/vases/met_254393_Kylix.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.7 | Neck-amphora, Attic black-figure (c.510 BCE) | Orange-ground amphora with three black figures in procession and ornamental bands; intact, excellent colour and detail | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/05_archaic/vases/met_247252_Terracotta_neck_amphora_jar.jpg` |
+| 9 (A) | 9.2 | Kylix lip-cup with eagle tondo, Attic (c.560–550 BCE) | Top-down view of a lip-cup showing a bird in a radial pattern inside; striking composition, sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg` |
+| 8 (A) | 6.1 | Kyathos (cup-shaped ladle), Attic (c.520–510 BCE) | Ladle with tall handle and eye-and-figure decoration, orange and black; rare shape, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/vases/met_251470_Terracotta_kyathos_cup_shaped_ladle.jpg` |
+| 8 (A) | 6.9 | Lekythos (oil flask), Attic black-figure (c.550–530 BCE) | Slender jug with frieze of processing figures; good detail, grey gradient | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_253348_Terracotta_lekythos_oil_flask.jpg` |
+| 8 (A) | 4.2 | Neck-amphora, Attic (c.500 BCE) | Amphora with warrior and shield scene, lotus-palmette neck; thick black frame edge, sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/05_archaic/vases/met_254410_Neck_amphora.jpg` |
+| 7 (B) | 5.6 | Eye-cup (kylix), Attic (late 6th c. BCE) | Black-and-white archive photo of a drinking cup with big eyes and a warrior tondo; shows decoration clearly, low-res | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/05_archaic/vases/met_246743_Kylix_eye_cup.jpg` |
+| 7 (B) | 4.2 | Kylix band-cup, Attic (3rd quarter 6th c. BCE) | Elegant black stemmed cup with thin decorated band; archive-style black-and-white photo | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_254244_Kylix_band_cup.jpg` |
+| 6 (B) | 2.1 | Kylix with animal frieze, Attic (late 6th c. BCE) | Overhead black-and-white view of a cup interior with animal ring; documentation photo | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_254393_Kylix.jpg` |
 
 ### greek/05_archaic/attic-red-figure
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.0 | Psykter with hoplites, Attic (c.520–510 BCE) | Wine-cooler vase in early red-figure style showing armed warriors, orange on black; excellent | `greek/05_archaic/vases/met_255946_Terracotta_psykter_vase_for_cooling_wine.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Psykter with hoplites, Attic (c.520–510 BCE) | Wine-cooler vase in early red-figure style showing armed warriors, orange on black; excellent | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/05_archaic/vases/met_255946_Terracotta_psykter_vase_for_cooling_wine.jpg` |
 
 ### greek/05_archaic/bronze
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.1 | Bronze statuette of a plowing scene (first half of 6th c. BCE, East Greek) | Farmer with ox team in dynamic composition on grey gradient; rare genre scene, crisp; misfiled in Roman folder | `greek/05_archaic/bronze/met_902320_Bronze_statuette_of_a_plowing_scene.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.1 | Bronze statuette of a plowing scene (first half of 6th c. BCE, East Greek) | Farmer with ox team in dynamic composition on grey gradient; rare genre scene, crisp; misfiled in Roman folder | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_902320_Bronze_statuette_of_a_plowing_scene.jpg` |
 
 ### greek/05_archaic/bronze-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.7 | Bronze Herakles, Greek (late 6th c. BCE) | Bearded hero standing with raised arm in lion-skin pose, green patina on grey; strong Archaic sculpture, sharp | `greek/05_archaic/bronze/met_252975_Bronze_Herakles.jpg` |
-| 8 (A) | 6.5 | Patera handle as a young woman, Greek (late 6th c. BCE) | Slender female figure holding a palmette plate on head, ending in ornament; elegant, sharp | `greek/05_archaic/bronze/met_254546_Bronze_patera_handle_in_the_form_of_a_young_woman.jpg` |
-| 7 (B) | 4.4 | Bronze statuette of a bull, Greek (late 6th–early 5th c. BCE) | Heavy-bodied bull with golden-brown patina, side view on glass block; solid, slightly soft | `greek/05_archaic/bronze/met_330044_Bronze_statuette_of_a_bull.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Bronze Herakles, Greek (late 6th c. BCE) | Bearded hero standing with raised arm in lion-skin pose, green patina on grey; strong Archaic sculpture, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/bronze/met_252975_Bronze_Herakles.jpg` |
+| 8 (A) | 6.5 | Patera handle as a young woman, Greek (late 6th c. BCE) | Slender female figure holding a palmette plate on head, ending in ornament; elegant, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/bronze/met_254546_Bronze_patera_handle_in_the_form_of_a_young_woman.jpg` |
+| 7 (B) | 4.4 | Bronze statuette of a bull, Greek (late 6th–early 5th c. BCE) | Heavy-bodied bull with golden-brown patina, side view on glass block; solid, slightly soft | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_330044_Bronze_statuette_of_a_bull.jpg` |
 
 ### greek/05_archaic/bronze-object
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.6 | Bronze psykter with lid, Greek (late 6th c. BCE) | Mushroom-shaped wine-cooling vessel with lid and bail handle, rich brown bronze; unusual and sharp | `greek/05_archaic/bronze/met_255061_Bronze_psykter_with_lid_vase_for_cooling_wine.jpg` |
-| 6 (B) | 4.5 | Bronze mirror, Greek/Cypriot (6th c. BCE) | Disc mirror with tang, green-brown patina on dark gradient; modest detail | `greek/05_archaic/bronze/met_244289_Mirror.jpg` |
-| 6 (B) | 1.4 | Bronze vessel handle, Greek or Etruscan (c.550–490 BCE) | Curved handle with animal-head terminals, 3/4 view; small but clean | `greek/05_archaic/bronze/met_247981_Bronze_handle_of_a_vessel.jpg` |
-| 6 (B) | 5.8 | Bronze mirror, Greek (mid-6th c. BCE) | Plain round disc in dark green patina; low visual appeal | `greek/05_archaic/bronze/met_253623_Bronze_mirror.jpg` |
-| 5 (C) | 3.8 | Bronze mirror, Greek/Cypriot (6th c. BCE) | Broken disc mirror with tang; rough patina, plain | `greek/05_archaic/bronze/met_244303_Mirror.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.6 | Bronze psykter with lid, Greek (late 6th c. BCE) | Mushroom-shaped wine-cooling vessel with lid and bail handle, rich brown bronze; unusual and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/bronze/met_255061_Bronze_psykter_with_lid_vase_for_cooling_wine.jpg` |
+| 6 (B) | 4.5 | Bronze mirror, Greek/Cypriot (6th c. BCE) | Disc mirror with tang, green-brown patina on dark gradient; modest detail | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_244289_Mirror.jpg` |
+| 6 (B) | 1.4 | Bronze vessel handle, Greek or Etruscan (c.550–490 BCE) | Curved handle with animal-head terminals, 3/4 view; small but clean | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_247981_Bronze_handle_of_a_vessel.jpg` |
+| 6 (B) | 5.8 | Bronze mirror, Greek (mid-6th c. BCE) | Plain round disc in dark green patina; low visual appeal | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_253623_Bronze_mirror.jpg` |
+| 5 (C) | 3.8 | Bronze mirror, Greek/Cypriot (6th c. BCE) | Broken disc mirror with tang; rough patina, plain | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_244303_Mirror.jpg` |
 
 ### greek/05_archaic/chalcidian-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.2 | Neck-amphora with horseman, Chalcidian (c.540–520 BCE) | Elegant amphora with rider on horse in black-figure, yellow neck; very clean, intact | `greek/05_archaic/vases/met_254645_Terracotta_neck_amphora_jar.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Neck-amphora with horseman, Chalcidian (c.540–520 BCE) | Elegant amphora with rider on horse in black-figure, yellow neck; very clean, intact | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_254645_Terracotta_neck_amphora_jar.jpg` |
 
 ### greek/05_archaic/corinthian-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.0 | Pointed aryballos, Corinthian (c.640–625 BCE) | Scale-patterned perfume flask with pointed base; early Corinthian, sharp | `greek/05_archaic/vases/met_253542_Terracotta_pointed_aryballos_oil_flask.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.0 | Pointed aryballos, Corinthian (c.640–625 BCE) | Scale-patterned perfume flask with pointed base; early Corinthian, sharp | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/vases/met_253542_Terracotta_pointed_aryballos_oil_flask.jpg` |
 
 ### greek/05_archaic/faience
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.1 | Faience aryballos shaped as a hedgehog (6th c. BCE) | Yellow-green hedgehog-shaped oil flask with spots and cross-hatching; charming and sharp | `greek/05_archaic/other/met_248256_Faience_aryballos_oil_bottle_in_the_form_of_a_hedgehog.jpg` |
-| 8 (A) | 6.5 | Faience aryballos with lattice decoration, East Greek (6th c. BCE) | Rounded flask with diamond lattice and flaring lip, cream-green faience; clean and sharp | `greek/05_archaic/other/met_253384_Faience_aryballos_perfume_vase.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.1 | Faience aryballos shaped as a hedgehog (6th c. BCE) | Yellow-green hedgehog-shaped oil flask with spots and cross-hatching; charming and sharp | heritage-and-tradition, creativity-and-arts | `greek/05_archaic/other/met_248256_Faience_aryballos_oil_bottle_in_the_form_of_a_hedgehog.jpg` |
+| 8 (A) | 6.5 | Faience aryballos with lattice decoration, East Greek (6th c. BCE) | Rounded flask with diamond lattice and flaring lip, cream-green faience; clean and sharp | heritage-and-tradition, creativity-and-arts | `greek/05_archaic/other/met_253384_Faience_aryballos_perfume_vase.jpg` |
 
 ### greek/05_archaic/figural-vase
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.2 | Oinochoe in the form of a Black African head, Greek | Black-glazed jug modelled as a man's head with white-painted details, topped by a bird; vivid and well lit (later than the Homer-linked pool it came from) | `greek/05_archaic/figural-vase/met_246891_Terracotta_oinochoe_jug_in_the_form_of_a_Black_African_s_head.jpg` |
-| 8 (A) | 4.2 | Vase in the form of a woman holding a bird, East Greek (6th c. BCE) | Standing kore-like figure holding a dove, with vase mouth on head; orange, clear and elegant | `greek/05_archaic/vases/met_254811_Terracotta_vase_in_the_form_of_a_woman_holding_a_bird.jpg` |
-| 7 (B) | 4.3 | Vase in the form of a rooster, East Greek/Rhodian (late 6th c. BCE) | Reclining rooster-shaped plastic vase in buff clay; charming, clear | `greek/05_archaic/vases/met_254370_Terracotta_vase_in_the_form_of_a_rooster.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | Oinochoe in the form of a Black African head, Greek | Black-glazed jug modelled as a man's head with white-painted details, topped by a bird; vivid and well lit (later than the Homer-linked pool it came from) | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/figural-vase/met_246891_Terracotta_oinochoe_jug_in_the_form_of_a_Black_African_s_head.jpg` |
+| 8 (A) | 4.2 | Vase in the form of a woman holding a bird, East Greek (6th c. BCE) | Standing kore-like figure holding a dove, with vase mouth on head; orange, clear and elegant | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_254811_Terracotta_vase_in_the_form_of_a_woman_holding_a_bird.jpg` |
+| 7 (B) | 4.3 | Vase in the form of a rooster, East Greek/Rhodian (late 6th c. BCE) | Reclining rooster-shaped plastic vase in buff clay; charming, clear | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/vases/met_254370_Terracotta_vase_in_the_form_of_a_rooster.jpg` |
 
 ### greek/05_archaic/gems-and-rings
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.1 | Carnelian engraved scarab, Greek (late 7th–early 6th c. BCE) | Glossy orange-red scarab, 3/4 view, sharp and vivid colour | `greek/05_archaic/gems_seals/met_254458_Carnelian_engraved_scarab.jpg` |
-| 6 (B) | 4.2 | Gold and enamel ring, Greek (6th c. BCE) | Small gold ring with relief bezel, scale bar; small | `greek/05_archaic/gems_seals/met_243473_Gold_and_enamel_ring.jpg` |
-| 6 (B) | 5.3 | Agate oval seal in gold ring, Greek (6th c. BCE) | Banded agate bezel set in gold; small subject with scale bar | `greek/05_archaic/gems_seals/met_243585_Agate_oval_seal.jpg` |
-| 6 (B) | 5.4 | Carnelian scaraboid seal on gold ring, Greek (late 6th–early 5th c. BCE) | Gold hoop with carnelian pendant seal; vivid colour, small | `greek/05_archaic/gems_seals/met_243587_Carnelian_scaraboid_seal.jpg` |
-| 6 (B) | 8.2 | Silver ring with animal engraving, Greek (c.7th c. BCE) | Oval silver bezel with animal scene, scale bar; small but sharp | `greek/05_archaic/gems_seals/met_253725_Silver_ring.jpg` |
-| 5 (C) | 4.4 | Carnelian scarab, Greek (late 6th–early 5th c. BCE) | Red scarab seal with animal engraving, scale bar; small | `greek/05_archaic/gems_seals/met_251872_Carnelian_scarab.jpg` |
-| 5 (C) | 3.9 | Chalcedony eight-sided cone seal, Greek (6th c. BCE) | Faceted pale cone seal with engraved face; very small subject | `greek/05_archaic/gems_seals/met_252309_Chalcedony_eight_sided_cone.jpg` |
-| 5 (C) | 5.1 | Steatite lentoid seal, Melian (early 7th c. BCE) | Pale yellow disc seal with bird/animal motif; small | `greek/05_archaic/gems_seals/met_254449_Steatite_lentoid_seal.jpg` |
-| 5 (C) | 4.6 | Steatite engraved gem, Greek (7th–6th c. BCE) | Dark round gem engraved with animal; soft shadow, small | `greek/05_archaic/gems_seals/met_254456_Steatite_engraved_gem.jpg` |
-| 4 (C) | 4.7 | White stone engraved gem, Greek (7th–6th c. BCE) | Tiny lozenge gem with engraved animal and edge scale; framed with black edge | `greek/05_archaic/gems_seals/met_254452_White_stone_engraved_gem.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.1 | Carnelian engraved scarab, Greek (late 7th–early 6th c. BCE) | Glossy orange-red scarab, 3/4 view, sharp and vivid colour | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/gems_seals/met_254458_Carnelian_engraved_scarab.jpg` |
+| 6 (B) | 4.2 | Gold and enamel ring, Greek (6th c. BCE) | Small gold ring with relief bezel, scale bar; small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_243473_Gold_and_enamel_ring.jpg` |
+| 6 (B) | 5.3 | Agate oval seal in gold ring, Greek (6th c. BCE) | Banded agate bezel set in gold; small subject with scale bar | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_243585_Agate_oval_seal.jpg` |
+| 6 (B) | 5.4 | Carnelian scaraboid seal on gold ring, Greek (late 6th–early 5th c. BCE) | Gold hoop with carnelian pendant seal; vivid colour, small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_243587_Carnelian_scaraboid_seal.jpg` |
+| 6 (B) | 8.2 | Silver ring with animal engraving, Greek (c.7th c. BCE) | Oval silver bezel with animal scene, scale bar; small but sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/gems_seals/met_253725_Silver_ring.jpg` |
+| 5 (C) | 4.4 | Carnelian scarab, Greek (late 6th–early 5th c. BCE) | Red scarab seal with animal engraving, scale bar; small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_251872_Carnelian_scarab.jpg` |
+| 5 (C) | 3.9 | Chalcedony eight-sided cone seal, Greek (6th c. BCE) | Faceted pale cone seal with engraved face; very small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_252309_Chalcedony_eight_sided_cone.jpg` |
+| 5 (C) | 5.1 | Steatite lentoid seal, Melian (early 7th c. BCE) | Pale yellow disc seal with bird/animal motif; small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_254449_Steatite_lentoid_seal.jpg` |
+| 5 (C) | 4.6 | Steatite engraved gem, Greek (7th–6th c. BCE) | Dark round gem engraved with animal; soft shadow, small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_254456_Steatite_engraved_gem.jpg` |
+| 4 (C) | 4.7 | White stone engraved gem, Greek (7th–6th c. BCE) | Tiny lozenge gem with engraved animal and edge scale; framed with black edge | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gems_seals/met_254452_White_stone_engraved_gem.jpg` |
 
 ### greek/05_archaic/glass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.8 | Glass oinochoe (perfume jug), East Mediterranean (late 6th–5th c. BCE) | Core-formed jug with dark zigzag trails on pale body, twin-lobed mouth; delicate, well lit | `greek/05_archaic/glass/met_250002_Glass_oinochoe_perfume_jug.jpg` |
-| 6 (B) | 2.3 | Glass pendant in the form of a bird (8th–7th c. BCE) | Tiny dark bird-shaped pendant with suspension hole, plain white ground; very small | `greek/05_archaic/glass/met_249687_Glass_pendant_in_the_form_of_a_bird.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.8 | Glass oinochoe (perfume jug), East Mediterranean (late 6th–5th c. BCE) | Core-formed jug with dark zigzag trails on pale body, twin-lobed mouth; delicate, well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/glass/met_250002_Glass_oinochoe_perfume_jug.jpg` |
+| 6 (B) | 2.3 | Glass pendant in the form of a bird (8th–7th c. BCE) | Tiny dark bird-shaped pendant with suspension hole, plain white ground; very small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/glass/met_249687_Glass_pendant_in_the_form_of_a_bird.jpg` |
 
 ### greek/05_archaic/inscription
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 9.4 | Limestone funerary monument block with inscription, Attic (Archaic) | Block from stepped base with carved Greek inscription, wide, dark backdrop; historically valuable, moderately dark | `greek/05_archaic/sculpture/met_249097_Front_of_a_limestone_block_from_the_stepped_base_of_a_funerary_monumen.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.4 | Limestone funerary monument block with inscription, Attic (Archaic) | Block from stepped base with carved Greek inscription, wide, dark backdrop; historically valuable, moderately dark | heritage-and-tradition, wisdom-and-learning | `greek/05_archaic/sculpture/met_249097_Front_of_a_limestone_block_from_the_stepped_base_of_a_funerary_monumen.jpg` |
 
 ### greek/05_archaic/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.6 | Gold and enamel pendant with Mistress of Animals (7th c. BCE) | Rectangular gold plaque with winged female figure grasping animals, tiny pendant bells; exquisite detail, strong iconography | `greek/05_archaic/gold_silver_ivory/met_256925_Gold_and_enamel_pendant_with_Mistress_of_Animals.jpg` |
-| 8 (A) | 4.2 | Gold bracelet with feline-head finials (late 7th c. BCE) | Open gold bracelet with lion/panther heads at terminals; elegant, warm gold | `greek/05_archaic/gold_silver_ivory/met_256152_Gold_bracelet_with_finials_in_the_form_of_feline_heads.jpg` |
-| 7 (B) | 3.7 | Silver pendant in the form of a ram's head (7th–6th c. BCE) | Modelled ram head with curled horns, black-and-white archive photo; strong detail | `greek/05_archaic/gold_silver_ivory/met_247998_Silver_pendant_in_the_form_of_a_ram_s_head.jpg` |
-| 6 (B) | 4.3 | Bronze belt clasp, Macedonian/Greek (second half 7th c. BCE) | Wishbone-shaped belt clasp with hooked ends on white; simple | `greek/05_archaic/bronze/met_257584_Bronze_belt_clasp.jpg` |
-| 6 (B) | 4.4 | Silver-gilt spirals and bead (second half 6th c. BCE) | Group of small spiral hair rings and beads laid out on pale; small parts | `greek/05_archaic/gold_silver_ivory/met_256162_Silver_gilt_spirals_and_bead.jpg` |
-| 5 (C) | 3.0 | Gold pin with pomegranate head (7th–6th c. BCE) | Slim gold pin with tiny head on pale ground; very small | `greek/05_archaic/gold_silver_ivory/met_242959_Gold_pin_with_pomegranate_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Gold and enamel pendant with Mistress of Animals (7th c. BCE) | Rectangular gold plaque with winged female figure grasping animals, tiny pendant bells; exquisite detail, strong iconography | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gold_silver_ivory/met_256925_Gold_and_enamel_pendant_with_Mistress_of_Animals.jpg` |
+| 8 (A) | 4.2 | Gold bracelet with feline-head finials (late 7th c. BCE) | Open gold bracelet with lion/panther heads at terminals; elegant, warm gold | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/05_archaic/gold_silver_ivory/met_256152_Gold_bracelet_with_finials_in_the_form_of_feline_heads.jpg` |
+| 7 (B) | 3.7 | Silver pendant in the form of a ram's head (7th–6th c. BCE) | Modelled ram head with curled horns, black-and-white archive photo; strong detail | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gold_silver_ivory/met_247998_Silver_pendant_in_the_form_of_a_ram_s_head.jpg` |
+| 6 (B) | 4.3 | Bronze belt clasp, Macedonian/Greek (second half 7th c. BCE) | Wishbone-shaped belt clasp with hooked ends on white; simple | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/bronze/met_257584_Bronze_belt_clasp.jpg` |
+| 6 (B) | 4.4 | Silver-gilt spirals and bead (second half 6th c. BCE) | Group of small spiral hair rings and beads laid out on pale; small parts | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/05_archaic/gold_silver_ivory/met_256162_Silver_gilt_spirals_and_bead.jpg` |
+| 5 (C) | 3.0 | Gold pin with pomegranate head (7th–6th c. BCE) | Slim gold pin with tiny head on pale ground; very small | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/gold_silver_ivory/met_242959_Gold_pin_with_pomegranate_head.jpg` |
 
 ### greek/05_archaic/sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 10 (A) | 5.0 | Marble statue of a kouros (youth), Attic/Naxian (c.590–580 BCE) | Full-length standing nude youth, left foot forward, arms at sides; the Met's famous early kouros on grey; complete and sharp, canonical Archaic type | `greek/05_archaic/sculpture/met_253370_Marble_statue_of_a_kouros_youth.jpg` |
-| 9 (A) | 5.7 | Marble head of a kouros, Attic (mid-6th c. BCE) | Beaming bright-white head with beaded curls and archaic smile; detailed and well lit | `greek/05_archaic/sculpture/met_251042_Marble_head_of_a_kouros_youth.jpg` |
-| 8 (A) | 6.2 | Marble statue of a kore (maiden), Island Greek (late 6th c. BCE) | Draped standing maiden torso with long mantle folds on plinth; sober grey backdrop, very good detail | `greek/05_archaic/sculpture/met_248008_Marble_statue_of_a_kore_maiden.jpg` |
-| 8 (A) | 5.9 | Marble head of a youth, Greek (c.490 BCE) | Late Archaic head with slight smile fading to Severe style, sharp, weathered marble | `greek/05_archaic/sculpture/met_250744_Marble_head_of_a_youth.jpg` |
-| 8 (A) | 5.5 | Head of a youth from a marble grave stele, Attic (c.525 BCE) | Profile relief head with curled hair under a cap, pinkish marble; clear carving | `greek/05_archaic/sculpture/met_254479_Head_of_a_youth_from_a_marble_stele_grave_marker.jpg` |
-| 8 (A) | 4.9 | Marble grave stele with youth, little girl and sphinx finial, Attic | Tall narrow stele crowned by a sphinx with sculpted figures on shaft; rare complete funerary monument, elegant vertical | `greek/05_archaic/sculpture/met_256974_Marble_stele_grave_marker_with_a_youth_and_little_girl_and_a_capital_a.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.0 | Marble statue of a kouros (youth), Attic/Naxian (c.590–580 BCE) | Full-length standing nude youth, left foot forward, arms at sides; the Met's famous early kouros on grey; complete and sharp, canonical Archaic type | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/sculpture/met_253370_Marble_statue_of_a_kouros_youth.jpg` |
+| 9 (A) | 5.7 | Marble head of a kouros, Attic (mid-6th c. BCE) | Beaming bright-white head with beaded curls and archaic smile; detailed and well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_251042_Marble_head_of_a_kouros_youth.jpg` |
+| 8 (A) | 6.2 | Marble statue of a kore (maiden), Island Greek (late 6th c. BCE) | Draped standing maiden torso with long mantle folds on plinth; sober grey backdrop, very good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_248008_Marble_statue_of_a_kore_maiden.jpg` |
+| 8 (A) | 5.9 | Marble head of a youth, Greek (c.490 BCE) | Late Archaic head with slight smile fading to Severe style, sharp, weathered marble | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_250744_Marble_head_of_a_youth.jpg` |
+| 8 (A) | 5.5 | Head of a youth from a marble grave stele, Attic (c.525 BCE) | Profile relief head with curled hair under a cap, pinkish marble; clear carving | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_254479_Head_of_a_youth_from_a_marble_stele_grave_marker.jpg` |
+| 8 (A) | 4.9 | Marble grave stele with youth, little girl and sphinx finial, Attic | Tall narrow stele crowned by a sphinx with sculpted figures on shaft; rare complete funerary monument, elegant vertical | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/sculpture/met_256974_Marble_stele_grave_marker_with_a_youth_and_little_girl_and_a_capital_a.jpg` |
 
 ### greek/05_archaic/terracotta-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Terracotta statuette of a seated woman, Attic (525–500 BCE) | Seated goddess/worshipper with veil, part-missing base; good lighting, some wear | `greek/05_archaic/terracotta/met_255023_Terracotta_statuette_of_a_seated_woman.jpg` |
-| 7 (B) | 4.8 | Terracotta statuette of a woman, Corinthian (early 5th c. BCE) | Slender standing female votive with tall headdress; soft gradient background | `greek/05_archaic/terracotta/met_255034_Terracotta_statuette_of_a_woman.jpg` |
-| 7 (B) | 4.8 | Terracotta bull, Boeotian (3rd quarter 6th c. BCE) | Slim-legged stylised bull on grey gradient; charming and clear | `greek/05_archaic/terracotta/met_255138_Terracotta_statuette_of_a_bull.jpg` |
-| 7 (B) | 5.9 | Terracotta goat, Boeotian (c.525–500 BCE) | Standing white-slipped goat on base with horns; clean and charming | `greek/05_archaic/terracotta/met_255656_Terracotta_statuette_of_a_goat.jpg` |
-| 5 (C) | 2.9 | Terracotta plaque of a woman holding a tympanum, Cretan (7th c. BCE) | Archive monochrome photo of tall flat figure on stand; documentation image | `greek/05_archaic/terracotta/met_254747_Terracotta_plaque_with_a_female_figure_holding_a_tympanum.jpg` |
-| 5 (C) | 5.0 | Terracotta statuette of a nude woman, Cretan (7th c. BCE) | Archive photo of slender standing figure with tall polos hat; documentation image | `greek/05_archaic/terracotta/met_254748_Terracotta_statuette_of_a_nude_woman.jpg` |
-| 5 (C) | 4.4 | Terracotta statuette of a female figure, Cretan (7th c. BCE) | Truncated flat figure on pale ground; plain | `greek/05_archaic/terracotta/met_254754_Terracotta_statuette_of_a_female_figure.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Terracotta statuette of a seated woman, Attic (525–500 BCE) | Seated goddess/worshipper with veil, part-missing base; good lighting, some wear | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_255023_Terracotta_statuette_of_a_seated_woman.jpg` |
+| 7 (B) | 4.8 | Terracotta statuette of a woman, Corinthian (early 5th c. BCE) | Slender standing female votive with tall headdress; soft gradient background | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/05_archaic/terracotta/met_255034_Terracotta_statuette_of_a_woman.jpg` |
+| 7 (B) | 4.8 | Terracotta bull, Boeotian (3rd quarter 6th c. BCE) | Slim-legged stylised bull on grey gradient; charming and clear | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_255138_Terracotta_statuette_of_a_bull.jpg` |
+| 7 (B) | 5.9 | Terracotta goat, Boeotian (c.525–500 BCE) | Standing white-slipped goat on base with horns; clean and charming | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_255656_Terracotta_statuette_of_a_goat.jpg` |
+| 5 (C) | 2.9 | Terracotta plaque of a woman holding a tympanum, Cretan (7th c. BCE) | Archive monochrome photo of tall flat figure on stand; documentation image | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_254747_Terracotta_plaque_with_a_female_figure_holding_a_tympanum.jpg` |
+| 5 (C) | 5.0 | Terracotta statuette of a nude woman, Cretan (7th c. BCE) | Archive photo of slender standing figure with tall polos hat; documentation image | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_254748_Terracotta_statuette_of_a_nude_woman.jpg` |
+| 5 (C) | 4.4 | Terracotta statuette of a female figure, Cretan (7th c. BCE) | Truncated flat figure on pale ground; plain | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta/met_254754_Terracotta_statuette_of_a_female_figure.jpg` |
 
 ### greek/05_archaic/terracotta-sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.7 | Terracotta head (7th c. BCE, Cretan) | Daedalic-style head with wig-like layered hair and flat face; soft shadow on white, abraded surface | `greek/05_archaic/terracotta-sculpture/met_254557_Terracotta_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.7 | Terracotta head (7th c. BCE, Cretan) | Daedalic-style head with wig-like layered hair and flat face; soft shadow on white, abraded surface | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/terracotta-sculpture/met_254557_Terracotta_head.jpg` |
 
 ### greek/05_archaic/vases
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.8 | Terracotta stamnos (late 6th c. BCE, Attic black-figure) | Orange-and-black jar with chariot and warrior frieze, ray band below, grey gradient backdrop; crisp, well-lit | `greek/05_archaic/vases/met_257807_Terracotta_stamnos_jar.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | Terracotta stamnos (late 6th c. BCE, Attic black-figure) | Orange-and-black jar with chariot and warrior frieze, ray band below, grey gradient backdrop; crisp, well-lit | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/05_archaic/vases/met_257807_Terracotta_stamnos_jar.jpg` |
 
 ### greek/05_archaic/votive-lead
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.2 | Lead figure of a woman, Laconian (late 7th–6th c. BCE) | Small votive lead figure with headdress and skirt, grey; delicate but low relief, sharp | `greek/05_archaic/other/met_251577_Lead_figure_of_a_woman.jpg` |
-| 7 (B) | 4.8 | Lead figure of a woman, Laconian (late 7th–early 6th c. BCE) | Slim votive figure with tall headdress and cross-hatched skirt | `greek/05_archaic/other/met_251582_Lead_figure_of_a_woman.jpg` |
-| 7 (B) | 4.7 | Lead figure of a winged goddess, possibly Artemis Orthia, Laconian | Winged goddess with raised hands, vertical view; recognisable sanctuary votive type | `greek/05_archaic/other/met_251609_Lead_figure_of_a_winged_goddess_possibly_Artemis_Orthia.jpg` |
-| 5 (C) | 4.1 | Lead statuette of a woman votary, Laconian (c.700–500 BCE) | Tiny worn votive figure, small in frame | `greek/05_archaic/other/met_251596_Statuette_of_a_woman_votary_5.jpg` |
-| 5 (C) | 4.2 | Lead statuette of a horseman, Laconian (7th–6th c. BCE) | Miniature rider on horse, small subject | `greek/05_archaic/other/met_251665_Statuette_of_a_horseman_3.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Lead figure of a woman, Laconian (late 7th–6th c. BCE) | Small votive lead figure with headdress and skirt, grey; delicate but low relief, sharp | heritage-and-tradition, creativity-and-arts | `greek/05_archaic/other/met_251577_Lead_figure_of_a_woman.jpg` |
+| 7 (B) | 4.8 | Lead figure of a woman, Laconian (late 7th–early 6th c. BCE) | Slim votive figure with tall headdress and cross-hatched skirt | heritage-and-tradition | `greek/05_archaic/other/met_251582_Lead_figure_of_a_woman.jpg` |
+| 7 (B) | 4.7 | Lead figure of a winged goddess, possibly Artemis Orthia, Laconian | Winged goddess with raised hands, vertical view; recognisable sanctuary votive type | heritage-and-tradition | `greek/05_archaic/other/met_251609_Lead_figure_of_a_winged_goddess_possibly_Artemis_Orthia.jpg` |
+| 5 (C) | 4.1 | Lead statuette of a woman votary, Laconian (c.700–500 BCE) | Tiny worn votive figure, small in frame | heritage-and-tradition | `greek/05_archaic/other/met_251596_Statuette_of_a_woman_votary_5.jpg` |
+| 5 (C) | 4.2 | Lead statuette of a horseman, Laconian (7th–6th c. BCE) | Miniature rider on horse, small subject | heritage-and-tradition | `greek/05_archaic/other/met_251665_Statuette_of_a_horseman_3.jpg` |
 
 ## greek / 06_classical
 
 
 ### greek/06_classical/architectural-fragment
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.5 | Marble architectural fragment with palmette and tendrils (ca. 350 BCE) | Crisp relief of palmettes on white marble, dark vignette background, excellent lighting; reference for Greek ornament | `greek/06_classical/architecture_fragments/met_248468_Marble_architectural_fragment.jpg` |
-| 8 (A) | 5.4 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE, Attic; Erechtheion) | Ionic cyma with egg-and-dart and bead-and-reel, warm marble on black gradient; sharp and well lit | `greek/06_classical/architecture_fragments/met_248638_Marble_architectural_fragment.jpg` |
-| 6 (B) | 4.2 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE; Erechtheion) | Small moulding fragment seen from the side on grey; low-key but clear | `greek/06_classical/architecture_fragments/met_251459_Marble_architectural_fragment.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Marble architectural fragment with palmette and tendrils (ca. 350 BCE) | Crisp relief of palmettes on white marble, dark vignette background, excellent lighting; reference for Greek ornament | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/architecture_fragments/met_248468_Marble_architectural_fragment.jpg` |
+| 8 (A) | 5.4 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE, Attic; Erechtheion) | Ionic cyma with egg-and-dart and bead-and-reel, warm marble on black gradient; sharp and well lit | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/architecture_fragments/met_248638_Marble_architectural_fragment.jpg` |
+| 6 (B) | 4.2 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE; Erechtheion) | Small moulding fragment seen from the side on grey; low-key but clear | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/architecture_fragments/met_251459_Marble_architectural_fragment.jpg` |
 
 ### greek/06_classical/architectural-terracotta
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.0 | Terracotta gorgoneion antefix, South Italian Greek (2nd half 5th c. BCE) | Gorgon face with snaky locks on roof tile, yellow glaze patina; expressive, sharp, strong asset | `greek/06_classical/terracotta/met_250968_Terracotta_gorgoneion_antefix_roof_tile.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.0 | Terracotta gorgoneion antefix, South Italian Greek (2nd half 5th c. BCE) | Gorgon face with snaky locks on roof tile, yellow glaze patina; expressive, sharp, strong asset | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/terracotta/met_250968_Terracotta_gorgoneion_antefix_roof_tile.jpg` |
 
 ### greek/06_classical/arms-armor
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 4 (C) | 1.0 | Bronze arrowhead, Greek/Cypriot (c.480–330 BCE) | Long thin bronze arrowhead on white; minimal | `greek/06_classical/bronze/met_244212_Arrowhead.jpg` |
-| 4 (C) | 1.1 | Bronze arrowhead, Greek/Cypriot (c.480–330 BCE) | Another corroded arrowhead; minimal | `greek/06_classical/bronze/met_244213_Arrowhead.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4 (C) | 1.0 | Bronze arrowhead, Greek/Cypriot (c.480–330 BCE) | Long thin bronze arrowhead on white; minimal | heritage-and-tradition | `greek/06_classical/bronze/met_244212_Arrowhead.jpg` |
+| 4 (C) | 1.1 | Bronze arrowhead, Greek/Cypriot (c.480–330 BCE) | Another corroded arrowhead; minimal | heritage-and-tradition | `greek/06_classical/bronze/met_244213_Arrowhead.jpg` |
 
 ### greek/06_classical/attic-red-figure
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.6 | Kylix, Attic red-figure (c.480–470 BCE) | Top-down view into the cup, tondo with a seated warrior; high contrast red-figure drawing, crisp | `greek/06_classical/vases/met_246137_Terracotta_kylix_drinking_cup.jpg` |
-| 9 (A) | 6.9 | Calyx-krater, Attic red-figure (c.450 BCE) | Large mixing bowl with figural frieze of dancers/youths on orange field; intact, excellent colour and drawing | `greek/06_classical/vases/met_247946_Terracotta_calyx_krater_bowl_for_mixing_wine_and_water.jpg` |
-| 9 (A) | 5.3 | Squat lekythos with figure, Attic red-figure (mid-5th c. BCE) | Black-glossed oil jar with striding figure and stele; intact, sharp, well lit | `greek/06_classical/vases/met_247963_Terracotta_squat_lekythos_oil_jar.jpg` |
-| 9 (A) | 7.2 | Hydria (water jar), Attic red-figure (c.430 BCE) | Three-handled water jar with frieze of conversing figures and palmette bands; superb colour and drawing, intact | `greek/06_classical/vases/met_250552_Terracotta_hydria_water_jar.jpg` |
-| 9 (A) | 5.0 | Oinochoe: chous with dancing figure, Attic red-figure (c.470 BCE) | Jug with a dancing/draped youth carrying object, glossy black; crisp, elegant | `greek/06_classical/vases/met_251399_Terracotta_oinochoe_chous_jug.jpg` |
-| 9 (A) | 5.2 | Askos in the form of a lobster claw, Attic red-figure (c.460 BCE) | Curved plastic vessel shaped like a claw with painted running animal; rare and eye-catching, sharp | `greek/06_classical/vases/met_251401_Terracotta_vase_in_the_form_of_a_lobster_claw.jpg` |
-| 9 (A) | 5.5 | Nolan neck-amphora, Attic red-figure (c.440–430 BCE) | Two figures in confrontation on a glossy black amphora; clear drawing, intact, elegant | `greek/06_classical/vases/met_254314_Terracotta_Nolan_neck_amphora_jar.jpg` |
-| 9 (A) | 8.9 | Pelike with mythological scene, Attic red-figure (c.450–440 BCE) | Rounded two-handled jar with complex multi-figure scene, ornamental bands; excellent colour, crisp lines | `greek/06_classical/vases/met_254523_Terracotta_pelike_jar.jpg` |
-| 9 (A) | 6.9 | Kylix with symposium tondo, Attic red-figure (c.480 BCE) | Top-down view of drinking cup with central circular scene of figures; striking composition | `greek/06_classical/vases/met_254777_Terracotta_kylix_drinking_cup.jpg` |
-| 8 (A) | 6.7 | Lekythos with athlete/warrior, Attic red-figure (c.460–450 BCE) | Tall slender oil flask with running figure; clean, well lit | `greek/06_classical/vases/met_254182_Terracotta_lekythos_oil_flask.jpg` |
-| 8 (A) | 5.5 | Lekythos with warrior, Attic (2nd quarter 5th c. BCE) | Tall flask with helmeted warrior in red-figure on orange shoulder; sharp | `greek/06_classical/vases/met_254256_Terracotta_lekythos_oil_flask.jpg` |
-| 8 (A) | 6.4 | Oinochoe: chous with scene of pursuit, Attic (c.450 BCE) | Frilled-mouth jug with figures in lively scene; clean, sharp | `greek/06_classical/vases/met_255771_Terracotta_oinochoe_chous_jug.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.6 | Kylix, Attic red-figure (c.480–470 BCE) | Top-down view into the cup, tondo with a seated warrior; high contrast red-figure drawing, crisp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/vases/met_246137_Terracotta_kylix_drinking_cup.jpg` |
+| 9 (A) | 6.9 | Calyx-krater, Attic red-figure (c.450 BCE) | Large mixing bowl with figural frieze of dancers/youths on orange field; intact, excellent colour and drawing | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/06_classical/vases/met_247946_Terracotta_calyx_krater_bowl_for_mixing_wine_and_water.jpg` |
+| 9 (A) | 5.3 | Squat lekythos with figure, Attic red-figure (mid-5th c. BCE) | Black-glossed oil jar with striding figure and stele; intact, sharp, well lit | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/vases/met_247963_Terracotta_squat_lekythos_oil_jar.jpg` |
+| 9 (A) | 7.2 | Hydria (water jar), Attic red-figure (c.430 BCE) | Three-handled water jar with frieze of conversing figures and palmette bands; superb colour and drawing, intact | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/vases/met_250552_Terracotta_hydria_water_jar.jpg` |
+| 9 (A) | 5.0 | Oinochoe: chous with dancing figure, Attic red-figure (c.470 BCE) | Jug with a dancing/draped youth carrying object, glossy black; crisp, elegant | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/vases/met_251399_Terracotta_oinochoe_chous_jug.jpg` |
+| 9 (A) | 5.2 | Askos in the form of a lobster claw, Attic red-figure (c.460 BCE) | Curved plastic vessel shaped like a claw with painted running animal; rare and eye-catching, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/vases/met_251401_Terracotta_vase_in_the_form_of_a_lobster_claw.jpg` |
+| 9 (A) | 5.5 | Nolan neck-amphora, Attic red-figure (c.440–430 BCE) | Two figures in confrontation on a glossy black amphora; clear drawing, intact, elegant | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/06_classical/vases/met_254314_Terracotta_Nolan_neck_amphora_jar.jpg` |
+| 9 (A) | 8.9 | Pelike with mythological scene, Attic red-figure (c.450–440 BCE) | Rounded two-handled jar with complex multi-figure scene, ornamental bands; excellent colour, crisp lines | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/vases/met_254523_Terracotta_pelike_jar.jpg` |
+| 9 (A) | 6.9 | Kylix with symposium tondo, Attic red-figure (c.480 BCE) | Top-down view of drinking cup with central circular scene of figures; striking composition | heritage-and-tradition, dialogue-and-collaboration, wisdom-and-learning | `greek/06_classical/vases/met_254777_Terracotta_kylix_drinking_cup.jpg` |
+| 8 (A) | 6.7 | Lekythos with athlete/warrior, Attic red-figure (c.460–450 BCE) | Tall slender oil flask with running figure; clean, well lit | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/vases/met_254182_Terracotta_lekythos_oil_flask.jpg` |
+| 8 (A) | 5.5 | Lekythos with warrior, Attic (2nd quarter 5th c. BCE) | Tall flask with helmeted warrior in red-figure on orange shoulder; sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/vases/met_254256_Terracotta_lekythos_oil_flask.jpg` |
+| 8 (A) | 6.4 | Oinochoe: chous with scene of pursuit, Attic (c.450 BCE) | Frilled-mouth jug with figures in lively scene; clean, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/vases/met_255771_Terracotta_oinochoe_chous_jug.jpg` |
 
 ### greek/06_classical/attic-white-ground
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.7 | Lekythos, white-ground, Attic (c.420–400 BCE) | Slender flask with white ground and faded red/black female figure; delicate funerary type | `greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg` |
-| 6 (B) | 6.3 | Two white-ground lekythoi, Attic (c.430 BCE) | Black-and-white archive photo of two funerary oil flasks; documentation tone | `greek/06_classical/vases/met_247303_Lekythos.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.7 | Lekythos, white-ground, Attic (c.420–400 BCE) | Slender flask with white ground and faded red/black female figure; delicate funerary type | heritage-and-tradition | `greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg` |
+| 6 (B) | 6.3 | Two white-ground lekythoi, Attic (c.430 BCE) | Black-and-white archive photo of two funerary oil flasks; documentation tone | heritage-and-tradition | `greek/06_classical/vases/met_247303_Lekythos.jpg` |
 
 ### greek/06_classical/bronze-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 2.6 | Bronze head of a youth, Greek (c.480–470 BCE) | Small head of an athlete/youth in Severe style, green patina; crisp, plain backdrop | `greek/06_classical/bronze/met_251481_Bronze_head_of_a_youth.jpg` |
-| 8 (A) | 7.3 | Forepart of a winged horse (Pegasus), Greek (late 5th–early 4th c. BCE) | Leaping winged horse protome on a rod, incised feathers; dynamic form, sharp | `greek/06_classical/bronze/met_330002_Forepart_of_a_bronze_winged_horse.jpg` |
-| 7 (B) | 5.7 | Bronze bull, Greek (late 5th–early 4th c. BCE) | Heavy bull in black-and-white archive photo on dark block; naturalistic Classical modelling | `greek/06_classical/bronze/met_247509_Bronze_bull.jpg` |
-| 7 (B) | 2.4 | Bronze head of a calf, Greek (2nd half 5th c. BCE) | Small calf head on stand, green patina, white block; modelled with care | `greek/06_classical/bronze/met_248911_Bronze_head_of_a_calf.jpg` |
-| 6 (B) | 2.6 | Bronze recumbent lion, Greek (late 5th c. BCE) | Small lion lying on black block; fairly dark and small in frame | `greek/06_classical/bronze/met_255398_Bronze_statuette_of_a_recumbent_lion.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.6 | Bronze head of a youth, Greek (c.480–470 BCE) | Small head of an athlete/youth in Severe style, green patina; crisp, plain backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/bronze/met_251481_Bronze_head_of_a_youth.jpg` |
+| 8 (A) | 7.3 | Forepart of a winged horse (Pegasus), Greek (late 5th–early 4th c. BCE) | Leaping winged horse protome on a rod, incised feathers; dynamic form, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/bronze/met_330002_Forepart_of_a_bronze_winged_horse.jpg` |
+| 7 (B) | 5.7 | Bronze bull, Greek (late 5th–early 4th c. BCE) | Heavy bull in black-and-white archive photo on dark block; naturalistic Classical modelling | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/bronze/met_247509_Bronze_bull.jpg` |
+| 7 (B) | 2.4 | Bronze head of a calf, Greek (2nd half 5th c. BCE) | Small calf head on stand, green patina, white block; modelled with care | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/bronze/met_248911_Bronze_head_of_a_calf.jpg` |
+| 6 (B) | 2.6 | Bronze recumbent lion, Greek (late 5th c. BCE) | Small lion lying on black block; fairly dark and small in frame | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/bronze/met_255398_Bronze_statuette_of_a_recumbent_lion.jpg` |
 
 ### greek/06_classical/bronze-object
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.8 | Vertical handle of a bronze hydria, Greek (mid-5th c. BCE) | Handle with Gorgon/palmette attachment in green patina; detailed back view, sharp | `greek/06_classical/bronze/met_256168_Vertical_handle_of_a_bronze_hydria_water_jar.jpg` |
-| 6 (B) | 3.5 | Bronze handle, Greek (late 5th c. BCE) | Curved handle with attachment plate, grey gradient; modest interest | `greek/06_classical/bronze/met_255209_Bronze_handle.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.8 | Vertical handle of a bronze hydria, Greek (mid-5th c. BCE) | Handle with Gorgon/palmette attachment in green patina; detailed back view, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/bronze/met_256168_Vertical_handle_of_a_bronze_hydria_water_jar.jpg` |
+| 6 (B) | 3.5 | Bronze handle, Greek (late 5th c. BCE) | Curved handle with attachment plate, grey gradient; modest interest | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/bronze/met_255209_Bronze_handle.jpg` |
 
 ### greek/06_classical/bronze-vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.6 | Bronze hydria with silver inlay, Greek (late 5th c. BCE) | Large water jar with vertical neck and handles, dark green bronze; imposing form, sharp | `greek/06_classical/bronze/met_253533_Bronze_hydria_water_jar_with_silver_inlay.jpg` |
-| 8 (A) | 5.2 | Bronze footbath with stand, Greek (late 5th–early 4th c. BCE) | Wide basin with animal-paw feet and handles, green patina; complete and sharp | `greek/06_classical/bronze/met_253558_Bronze_footbath_with_its_stand.jpg` |
-| 8 (A) | 5.1 | Bronze oinochoe (jug), Greek (c.460 BCE) | Wine jug with tall looped handle, red-brown corrosion and bright patches; strong silhouette, sharp | `greek/06_classical/bronze/met_255298_Bronze_oinochoe_jug.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.6 | Bronze hydria with silver inlay, Greek (late 5th c. BCE) | Large water jar with vertical neck and handles, dark green bronze; imposing form, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/bronze/met_253533_Bronze_hydria_water_jar_with_silver_inlay.jpg` |
+| 8 (A) | 5.2 | Bronze footbath with stand, Greek (late 5th–early 4th c. BCE) | Wide basin with animal-paw feet and handles, green patina; complete and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/bronze/met_253558_Bronze_footbath_with_its_stand.jpg` |
+| 8 (A) | 5.1 | Bronze oinochoe (jug), Greek (c.460 BCE) | Wine jug with tall looped handle, red-brown corrosion and bright patches; strong silhouette, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/bronze/met_255298_Bronze_oinochoe_jug.jpg` |
 
 ### greek/06_classical/coins
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.0 | Gold stater of Alexander the Great (336–323 BCE) | Lustrous gold coin with helmeted Athena head, centred, bright and sharp on grey | `greek/06_classical/coins/met_248131_Gold_stater_of_Alexander_the_Great.jpg` |
-| 9 (A) | 5.1 | Silver tetradrachm of Philip II of Macedon (c.359–355 BCE) | Large bearded Zeus portrait in high relief, shown in a coin holder; excellent macro detail | `greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg` |
-| 8 (A) | 3.3 | Silver triobol, Argos (c.420–370 BCE) | Macro of coin with wolf forepart in relief; high detail, blue cloth background | `greek/06_classical/coins/met_330156_Silver_triobol.jpg` |
-| 7 (B) | 8.5 | Silver dekadrachm, Sicilian (400–390 BCE) | Syracusan dekadrachm showing fine female head with dolphins on grey; detail small | `greek/06_classical/coins/met_247140_Silver_dekadrachm.jpg` |
-| 6 (B) | 2.2 | Silver tetradrachm, Greek (c.460 BCE) | Coin very small in frame; helmeted head visible; plain | `greek/06_classical/coins/met_247136_Tetradrachm.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Gold stater of Alexander the Great (336–323 BCE) | Lustrous gold coin with helmeted Athena head, centred, bright and sharp on grey | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_248131_Gold_stater_of_Alexander_the_Great.jpg` |
+| 9 (A) | 5.1 | Silver tetradrachm of Philip II of Macedon (c.359–355 BCE) | Large bearded Zeus portrait in high relief, shown in a coin holder; excellent macro detail | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg` |
+| 8 (A) | 3.3 | Silver triobol, Argos (c.420–370 BCE) | Macro of coin with wolf forepart in relief; high detail, blue cloth background | heritage-and-tradition, trade-and-value | `greek/06_classical/coins/met_330156_Silver_triobol.jpg` |
+| 7 (B) | 8.5 | Silver dekadrachm, Sicilian (400–390 BCE) | Syracusan dekadrachm showing fine female head with dolphins on grey; detail small | heritage-and-tradition, trade-and-value | `greek/06_classical/coins/met_247140_Silver_dekadrachm.jpg` |
+| 6 (B) | 2.2 | Silver tetradrachm, Greek (c.460 BCE) | Coin very small in frame; helmeted head visible; plain | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_247136_Tetradrachm.jpg` |
 
 ### greek/06_classical/gems-and-rings
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.1 | Agate trimmed scarab with impression (c.460–450 BCE) | Seal and dark impression showing rider on horse; clear pair, small | `greek/06_classical/gems_seals/met_244885_Agate_perhaps_trimmed_scarab.jpg` |
-| 7 (B) | 4.4 | Red jasper scaraboid with chariot (late 5th–early 4th c. BCE) | Large detailed jasper scene of a chariot and driver; warm tone, sharp | `greek/06_classical/gems_seals/met_254462_Red_jasper_scaraboid.jpg` |
-| 7 (B) | 3.9 | Gold ring with intaglio of Kassandra (c.400–380 BCE) | Oval bezel with Kassandra clutching Palladion, inscribed; clear in black-and-white style | `greek/06_classical/gems_seals/met_254775_Gold_ring_with_intaglio_of_Kassandra.jpg` |
-| 6 (B) | 4.9 | Silver ring with chalcedony scaraboid and impression (mid-5th c. BCE) | Ring and seal impression of a horse; small, soft | `greek/06_classical/gems_seals/met_243610_Silver_ring_with_chalcedony_scaraboid.jpg` |
-| 6 (B) | 3.2 | Gold ring with seated figure intaglio (3rd quarter 5th c. BCE) | Black-background photo of an oval bezel with seated figure; dark, small | `greek/06_classical/gems_seals/met_247541_Gold_ring.jpg` |
-| 6 (B) | 4.3 | Gold ring (c.450 BCE) | Plain gold finger ring with oval engraved bezel, scale bar; small | `greek/06_classical/gold_silver_ivory/met_253669_Gold_ring.jpg` |
-| 6 (B) | 4.2 | Gold ring with seated figure (early 4th c. BCE) | Ring with seated woman intaglio, scale bar; small subject | `greek/06_classical/gold_silver_ivory/met_253680_Gold_ring.jpg` |
-| 5 (C) | 4.6 | Chalcedony scaraboid seal, Ionian (c.450–400 BCE) | Pale scaraboid with lion engraving and scale bar; very small | `greek/06_classical/gems_seals/met_247997_Chalcedony_scaraboid_seal.jpg` |
-| 5 (C) | 4.9 | Carnelian half-barrel seal (c.450–400 BCE) | Red carnelian with engraved animal; small, scale bar | `greek/06_classical/gems_seals/met_251064_Carnelian_half_barrel.jpg` |
-| 5 (C) | 4.6 | Sard seal from a gold ring (c.400 BCE) | Orange sard disc with scale bar; small subject | `greek/06_classical/gems_seals/met_254468_Sard_seal_from_a_gold_ring.jpg` |
-| 5 (C) | 4.3 | Banded agate cylinder seal, Ionian (c.450–400 BCE) | Striped agate cylinder with scale bar; plain, small | `greek/06_classical/gems_seals/met_254619_Banded_agate_cylinder_seal.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.1 | Agate trimmed scarab with impression (c.460–450 BCE) | Seal and dark impression showing rider on horse; clear pair, small | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_244885_Agate_perhaps_trimmed_scarab.jpg` |
+| 7 (B) | 4.4 | Red jasper scaraboid with chariot (late 5th–early 4th c. BCE) | Large detailed jasper scene of a chariot and driver; warm tone, sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_254462_Red_jasper_scaraboid.jpg` |
+| 7 (B) | 3.9 | Gold ring with intaglio of Kassandra (c.400–380 BCE) | Oval bezel with Kassandra clutching Palladion, inscribed; clear in black-and-white style | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_254775_Gold_ring_with_intaglio_of_Kassandra.jpg` |
+| 6 (B) | 4.9 | Silver ring with chalcedony scaraboid and impression (mid-5th c. BCE) | Ring and seal impression of a horse; small, soft | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_243610_Silver_ring_with_chalcedony_scaraboid.jpg` |
+| 6 (B) | 3.2 | Gold ring with seated figure intaglio (3rd quarter 5th c. BCE) | Black-background photo of an oval bezel with seated figure; dark, small | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_247541_Gold_ring.jpg` |
+| 6 (B) | 4.3 | Gold ring (c.450 BCE) | Plain gold finger ring with oval engraved bezel, scale bar; small | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_253669_Gold_ring.jpg` |
+| 6 (B) | 4.2 | Gold ring with seated figure (early 4th c. BCE) | Ring with seated woman intaglio, scale bar; small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_253680_Gold_ring.jpg` |
+| 5 (C) | 4.6 | Chalcedony scaraboid seal, Ionian (c.450–400 BCE) | Pale scaraboid with lion engraving and scale bar; very small | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_247997_Chalcedony_scaraboid_seal.jpg` |
+| 5 (C) | 4.9 | Carnelian half-barrel seal (c.450–400 BCE) | Red carnelian with engraved animal; small, scale bar | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_251064_Carnelian_half_barrel.jpg` |
+| 5 (C) | 4.6 | Sard seal from a gold ring (c.400 BCE) | Orange sard disc with scale bar; small subject | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_254468_Sard_seal_from_a_gold_ring.jpg` |
+| 5 (C) | 4.3 | Banded agate cylinder seal, Ionian (c.450–400 BCE) | Striped agate cylinder with scale bar; plain, small | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gems_seals/met_254619_Banded_agate_cylinder_seal.jpg` |
 
 ### greek/06_classical/inscription
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.8 | Fragmentary marble inscription (1st half of 4th c. BCE, Attic) | Block with legible Greek letters on grey gradient, good side lighting; useful epigraphy example | `greek/06_classical/architecture_fragments/met_252473_Fragmentary_marble_inscription.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.8 | Fragmentary marble inscription (1st half of 4th c. BCE, Attic) | Block with legible Greek letters on grey gradient, good side lighting; useful epigraphy example | heritage-and-tradition, wisdom-and-learning | `greek/06_classical/architecture_fragments/met_252473_Fragmentary_marble_inscription.jpg` |
 
 ### greek/06_classical/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 7.0 | Gold spiral with double lion-griffin-head terminal (1st half 4th c. BCE) | Large coiled gold ornament with two lion-griffin heads; superb granulated detail and golden lustre | `greek/06_classical/gold_silver_ivory/met_242807_Gold_spiral_with_double_lion_griffin_head_terminal.jpg` |
-| 8 (A) | 5.3 | Gold spiral earrings with lion-griffin heads (5th c. BCE) | Pair of coiled gold earrings ending in lion-griffin heads; finely modelled, gradient grey backdrop | `greek/06_classical/gold_silver_ivory/met_242803_Gold_and_copper_alloy_spiral_earring_with_lion_griffin_head_terminal.jpg` |
-| 8 (A) | 6.9 | Gold spiral with double lion-griffin heads (1st half 4th c. BCE), second view | Coiled earring with intricate granulated lion-griffin pair, grape-cluster detail; crisp and bright | `greek/06_classical/gold_silver_ivory/met_242808_Gold_spiral_with_double_lion_griffin_head_terminal.jpg` |
-| 8 (A) | 6.4 | Set of gold jewellery, Greek (c.330–300 BCE) | Diadem, earrings, beads and ornaments laid out on grey; complete assemblage, delicate detail | `greek/06_classical/gold_silver_ivory/met_698245_Set_of_jewelry.jpg` |
-| 7 (B) | 4.0 | Gold calf-head pendant, Cypriot Greek (2nd half 5th c. BCE) | Small gold bull/calf head pendant, warm tone, pale ground; clean | `greek/06_classical/gold_silver_ivory/met_242766_Gold_calf_head_pendant.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.0 | Gold spiral with double lion-griffin-head terminal (1st half 4th c. BCE) | Large coiled gold ornament with two lion-griffin heads; superb granulated detail and golden lustre | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_242807_Gold_spiral_with_double_lion_griffin_head_terminal.jpg` |
+| 8 (A) | 5.3 | Gold spiral earrings with lion-griffin heads (5th c. BCE) | Pair of coiled gold earrings ending in lion-griffin heads; finely modelled, gradient grey backdrop | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/06_classical/gold_silver_ivory/met_242803_Gold_and_copper_alloy_spiral_earring_with_lion_griffin_head_terminal.jpg` |
+| 8 (A) | 6.9 | Gold spiral with double lion-griffin heads (1st half 4th c. BCE), second view | Coiled earring with intricate granulated lion-griffin pair, grape-cluster detail; crisp and bright | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_242808_Gold_spiral_with_double_lion_griffin_head_terminal.jpg` |
+| 8 (A) | 6.4 | Set of gold jewellery, Greek (c.330–300 BCE) | Diadem, earrings, beads and ornaments laid out on grey; complete assemblage, delicate detail | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_698245_Set_of_jewelry.jpg` |
+| 7 (B) | 4.0 | Gold calf-head pendant, Cypriot Greek (2nd half 5th c. BCE) | Small gold bull/calf head pendant, warm tone, pale ground; clean | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_242766_Gold_calf_head_pendant.jpg` |
 
 ### greek/06_classical/portrait-philosopher
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.2 | Terracotta portrait head of a philosopher? (4th c. BCE) | Bearded head with thick brows and tousled hair on a stone mount; reddish clay, Socratic/Silenus-type features, slightly soft focus | `greek/06_classical/portrait-philosopher/met_255445_Portrait_head_of_philosopher.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Terracotta portrait head of a philosopher? (4th c. BCE) | Bearded head with thick brows and tousled hair on a stone mount; reddish clay, Socratic/Silenus-type features, slightly soft focus | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/06_classical/portrait-philosopher/met_255445_Portrait_head_of_philosopher.jpg` |
 
 ### greek/06_classical/portrait-thinker
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.9 | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | Bearded head with pushed-up helmet (type associated with Pericles/strategos), Pentelic marble on dark stand; excellent lighting and detail | `greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg` |
-| 9 (A) | 5.0 | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | Bearded thinker with furrowed brow, expressive and detailed, grey gradient; strong portrait asset for Greek philosophy | `greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg` |
-| 8 (A) | 4.3 | Carnelian gem with a portrait of Socrates (Roman, 1st c. BCE–CE) | Orange-red intaglio with seated bearded figure identified as Sokrates; small but luminous, Roman-period gem depicting the philosopher | `greek/06_classical/portraits_thinkers/met_244952_Carnelian_engraved_gem_with_a_portrait_of_Sokrates.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.9 | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | Bearded head with pushed-up helmet (type associated with Pericles/strategos), Pentelic marble on dark stand; excellent lighting and detail | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg` |
+| 9 (A) | 5.0 | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | Bearded thinker with furrowed brow, expressive and detailed, grey gradient; strong portrait asset for Greek philosophy | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg` |
+| 8 (A) | 4.3 | Carnelian gem with a portrait of Socrates (Roman, 1st c. BCE–CE) | Orange-red intaglio with seated bearded figure identified as Sokrates; small but luminous, Roman-period gem depicting the philosopher | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/06_classical/portraits_thinkers/met_244952_Carnelian_engraved_gem_with_a_portrait_of_Sokrates.jpg` |
 
 ### greek/06_classical/sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 3.5 | Marble grave stele of Sostratos, Attic (c.375–350 BCE) | Relief of standing man with small attendant under a pediment; complete stele, dark gradient, excellent detail | `greek/06_classical/sculpture/met_248113_Marble_stele_grave_marker_of_Sostratos.jpg` |
-| 9 (A) | 5.3 | Marble head from a herm (late 5th c. BCE) | Bearded head with idealised features, dark-grey backdrop, sharp; powerful Classical portrait | `greek/06_classical/sculpture/met_255016_Marble_head_from_a_herm.jpg` |
-| 9 (A) | 6.2 | Marble grave stele of a woman, Attic (c.375–350 BCE) | Seated woman clasping hands with standing figures, architectural frame; tender narrative relief, excellent state | `greek/06_classical/sculpture/met_255192_Marble_stele_grave_marker_of_a_woman.jpg` |
-| 9 (A) | 4.7 | Marble head of a bearded man from a herm, Attic (c.450–425 BCE) | Calm bearded head, white marble with warm patina on grey; very clear modelling and light | `greek/06_classical/sculpture/met_255420_Marble_head_of_a_bearded_man_from_a_herm.jpg` |
-| 9 (A) | 5.4 | Marble head of a woman wearing diadem and veil (425–400 BCE) | Soft idealised female face with wavy hair under veil, golden patina; elegant, sharp | `greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg` |
-| 8 (A) | 5.4 | Marble akroterion of the grave monument of Timotheos and Nikon, Attic | Fan-shaped palmette finial with volutes, white marble on grey; crisp carving, symmetrical | `greek/06_classical/sculpture/met_247985_Marble_akroterion_of_the_grave_monument_of_Timotheos_and_Nikon.jpg` |
-| 8 (A) | 6.2 | Marble statue of a lion, Parian (c.400–390 BCE) | Crouching lion with snarling mouth on a pedestal; dynamic, well lit | `greek/06_classical/sculpture/met_248140_Marble_statue_of_a_lion.jpg` |
-| 8 (A) | 6.5 | Marble lion, Attic (mid-4th c. BCE) | Warm-toned crouching lion with mane, on display plinth, black frame edge; strong form | `greek/06_classical/sculpture/met_248146_Marble_lion.jpg` |
-| 8 (A) | 5.5 | Marble funerary lekythos, Attic (c.375–350 BCE) | Tall slender marble vase with relief scene, on plinth; elegant, sharp, vertical | `greek/06_classical/sculpture/met_248644_Marble_funerary_lekythos.jpg` |
-| 8 (A) | 4.7 | Marble akroterion, Attic (c.350–325 BCE) | Elaborate acanthus-palmette finial with spiralling volutes; intricate, bright | `greek/06_classical/sculpture/met_250951_Marble_akroterion.jpg` |
-| 8 (A) | 6.4 | Marble stele of Kallidemos (upper part), Attic | Pedimented stele crown with palmette and rosettes, inscription; warm stone tone, clean | `greek/06_classical/sculpture/met_251816_Upper_part_of_the_marble_stele_grave_marker_of_Kallidemos.jpg` |
-| 8 (A) | 4.4 | Marble herm head of a bearded deity (Dionysos?), Attic (c.450 BCE) | Head with fillet and stylised beard, pale orange tone; good detail, slightly dark | `greek/06_classical/sculpture/met_256121_Marble_herm_head_of_a_bearded_deity.jpg` |
-| 7 (B) | 3.4 | Fragmentary marble torso of a man, Attic (c.450–400 BCE) | Athletic torso with shoulders and short arm stumps; well modelled, soft light | `greek/06_classical/sculpture/met_250770_Fragmentary_marble_torso_of_a_man.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.5 | Marble grave stele of Sostratos, Attic (c.375–350 BCE) | Relief of standing man with small attendant under a pediment; complete stele, dark gradient, excellent detail | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/sculpture/met_248113_Marble_stele_grave_marker_of_Sostratos.jpg` |
+| 9 (A) | 5.3 | Marble head from a herm (late 5th c. BCE) | Bearded head with idealised features, dark-grey backdrop, sharp; powerful Classical portrait | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_255016_Marble_head_from_a_herm.jpg` |
+| 9 (A) | 6.2 | Marble grave stele of a woman, Attic (c.375–350 BCE) | Seated woman clasping hands with standing figures, architectural frame; tender narrative relief, excellent state | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/sculpture/met_255192_Marble_stele_grave_marker_of_a_woman.jpg` |
+| 9 (A) | 4.7 | Marble head of a bearded man from a herm, Attic (c.450–425 BCE) | Calm bearded head, white marble with warm patina on grey; very clear modelling and light | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_255420_Marble_head_of_a_bearded_man_from_a_herm.jpg` |
+| 9 (A) | 5.4 | Marble head of a woman wearing diadem and veil (425–400 BCE) | Soft idealised female face with wavy hair under veil, golden patina; elegant, sharp | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg` |
+| 8 (A) | 5.4 | Marble akroterion of the grave monument of Timotheos and Nikon, Attic | Fan-shaped palmette finial with volutes, white marble on grey; crisp carving, symmetrical | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_247985_Marble_akroterion_of_the_grave_monument_of_Timotheos_and_Nikon.jpg` |
+| 8 (A) | 6.2 | Marble statue of a lion, Parian (c.400–390 BCE) | Crouching lion with snarling mouth on a pedestal; dynamic, well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_248140_Marble_statue_of_a_lion.jpg` |
+| 8 (A) | 6.5 | Marble lion, Attic (mid-4th c. BCE) | Warm-toned crouching lion with mane, on display plinth, black frame edge; strong form | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_248146_Marble_lion.jpg` |
+| 8 (A) | 5.5 | Marble funerary lekythos, Attic (c.375–350 BCE) | Tall slender marble vase with relief scene, on plinth; elegant, sharp, vertical | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/sculpture/met_248644_Marble_funerary_lekythos.jpg` |
+| 8 (A) | 4.7 | Marble akroterion, Attic (c.350–325 BCE) | Elaborate acanthus-palmette finial with spiralling volutes; intricate, bright | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_250951_Marble_akroterion.jpg` |
+| 8 (A) | 6.4 | Marble stele of Kallidemos (upper part), Attic | Pedimented stele crown with palmette and rosettes, inscription; warm stone tone, clean | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_251816_Upper_part_of_the_marble_stele_grave_marker_of_Kallidemos.jpg` |
+| 8 (A) | 4.4 | Marble herm head of a bearded deity (Dionysos?), Attic (c.450 BCE) | Head with fillet and stylised beard, pale orange tone; good detail, slightly dark | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_256121_Marble_herm_head_of_a_bearded_deity.jpg` |
+| 7 (B) | 3.4 | Fragmentary marble torso of a man, Attic (c.450–400 BCE) | Athletic torso with shoulders and short arm stumps; well modelled, soft light | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_250770_Fragmentary_marble_torso_of_a_man.jpg` |
 
 ### greek/06_classical/silverware
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.0 | Gilt silver kylix, Greek (late 5th c. BCE) | Top view of shallow silver cup with gilded tondo scene; rare precious tableware, subdued grey tone | `greek/06_classical/gold_silver_ivory/met_646262_Gilt_silver_kylix.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.0 | Gilt silver kylix, Greek (late 5th c. BCE) | Top view of shallow silver cup with gilded tondo scene; rare precious tableware, subdued grey tone | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/06_classical/gold_silver_ivory/met_646262_Gilt_silver_kylix.jpg` |
 
 ### greek/06_classical/site-drawing
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.7 | The Acropolis from the West, with the Propylaea and the Temple of Athena Nike (1834) | Vivid watercolour with blue sky, glowing ruins and tower; strong composition, rich colour | `greek/06_classical/sites_drawings/met_341207_The_Acropolis_from_the_West_with_the_Propylaea_and_the_Temple_of_Athen.jpg` |
-| 8 (A) | 7.4 | Ionic capitals compared (Le Roy, 'Les plus beaux monuments de la Grèce', mid-18th c.) | Engraved plate of Roman and Greek Ionic capitals; dense detail, well scanned; reference for orders | `greek/06_classical/sites_drawings/met_362171_Various_Roman_Ionic_capitals_compared_with_Greek_examples_from_Le_Roy_.jpg` |
-| 8 (A) | 4.8 | Front elevation of a Doric temple, catalogued as the Parthenon (19th c., brush and wash) | Symmetrical sepia wash rendering of a hexastyle temple with pediment; clear architecture reference, slight paper toning | `greek/06_classical/sites_drawings/met_363315_View_of_the_Parthenon.jpg` |
-| 7 (B) | 4.4 | The Propylaea, Athens (ca. 1840) | Sepia wash and white heightening of the gateway columns framing a landscape; atmospheric | `greek/06_classical/sites_drawings/met_363324_The_Propylaea_Athens.jpg` |
-| 6 (B) | 4.3 | The Acropolis from the Areopagus, Athens (watercolour, 24 April 1846) | Light pencil and watercolour of the rock with citadel; delicate, low colour | `greek/06_classical/sites_drawings/met_341205_The_Acropolis_from_the_Areopagus_Athens.jpg` |
-| 6 (B) | 3.8 | Doric Order from Athens (1845–70) | Architectural profile drawing of entablature and column with annotation; narrow, pale, tall format | `greek/06_classical/sites_drawings/met_394876_Doric_Order_from_Athens.jpg` |
-| 5 (C) | 4.4 | Pencil sketch view of the ancient city with the Parthenon (after 1800) | Faint graphite panorama with temple on hill, pale paper; low contrast but historic | `greek/06_classical/sites_drawings/met_336929_A_View_of_the_Ancient_City_Parthenon.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.7 | The Acropolis from the West, with the Propylaea and the Temple of Athena Nike (1834) | Vivid watercolour with blue sky, glowing ruins and tower; strong composition, rich colour | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_drawings/met_341207_The_Acropolis_from_the_West_with_the_Propylaea_and_the_Temple_of_Athen.jpg` |
+| 8 (A) | 7.4 | Ionic capitals compared (Le Roy, 'Les plus beaux monuments de la Grèce', mid-18th c.) | Engraved plate of Roman and Greek Ionic capitals; dense detail, well scanned; reference for orders | heritage-and-tradition, trust-and-stability | `greek/06_classical/sites_drawings/met_362171_Various_Roman_Ionic_capitals_compared_with_Greek_examples_from_Le_Roy_.jpg` |
+| 8 (A) | 4.8 | Front elevation of a Doric temple, catalogued as the Parthenon (19th c., brush and wash) | Symmetrical sepia wash rendering of a hexastyle temple with pediment; clear architecture reference, slight paper toning | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_drawings/met_363315_View_of_the_Parthenon.jpg` |
+| 7 (B) | 4.4 | The Propylaea, Athens (ca. 1840) | Sepia wash and white heightening of the gateway columns framing a landscape; atmospheric | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_drawings/met_363324_The_Propylaea_Athens.jpg` |
+| 6 (B) | 4.3 | The Acropolis from the Areopagus, Athens (watercolour, 24 April 1846) | Light pencil and watercolour of the rock with citadel; delicate, low colour | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_drawings/met_341205_The_Acropolis_from_the_Areopagus_Athens.jpg` |
+| 6 (B) | 3.8 | Doric Order from Athens (1845–70) | Architectural profile drawing of entablature and column with annotation; narrow, pale, tall format | heritage-and-tradition, trust-and-stability | `greek/06_classical/sites_drawings/met_394876_Doric_Order_from_Athens.jpg` |
+| 5 (C) | 4.4 | Pencil sketch view of the ancient city with the Parthenon (after 1800) | Faint graphite panorama with temple on hill, pale paper; low contrast but historic | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_drawings/met_336929_A_View_of_the_Ancient_City_Parthenon.jpg` |
 
 ### greek/06_classical/site-photograph
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.8 | The Parthenon from the northwest (albumen/salted print, early 1850s) | Clear, sunlit view of the temple's west front and colonnade with rubble; strong composition and sharpness for the period | `greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg` |
-| 9 (A) | 4.9 | Erechtheion Porch of the Maidens (salted paper print, early 1850s) | Sharp frontal view of the Caryatid porch with entablature, excellent tonal range | `greek/06_classical/sites_photographs/met_814615_Acropolis_Athens_Greece.jpg` |
-| 9 (A) | 7.3 | Choragic Monument of Lysikrates, Athens (salted paper print, early 1850s) | Tall circular Corinthian monument (335/334 BCE) with finial in a street setting; crisp and centred | `greek/06_classical/sites_photographs/met_814621_Acropolis_Athens_Greece.jpg` |
-| 9 (A) | 6.6 | Erechtheion from the west with the Caryatid porch (salted paper print, early 1850s) | Wide sunlit view of the Ionic temple's columns and porch, exceptional detail and tonal range for the era | `greek/06_classical/sites_photographs/met_814624_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 7.3 | Details of the colonnade of the Parthenon, Athens (albumen print, 1870s) | Sepia photograph of the temple's columns and stylobate with figure for scale; good depth and tone | `greek/06_classical/sites_photographs/met_262990_Details_of_the_Colonnade_of_the_Parthenon_Athens.jpg` |
-| 8 (A) | 7.2 | Le Parthénon à Athènes (daguerreotype engraving from 'Excursions Daguerriennes', 1840s) | Clear view of the temple from the northwest with ruins in foreground and caption; fine engraved detail | `greek/06_classical/sites_photographs/met_269123_Excursions_Daguerriennes_Vues_et_monuments_les_plus_remarquables_du_gl.jpg` |
-| 8 (A) | 6.8 | The Calf-Bearer and the Kritios Boy shortly after exhumation on the Acropolis (ca. 1865) | Archaeological discovery photograph of archaic and early-classical statues in rubble; sepia, sharp detail, important documentary value | `greek/06_classical/sites_photographs/met_283139_The_Calf_Bearer_and_the_Kritios_Boy_Shortly_After_Exhumation_on_the_Ac.jpg` |
-| 8 (A) | 6.7 | The Acropolis from the southwest with the Olympieion columns (salted paper print, early 1850s) | Wide warm-toned view of the rock, Parthenon on top and Corinthian columns right; good depth, slight fading | `greek/06_classical/sites_photographs/met_286249_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 6.2 | Temple of Athena Nike ('Temple of Victory') (salted paper print, ca. 1848) | High-contrast calotype of the small Ionic temple on its bastion with sunlit columns; atmospheric, a little grainy | `greek/06_classical/sites_photographs/met_286359_Temple_of_Victory.jpg` |
-| 8 (A) | 6.1 | Erechtheion, Athens (daguerreotype, 1842) | Daguerreotype showing the Ionic temple with its porches before restoration; legible architecture, moody tone | `greek/06_classical/sites_photographs/met_702992_Erechtheion_Athens_62_Athe_nes_1842_T_de_Minerve_Poliade.jpg` |
-| 8 (A) | 6.0 | Caryatid, Erechtheion, Athens (daguerreotype, 1842) | Tall narrow plate of a single maiden column in good detail; striking and rare early image | `greek/06_classical/sites_photographs/met_702993_Caryatid_Erechtheion_Athens_56_Athe_nes_Caryatides_Erecht.jpg` |
-| 8 (A) | 5.9 | Parthenon colonnade and portico corner with visitors (salted paper print, early 1850s) | Close view of fluted Doric columns and steps with small figures for scale; rich texture | `greek/06_classical/sites_photographs/met_814613_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 4.9 | Temple of Hephaistos (Theseion) from the west (salted paper print, early 1850s) | Remarkably complete Doric temple on an empty plain, wide frontal composition; sepia, slight foxing | `greek/06_classical/sites_photographs/met_814614_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 4.9 | The Acropolis and Odeon of Herodes Atticus from a distance (salted paper print, early 1850s) | Panorama over the city to the Parthenon on its rock, soft haze; broad context shot | `greek/06_classical/sites_photographs/met_814618_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 4.8 | Temple of Athena Nike seen from the Propylaea (salted paper print, early 1850s) | Frontal view of the small Ionic temple with open cella and distant hills; strong geometry | `greek/06_classical/sites_photographs/met_814623_Acropolis_Athens_Greece.jpg` |
-| 7 (B) | 5.9 | Temple of Wingless Victory, lately restored (paper negative, 1848) | Dark atmospheric view of the small Ionic temple with a seated figure; grainy but striking | `greek/06_classical/sites_photographs/met_283138_Temple_of_Wingless_Victory_Lately_Restored.jpg` |
-| 7 (B) | 7.5 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Standing grave stele with youth and boy in situ; sepia with good sharpness | `greek/06_classical/sites_photographs/met_285776_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
-| 7 (B) | 8.7 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Gabled grave relief of seated figures with dark background; slightly high-contrast | `greek/06_classical/sites_photographs/met_285941_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
-| 7 (B) | 5.2 | Western approach to the Acropolis (daguerreotype, 1842) | Early daguerreotype of the rock with Parthenon silhouette and Frankish tower; historic, grey-blue, some noise | `greek/06_classical/sites_photographs/met_702991_Western_Approach_to_the_Acropolis_Athens_49_Athe_nes_1842_Acropole_Co_.jpg` |
-| 7 (B) | 5.6 | Corner of a ruined Doric temple on the Acropolis (salted paper print, early 1850s) | Tight view of columns and fragmentary entablature, tall format; strong texture but cropped | `greek/06_classical/sites_photographs/met_814619_Acropolis_Athens_Greece.jpg` |
-| 7 (B) | 6.3 | View over Athens toward Mount Lycabettus (salted paper print, early 1850s) | Town panorama with mountain; useful context, hazy | `greek/06_classical/sites_photographs/met_814622_Acropolis_Athens_Greece.jpg` |
-| 6 (B) | 6.8 | Fragment from the balustrade of the Temple of Athena Nike, Acropolis (ca. 1882) | Relief of seated figure in drapery in an enclosed corner; dark and slightly soft | `greek/06_classical/sites_photographs/met_285942_Fragment_from_Balustrade_of_the_Temple_of_Athena_Nike_Acropolis_Athens.jpg` |
-| 6 (B) | 5.3 | Ruins and foreground, Acropolis, Athens (daguerreotype, 1842) | Wide narrow daguerreotype with blue-grey tone showing rubble below the citadel; mirror-like surface, low detail | `greek/06_classical/sites_photographs/met_702990_Ruins_and_Foreground_Acropolis_Athens_55_Athe_nes_1842_Acropole_ruines.jpg` |
-| 5 (C) | 5.8 | Henning with a cast of the Parthenon frieze (salted paper print, 1843–47) | Early portrait of a man beside a frieze cast; soft, fading tones, historic value over visual quality | `greek/06_classical/sites_photographs/met_268797_Henning_with_Parthenon_Frieze.jpg` |
-| 5 (C) | 5.3 | Basso relievo of Wingless Victory, lately found (paper negative, 1848) | Reversed-tone negative of a seated Nike relief; ghostly, low contrast, historic | `greek/06_classical/sites_photographs/met_282009_Basso_Relievo_of_Wingless_Victory_lately_found.jpg` |
-| 5 (C) | 4.2 | Pnyx and Acropolis (salted paper print, ca. 1848, mounted with caption) | Tiny faint print of the Acropolis on a hill inside a large mount; low contrast | `greek/06_classical/sites_photographs/met_286360_Pnyx_and_Acroplis.jpg` |
-| 5 (C) | 7.2 | Rocky outcrop with a figure, Athens (salted paper print, early 1850s) | Bare rock hillside, one tiny figure; little architectural interest, flat tones | `greek/06_classical/sites_photographs/met_814620_Acropolis_Athens_Greece.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.8 | The Parthenon from the northwest (albumen/salted print, early 1850s) | Clear, sunlit view of the temple's west front and colonnade with rubble; strong composition and sharpness for the period | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 4.9 | Erechtheion Porch of the Maidens (salted paper print, early 1850s) | Sharp frontal view of the Caryatid porch with entablature, excellent tonal range | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814615_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 7.3 | Choragic Monument of Lysikrates, Athens (salted paper print, early 1850s) | Tall circular Corinthian monument (335/334 BCE) with finial in a street setting; crisp and centred | heritage-and-tradition, trust-and-stability | `greek/06_classical/sites_photographs/met_814621_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 6.6 | Erechtheion from the west with the Caryatid porch (salted paper print, early 1850s) | Wide sunlit view of the Ionic temple's columns and porch, exceptional detail and tonal range for the era | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814624_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 7.3 | Details of the colonnade of the Parthenon, Athens (albumen print, 1870s) | Sepia photograph of the temple's columns and stylobate with figure for scale; good depth and tone | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_262990_Details_of_the_Colonnade_of_the_Parthenon_Athens.jpg` |
+| 8 (A) | 7.2 | Le Parthénon à Athènes (daguerreotype engraving from 'Excursions Daguerriennes', 1840s) | Clear view of the temple from the northwest with ruins in foreground and caption; fine engraved detail | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_269123_Excursions_Daguerriennes_Vues_et_monuments_les_plus_remarquables_du_gl.jpg` |
+| 8 (A) | 6.8 | The Calf-Bearer and the Kritios Boy shortly after exhumation on the Acropolis (ca. 1865) | Archaeological discovery photograph of archaic and early-classical statues in rubble; sepia, sharp detail, important documentary value | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_283139_The_Calf_Bearer_and_the_Kritios_Boy_Shortly_After_Exhumation_on_the_Ac.jpg` |
+| 8 (A) | 6.7 | The Acropolis from the southwest with the Olympieion columns (salted paper print, early 1850s) | Wide warm-toned view of the rock, Parthenon on top and Corinthian columns right; good depth, slight fading | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_286249_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 6.2 | Temple of Athena Nike ('Temple of Victory') (salted paper print, ca. 1848) | High-contrast calotype of the small Ionic temple on its bastion with sunlit columns; atmospheric, a little grainy | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_286359_Temple_of_Victory.jpg` |
+| 8 (A) | 6.1 | Erechtheion, Athens (daguerreotype, 1842) | Daguerreotype showing the Ionic temple with its porches before restoration; legible architecture, moody tone | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_702992_Erechtheion_Athens_62_Athe_nes_1842_T_de_Minerve_Poliade.jpg` |
+| 8 (A) | 6.0 | Caryatid, Erechtheion, Athens (daguerreotype, 1842) | Tall narrow plate of a single maiden column in good detail; striking and rare early image | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_702993_Caryatid_Erechtheion_Athens_56_Athe_nes_Caryatides_Erecht.jpg` |
+| 8 (A) | 5.9 | Parthenon colonnade and portico corner with visitors (salted paper print, early 1850s) | Close view of fluted Doric columns and steps with small figures for scale; rich texture | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814613_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.9 | Temple of Hephaistos (Theseion) from the west (salted paper print, early 1850s) | Remarkably complete Doric temple on an empty plain, wide frontal composition; sepia, slight foxing | heritage-and-tradition, trust-and-stability | `greek/06_classical/sites_photographs/met_814614_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.9 | The Acropolis and Odeon of Herodes Atticus from a distance (salted paper print, early 1850s) | Panorama over the city to the Parthenon on its rock, soft haze; broad context shot | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814618_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.8 | Temple of Athena Nike seen from the Propylaea (salted paper print, early 1850s) | Frontal view of the small Ionic temple with open cella and distant hills; strong geometry | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/06_classical/sites_photographs/met_814623_Acropolis_Athens_Greece.jpg` |
+| 7 (B) | 5.9 | Temple of Wingless Victory, lately restored (paper negative, 1848) | Dark atmospheric view of the small Ionic temple with a seated figure; grainy but striking | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_283138_Temple_of_Wingless_Victory_Lately_Restored.jpg` |
+| 7 (B) | 7.5 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Standing grave stele with youth and boy in situ; sepia with good sharpness | heritage-and-tradition, trust-and-stability, creativity-and-arts | `greek/06_classical/sites_photographs/met_285776_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
+| 7 (B) | 8.7 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Gabled grave relief of seated figures with dark background; slightly high-contrast | heritage-and-tradition, trust-and-stability | `greek/06_classical/sites_photographs/met_285941_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
+| 7 (B) | 5.2 | Western approach to the Acropolis (daguerreotype, 1842) | Early daguerreotype of the rock with Parthenon silhouette and Frankish tower; historic, grey-blue, some noise | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_702991_Western_Approach_to_the_Acropolis_Athens_49_Athe_nes_1842_Acropole_Co_.jpg` |
+| 7 (B) | 5.6 | Corner of a ruined Doric temple on the Acropolis (salted paper print, early 1850s) | Tight view of columns and fragmentary entablature, tall format; strong texture but cropped | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_814619_Acropolis_Athens_Greece.jpg` |
+| 7 (B) | 6.3 | View over Athens toward Mount Lycabettus (salted paper print, early 1850s) | Town panorama with mountain; useful context, hazy | heritage-and-tradition | `greek/06_classical/sites_photographs/met_814622_Acropolis_Athens_Greece.jpg` |
+| 6 (B) | 6.8 | Fragment from the balustrade of the Temple of Athena Nike, Acropolis (ca. 1882) | Relief of seated figure in drapery in an enclosed corner; dark and slightly soft | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/sites_photographs/met_285942_Fragment_from_Balustrade_of_the_Temple_of_Athena_Nike_Acropolis_Athens.jpg` |
+| 6 (B) | 5.3 | Ruins and foreground, Acropolis, Athens (daguerreotype, 1842) | Wide narrow daguerreotype with blue-grey tone showing rubble below the citadel; mirror-like surface, low detail | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_702990_Ruins_and_Foreground_Acropolis_Athens_55_Athe_nes_1842_Acropole_ruines.jpg` |
+| 5 (C) | 5.8 | Henning with a cast of the Parthenon frieze (salted paper print, 1843–47) | Early portrait of a man beside a frieze cast; soft, fading tones, historic value over visual quality | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/06_classical/sites_photographs/met_268797_Henning_with_Parthenon_Frieze.jpg` |
+| 5 (C) | 5.3 | Basso relievo of Wingless Victory, lately found (paper negative, 1848) | Reversed-tone negative of a seated Nike relief; ghostly, low contrast, historic | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_282009_Basso_Relievo_of_Wingless_Victory_lately_found.jpg` |
+| 5 (C) | 4.2 | Pnyx and Acropolis (salted paper print, ca. 1848, mounted with caption) | Tiny faint print of the Acropolis on a hill inside a large mount; low contrast | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/06_classical/sites_photographs/met_286360_Pnyx_and_Acroplis.jpg` |
+| 5 (C) | 7.2 | Rocky outcrop with a figure, Athens (salted paper print, early 1850s) | Bare rock hillside, one tiny figure; little architectural interest, flat tones | heritage-and-tradition | `greek/06_classical/sites_photographs/met_814620_Acropolis_Athens_Greece.jpg` |
 
 ### greek/06_classical/south-italian-pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.3 | Lekanis (lidded dish) with fish decoration, South Italian (c.340–330 BCE) | Shallow dish with fish and shells in tondo and dotted border; Magna Graecia style, bright and detailed | `greek/06_classical/vases/met_255938_Terracotta_lekanis_dish.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.3 | Lekanis (lidded dish) with fish decoration, South Italian (c.340–330 BCE) | Shallow dish with fish and shells in tondo and dotted border; Magna Graecia style, bright and detailed | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/vases/met_255938_Terracotta_lekanis_dish.jpg` |
 
 ### greek/06_classical/stone-vessel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.3 | Marble pyxis with knobbed lid, Attic (late 5th–early 4th c. BCE) | Round lidded box on three feet, warm ivory tone; clean, soft light | `greek/06_classical/other/met_256857_Marble_pyxis_box.jpg` |
-| 6 (B) | 5.4 | Marble pyxis (box) with red paint trace, Attic (late 5th–early 4th c. BCE) | Low three-footed lidded box in cream marble; plain | `greek/06_classical/other/met_255429_Marble_pyxis_box.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Marble pyxis with knobbed lid, Attic (late 5th–early 4th c. BCE) | Round lidded box on three feet, warm ivory tone; clean, soft light | heritage-and-tradition | `greek/06_classical/other/met_256857_Marble_pyxis_box.jpg` |
+| 6 (B) | 5.4 | Marble pyxis (box) with red paint trace, Attic (late 5th–early 4th c. BCE) | Low three-footed lidded box in cream marble; plain | heritage-and-tradition, excellence-and-achievement | `greek/06_classical/other/met_255429_Marble_pyxis_box.jpg` |
 
 ### greek/06_classical/terracotta
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.8 | Terracotta figurine with articulated limbs (2nd half of 5th c. BCE) | Jointed doll-like figure with movable arms, grey background; unusual toy | `greek/06_classical/terracotta/met_910530_Figurine_with_articulated_limbs.jpg` |
-| 5 (C) | 6.9 | Terracotta mould for a relief (ca. 4th c. BCE, South Italian) | Rough mould plaque with animal relief, dull grey-beige; low visual impact but shows craft technique | `greek/06_classical/terracotta/met_248334_Terracotta_mold_for_a_relief.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.8 | Terracotta figurine with articulated limbs (2nd half of 5th c. BCE) | Jointed doll-like figure with movable arms, grey background; unusual toy | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_910530_Figurine_with_articulated_limbs.jpg` |
+| 5 (C) | 6.9 | Terracotta mould for a relief (ca. 4th c. BCE, South Italian) | Rough mould plaque with animal relief, dull grey-beige; low visual impact but shows craft technique | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_248334_Terracotta_mold_for_a_relief.jpg` |
 
 ### greek/06_classical/terracotta-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.4 | Terracotta plaque of a rider on a ram, Melian (c.450 BCE) | Pink relief plaque showing youth riding ram, charming and clear | `greek/06_classical/terracotta/met_248690_Terracotta_plaque.jpg` |
-| 8 (A) | 3.0 | Terracotta statuette of a seated comic actor (late 5th–early 4th c. BCE) | Bearded actor in padded costume seated on block; vivid orange tone, sharp | `greek/06_classical/terracotta/met_248768_Terracotta_statuette_of_an_actor.jpg` |
-| 8 (A) | 5.0 | Terracotta statuette of an actor as a woman (late 5th–early 4th c. BCE) | Standing figure in veil with hand on hip; good drapery detail | `greek/06_classical/terracotta/met_248771_Terracotta_statuette_of_an_actor.jpg` |
-| 8 (A) | 4.0 | Terracotta statuette of an actor in Attic comedy (late 5th–early 4th c. BCE) | Veiled figure holding fan/basket; soft grey gradient, crisp | `greek/06_classical/terracotta/met_248773_Terracotta_statuette_of_an_actor.jpg` |
-| 8 (A) | 4.3 | Terracotta statuette of an old-man actor (late 5th–early 4th c. BCE) | Bearded comic mask-wearer holding amphora; characterful and sharp | `greek/06_classical/terracotta/met_248777_Terracotta_statuette_of_an_actor.jpg` |
-| 7 (B) | 6.1 | Terracotta statuette of Nike (late 5th c. BCE) | Slender torso of winged victory in swirling drapery, mounted on rod; fragmentary but graceful | `greek/06_classical/terracotta/met_247903_Terracotta_statuette_of_Nike_the_personification_of_victory.jpg` |
-| 7 (B) | 5.0 | Terracotta head and torso of a woman, Attic (late 5th–early 4th c. BCE) | Elegant partial figure with swept hair, orange tone; clean | `greek/06_classical/terracotta/met_252515_Terracotta_head_and_torso_of_a_woman.jpg` |
-| 7 (B) | 7.1 | Terracotta statuette of a goddess, Boeotian (mid-5th c. BCE) | White-slipped standing goddess with polos; chipped head, clear | `greek/06_classical/terracotta/met_254794_Terracotta_statuette_of_a_goddess.jpg` |
-| 7 (B) | 5.7 | Terracotta statuette of a woman, Attic (mid-5th c. BCE) | Draped standing woman in warm clay; subdued, balanced | `greek/06_classical/terracotta/met_255027_Terracotta_statuette_of_a_woman.jpg` |
-| 7 (B) | 5.7 | Terracotta statuette of a standing woman, Boeotian (c.450–400 BCE) | Peplos-clad figure with tall headdress; soft light | `greek/06_classical/terracotta/met_255549_Terracotta_statuette_of_a_standing_woman.jpg` |
-| 6 (B) | 2.9 | Terracotta limbless 'doll', Attic (late 5th–early 4th c. BCE) | Grey-white figurine with jointed hips and no arms; archival-style, plain | `greek/06_classical/terracotta/met_250958_Terracotta_limbless_doll.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.4 | Terracotta plaque of a rider on a ram, Melian (c.450 BCE) | Pink relief plaque showing youth riding ram, charming and clear | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_248690_Terracotta_plaque.jpg` |
+| 8 (A) | 3.0 | Terracotta statuette of a seated comic actor (late 5th–early 4th c. BCE) | Bearded actor in padded costume seated on block; vivid orange tone, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/terracotta/met_248768_Terracotta_statuette_of_an_actor.jpg` |
+| 8 (A) | 5.0 | Terracotta statuette of an actor as a woman (late 5th–early 4th c. BCE) | Standing figure in veil with hand on hip; good drapery detail | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/terracotta/met_248771_Terracotta_statuette_of_an_actor.jpg` |
+| 8 (A) | 4.0 | Terracotta statuette of an actor in Attic comedy (late 5th–early 4th c. BCE) | Veiled figure holding fan/basket; soft grey gradient, crisp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/terracotta/met_248773_Terracotta_statuette_of_an_actor.jpg` |
+| 8 (A) | 4.3 | Terracotta statuette of an old-man actor (late 5th–early 4th c. BCE) | Bearded comic mask-wearer holding amphora; characterful and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/06_classical/terracotta/met_248777_Terracotta_statuette_of_an_actor.jpg` |
+| 7 (B) | 6.1 | Terracotta statuette of Nike (late 5th c. BCE) | Slender torso of winged victory in swirling drapery, mounted on rod; fragmentary but graceful | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/06_classical/terracotta/met_247903_Terracotta_statuette_of_Nike_the_personification_of_victory.jpg` |
+| 7 (B) | 5.0 | Terracotta head and torso of a woman, Attic (late 5th–early 4th c. BCE) | Elegant partial figure with swept hair, orange tone; clean | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_252515_Terracotta_head_and_torso_of_a_woman.jpg` |
+| 7 (B) | 7.1 | Terracotta statuette of a goddess, Boeotian (mid-5th c. BCE) | White-slipped standing goddess with polos; chipped head, clear | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_254794_Terracotta_statuette_of_a_goddess.jpg` |
+| 7 (B) | 5.7 | Terracotta statuette of a woman, Attic (mid-5th c. BCE) | Draped standing woman in warm clay; subdued, balanced | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_255027_Terracotta_statuette_of_a_woman.jpg` |
+| 7 (B) | 5.7 | Terracotta statuette of a standing woman, Boeotian (c.450–400 BCE) | Peplos-clad figure with tall headdress; soft light | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_255549_Terracotta_statuette_of_a_standing_woman.jpg` |
+| 6 (B) | 2.9 | Terracotta limbless 'doll', Attic (late 5th–early 4th c. BCE) | Grey-white figurine with jointed hips and no arms; archival-style, plain | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/terracotta/met_250958_Terracotta_limbless_doll.jpg` |
 
 ### greek/06_classical/terracotta-relief
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.8 | Terracotta relief bust of a woman, East Greek (c.400 BCE) | Veiled female bust with traces of colour, frontal; soft light | `greek/06_classical/terracotta/met_249087_Terracotta_relief_with_bust_of_a_woman.jpg` |
-| 7 (B) | 5.0 | Terracotta relief bust of a woman, East Greek (2nd half 5th c. BCE) | Veiled bust with hands to chest and traces of paint; pale pink, clean | `greek/06_classical/terracotta/met_252637_Terracotta_relief_bust_of_a_woman.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.8 | Terracotta relief bust of a woman, East Greek (c.400 BCE) | Veiled female bust with traces of colour, frontal; soft light | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/terracotta/met_249087_Terracotta_relief_with_bust_of_a_woman.jpg` |
+| 7 (B) | 5.0 | Terracotta relief bust of a woman, East Greek (2nd half 5th c. BCE) | Veiled bust with hands to chest and traces of paint; pale pink, clean | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/terracotta/met_252637_Terracotta_relief_bust_of_a_woman.jpg` |
 
 ### greek/06_classical/vases
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.6 | Red-figure calyx-krater (ca. 360–350 BCE, Boeotian) | Wine-mixing bowl with red-figure scene, meander band and glossy black foot, white backdrop; crisp, well-lit | `greek/06_classical/vases/met_910532_Red_figure_calyx_krater.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Red-figure calyx-krater (ca. 360–350 BCE, Boeotian) | Wine-mixing bowl with red-figure scene, meander band and glossy black foot, white backdrop; crisp, well-lit | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/06_classical/vases/met_910532_Red_figure_calyx_krater.jpg` |
 
 ## greek / 07_hellenistic
 
 
 ### greek/07_hellenistic/architecture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.4 | Marble Ionic column from the Temple of Artemis at Sardis (ca. 300 BCE) | Gallery installation view of a restored Ionic column with volute capital in a colonnaded hall; symmetrical and sharp, valuable architecture reference | `greek/07_hellenistic/sculpture/met_252453_Marble_column_from_the_Temple_of_Artemis_at_Sardis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.4 | Marble Ionic column from the Temple of Artemis at Sardis (ca. 300 BCE) | Gallery installation view of a restored Ionic column with volute capital in a colonnaded hall; symmetrical and sharp, valuable architecture reference | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/07_hellenistic/sculpture/met_252453_Marble_column_from_the_Temple_of_Artemis_at_Sardis.jpg` |
 
 ### greek/07_hellenistic/bronze-figurine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.7 | Bronze statuette of drunken Herakles (3rd–2nd c. BCE) | Staggering muscular hero in dark bronze on grey; dynamic, sharp, characteristic Hellenistic theme | `greek/07_hellenistic/bronze/met_249036_Bronze_statuette_of_drunken_Herakles.jpg` |
-| 8 (A) | 1.6 | Bronze statuette of a boy in the pose of an orator (3rd–2nd c. BCE) | Draped boy with arm wrapped in cloak in rhetorical stance; calm, good detail | `greek/07_hellenistic/bronze/met_251145_Bronze_statuette_of_a_boy_in_the_pose_of_an_orator.jpg` |
-| 8 (A) | 4.9 | Bronze statuette of an acrobat (3rd–2nd c. BCE) | Contorted dancer/acrobat with lifted arms; dynamic pose, sharp | `greek/07_hellenistic/bronze/met_254699_Bronze_statuette_of_an_acrobat.jpg` |
-| 8 (A) | 4.7 | Bronze statuette of a veiled and masked dancer (3rd–2nd c. BCE) | Draped dancer enveloped in cloak, elegant folds, grey backdrop | `greek/07_hellenistic/bronze/met_255408_Bronze_statuette_of_a_veiled_and_masked_dancer.jpg` |
-| 7 (B) | 5.4 | Bronze statuette of a goose (3rd–1st c. BCE) | Plump goose with textured plumage on grey; charming, clear | `greek/07_hellenistic/bronze/met_255405_Bronze_statuette_of_a_goose.jpg` |
-| 7 (B) | 4.1 | Bronze statuette of a kneeling boy holding a hare (3rd–2nd c. BCE) | Chubby boy sprawled with hare, green patina, wooden base; slightly soft, charming | `greek/07_hellenistic/bronze/met_330040_Bronze_statuette_of_a_kneeling_boy_holding_a_hare.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.7 | Bronze statuette of drunken Herakles (3rd–2nd c. BCE) | Staggering muscular hero in dark bronze on grey; dynamic, sharp, characteristic Hellenistic theme | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/bronze/met_249036_Bronze_statuette_of_drunken_Herakles.jpg` |
+| 8 (A) | 1.6 | Bronze statuette of a boy in the pose of an orator (3rd–2nd c. BCE) | Draped boy with arm wrapped in cloak in rhetorical stance; calm, good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/bronze/met_251145_Bronze_statuette_of_a_boy_in_the_pose_of_an_orator.jpg` |
+| 8 (A) | 4.9 | Bronze statuette of an acrobat (3rd–2nd c. BCE) | Contorted dancer/acrobat with lifted arms; dynamic pose, sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/bronze/met_254699_Bronze_statuette_of_an_acrobat.jpg` |
+| 8 (A) | 4.7 | Bronze statuette of a veiled and masked dancer (3rd–2nd c. BCE) | Draped dancer enveloped in cloak, elegant folds, grey backdrop | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/bronze/met_255408_Bronze_statuette_of_a_veiled_and_masked_dancer.jpg` |
+| 7 (B) | 5.4 | Bronze statuette of a goose (3rd–1st c. BCE) | Plump goose with textured plumage on grey; charming, clear | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/bronze/met_255405_Bronze_statuette_of_a_goose.jpg` |
+| 7 (B) | 4.1 | Bronze statuette of a kneeling boy holding a hare (3rd–2nd c. BCE) | Chubby boy sprawled with hare, green patina, wooden base; slightly soft, charming | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/bronze/met_330040_Bronze_statuette_of_a_kneeling_boy_holding_a_hare.jpg` |
 
 ### greek/07_hellenistic/bronze-object
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 6.0 | Bronze disk mirror, South Italian Greek (3rd c. BCE) | Plain round patinated disc; minimal | `greek/07_hellenistic/bronze/met_248616_Bronze_disk_mirror.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 6.0 | Bronze disk mirror, South Italian Greek (3rd c. BCE) | Plain round patinated disc; minimal | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/bronze/met_248616_Bronze_disk_mirror.jpg` |
 
 ### greek/07_hellenistic/bronze-sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 10 (A) | 5.5 | Bronze statue of Eros sleeping (3rd–2nd c. BCE) | Winged child sprawled asleep on a rock; celebrated Hellenistic masterpiece, large format, excellent lighting and detail | `greek/07_hellenistic/bronze/met_254502_Bronze_statue_of_Eros_sleeping.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.5 | Bronze statue of Eros sleeping (3rd–2nd c. BCE) | Winged child sprawled asleep on a rock; celebrated Hellenistic masterpiece, large format, excellent lighting and detail | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/bronze/met_254502_Bronze_statue_of_Eros_sleeping.jpg` |
 
 ### greek/07_hellenistic/coins
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.8 | Gold oktadrachm of Ptolemy II Philadelphos (c.261–246 BCE) | Large golden coin with veiled queen portrait, lustrous, centred; sharp and vivid | `greek/07_hellenistic/coins/met_253074_Gold_oktadrachm_of_Ptolemy_II_Philadelphos.jpg` |
-| 8 (A) | 5.6 | Silver tetradrachm of Perseus of Macedon (c.178–168 BCE) | Large bearded/curly portrait in high relief, grey backdrop; excellent detail | `greek/07_hellenistic/coins/met_255259_Silver_tetradrachm_of_Perseus.jpg` |
-| 6 (B) | 4.5 | Silver tetradrachm of Lysimachos (297–281 BCE) | Portrait of deified Alexander with ram's horn on white; coin small in frame, decent detail | `greek/07_hellenistic/coins/met_247148_Silver_tetradrachm_of_Lysimachos.jpg` |
-| 6 (B) | 2.7 | Gold stater (286–281 BCE) | Pale gold stater with helmeted/diademed head, soft detail, plain background | `greek/07_hellenistic/coins/met_254719_Gold_stater.jpg` |
-| 6 (B) | 5.4 | Gold stater of Ptolemy I (c.305–284 BCE) | Small gold coin with diademed portrait on grey; centred but small | `greek/07_hellenistic/coins/met_256173_Gold_stater_of_Ptolemy_I.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | Gold oktadrachm of Ptolemy II Philadelphos (c.261–246 BCE) | Large golden coin with veiled queen portrait, lustrous, centred; sharp and vivid | heritage-and-tradition, trade-and-value, creativity-and-arts | `greek/07_hellenistic/coins/met_253074_Gold_oktadrachm_of_Ptolemy_II_Philadelphos.jpg` |
+| 8 (A) | 5.6 | Silver tetradrachm of Perseus of Macedon (c.178–168 BCE) | Large bearded/curly portrait in high relief, grey backdrop; excellent detail | heritage-and-tradition, trade-and-value | `greek/07_hellenistic/coins/met_255259_Silver_tetradrachm_of_Perseus.jpg` |
+| 6 (B) | 4.5 | Silver tetradrachm of Lysimachos (297–281 BCE) | Portrait of deified Alexander with ram's horn on white; coin small in frame, decent detail | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/07_hellenistic/coins/met_247148_Silver_tetradrachm_of_Lysimachos.jpg` |
+| 6 (B) | 2.7 | Gold stater (286–281 BCE) | Pale gold stater with helmeted/diademed head, soft detail, plain background | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/07_hellenistic/coins/met_254719_Gold_stater.jpg` |
+| 6 (B) | 5.4 | Gold stater of Ptolemy I (c.305–284 BCE) | Small gold coin with diademed portrait on grey; centred but small | heritage-and-tradition, trade-and-value | `greek/07_hellenistic/coins/met_256173_Gold_stater_of_Ptolemy_I.jpg` |
 
 ### greek/07_hellenistic/funerary
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.5 | Painted limestone funerary slab with man controlling a rearing horse (2nd c. BCE) | Pedimented naiskos stele with surviving polychrome painting of horseman; rare colour, clean studio shot | `greek/07_hellenistic/other/met_247108_Painted_limestone_funerary_slab_with_a_man_controlling_a_rearing_horse.jpg` |
-| 8 (A) | 6.7 | Painted limestone funerary slab with a soldier and two girls (2nd c. BCE) | Pedimented stele with painted figures preserved in faint reds; clean studio shot | `greek/07_hellenistic/other/met_247109_Painted_limestone_funerary_slab_with_a_soldier_and_two_girls.jpg` |
-| 6 (B) | 9.8 | Limestone grave stele of Sogenes, son of Sokrates (3rd–2nd c. BCE, Cypriot) | Pedimental stele top with legible Greek name inscription 'Sogenes Sokratou'; worn, good side lighting | `greek/07_hellenistic/other/met_242002_Limestone_grave_stele_of_Sogenes.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.5 | Painted limestone funerary slab with man controlling a rearing horse (2nd c. BCE) | Pedimented naiskos stele with surviving polychrome painting of horseman; rare colour, clean studio shot | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/07_hellenistic/other/met_247108_Painted_limestone_funerary_slab_with_a_man_controlling_a_rearing_horse.jpg` |
+| 8 (A) | 6.7 | Painted limestone funerary slab with a soldier and two girls (2nd c. BCE) | Pedimented stele with painted figures preserved in faint reds; clean studio shot | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/07_hellenistic/other/met_247109_Painted_limestone_funerary_slab_with_a_soldier_and_two_girls.jpg` |
+| 6 (B) | 9.8 | Limestone grave stele of Sogenes, son of Sokrates (3rd–2nd c. BCE, Cypriot) | Pedimental stele top with legible Greek name inscription 'Sogenes Sokratou'; worn, good side lighting | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/07_hellenistic/other/met_242002_Limestone_grave_stele_of_Sogenes.jpg` |
 
 ### greek/07_hellenistic/gems-and-rings
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.6 | Carnelian oval with portrait head (3rd c. BCE) | Glowing red-orange intaglio showing a profile portrait, translucent; vivid and sharp | `greek/07_hellenistic/gems_seals/met_255478_Carnelian_oval.jpg` |
-| 6 (B) | 4.5 | Green glass oval engraved on both sides (2nd c. BCE) | Bright green glass intaglio showing standing goddess, scale bar; attractive colour | `greek/07_hellenistic/gems_seals/met_253675_Green_glass_oval_engraved_on_both_sides.jpg` |
-| 6 (B) | 4.2 | Glass cameo/intaglio with portrait head of Alexander the Great (1st c. BCE–1st c. CE) | Deep-blue glass oval with profile portrait; small with scale bar, white background | `greek/07_hellenistic/portraits_thinkers/met_248229_Glass_cameo_with_portrait_head_of_Alexander_the_Great.jpg` |
-| 5 (C) | 4.5 | Rock crystal oval gem (3rd–2nd c. BCE) | Clear oval stone with scale; plain | `greek/07_hellenistic/gems_seals/met_244889_Rock_crystal_oval.jpg` |
-| 5 (C) | 5.7 | Bronze ring with head intaglio (3rd c. BCE) | Dark ring bezel with profile head and gold stud; small, low contrast | `greek/07_hellenistic/gems_seals/met_253708_Bronze_ring.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.6 | Carnelian oval with portrait head (3rd c. BCE) | Glowing red-orange intaglio showing a profile portrait, translucent; vivid and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/gems_seals/met_255478_Carnelian_oval.jpg` |
+| 6 (B) | 4.5 | Green glass oval engraved on both sides (2nd c. BCE) | Bright green glass intaglio showing standing goddess, scale bar; attractive colour | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gems_seals/met_253675_Green_glass_oval_engraved_on_both_sides.jpg` |
+| 6 (B) | 4.2 | Glass cameo/intaglio with portrait head of Alexander the Great (1st c. BCE–1st c. CE) | Deep-blue glass oval with profile portrait; small with scale bar, white background | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_248229_Glass_cameo_with_portrait_head_of_Alexander_the_Great.jpg` |
+| 5 (C) | 4.5 | Rock crystal oval gem (3rd–2nd c. BCE) | Clear oval stone with scale; plain | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gems_seals/met_244889_Rock_crystal_oval.jpg` |
+| 5 (C) | 5.7 | Bronze ring with head intaglio (3rd c. BCE) | Dark ring bezel with profile head and gold stud; small, low contrast | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gems_seals/met_253708_Bronze_ring.jpg` |
 
 ### greek/07_hellenistic/glass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.2 | Glass amphoriskos (perfume bottle) (2nd–mid-1st c. BCE) | Two-handled core-formed bottle with feathered zigzag bands in yellow and dark; delicate, vivid, very sharp | `greek/07_hellenistic/glass/met_249817_Glass_amphoriskos_perfume_bottle.jpg` |
-| 9 (A) | 5.0 | Glass alabastron perfume bottle (2nd–mid 1st c. BCE) | Dark purple-brown flask with yellow feathered trails, perfectly lit and centred; striking | `greek/07_hellenistic/glass/met_249819_Glass_alabastron_perfume_bottle.jpg` |
-| 7 (B) | 4.2 | Hemispherical glass bowl (mid-2nd–early 1st c. BCE) | Olive-green translucent bowl, side view, soft gradient; clean | `greek/07_hellenistic/glass/met_245193_Glass_hemispherical_bowl.jpg` |
-| 7 (B) | 2.3 | Glass skyphos (drinking cup) (late 3rd–early 2nd c. BCE) | Clear two-handled cup with iridescent surface wear; delicate, subtle | `greek/07_hellenistic/glass/met_250114_Glass_skyphos_drinking_cup.jpg` |
-| 6 (B) | 7.4 | Glass pendant in the shape of a Black African's head (late 2nd–1st c. BCE) | Small curly-haired head with blue base, bright white backdrop; compact and sharp | `greek/07_hellenistic/glass/met_243441_Glass_pendant_in_the_shape_of_a_Black_African_s_head.jpg` |
-| 6 (B) | 2.2 | Glass pendant in the shape of a Black African's head (2nd–1st c. BCE) | Tiny dark-blue head pendant, small but sharp on white | `greek/07_hellenistic/glass/met_249662_Glass_pendant_in_the_shape_of_a_Black_African_s_head.jpg` |
-| 5 (C) | 2.1 | Glass astragal (knucklebone) (3rd–2nd c. BCE) | Pale yellowish glass knucklebone, weathered; low visual interest | `greek/07_hellenistic/glass/met_249807_Glass_astragal_knucklebone.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.2 | Glass amphoriskos (perfume bottle) (2nd–mid-1st c. BCE) | Two-handled core-formed bottle with feathered zigzag bands in yellow and dark; delicate, vivid, very sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/glass/met_249817_Glass_amphoriskos_perfume_bottle.jpg` |
+| 9 (A) | 5.0 | Glass alabastron perfume bottle (2nd–mid 1st c. BCE) | Dark purple-brown flask with yellow feathered trails, perfectly lit and centred; striking | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/07_hellenistic/glass/met_249819_Glass_alabastron_perfume_bottle.jpg` |
+| 7 (B) | 4.2 | Hemispherical glass bowl (mid-2nd–early 1st c. BCE) | Olive-green translucent bowl, side view, soft gradient; clean | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/07_hellenistic/glass/met_245193_Glass_hemispherical_bowl.jpg` |
+| 7 (B) | 2.3 | Glass skyphos (drinking cup) (late 3rd–early 2nd c. BCE) | Clear two-handled cup with iridescent surface wear; delicate, subtle | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/07_hellenistic/glass/met_250114_Glass_skyphos_drinking_cup.jpg` |
+| 6 (B) | 7.4 | Glass pendant in the shape of a Black African's head (late 2nd–1st c. BCE) | Small curly-haired head with blue base, bright white backdrop; compact and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/glass/met_243441_Glass_pendant_in_the_shape_of_a_Black_African_s_head.jpg` |
+| 6 (B) | 2.2 | Glass pendant in the shape of a Black African's head (2nd–1st c. BCE) | Tiny dark-blue head pendant, small but sharp on white | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/glass/met_249662_Glass_pendant_in_the_shape_of_a_Black_African_s_head.jpg` |
+| 5 (C) | 2.1 | Glass astragal (knucklebone) (3rd–2nd c. BCE) | Pale yellowish glass knucklebone, weathered; low visual interest | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/glass/met_249807_Glass_astragal_knucklebone.jpg` |
 
 ### greek/07_hellenistic/jewellery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 4.3 | Gold earring in the form of a dove (2nd c. BCE) | Hoop earring terminating in a finely granulated dove, light grey backdrop, crisp specular detail; strong composition | `greek/07_hellenistic/gold_silver_ivory/met_251825_Gold_earring_in_the_form_of_a_dove.jpg` |
-| 8 (A) | 4.1 | Gold pendant in the form of a vase (2nd c. BCE) | Miniature gold amphora with chain suspension, well centred and sharp | `greek/07_hellenistic/gold_silver_ivory/met_246710_Gold_pendant_in_the_form_of_a_vase.jpg` |
-| 7 (B) | 4.1 | Pair of gold earrings with gazelle heads (3rd c. BCE) | Two hoop earrings ending in animal heads; delicate, small in frame | `greek/07_hellenistic/gold_silver_ivory/met_242898_Gold_earring_with_head_of_a_gazelle.jpg` |
-| 7 (B) | 4.3 | Gold pendant with garnet and three gold tassels (3rd c. BCE) | Garnet drop with three beaded gold pendants laid out on pale ground; delicate | `greek/07_hellenistic/gold_silver_ivory/met_248634_Gold_pendant_with_garnet_and_three_gold_tassels.jpg` |
-| 7 (B) | 2.0 | Gold earring with head of an antelope (3rd–2nd c. BCE) | Twisted-rope hoop ending in a modelled antelope head on blue-grey ground; sharp, small subject | `greek/07_hellenistic/gold_silver_ivory/met_256136_Gold_earring_with_head_of_an_antelope.jpg` |
-| 6 (B) | 2.2 | Gold earring with winged figure (3rd–2nd c. BCE) | Single hoop with tiny winged Eros; blue-tinged background, small | `greek/07_hellenistic/gold_silver_ivory/met_242935_Gold_earring_with_winged_figure.jpg` |
-| 6 (B) | 2.0 | Gold earring with figure (3rd–2nd c. BCE) | Hoop with tiny figure terminal; modest detail | `greek/07_hellenistic/gold_silver_ivory/met_242943_Gold_earring_with_figure.jpg` |
-| 6 (B) | 2.1 | Gold earring with figure (3rd–2nd c. BCE) | Similar hoop earring with different terminal; modest detail | `greek/07_hellenistic/gold_silver_ivory/met_242944_Gold_earring_with_figure.jpg` |
-| 6 (B) | 5.2 | Gold earring with glass pendant in the form of a club (4th–1st c. BCE) | Gold hoop with iridescent blue-green drop; small but sharp | `greek/07_hellenistic/jewellery/met_243440_Gold_earring_with_glass_pendant_in_the_form_of_a_club.jpg` |
-| 6 (B) | 5.6 | Gold hoop with glass pendant in the form of a youthful head (late 2nd–1st c. BCE) | Hoop holding a dark-faced head pendant with pinkish hair; small | `greek/07_hellenistic/jewellery/met_243445_Gold_hoop_with_glass_pendant_in_the_form_of_a_youthful_head.jpg` |
-| 5 (C) | 4.3 | Gilt terracotta necklace (3rd c. BCE, South Italian) | Small crescent of leaf-shaped gilt beads, tiny in frame on white | `greek/07_hellenistic/terracotta/met_248629_Gilt_terracotta_necklace.jpg` |
-| 4 (C) | 5.7 | Gold necklaces, pendants and ring set with garnets and amethysts (2nd c. BCE) | Black-and-white archive photograph of a jewellery group on white with museum stamp; informative but low-res look and flat tonality | `greek/07_hellenistic/gold_silver_ivory/met_251346_Gold_ring_set_with_garnets_and_amethysts.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.3 | Gold earring in the form of a dove (2nd c. BCE) | Hoop earring terminating in a finely granulated dove, light grey backdrop, crisp specular detail; strong composition | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_251825_Gold_earring_in_the_form_of_a_dove.jpg` |
+| 8 (A) | 4.1 | Gold pendant in the form of a vase (2nd c. BCE) | Miniature gold amphora with chain suspension, well centred and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/gold_silver_ivory/met_246710_Gold_pendant_in_the_form_of_a_vase.jpg` |
+| 7 (B) | 4.1 | Pair of gold earrings with gazelle heads (3rd c. BCE) | Two hoop earrings ending in animal heads; delicate, small in frame | heritage-and-tradition, craftsmanship-and-quality, teamwork-and-community | `greek/07_hellenistic/gold_silver_ivory/met_242898_Gold_earring_with_head_of_a_gazelle.jpg` |
+| 7 (B) | 4.3 | Gold pendant with garnet and three gold tassels (3rd c. BCE) | Garnet drop with three beaded gold pendants laid out on pale ground; delicate | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_248634_Gold_pendant_with_garnet_and_three_gold_tassels.jpg` |
+| 7 (B) | 2.0 | Gold earring with head of an antelope (3rd–2nd c. BCE) | Twisted-rope hoop ending in a modelled antelope head on blue-grey ground; sharp, small subject | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/gold_silver_ivory/met_256136_Gold_earring_with_head_of_an_antelope.jpg` |
+| 6 (B) | 2.2 | Gold earring with winged figure (3rd–2nd c. BCE) | Single hoop with tiny winged Eros; blue-tinged background, small | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_242935_Gold_earring_with_winged_figure.jpg` |
+| 6 (B) | 2.0 | Gold earring with figure (3rd–2nd c. BCE) | Hoop with tiny figure terminal; modest detail | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_242943_Gold_earring_with_figure.jpg` |
+| 6 (B) | 2.1 | Gold earring with figure (3rd–2nd c. BCE) | Similar hoop earring with different terminal; modest detail | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_242944_Gold_earring_with_figure.jpg` |
+| 6 (B) | 5.2 | Gold earring with glass pendant in the form of a club (4th–1st c. BCE) | Gold hoop with iridescent blue-green drop; small but sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/jewellery/met_243440_Gold_earring_with_glass_pendant_in_the_form_of_a_club.jpg` |
+| 6 (B) | 5.6 | Gold hoop with glass pendant in the form of a youthful head (late 2nd–1st c. BCE) | Hoop holding a dark-faced head pendant with pinkish hair; small | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/jewellery/met_243445_Gold_hoop_with_glass_pendant_in_the_form_of_a_youthful_head.jpg` |
+| 5 (C) | 4.3 | Gilt terracotta necklace (3rd c. BCE, South Italian) | Small crescent of leaf-shaped gilt beads, tiny in frame on white | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_248629_Gilt_terracotta_necklace.jpg` |
+| 4 (C) | 5.7 | Gold necklaces, pendants and ring set with garnets and amethysts (2nd c. BCE) | Black-and-white archive photograph of a jewellery group on white with museum stamp; informative but low-res look and flat tonality | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/07_hellenistic/gold_silver_ivory/met_251346_Gold_ring_set_with_garnets_and_amethysts.jpg` |
 
 ### greek/07_hellenistic/lamps
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.8 | Terracotta lamp in the form of an elephant's head (3rd c. BCE) | Moulded lamp with trunk as nozzle and ring handle, soot marks; side view, plain background | `greek/07_hellenistic/portraits_thinkers/met_252883_Terracotta_lamp_in_the_form_of_an_elephant_s_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.8 | Terracotta lamp in the form of an elephant's head (3rd c. BCE) | Moulded lamp with trunk as nozzle and ring handle, soot marks; side view, plain background | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_252883_Terracotta_lamp_in_the_form_of_an_elephant_s_head.jpg` |
 
 ### greek/07_hellenistic/pottery
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.6 | Polychrome terracotta head vase (ca. 4th–3rd c. BCE, Italic, Canosa) | Female head vessel with two small heads on top, painted reds and pinks; Italic production influenced by Greek models | `greek/07_hellenistic/portraits_thinkers/met_912990_Polychrome_terracotta_head_vase.jpg` |
-| 5 (C) | 5.2 | Terracotta amphora handle with Rhodian stamp (late 2nd c. BCE) | Stamped handle showing inscription seal; plain study view, useful for trade/dating documentation | `greek/07_hellenistic/other/met_241972_Terracotta_amphora_handle_with_stamp.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.6 | Polychrome terracotta head vase (ca. 4th–3rd c. BCE, Italic, Canosa) | Female head vessel with two small heads on top, painted reds and pinks; Italic production influenced by Greek models | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_912990_Polychrome_terracotta_head_vase.jpg` |
+| 5 (C) | 5.2 | Terracotta amphora handle with Rhodian stamp (late 2nd c. BCE) | Stamped handle showing inscription seal; plain study view, useful for trade/dating documentation | heritage-and-tradition, wisdom-and-learning, trade-and-value | `greek/07_hellenistic/other/met_241972_Terracotta_amphora_handle_with_stamp.jpg` |
 
 ### greek/07_hellenistic/sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.7 | Limestone head of Apollo (Cypriot) | Curly-haired head with wreath, almond eyes, grey studio background; strong 3/4 composition | `greek/07_hellenistic/portraits_thinkers/met_242389_Limestone_head_of_Apollo.jpg` |
-| 8 (A) | 7.0 | Terracotta head of Dionysos (1st c. BCE, Greek or Roman) | Bearded god with ivy/vine crown, strongly modelled, grey background; sharp and expressive | `greek/07_hellenistic/portraits_thinkers/met_248106_Terracotta_head_of_Dionysos.jpg` |
-| 8 (A) | 5.6 | Small marble statue of an athlete (3rd–2nd c. BCE) | Nude youth with missing limbs, contrapposto, clean warm grey backdrop; elegant | `greek/07_hellenistic/sculpture/met_250541_Small_marble_statue_of_an_athlete.jpg` |
-| 7 (B) | 4.1 | Wood roundel with a bust of Dionysos (2nd c. BCE) | Rare dark waterlogged-wood relief bust, youthful face and drapery, plain grey background | `greek/07_hellenistic/other/met_256902_Wood_roundel_with_a_bust_of_Dionysos.jpg` |
-| 7 (B) | 3.6 | Faience appliqué with a bust of Dionysos (3rd–1st c. BCE) | Small pale bust with curly hair and drapery; neutral lilac backdrop, subtle detail | `greek/07_hellenistic/portraits_thinkers/met_257518_Faience_appliqu_with_a_bust_of_Dionysos.jpg` |
-| 7 (B) | 4.9 | Marble right hand and forearm (ca. 300 BCE, Pentelic) | Large fragment of a statue's arm and hand with a held object, grey gradient backdrop; clean and detailed | `greek/07_hellenistic/sculpture/met_254989_Marble_right_hand_and_forearm.jpg` |
-| 7 (B) | 3.4 | Marble head of a woman (ca. 2nd c. BCE, from Egypt) | Beige marble head with tilted pose and waved hair; weathered, soft lighting | `greek/07_hellenistic/sculpture/met_330010_Marble_head_of_a_woman.jpg` |
-| 6 (B) | 8.1 | Limestone inscribed relief (3rd c. BCE, Cypriot) | Broken votive relief with standing and seated figures above an inscription; chipped, soft lighting | `greek/07_hellenistic/portraits_thinkers/met_241924_Limestone_inscribed_relief.jpg` |
-| 6 (B) | 4.9 | Limestone stele with the head of Hathor (2nd quarter 3rd c. BCE) | Hybrid Egyptian-Greek stele showing Hathor head with curled locks; pitted base, small | `greek/07_hellenistic/portraits_thinkers/met_242027_Limestone_stele_shaft_with_the_head_of_Hathor.jpg` |
-| 5 (C) | 8.3 | Limestone votive figurine with inscription (3rd–2nd c. BCE, Cypriot) | Crude columnar figure with incised Greek text, weathered, neutral backdrop | `greek/07_hellenistic/other/met_241991_Limestone_votive_figurine.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Limestone head of Apollo (Cypriot) | Curly-haired head with wreath, almond eyes, grey studio background; strong 3/4 composition | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_242389_Limestone_head_of_Apollo.jpg` |
+| 8 (A) | 7.0 | Terracotta head of Dionysos (1st c. BCE, Greek or Roman) | Bearded god with ivy/vine crown, strongly modelled, grey background; sharp and expressive | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_248106_Terracotta_head_of_Dionysos.jpg` |
+| 8 (A) | 5.6 | Small marble statue of an athlete (3rd–2nd c. BCE) | Nude youth with missing limbs, contrapposto, clean warm grey backdrop; elegant | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/07_hellenistic/sculpture/met_250541_Small_marble_statue_of_an_athlete.jpg` |
+| 7 (B) | 4.1 | Wood roundel with a bust of Dionysos (2nd c. BCE) | Rare dark waterlogged-wood relief bust, youthful face and drapery, plain grey background | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/other/met_256902_Wood_roundel_with_a_bust_of_Dionysos.jpg` |
+| 7 (B) | 3.6 | Faience appliqué with a bust of Dionysos (3rd–1st c. BCE) | Small pale bust with curly hair and drapery; neutral lilac backdrop, subtle detail | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_257518_Faience_appliqu_with_a_bust_of_Dionysos.jpg` |
+| 7 (B) | 4.9 | Marble right hand and forearm (ca. 300 BCE, Pentelic) | Large fragment of a statue's arm and hand with a held object, grey gradient backdrop; clean and detailed | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/sculpture/met_254989_Marble_right_hand_and_forearm.jpg` |
+| 7 (B) | 3.4 | Marble head of a woman (ca. 2nd c. BCE, from Egypt) | Beige marble head with tilted pose and waved hair; weathered, soft lighting | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/sculpture/met_330010_Marble_head_of_a_woman.jpg` |
+| 6 (B) | 8.1 | Limestone inscribed relief (3rd c. BCE, Cypriot) | Broken votive relief with standing and seated figures above an inscription; chipped, soft lighting | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_241924_Limestone_inscribed_relief.jpg` |
+| 6 (B) | 4.9 | Limestone stele with the head of Hathor (2nd quarter 3rd c. BCE) | Hybrid Egyptian-Greek stele showing Hathor head with curled locks; pitted base, small | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/07_hellenistic/portraits_thinkers/met_242027_Limestone_stele_shaft_with_the_head_of_Hathor.jpg` |
+| 5 (C) | 8.3 | Limestone votive figurine with inscription (3rd–2nd c. BCE, Cypriot) | Crude columnar figure with incised Greek text, weathered, neutral backdrop | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/other/met_241991_Limestone_votive_figurine.jpg` |
 
 ### greek/07_hellenistic/terracotta
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.0 | Terracotta statuette of a draped woman (3rd c. BCE, Boeotian, Tanagra type) | Elegant figure in orange-red mantle with traces of pigment, crisp studio shot | `greek/07_hellenistic/terracotta/met_247890_Terracotta_statuette_of_a_draped_woman.jpg` |
-| 9 (A) | 6.3 | Terracotta statuette of a woman (late 3rd–2nd c. BCE, South Italian, Taranto) | Dynamic dancing figure with extended arm and painted polychrome drapery; sharp and atmospheric | `greek/07_hellenistic/terracotta/met_248792_Terracotta_statuette_of_a_woman.jpg` |
-| 9 (A) | 5.8 | Terracotta statuette of a nude woman (3rd c. BCE, South Italian, Taranto) | Nude figure with red hair and pigment traces, modest pose; very well lit, crisp | `greek/07_hellenistic/terracotta/met_248794_Terracotta_statuette_of_a_nude_woman.jpg` |
-| 9 (A) | 3.7 | Terracotta group of women seated around a well head (2nd half of 4th c. BCE, Tarentine) | Painted red and yellow figures with dishes balanced on heads, vivid and sharp group; rare genre scene | `greek/07_hellenistic/terracotta/met_257999_Terracotta_group_of_women_seated_around_a_well_head.jpg` |
-| 8 (A) | 4.2 | Terracotta head of a woman (late 4th c. BCE, Boeotian) | Head with elaborate hairstyle and surviving pigment/gesso, blue-grey background; sharp and expressive | `greek/07_hellenistic/portraits_thinkers/met_330008_Terracotta_head.jpg` |
-| 8 (A) | 6.3 | Terracotta head of a woman (3rd c. BCE, Attic) | Idealised head with wavy hair and tilted face, warm orange clay, clean grey backdrop; sharp | `greek/07_hellenistic/terracotta/met_255612_Terracotta_head_of_a_woman.jpg` |
-| 7 (B) | 3.0 | Terracotta statuette of a woman (3rd c. BCE, Cypriot) | Standing draped woman with hat, pale surface on black-to-grey gradient; centred, clean | `greek/07_hellenistic/terracotta/met_241283_Terracotta_statuette_of_a_woman.jpg` |
-| 7 (B) | 5.8 | Terracotta head of a man (3rd–2nd c. BCE, South Italian) | Wild-haired head, perhaps a satyr or theatrical figure, weathered surface, grey backdrop | `greek/07_hellenistic/terracotta/met_248397_Terracotta_head_of_a_man.jpg` |
-| 7 (B) | 3.0 | Terracotta statuette of a dwarf (2nd c. BCE) | Grotesque standing figure with open mouth, typical Hellenistic taste for realism; clean studio shot | `greek/07_hellenistic/terracotta/met_257558_Terracotta_statuette_of_a_dwarf.jpg` |
-| 4 (C) | 5.6 | Terracotta statuette base (3rd c. BCE, South Italian) | Plain drum-shaped base, low interest on grey gradient | `greek/07_hellenistic/terracotta/met_248618_Terracotta_statuette_base.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Terracotta statuette of a draped woman (3rd c. BCE, Boeotian, Tanagra type) | Elegant figure in orange-red mantle with traces of pigment, crisp studio shot | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/07_hellenistic/terracotta/met_247890_Terracotta_statuette_of_a_draped_woman.jpg` |
+| 9 (A) | 6.3 | Terracotta statuette of a woman (late 3rd–2nd c. BCE, South Italian, Taranto) | Dynamic dancing figure with extended arm and painted polychrome drapery; sharp and atmospheric | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/terracotta/met_248792_Terracotta_statuette_of_a_woman.jpg` |
+| 9 (A) | 5.8 | Terracotta statuette of a nude woman (3rd c. BCE, South Italian, Taranto) | Nude figure with red hair and pigment traces, modest pose; very well lit, crisp | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/07_hellenistic/terracotta/met_248794_Terracotta_statuette_of_a_nude_woman.jpg` |
+| 9 (A) | 3.7 | Terracotta group of women seated around a well head (2nd half of 4th c. BCE, Tarentine) | Painted red and yellow figures with dishes balanced on heads, vivid and sharp group; rare genre scene | heritage-and-tradition, dialogue-and-collaboration, wisdom-and-learning | `greek/07_hellenistic/terracotta/met_257999_Terracotta_group_of_women_seated_around_a_well_head.jpg` |
+| 8 (A) | 4.2 | Terracotta head of a woman (late 4th c. BCE, Boeotian) | Head with elaborate hairstyle and surviving pigment/gesso, blue-grey background; sharp and expressive | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_330008_Terracotta_head.jpg` |
+| 8 (A) | 6.3 | Terracotta head of a woman (3rd c. BCE, Attic) | Idealised head with wavy hair and tilted face, warm orange clay, clean grey backdrop; sharp | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_255612_Terracotta_head_of_a_woman.jpg` |
+| 7 (B) | 3.0 | Terracotta statuette of a woman (3rd c. BCE, Cypriot) | Standing draped woman with hat, pale surface on black-to-grey gradient; centred, clean | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_241283_Terracotta_statuette_of_a_woman.jpg` |
+| 7 (B) | 5.8 | Terracotta head of a man (3rd–2nd c. BCE, South Italian) | Wild-haired head, perhaps a satyr or theatrical figure, weathered surface, grey backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_248397_Terracotta_head_of_a_man.jpg` |
+| 7 (B) | 3.0 | Terracotta statuette of a dwarf (2nd c. BCE) | Grotesque standing figure with open mouth, typical Hellenistic taste for realism; clean studio shot | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_257558_Terracotta_statuette_of_a_dwarf.jpg` |
+| 4 (C) | 5.6 | Terracotta statuette base (3rd c. BCE, South Italian) | Plain drum-shaped base, low interest on grey gradient | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/terracotta/met_248618_Terracotta_statuette_base.jpg` |
 
 ### greek/07_hellenistic/vases
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.9 | Terracotta Hadra hydria (late 3rd c. BCE, Ptolemaic) | Water jar with painted floral band and subtle polychrome, clean studio view | `greek/07_hellenistic/vases/met_245550_Terracotta_Hadra_hydria_water_jar.jpg` |
-| 8 (A) | 4.5 | Terracotta relief from a funnel vase (late 3rd–early 2nd c. BCE) | Dynamic horseman and fallen warrior in relief, detailed and rare combat scene; sharp | `greek/07_hellenistic/vases/met_248736_Terracotta_relief_probably_from_a_funnel_vase.jpg` |
-| 8 (A) | 3.6 | Pyxis (ca. 300 BCE, South Italian) | Small round lidded vessel with red-figure scrolls and spirals, glossy black; vivid and sharp | `greek/07_hellenistic/vases/met_255267_Pyxis.jpg` |
-| 7 (B) | 4.7 | Terracotta Hadra hydria (3rd c. BCE, Ptolemaic) | One-handled jar with red wavy-line band, warm clay; clean, slightly plain | `greek/07_hellenistic/vases/met_245574_Terracotta_Hadra_hydria_water_jar.jpg` |
-| 7 (B) | 4.1 | Terracotta pilgrim flask (3rd–2nd c. BCE, South Italian) | Round flat flask with reddish face and black rim, three feet; clean | `greek/07_hellenistic/vases/met_247397_Terracotta_pilgrim_flask.jpg` |
-| 7 (B) | 4.4 | Terracotta feeding bottle (3rd c. BCE) | Spouted jug with painted stripes and palmettes, beige clay; clean, plain | `greek/07_hellenistic/vases/met_255330_Terracotta_feeding_bottle.jpg` |
-| 7 (B) | 7.0 | Terracotta phiale, libation bowl (3rd–2nd c. BCE, South Italian) | Dark glossy shallow bowl with dense relief rosette/animal frieze seen from above; atmospheric | `greek/07_hellenistic/vases/met_256781_Terracotta_phiale_libation_bowl.jpg` |
-| 6 (B) | 5.0 | Terracotta Hadra hydria (3rd c. BCE, Alexandria) | Pale chalky surface with faint painting, soft grey backdrop; low contrast | `greek/07_hellenistic/vases/met_245584_Terracotta_Hadra_hydria_water_jar.jpg` |
-| 6 (B) | 5.2 | Terracotta Megarian bowl (2nd c. BCE, Boeotian) | Dark relief-decorated hemispherical bowl, chipped; grey on grey, modest contrast | `greek/07_hellenistic/vases/met_253356_Terracotta_Megarian_bowl.jpg` |
-| 5 (C) | 2.6 | Terracotta Hadra hydria (ca. 220 BCE, Ptolemaic) | Black-and-white archival photo with palmette decoration; flat, lacks colour | `greek/07_hellenistic/vases/met_245547_Terracotta_Hadra_hydria_water_jar.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.9 | Terracotta Hadra hydria (late 3rd c. BCE, Ptolemaic) | Water jar with painted floral band and subtle polychrome, clean studio view | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_245550_Terracotta_Hadra_hydria_water_jar.jpg` |
+| 8 (A) | 4.5 | Terracotta relief from a funnel vase (late 3rd–early 2nd c. BCE) | Dynamic horseman and fallen warrior in relief, detailed and rare combat scene; sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_248736_Terracotta_relief_probably_from_a_funnel_vase.jpg` |
+| 8 (A) | 3.6 | Pyxis (ca. 300 BCE, South Italian) | Small round lidded vessel with red-figure scrolls and spirals, glossy black; vivid and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/07_hellenistic/vases/met_255267_Pyxis.jpg` |
+| 7 (B) | 4.7 | Terracotta Hadra hydria (3rd c. BCE, Ptolemaic) | One-handled jar with red wavy-line band, warm clay; clean, slightly plain | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_245574_Terracotta_Hadra_hydria_water_jar.jpg` |
+| 7 (B) | 4.1 | Terracotta pilgrim flask (3rd–2nd c. BCE, South Italian) | Round flat flask with reddish face and black rim, three feet; clean | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_247397_Terracotta_pilgrim_flask.jpg` |
+| 7 (B) | 4.4 | Terracotta feeding bottle (3rd c. BCE) | Spouted jug with painted stripes and palmettes, beige clay; clean, plain | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_255330_Terracotta_feeding_bottle.jpg` |
+| 7 (B) | 7.0 | Terracotta phiale, libation bowl (3rd–2nd c. BCE, South Italian) | Dark glossy shallow bowl with dense relief rosette/animal frieze seen from above; atmospheric | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_256781_Terracotta_phiale_libation_bowl.jpg` |
+| 6 (B) | 5.0 | Terracotta Hadra hydria (3rd c. BCE, Alexandria) | Pale chalky surface with faint painting, soft grey backdrop; low contrast | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_245584_Terracotta_Hadra_hydria_water_jar.jpg` |
+| 6 (B) | 5.2 | Terracotta Megarian bowl (2nd c. BCE, Boeotian) | Dark relief-decorated hemispherical bowl, chipped; grey on grey, modest contrast | heritage-and-tradition, trade-and-value, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_253356_Terracotta_Megarian_bowl.jpg` |
+| 5 (C) | 2.6 | Terracotta Hadra hydria (ca. 220 BCE, Ptolemaic) | Black-and-white archival photo with palmette decoration; flat, lacks colour | heritage-and-tradition, craftsmanship-and-quality | `greek/07_hellenistic/vases/met_245547_Terracotta_Hadra_hydria_water_jar.jpg` |
 
 ## greek / 08_roman_greece
 
 
 ### greek/08_roman_greece/bronze
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.8 | Bronze statuette of Hermes seated on a rock (1st–2nd c. CE, Roman) | Nude seated god after Lysippan type, dark bronze against light background; well exposed | `greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg` |
-| 8 (A) | 4.0 | Bronze water spout in form of a lion mask (Roman, one of a pair) | Green-patinated lion mask with open mouth spout, dark gradient; detailed and sharp | `greek/08_roman_greece/bronze/met_698259_Bronze_water_spout_in_the_form_of_a_lion_mask_one_of_a_pair.jpg` |
-| 7 (B) | 2.6 | Bronze herm (1st–2nd c. CE, Roman) | Bearded head on pillar with hat, wooden stand, grey background; good lighting | `greek/08_roman_greece/bronze/met_246691_Bronze_herm.jpg` |
-| 7 (B) | 4.0 | Bronze statuette of a satyr with an amphora (1st c. CE, Roman) | Green-patinated dynamic dancing satyr, white-blue backdrop; crisp | `greek/08_roman_greece/bronze/met_247970_Bronze_statuette_of_a_satyr_with_an_amphora.jpg` |
-| 7 (B) | 3.6 | Bronze herm (1st–2nd c. CE, Roman) | Dark bearded herm head with cap and square-cut beard; heavy patina, fairly sharp | `greek/08_roman_greece/bronze/met_250735_Bronze_herm.jpg` |
-| 7 (B) | 6.7 | Pair of bronze lion-mask water spouts (Roman) | Both masks shown side by side in green patina; near-duplicate of previous item | `greek/08_roman_greece/bronze/met_698260_Bronze_water_spout_in_the_form_of_a_lion_mask_one_of_a_pair.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.8 | Bronze statuette of Hermes seated on a rock (1st–2nd c. CE, Roman) | Nude seated god after Lysippan type, dark bronze against light background; well exposed | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg` |
+| 8 (A) | 4.0 | Bronze water spout in form of a lion mask (Roman, one of a pair) | Green-patinated lion mask with open mouth spout, dark gradient; detailed and sharp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/bronze/met_698259_Bronze_water_spout_in_the_form_of_a_lion_mask_one_of_a_pair.jpg` |
+| 7 (B) | 2.6 | Bronze herm (1st–2nd c. CE, Roman) | Bearded head on pillar with hat, wooden stand, grey background; good lighting | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/bronze/met_246691_Bronze_herm.jpg` |
+| 7 (B) | 4.0 | Bronze statuette of a satyr with an amphora (1st c. CE, Roman) | Green-patinated dynamic dancing satyr, white-blue backdrop; crisp | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/bronze/met_247970_Bronze_statuette_of_a_satyr_with_an_amphora.jpg` |
+| 7 (B) | 3.6 | Bronze herm (1st–2nd c. CE, Roman) | Dark bearded herm head with cap and square-cut beard; heavy patina, fairly sharp | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/bronze/met_250735_Bronze_herm.jpg` |
+| 7 (B) | 6.7 | Pair of bronze lion-mask water spouts (Roman) | Both masks shown side by side in green patina; near-duplicate of previous item | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/bronze/met_698260_Bronze_water_spout_in_the_form_of_a_lion_mask_one_of_a_pair.jpg` |
 
 ### greek/08_roman_greece/coins
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 4 (C) | 3.7 | Orichalcum sestertius of Alexander Severus (222–235 CE) | Worn Roman coin small in frame; poor relevance to Greek theme, misfiled under Hellenistic thinkers | `greek/08_roman_greece/coins/met_248064_Orichalcum_sestertius_of_Alexander_Severus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4 (C) | 3.7 | Orichalcum sestertius of Alexander Severus (222–235 CE) | Worn Roman coin small in frame; poor relevance to Greek theme, misfiled under Hellenistic thinkers | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/08_roman_greece/coins/met_248064_Orichalcum_sestertius_of_Alexander_Severus.jpg` |
 
 ### greek/08_roman_greece/gems-and-rings
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.3 | Sardonyx cameo portrait of the Emperor Augustus (Roman, 1st c. CE) | Two-layer banded stone with white bust on dark ground; delicate, small in frame | `greek/08_roman_greece/gems-and-rings/met_254473_Sardonyx_cameo_portrait_of_the_Emperor_Augustus.jpg` |
-| 6 (B) | 2.6 | Onyx intaglio with incantation in Greek letters (2nd–3rd c. CE) | Translucent honey-coloured disc with inscribed magical text and symbols; low contrast, shows Greek script | `greek/08_roman_greece/gems_seals/met_249035_Onyx_intaglio_Incantation_in_Greek_letters.jpg` |
-| 5 (C) | 3.6 | Jasper hexagonal intaglio: standing Pan (2nd–3rd c. CE) | Dark prismatic gem with tiny engraved figure and letters; chipped, low contrast | `greek/08_roman_greece/gems_seals/met_253784_Jasper_hexagonal_intaglio_Standing_Pan.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.3 | Sardonyx cameo portrait of the Emperor Augustus (Roman, 1st c. CE) | Two-layer banded stone with white bust on dark ground; delicate, small in frame | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/08_roman_greece/gems-and-rings/met_254473_Sardonyx_cameo_portrait_of_the_Emperor_Augustus.jpg` |
+| 6 (B) | 2.6 | Onyx intaglio with incantation in Greek letters (2nd–3rd c. CE) | Translucent honey-coloured disc with inscribed magical text and symbols; low contrast, shows Greek script | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/gems_seals/met_249035_Onyx_intaglio_Incantation_in_Greek_letters.jpg` |
+| 5 (C) | 3.6 | Jasper hexagonal intaglio: standing Pan (2nd–3rd c. CE) | Dark prismatic gem with tiny engraved figure and letters; chipped, low contrast | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/gems_seals/met_253784_Jasper_hexagonal_intaglio_Standing_Pan.jpg` |
 
 ### greek/08_roman_greece/gold
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.8 | Gold statuette of Zeus Serapis (2nd c. CE, Roman) | Bright gold god with polos and raised hand, grey gradient background; lustrous and sharp | `greek/08_roman_greece/gold_silver_ivory/met_254785_Gold_statuette_of_Zeus_Serapis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.8 | Gold statuette of Zeus Serapis (2nd c. CE, Roman) | Bright gold god with polos and raised hand, grey gradient background; lustrous and sharp | heritage-and-tradition, leadership-and-vision, craftsmanship-and-quality | `greek/08_roman_greece/gold_silver_ivory/met_254785_Gold_statuette_of_Zeus_Serapis.jpg` |
 
 ### greek/08_roman_greece/ivory-and-bone
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.3 | Bone statuette of a draped woman (2nd–3rd c. CE, Greek or Roman) | Pale carved figure in himation on a dark-to-light gradient; clean, small | `greek/08_roman_greece/gold_silver_ivory/met_244074_Bone_statuette_of_a_draped_woman.jpg` |
-| 6 (B) | 4.0 | Bone hairpin with hand finial (1st c. BCE–1st c. CE) | Long slim pin ending in a hand, pale background; small subject in tall frame | `greek/08_roman_greece/gold_silver_ivory/met_252939_Bone_hairpin.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Bone statuette of a draped woman (2nd–3rd c. CE, Greek or Roman) | Pale carved figure in himation on a dark-to-light gradient; clean, small | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/gold_silver_ivory/met_244074_Bone_statuette_of_a_draped_woman.jpg` |
+| 6 (B) | 4.0 | Bone hairpin with hand finial (1st c. BCE–1st c. CE) | Long slim pin ending in a hand, pale background; small subject in tall frame | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/gold_silver_ivory/met_252939_Bone_hairpin.jpg` |
 
 ### greek/08_roman_greece/lamps
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Terracotta oil lamp with radiating decoration (1st c. BCE–1st c. CE) | Top-down view of lamp with rays and scrolls around discus; clean and symmetric | `greek/08_roman_greece/terracotta/met_241537_Terracotta_oil_lamp.jpg` |
-| 6 (B) | 4.7 | Terracotta oil lamp (1st c. BCE–1st c. CE) | Top-down view of a spouted lamp with filling hole, pale background; plain | `greek/08_roman_greece/terracotta/met_241536_Terracotta_oil_lamp.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Terracotta oil lamp with radiating decoration (1st c. BCE–1st c. CE) | Top-down view of lamp with rays and scrolls around discus; clean and symmetric | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/08_roman_greece/terracotta/met_241537_Terracotta_oil_lamp.jpg` |
+| 6 (B) | 4.7 | Terracotta oil lamp (1st c. BCE–1st c. CE) | Top-down view of a spouted lamp with filling hole, pale background; plain | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/terracotta/met_241536_Terracotta_oil_lamp.jpg` |
+
+### greek/08_roman_greece/mosaic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.7 | Roman mosaic of doves drinking from a bowl (Naples museum) | Framed mosaic photograph, symmetrical composition with vivid tesserae; Roman art, misfiled under birds | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/08_roman_greece/mosaic/cc0_MANNapoli_114281_birds_drinking_mosaic.jpg` |
 
 ### greek/08_roman_greece/portrait
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.5 | Marble portrait head of Emperor Constantine I (ca. 325–370 CE) | Large idealised imperial head, strong lighting and clean grey backdrop; superb quality though late Roman, misfiled under Hellenistic | `greek/08_roman_greece/portrait/met_252884_Marble_portrait_head_of_the_Emperor_Constantine_I.jpg` |
-| 9 (A) | 4.7 | Marble portrait bust of Severus Alexander (ca. 230–235 CE, Roman) | Boy-emperor bust with swathed drapery, dramatic dark background and rim lighting; excellent quality, Roman not Greek | `greek/08_roman_greece/portrait/met_258540_Marble_portrait_bust_of_Severus_Alexander.jpg` |
-| 8 (A) | 5.5 | Bronze portrait bust of a young boy (ca. 50–68 CE, Roman) | Dark patinated bust with Julio-Claudian hair, plain plinth, strong clean lighting | `greek/08_roman_greece/portrait/met_255215_Bronze_portrait_bust_of_a_young_boy.jpg` |
-| 8 (A) | 6.6 | Marble portrait head of a woman (early 3rd c. CE, Roman) | Severe face with close cap of hair, dark backdrop, good sculptural lighting | `greek/08_roman_greece/portrait/met_259248_Marble_portrait_head_of_a_woman.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.5 | Marble portrait head of Emperor Constantine I (ca. 325–370 CE) | Large idealised imperial head, strong lighting and clean grey backdrop; superb quality though late Roman, misfiled under Hellenistic | heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/portrait/met_252884_Marble_portrait_head_of_the_Emperor_Constantine_I.jpg` |
+| 9 (A) | 4.7 | Marble portrait bust of Severus Alexander (ca. 230–235 CE, Roman) | Boy-emperor bust with swathed drapery, dramatic dark background and rim lighting; excellent quality, Roman not Greek | heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/portrait/met_258540_Marble_portrait_bust_of_Severus_Alexander.jpg` |
+| 8 (A) | 5.5 | Bronze portrait bust of a young boy (ca. 50–68 CE, Roman) | Dark patinated bust with Julio-Claudian hair, plain plinth, strong clean lighting | heritage-and-tradition, wisdom-and-learning | `greek/08_roman_greece/portrait/met_255215_Bronze_portrait_bust_of_a_young_boy.jpg` |
+| 8 (A) | 6.6 | Marble portrait head of a woman (early 3rd c. CE, Roman) | Severe face with close cap of hair, dark backdrop, good sculptural lighting | heritage-and-tradition, wisdom-and-learning | `greek/08_roman_greece/portrait/met_259248_Marble_portrait_head_of_a_woman.jpg` |
 
 ### greek/08_roman_greece/portrait-epicurus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 10 (A) | 4.5 | Marble head of Epikouros (2nd c. CE, Roman copy of Hellenistic original, Pentelic) | Bearded philosopher with furrowed brow and long hair, dramatic dark background and raking light; outstanding clarity. Portrait of Epicurus, founder of Epicureanism (341–270 BCE) | `greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.5 | Marble head of Epikouros (2nd c. CE, Roman copy of Hellenistic original, Pentelic) | Bearded philosopher with furrowed brow and long hair, dramatic dark background and raking light; outstanding clarity. Portrait of Epicurus, founder of Epicureanism (341–270 BCE) | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg` |
 
 ### greek/08_roman_greece/sculpture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.6 | Marble head of an athlete (ca. 138–192 CE, Roman) | Youthful head with curly hair crown in Polykleitan tradition, mounted on pedestal; very clean and bright | `greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg` |
-| 9 (A) | 5.4 | Marble statue of Aphrodite (1st–2nd c. CE, Roman) | Complete white standing Venus with dolphin support, light backdrop, well exposed and iconic pose | `greek/08_roman_greece/sculpture/met_254697_Marble_statue_of_Aphrodite.jpg` |
-| 9 (A) | 6.3 | Statue of Dionysos leaning on a female figure ('Hope Dionysos') (27 BCE–68 CE, Roman) | Near-complete statue group with hunting boots and companion, strong composition and lighting; stand-out piece | `greek/08_roman_greece/sculpture/met_255973_Statue_of_Dionysos_leaning_on_a_female_figure_Hope_Dionysos.jpg` |
-| 8 (A) | 5.8 | Marble statue of a bearded Hercules (68–98 CE, Roman) | Full-length bearded hero with lion skin, island marble; clean three-quarter view on dark gradient | `greek/08_roman_greece/sculpture/met_247001_Marble_statue_of_a_bearded_Hercules.jpg` |
-| 8 (A) | 5.6 | Marble head of Athena (ca. 27 BCE–68 CE, Roman, archaizing) | Archaizing smiling face with diadem; island marble, clean grey backdrop | `greek/08_roman_greece/sculpture/met_248642_Marble_head_of_Athena.jpg` |
-| 8 (A) | 5.9 | Marble head of Herakles (1st–2nd c. CE, Roman) | Heavily bearded heroic head with curls, warm grey backdrop; strong 3/4 view | `greek/08_roman_greece/sculpture/met_250678_Marble_head_of_Herakles.jpg` |
-| 8 (A) | 5.0 | Marble head of a god, probably Dionysos (1st–2nd c. CE, Roman) | Bearded head with fillet and ivy, dark gradient background; crisp | `greek/08_roman_greece/sculpture/met_251347_Marble_head_of_a_god_probably_Dionysos.jpg` |
-| 8 (A) | 5.8 | Marble head of Herakles (1st c. CE, Roman, Parian?) | Bearded curly-haired hero, warm marble, grey gradient background; good detail | `greek/08_roman_greece/sculpture/met_252932_Marble_head_of_Herakles.jpg` |
-| 8 (A) | 5.3 | Marble statue of Aphrodite, the so-called Venus Genetrix (Roman copy of 5th c. BCE type) | Standing draped goddess with clinging chiton, headless; strong composition on plinth | `greek/08_roman_greece/sculpture/met_253372_Marble_statue_of_Aphrodite_the_so_called_Venus_Genetrix.jpg` |
-| 8 (A) | 6.8 | Marble relief with a dancing maenad (ca. 27 BCE–14 CE, Roman, Pentelic) | Tall relief panel with swirling drapery, rosy marble; neoclassical Augustan work after Greek models | `greek/08_roman_greece/sculpture/met_253483_Marble_relief_with_a_dancing_maenad.jpg` |
-| 8 (A) | 5.1 | Marble female herm (1st c. CE, Roman, Hellenistic style) | Idealised female head with centre-parted hair and traces of pigment, clean grey backdrop | `greek/08_roman_greece/sculpture/met_254498_Marble_female_herm.jpg` |
-| 8 (A) | 4.9 | Marble statue of the so-called Stephanos Athlete (late 1st c. BCE–1st c. CE, Roman) | Nude youth in Classicizing pose on a plinth, clean studio shot, whiter marble | `greek/08_roman_greece/sculpture/met_255120_Marble_statue_of_the_so_called_Stephanos_Athlete.jpg` |
-| 8 (A) | 5.0 | Marble head of Zeus Ammon (ca. 120–160 CE, Roman) | Bearded god with ram's horns above ears and rippling curls; excellent detail, grey backdrop | `greek/08_roman_greece/sculpture/met_257864_Marble_head_of_Zeus_Ammon.jpg` |
-| 7 (B) | 5.2 | Marble statue of the so-called Apollo Lykeios (130–161 CE, Roman) | Headless nude youth leaning on tree stump, copy after a 4th-c. BCE Greek original; warm marble backdrop reduces contrast | `greek/08_roman_greece/sculpture/met_247002_Marble_statue_of_the_so_called_Apollo_Lykeios.jpg` |
-| 7 (B) | 5.9 | Marble statue of Herakles seated on a rock (1st–2nd c. CE, Roman) | Fragmentary seated torso on rocky base, grey backdrop; low contrast but readable | `greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg` |
-| 7 (B) | 5.7 | Marble relief with Herakles carrying the Erymanthian Boar (Roman) | Fragmentary relief of the hero's fourth labour, legible and clean; fragmented edge | `greek/08_roman_greece/sculpture/met_248739_Marble_relief_with_Herakles_carrying_the_Erymanthian_Boar.jpg` |
-| 7 (B) | 5.4 | Marble statue of Aphrodite crouching and arranging her hair (Roman copy of a Hellenistic type) | Torso of crouching goddess, side view on mid-grey; fragmentary but readable | `greek/08_roman_greece/sculpture/met_255430_Marble_statue_of_Aphrodite_crouching_and_arranging_her_hair.jpg` |
-| 7 (B) | 5.5 | Marble statue of Dionysus (torso) (1st–2nd c. CE, Roman) | White torso with sash across chest, plain grey background; clean | `greek/08_roman_greece/sculpture/met_256879_Marble_statue_of_Dionysus.jpg` |
-| 7 (B) | 5.7 | Marble head of Athena, the so-called Athena Medici (ca. 138–192 CE, Roman) | Mask-like head with damaged nose and helmet remnants; pale, flat lighting | `greek/08_roman_greece/sculpture/met_258077_Marble_head_of_Athena_The_so_called_Athena_Medici.jpg` |
-| 7 (B) | 2.9 | Marble torso of Aphrodite (1st–2nd c. CE) | Chest of goddess with missing arms, blue-grey backdrop; fine surface, tight crop | `greek/08_roman_greece/sculpture/met_329991_Marble_torso_of_Aphrodite.jpg` |
-| 6 (B) | 5.9 | Greywacke head of a satyr (1st c. CE, Roman) | Dark stone head with wavy hair seen from above, pale backdrop; unusual angle and material | `greek/08_roman_greece/sculpture/met_251348_Greywacke_head_of_a_satyr.jpg` |
-| 6 (B) | 6.4 | Marble torso of Eros (1st–2nd c. CE, Roman) | Weathered reddish torso on a rod mount; soft, low contrast | `greek/08_roman_greece/sculpture/met_257633_Marble_torso_of_Eros.jpg` |
-| 5 (C) | 2.7 | Marble statuette of Aphrodite Anadyomene (1st c. CE) | Black-and-white archive photo of a torso on a stand, tilted scan with dark borders | `greek/08_roman_greece/sculpture/met_248145_Marble_statuette_of_Aphrodite_Anadyomene_rising.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.6 | Marble head of an athlete (ca. 138–192 CE, Roman) | Youthful head with curly hair crown in Polykleitan tradition, mounted on pedestal; very clean and bright | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg` |
+| 9 (A) | 5.4 | Marble statue of Aphrodite (1st–2nd c. CE, Roman) | Complete white standing Venus with dolphin support, light backdrop, well exposed and iconic pose | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_254697_Marble_statue_of_Aphrodite.jpg` |
+| 9 (A) | 6.3 | Statue of Dionysos leaning on a female figure ('Hope Dionysos') (27 BCE–68 CE, Roman) | Near-complete statue group with hunting boots and companion, strong composition and lighting; stand-out piece | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/sculpture/met_255973_Statue_of_Dionysos_leaning_on_a_female_figure_Hope_Dionysos.jpg` |
+| 8 (A) | 5.8 | Marble statue of a bearded Hercules (68–98 CE, Roman) | Full-length bearded hero with lion skin, island marble; clean three-quarter view on dark gradient | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_247001_Marble_statue_of_a_bearded_Hercules.jpg` |
+| 8 (A) | 5.6 | Marble head of Athena (ca. 27 BCE–68 CE, Roman, archaizing) | Archaizing smiling face with diadem; island marble, clean grey backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/sculpture/met_248642_Marble_head_of_Athena.jpg` |
+| 8 (A) | 5.9 | Marble head of Herakles (1st–2nd c. CE, Roman) | Heavily bearded heroic head with curls, warm grey backdrop; strong 3/4 view | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_250678_Marble_head_of_Herakles.jpg` |
+| 8 (A) | 5.0 | Marble head of a god, probably Dionysos (1st–2nd c. CE, Roman) | Bearded head with fillet and ivy, dark gradient background; crisp | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_251347_Marble_head_of_a_god_probably_Dionysos.jpg` |
+| 8 (A) | 5.8 | Marble head of Herakles (1st c. CE, Roman, Parian?) | Bearded curly-haired hero, warm marble, grey gradient background; good detail | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_252932_Marble_head_of_Herakles.jpg` |
+| 8 (A) | 5.3 | Marble statue of Aphrodite, the so-called Venus Genetrix (Roman copy of 5th c. BCE type) | Standing draped goddess with clinging chiton, headless; strong composition on plinth | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_253372_Marble_statue_of_Aphrodite_the_so_called_Venus_Genetrix.jpg` |
+| 8 (A) | 6.8 | Marble relief with a dancing maenad (ca. 27 BCE–14 CE, Roman, Pentelic) | Tall relief panel with swirling drapery, rosy marble; neoclassical Augustan work after Greek models | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/sculpture/met_253483_Marble_relief_with_a_dancing_maenad.jpg` |
+| 8 (A) | 5.1 | Marble female herm (1st c. CE, Roman, Hellenistic style) | Idealised female head with centre-parted hair and traces of pigment, clean grey backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_254498_Marble_female_herm.jpg` |
+| 8 (A) | 4.9 | Marble statue of the so-called Stephanos Athlete (late 1st c. BCE–1st c. CE, Roman) | Nude youth in Classicizing pose on a plinth, clean studio shot, whiter marble | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/08_roman_greece/sculpture/met_255120_Marble_statue_of_the_so_called_Stephanos_Athlete.jpg` |
+| 8 (A) | 5.0 | Marble head of Zeus Ammon (ca. 120–160 CE, Roman) | Bearded god with ram's horns above ears and rippling curls; excellent detail, grey backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/sculpture/met_257864_Marble_head_of_Zeus_Ammon.jpg` |
+| 7 (B) | 5.2 | Marble statue of the so-called Apollo Lykeios (130–161 CE, Roman) | Headless nude youth leaning on tree stump, copy after a 4th-c. BCE Greek original; warm marble backdrop reduces contrast | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_247002_Marble_statue_of_the_so_called_Apollo_Lykeios.jpg` |
+| 7 (B) | 5.9 | Marble statue of Herakles seated on a rock (1st–2nd c. CE, Roman) | Fragmentary seated torso on rocky base, grey backdrop; low contrast but readable | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg` |
+| 7 (B) | 5.7 | Marble relief with Herakles carrying the Erymanthian Boar (Roman) | Fragmentary relief of the hero's fourth labour, legible and clean; fragmented edge | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_248739_Marble_relief_with_Herakles_carrying_the_Erymanthian_Boar.jpg` |
+| 7 (B) | 5.4 | Marble statue of Aphrodite crouching and arranging her hair (Roman copy of a Hellenistic type) | Torso of crouching goddess, side view on mid-grey; fragmentary but readable | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_255430_Marble_statue_of_Aphrodite_crouching_and_arranging_her_hair.jpg` |
+| 7 (B) | 5.5 | Marble statue of Dionysus (torso) (1st–2nd c. CE, Roman) | White torso with sash across chest, plain grey background; clean | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/sculpture/met_256879_Marble_statue_of_Dionysus.jpg` |
+| 7 (B) | 5.7 | Marble head of Athena, the so-called Athena Medici (ca. 138–192 CE, Roman) | Mask-like head with damaged nose and helmet remnants; pale, flat lighting | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/sculpture/met_258077_Marble_head_of_Athena_The_so_called_Athena_Medici.jpg` |
+| 7 (B) | 2.9 | Marble torso of Aphrodite (1st–2nd c. CE) | Chest of goddess with missing arms, blue-grey backdrop; fine surface, tight crop | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_329991_Marble_torso_of_Aphrodite.jpg` |
+| 6 (B) | 5.9 | Greywacke head of a satyr (1st c. CE, Roman) | Dark stone head with wavy hair seen from above, pale backdrop; unusual angle and material | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/sculpture/met_251348_Greywacke_head_of_a_satyr.jpg` |
+| 6 (B) | 6.4 | Marble torso of Eros (1st–2nd c. CE, Roman) | Weathered reddish torso on a rod mount; soft, low contrast | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_257633_Marble_torso_of_Eros.jpg` |
+| 5 (C) | 2.7 | Marble statuette of Aphrodite Anadyomene (1st c. CE) | Black-and-white archive photo of a torso on a stand, tilted scan with dark borders | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_248145_Marble_statuette_of_Aphrodite_Anadyomene_rising.jpg` |
 
 ### greek/08_roman_greece/site-photograph
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.2 | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | Standing Corinthian columns and a fallen-architrave column on open ground, sharp and dramatic; temple completed under Hadrian | `greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg` |
-| 8 (A) | 6.6 | Arch of Hadrian, Athens (salted paper print, early 1850s) | Frontal view of the gateway with Corinthian columns of the Olympieion behind; good sharpness | `greek/08_roman_greece/site-photograph/met_814617_Acropolis_Athens_Greece.jpg` |
-| 6 (B) | 4.6 | Two tall Corinthian columns, catalogued as 'Temple of Bacchus', Athens (daguerreotype, 1842) | Slender columns with capitals, probably the Olympieion (identification uncertain); narrow plate with silvery tone | `greek/08_roman_greece/site-photograph/met_702994_Temple_of_Bacchus_Athens_53_Athe_nes_1842_Temple_de_Bacchus.jpg` |
-| 6 (B) | 5.2 | Capital, Greco-Roman Theatre, Miletus (daguerreotype-style plate, 1843) | Dark plate showing a carved capital with scrolls and acanthus; low contrast, murky | `greek/08_roman_greece/sites_photographs/met_761566_Capital_Greco_Roman_Theater_Miletus_71_Milet_The_atre_ant_chap.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.2 | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | Standing Corinthian columns and a fallen-architrave column on open ground, sharp and dramatic; temple completed under Hadrian | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 6.6 | Arch of Hadrian, Athens (salted paper print, early 1850s) | Frontal view of the gateway with Corinthian columns of the Olympieion behind; good sharpness | heritage-and-tradition, trust-and-stability, excellence-and-achievement | `greek/08_roman_greece/site-photograph/met_814617_Acropolis_Athens_Greece.jpg` |
+| 6 (B) | 4.6 | Two tall Corinthian columns, catalogued as 'Temple of Bacchus', Athens (daguerreotype, 1842) | Slender columns with capitals, probably the Olympieion (identification uncertain); narrow plate with silvery tone | heritage-and-tradition, trust-and-stability, excellence-and-achievement | `greek/08_roman_greece/site-photograph/met_702994_Temple_of_Bacchus_Athens_53_Athe_nes_1842_Temple_de_Bacchus.jpg` |
+| 6 (B) | 5.2 | Capital, Greco-Roman Theatre, Miletus (daguerreotype-style plate, 1843) | Dark plate showing a carved capital with scrolls and acanthus; low contrast, murky | heritage-and-tradition, creativity-and-arts | `greek/08_roman_greece/sites_photographs/met_761566_Capital_Greco_Roman_Theater_Miletus_71_Milet_The_atre_ant_chap.jpg` |
 
 ### greek/08_roman_greece/terracotta
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 3.5 | Terracotta female head (2nd c. CE, Asia Minor) | Small head with braided hair and fillet on a brown-grey gradient; neat | `greek/08_roman_greece/terracotta/met_241069_Terracotta_female_head.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 3.5 | Terracotta female head (2nd c. CE, Asia Minor) | Small head with braided hair and fillet on a brown-grey gradient; neat | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/terracotta/met_241069_Terracotta_female_head.jpg` |
 
 ### greek/08_roman_greece/writing
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.7 | Papyrus letter in Greek (early 3rd c. CE, Egyptian) | Tan papyrus leaf with legible Greek script, flat-lay; good document of Greek writing | `greek/08_roman_greece/other/met_251788_Papyrus_letter_in_Greek.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.7 | Papyrus letter in Greek (early 3rd c. CE, Egyptian) | Tan papyrus leaf with legible Greek script, flat-lay; good document of Greek writing | heritage-and-tradition, wisdom-and-learning | `greek/08_roman_greece/other/met_251788_Papyrus_letter_in_Greek.jpg` |
 
 ## greek / 09_reception
 
 
 ### greek/09_reception/engraving-sheet
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 7.4 | Twenty portraits of classical thinkers (Cook, 1825) | Engraved plate of 20 bust-style head portraits of ancient philosophers in a 4x5 grid with captions; fine line work, cream paper, high resolution; useful as reference sheet | `greek/09_reception/engraving-sheet/Philosophers_twenty_portraits_of_classical_thinkers_Engrav_Wellcome_V0006810.jpg` |
-| 6 (B) | 8.0 | Sixteen portraits of classical poets and thinkers (c.1789) | Sepia drawing sheet of 16 profile heads incl. Cicero, Socrates, Thales, Hippocrates, with captions; aged paper tone; good reference sheet | `greek/09_reception/engraving-sheet/Sixteen_portraits_of_classical_poets_and_thinkers_Drawing_Wellcome_V0009100.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 7.4 | Twenty portraits of classical thinkers (Cook, 1825) | Engraved plate of 20 bust-style head portraits of ancient philosophers in a 4x5 grid with captions; fine line work, cream paper, high resolution; useful as reference sheet | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/09_reception/engraving-sheet/Philosophers_twenty_portraits_of_classical_thinkers_Engrav_Wellcome_V0006810.jpg` |
+| 6 (B) | 8.0 | Sixteen portraits of classical poets and thinkers (c.1789) | Sepia drawing sheet of 16 profile heads incl. Cicero, Socrates, Thales, Hippocrates, with captions; aged paper tone; good reference sheet | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/engraving-sheet/Sixteen_portraits_of_classical_poets_and_thinkers_Drawing_Wellcome_V0009100.jpg` |
 
 ### greek/09_reception/lithograph
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 7.0 | Dangerous plants lithograph with Socratic poisoning scene (c.1850) | Colored lithograph with central scene of Socrates-style hemlock poisoning surrounded by illustrated poisonous plants; busy composition, yellowed paper | `greek/09_reception/lithograph/Plantes_dangereuses_Dangerous_plants_5036274417.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 7.0 | Dangerous plants lithograph with Socratic poisoning scene (c.1850) | Colored lithograph with central scene of Socrates-style hemlock poisoning surrounded by illustrated poisonous plants; busy composition, yellowed paper | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/lithograph/Plantes_dangereuses_Dangerous_plants_5036274417.jpg` |
 
 ### greek/09_reception/painting
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 10 (A) | 6.1 | The Parthenon (Frederic Edwin Church, 1871) | Golden-hour oil painting of the temple from the west with a fallen column and sweeping sky; rich colour, sharp, superb composition | `greek/09_reception/paintings/met_10482_The_Parthenon.jpg` |
-| 10 (A) | 4.3 | The Death of Socrates (Jacques-Louis David, 1787) | Neoclassical masterpiece: Socrates raising a finger while reaching for the hemlock, Plato at the foot of the bed; dramatic light, rich colour, very sharp high-resolution scan | `greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg` |
-| 10 (A) | 3.3 | Aristotle with a Bust of Homer (Rembrandt, 1653) | Dark atmospheric portrait of the philosopher with gold chain resting a hand on a bust; superb chiaroscuro and detail | `greek/09_reception/paintings/met_437394_Aristotle_with_a_Bust_of_Homer.jpg` |
-| 7 (B) | 5.4 | The Parthenon (lunette, 1880) | Grisaille lunette showing the temple across a plain; wide format with arch; pale grey tones | `greek/09_reception/paintings/met_12643_The_Parthenon.jpg` |
-| 5 (C) | 7.8 | Trompe-l'oeil quodlibet with portraits and antique heads | Oil painting of pinned prints, miniatures and drawings of antique heads in a gold frame; very high resolution; Socrates only as one small element | `greek/09_reception/painting/Quodlibet_mit_Bildnissen_von_Zeitgenossen_und_antiken_K_pfen.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.1 | The Parthenon (Frederic Edwin Church, 1871) | Golden-hour oil painting of the temple from the west with a fallen column and sweeping sky; rich colour, sharp, superb composition | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/paintings/met_10482_The_Parthenon.jpg` |
+| 10 (A) | 4.3 | The Death of Socrates (Jacques-Louis David, 1787) | Neoclassical masterpiece: Socrates raising a finger while reaching for the hemlock, Plato at the foot of the bed; dramatic light, rich colour, very sharp high-resolution scan | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg` |
+| 10 (A) | 3.3 | Aristotle with a Bust of Homer (Rembrandt, 1653) | Dark atmospheric portrait of the philosopher with gold chain resting a hand on a bust; superb chiaroscuro and detail | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/paintings/met_437394_Aristotle_with_a_Bust_of_Homer.jpg` |
+| 7 (B) | 5.4 | The Parthenon (lunette, 1880) | Grisaille lunette showing the temple across a plain; wide format with arch; pale grey tones | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/paintings/met_12643_The_Parthenon.jpg` |
+| 5 (C) | 7.8 | Trompe-l'oeil quodlibet with portraits and antique heads | Oil painting of pinned prints, miniatures and drawings of antique heads in a gold frame; very high resolution; Socrates only as one small element | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/painting/Quodlibet_mit_Bildnissen_von_Zeitgenossen_und_antiken_K_pfen.jpg` |
 
 ### greek/09_reception/photograph
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.4 | Old bearded man and youth in Greek-style clothing (Pluschow) | Black-and-white studio photograph, elderly bearded man in himation embracing a boy with a wreath; dramatic contrast, vintage 1900s staging of classical antiquity | `greek/09_reception/photograph/Pl_schow_Wilhelm_von_1852_1930_n_10706_Un_uomo_anziano_e_un_ragazzo_in_abiti_greci.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.4 | Old bearded man and youth in Greek-style clothing (Pluschow) | Black-and-white studio photograph, elderly bearded man in himation embracing a boy with a wreath; dramatic contrast, vintage 1900s staging of classical antiquity | **login-screen** · heritage-and-tradition, wisdom-and-learning, excellence-and-achievement | `greek/09_reception/photograph/Pl_schow_Wilhelm_von_1852_1930_n_10706_Un_uomo_anziano_e_un_ragazzo_in_abiti_greci.jpg` |
 
 ### greek/09_reception/print
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.9 | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | Full composition with Plato and Aristotle at centre under vaulted halls, caption beneath; excellent clarity | `greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg` |
-| 8 (A) | 8.2 | The Group, from Raphael's 'The School of Athens' (engraving, 1523) | Detail engraving of philosophers drawing diagrams on a slate; clean linework, strong composition | `greek/09_reception/prints_drawings/met_342969_The_Group_from_Raphael_s_The_School_of_Athens.jpg` |
-| 8 (A) | 6.1 | Diogenes seated before his barrel (chiaroscuro woodcut, Italian Renaissance) | Muscular bearded cynic reading in warm olive-and-ochre tones; striking, sharp | `greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg` |
-| 8 (A) | 6.9 | The bust of Plato in a niche (etching and engraving, ca. 1620) | Long-haired bearded bust labelled 'Plato Aristonis F.' in an arched niche; sharp, high-contrast, a rare dedicated portrait of Plato | `greek/09_reception/prints_drawings/met_387849_The_bust_of_Plato_in_a_niche.jpg` |
-| 8 (A) | 8.3 | Plato's Symposium: Socrates and his companions seated around a table (engraving, 1648) | Crowded banqueting scene with Alcibiades' entrance at left; dense detail, dark linework | `greek/09_reception/prints_drawings/met_399895_Plato_s_symposium_Socrates_and_his_companions_seated_around_a_table_di.jpg` |
-| 8 (A) | 8.6 | The Death of Socrates (etching, 1790) | Large engraved version of the prison scene with captions; dense, fairly sharp, pale paper | `greek/09_reception/prints_drawings/met_700444_The_Death_of_Socrates.jpg` |
-| 7 (B) | 6.0 | Socrates looking in a mirror (17th-c. mezzotint) | Man seen from behind holding a mirror showing his face; deep blacks, soft mezzotint tone | `greek/09_reception/prints_drawings/met_338979_Socrates_Looking_in_a_Mirror.jpg` |
-| 7 (B) | 6.8 | Aristotle, from 'Speculum Romanae Magnificentiae' (engraving, 1553) | Profile bust portrait of the philosopher with inscription; clean linework, pale paper | `greek/09_reception/prints_drawings/met_370768_Aristotle_from_Speculum_Romanae_Magnificentiae.jpg` |
-| 7 (B) | 4.8 | The Death of Socrates (pen and ink drawing, ca. 1782) | Grey wash study of the prison scene composition; soft and low contrast | `greek/09_reception/prints_drawings/met_426600_The_Death_of_Socrates.jpg` |
-| 7 (B) | 7.1 | 'Alexander Visits the Sage Plato in his Mountain Cave' (Persian manuscript folio, 1597–98) | Colourful miniature painting with calligraphy above; detailed but small scale in frame | `greek/09_reception/prints_drawings/met_446564_Alexander_Visits_the_Sage_Plato_in_his_Mountain_Cave_Folio_from_a_Kham.jpg` |
-| 6 (B) | 6.5 | Death of Socrates (black chalk drawing, ca. 1782–92) | Faint chalk composition on warm paper; low contrast | `greek/09_reception/prints_drawings/met_706004_Death_of_Socrates.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.9 | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | Full composition with Plato and Aristotle at centre under vaulted halls, caption beneath; excellent clarity | **login-screen** · heritage-and-tradition, wisdom-and-learning, dialogue-and-collaboration | `greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg` |
+| 8 (A) | 8.2 | The Group, from Raphael's 'The School of Athens' (engraving, 1523) | Detail engraving of philosophers drawing diagrams on a slate; clean linework, strong composition | **login-screen** · heritage-and-tradition, dialogue-and-collaboration, wisdom-and-learning | `greek/09_reception/prints_drawings/met_342969_The_Group_from_Raphael_s_The_School_of_Athens.jpg` |
+| 8 (A) | 6.1 | Diogenes seated before his barrel (chiaroscuro woodcut, Italian Renaissance) | Muscular bearded cynic reading in warm olive-and-ochre tones; striking, sharp | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg` |
+| 8 (A) | 6.9 | The bust of Plato in a niche (etching and engraving, ca. 1620) | Long-haired bearded bust labelled 'Plato Aristonis F.' in an arched niche; sharp, high-contrast, a rare dedicated portrait of Plato | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/met_387849_The_bust_of_Plato_in_a_niche.jpg` |
+| 8 (A) | 8.3 | Plato's Symposium: Socrates and his companions seated around a table (engraving, 1648) | Crowded banqueting scene with Alcibiades' entrance at left; dense detail, dark linework | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_399895_Plato_s_symposium_Socrates_and_his_companions_seated_around_a_table_di.jpg` |
+| 8 (A) | 8.6 | The Death of Socrates (etching, 1790) | Large engraved version of the prison scene with captions; dense, fairly sharp, pale paper | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_700444_The_Death_of_Socrates.jpg` |
+| 7 (B) | 6.0 | Socrates looking in a mirror (17th-c. mezzotint) | Man seen from behind holding a mirror showing his face; deep blacks, soft mezzotint tone | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_338979_Socrates_Looking_in_a_Mirror.jpg` |
+| 7 (B) | 6.8 | Aristotle, from 'Speculum Romanae Magnificentiae' (engraving, 1553) | Profile bust portrait of the philosopher with inscription; clean linework, pale paper | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/met_370768_Aristotle_from_Speculum_Romanae_Magnificentiae.jpg` |
+| 7 (B) | 4.8 | The Death of Socrates (pen and ink drawing, ca. 1782) | Grey wash study of the prison scene composition; soft and low contrast | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_426600_The_Death_of_Socrates.jpg` |
+| 7 (B) | 7.1 | 'Alexander Visits the Sage Plato in his Mountain Cave' (Persian manuscript folio, 1597–98) | Colourful miniature painting with calligraphy above; detailed but small scale in frame | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/met_446564_Alexander_Visits_the_Sage_Plato_in_his_Mountain_Cave_Folio_from_a_Kham.jpg` |
+| 6 (B) | 6.5 | Death of Socrates (black chalk drawing, ca. 1782–92) | Faint chalk composition on warm paper; low contrast | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_706004_Death_of_Socrates.jpg` |
 
 ### greek/09_reception/print-page
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 3 (C) | 5.4 | Magazine page with photo of costumed Greek-style scene (1893) | Text-heavy German magazine page with a small halftone photo of figures in Greek dress beside a fountain; low visual appeal as an asset | `greek/09_reception/print-page/Pietsch_Ludwig_1824_1911_Kunst_und_Photographie_Velhagen_Klasings_Monatshefte_1893_94_p_39.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 3 (C) | 5.4 | Magazine page with photo of costumed Greek-style scene (1893) | Text-heavy German magazine page with a small halftone photo of figures in Greek dress beside a fountain; low visual appeal as an asset | heritage-and-tradition | `greek/09_reception/print-page/Pietsch_Ludwig_1824_1911_Kunst_und_Photographie_Velhagen_Klasings_Monatshefte_1893_94_p_39.jpg` |
 
 ### greek/09_reception/quotation
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 3 (C) | 5.6 | Socrates quote graffiti on wooden desk | Pen graffiti on oak wood grain reading "All I am learning here is that I know nothing. Thanks Socrates"; warm orange tone; modern pop-culture reference, no depiction of Socrates | `greek/09_reception/quotation/All_Iam_Learning.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 3 (C) | 5.6 | Socrates quote graffiti on wooden desk | Pen graffiti on oak wood grain reading "All I am learning here is that I know nothing. Thanks Socrates"; warm orange tone; modern pop-culture reference, no depiction of Socrates | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/quotation/All_Iam_Learning.jpg` |
 
 ## greek / off-topic
 
 
 ### greek/off-topic/
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 3 (C) | 6.7 | Living statue performer holding a rose, Annecy | Street performer in silver make-up and hat holding a red rose; not a plant or animal asset, unrelated to library themes | `plants/flowers/Homme_statue_214.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 3 (C) | 6.7 | Living statue performer holding a rose, Annecy | Street performer in silver make-up and hat holding a red rose; not a plant or animal asset, unrelated to library themes | heritage-and-tradition | `plants/flowers/Homme_statue_214.jpg` |
 
 ## plants / flowers
 
 
 ### plants/flowers/acanthus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.1 | Bear's breeches (Acanthus mollis) | Upright spike of pink-white hooded flowers against lawn; clear but simple | `plants/flowers_quality/Acanthus_02.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.1 | Bear's breeches (Acanthus mollis) | Upright spike of pink-white hooded flowers against lawn; clear but simple | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Acanthus_02.jpg` |
 
 ### plants/flowers/agapanthus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.6 | Agapanthus 'White Heaven' flower bud | Closed pale green bud cluster on a stem against smooth green background; minimalist, subtle colour | `plants/flowers/Agapanthus_White_Heaven_ingetogen_schoonheid_van_de_ontluikende_bloemknop_Locatie_Tuinrese.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.6 | Agapanthus 'White Heaven' flower bud | Closed pale green bud cluster on a stem against smooth green background; minimalist, subtle colour | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers/Agapanthus_White_Heaven_ingetogen_schoonheid_van_de_ontluikende_bloemknop_Locatie_Tuinrese.jpg` |
 
 ### plants/flowers/allium
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.0 | Allium 'Lucy Ball' flower head | Dense pink-purple spherical umbel, very detailed texture, soft background | `plants/flowers/Allium_Lucy_Ball_Pink_Flower_Head_2236px.jpg` |
-| 9 (A) | 7.5 | Allium rothii flower head | Sphere of cream-white and maroon star-shaped flowers on sandy beige background; unusual colour, crisp detail | `plants/flowers/Allium_rothii_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.0 | Allium 'Lucy Ball' flower head | Dense pink-purple spherical umbel, very detailed texture, soft background | sustainability-and-nature, growth-and-renewal | `plants/flowers/Allium_Lucy_Ball_Pink_Flower_Head_2236px.jpg` |
+| 9 (A) | 7.5 | Allium rothii flower head | Sphere of cream-white and maroon star-shaped flowers on sandy beige background; unusual colour, crisp detail | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Allium_rothii_1.jpg` |
 
 ### plants/flowers/aloe
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.8 | Tree aloe flower (Aloe arborescens) | Orange-red raceme on neutral grey backdrop; clear but small subject | `plants/flowers_quality/Aloe_flower_41062.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.8 | Tree aloe flower (Aloe arborescens) | Orange-red raceme on neutral grey backdrop; clear but small subject | sustainability-and-nature, growth-and-renewal, trust-and-stability | `plants/flowers_quality/Aloe_flower_41062.jpg` |
 
 ### plants/flowers/amaranth-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.1 | Bumblebee on Ptilotus exaltatus (Bombus terrestris) | Pink conical flower spike with bumblebee feeding, clear detail, soft pale background; vertical composition | `plants/flowers/Abeja_Bombus_terrestris_en_un_Ptilotus_exaltatus_jard_n_bot_nico_de_Tallin_Estonia_2012_08.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.1 | Bumblebee on Ptilotus exaltatus (Bombus terrestris) | Pink conical flower spike with bumblebee feeding, clear detail, soft pale background; vertical composition | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Abeja_Bombus_terrestris_en_un_Ptilotus_exaltatus_jard_n_bot_nico_de_Tallin_Estonia_2012_08.jpg` |
 
 ### plants/flowers/anemone
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.5 | Pasque flower (Pulsatilla) with water droplets | Purple bell flower covered in dew on hairy petals, soft green blur; fine macro, very sharp | `plants/other_plants/K_chenschelle_mit_Wassertropfen_2019_04_05_20_41_46_C_PSD.jpg` |
-| 8 (A) | 9.7 | Pasque flower (Anemone pulsatilla subsp. grandis) | Clump of violet bell-shaped flowers with silky hairy stems on pine-needle ground; sharp, natural setting, slightly busy ground | `plants/flowers/Anemone_pulsatilla_subsp_grandis_BG_Bayreuth.jpg` |
-| 6 (B) | 7.5 | Anemone tomentosa 'Albadura' buds | Cluster of fuzzy white-green buds with lobed leaves against dark foliage; dark exposure, subject small | `plants/flowers/Anemone_tomentosa_Albadura_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.5 | Pasque flower (Pulsatilla) with water droplets | Purple bell flower covered in dew on hairy petals, soft green blur; fine macro, very sharp | sustainability-and-nature, growth-and-renewal | `plants/other_plants/K_chenschelle_mit_Wassertropfen_2019_04_05_20_41_46_C_PSD.jpg` |
+| 8 (A) | 9.7 | Pasque flower (Anemone pulsatilla subsp. grandis) | Clump of violet bell-shaped flowers with silky hairy stems on pine-needle ground; sharp, natural setting, slightly busy ground | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Anemone_pulsatilla_subsp_grandis_BG_Bayreuth.jpg` |
+| 6 (B) | 7.5 | Anemone tomentosa 'Albadura' buds | Cluster of fuzzy white-green buds with lobed leaves against dark foliage; dark exposure, subject small | sustainability-and-nature, growth-and-renewal | `plants/flowers/Anemone_tomentosa_Albadura_01.jpg` |
 
 ### plants/flowers/aster
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.0 | Smooth leaf aster (Symphyotrichum/Aster) | Purple many-rayed daisy with yellow disc, sharp focus, dark background; slightly dark exposure | `plants/flowers/Astern_IMG_3343.jpg` |
-| 8 (A) | 8.1 | Alpine aster (Aster alpinus) bed | Dense purple daisies with yellow centres, sharp, saturated colour, vertical composition | `plants/flowers_quality/Alppiasteri_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.0 | Smooth leaf aster (Symphyotrichum/Aster) | Purple many-rayed daisy with yellow disc, sharp focus, dark background; slightly dark exposure | sustainability-and-nature, growth-and-renewal | `plants/flowers/Astern_IMG_3343.jpg` |
+| 8 (A) | 8.1 | Alpine aster (Aster alpinus) bed | Dense purple daisies with yellow centres, sharp, saturated colour, vertical composition | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Alppiasteri_1.jpg` |
 
 ### plants/flowers/bindweed
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 4.8 | Greater bindweed (Calystegia sepium) | White trumpet flower facing viewer among green leaves; clean, bright | `plants/flowers_quality/Calystegia_April_2008_1.jpg` |
-| 7 (B) | 4.2 | Greater bindweed (Calystegia sepium), side view | White funnel flower with sepals and bud, dark background; moderately dark | `plants/flowers_quality/Calystegia_April_2008_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.8 | Greater bindweed (Calystegia sepium) | White trumpet flower facing viewer among green leaves; clean, bright | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Calystegia_April_2008_1.jpg` |
+| 7 (B) | 4.2 | Greater bindweed (Calystegia sepium), side view | White funnel flower with sepals and bud, dark background; moderately dark | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Calystegia_April_2008_2.jpg` |
 
 ### plants/flowers/birthwort
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.6 | Aristolochia steupii | Small dark-maroon pipe-shaped flower with yellow mouth on stem; soft focus, wild habitat, subject small | `plants/flowers_quality/Aristolochia_steupii.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.6 | Aristolochia steupii | Small dark-maroon pipe-shaped flower with yellow mouth on stem; soft focus, wild habitat, subject small | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Aristolochia_steupii.jpg` |
 
 ### plants/flowers/bistort
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.0 | Bistort flower spike on black background | Pink spike isolated against black, studio-like, very clean and high contrast | `plants/flowers/Bloemen_van_adderwortel_Persicaria_bistorta_synoniem_Polygonum_bistorta_06_06_2021_d_j_b.jpg` |
-| 7 (B) | 7.4 | European bistort (Bistorta officinalis) | Pink bottle-brush flower spike on slender stem, soft green bokeh; fine but somewhat soft detail | `plants/flowers/Bistorta_officinalis_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.0 | Bistort flower spike on black background | Pink spike isolated against black, studio-like, very clean and high contrast | sustainability-and-nature, growth-and-renewal | `plants/flowers/Bloemen_van_adderwortel_Persicaria_bistorta_synoniem_Polygonum_bistorta_06_06_2021_d_j_b.jpg` |
+| 7 (B) | 7.4 | European bistort (Bistorta officinalis) | Pink bottle-brush flower spike on slender stem, soft green bokeh; fine but somewhat soft detail | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Bistorta_officinalis_01.jpg` |
 
 ### plants/flowers/blanket-flower
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.8 | Blanket flower bud opening (Gaillardia aristata) | Red-yellow petals emerging from spiky green bracts, focus-stacked, soft green backdrop; excellent detail | `plants/other_plants/Kokardenblume_Gaillardia_aristata_stack28_20190721_RM_7210879.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.8 | Blanket flower bud opening (Gaillardia aristata) | Red-yellow petals emerging from spiky green bracts, focus-stacked, soft green backdrop; excellent detail | sustainability-and-nature, growth-and-renewal | `plants/other_plants/Kokardenblume_Gaillardia_aristata_stack28_20190721_RM_7210879.jpg` |
 
 ### plants/flowers/blossom-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.3 | Common pear blossoms (Pyrus communis) | White five-petalled blossoms with pink-tipped stamens on a branch against deep blue sky; bright, crisp, high colour contrast | `plants/flowers/2015_Kwiatostan_gruszy_pospolitej.jpg` |
-| 8 (A) | 7.1 | Apple tree blossoms (Malus domestica) | Cluster of pink-white blossoms and buds with leaves, blue-sky bokeh; very high resolution, pleasant spring mood | `plants/flowers/Apple_tree_blossoms_2017_G3.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.3 | Common pear blossoms (Pyrus communis) | White five-petalled blossoms with pink-tipped stamens on a branch against deep blue sky; bright, crisp, high colour contrast | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/flowers/2015_Kwiatostan_gruszy_pospolitej.jpg` |
+| 8 (A) | 7.1 | Apple tree blossoms (Malus domestica) | Cluster of pink-white blossoms and buds with leaves, blue-sky bokeh; very high resolution, pleasant spring mood | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Apple_tree_blossoms_2017_G3.jpg` |
 
 ### plants/flowers/brassica-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.7 | Cuckooflower / Lady's smock (Cardamine pratensis) | Cluster of pale lilac four-petalled flowers with yellow anthers, crisp detail, warm bokeh background; excellent focus and colour | `plants/flowers/2014_03_29_08_Mannheim_Neckarau_Waldpark_Wiesen_Schaumkraut.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.7 | Cuckooflower / Lady's smock (Cardamine pratensis) | Cluster of pale lilac four-petalled flowers with yellow anthers, crisp detail, warm bokeh background; excellent focus and colour | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/2014_03_29_08_Mannheim_Neckarau_Waldpark_Wiesen_Schaumkraut.jpg` |
 
 ### plants/flowers/bromeliad
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.6 | Aechmea fasciata, NY Botanical Garden | Pink bracts and tiny purple flowers on dark leafy background; dark exposure | `plants/flowers_quality/Aechmea_fasciata_70295.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.6 | Aechmea fasciata, NY Botanical Garden | Pink bracts and tiny purple flowers on dark leafy background; dark exposure | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Aechmea_fasciata_70295.jpg` |
 
 ### plants/flowers/buttercup-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.6 | Lesser celandine (Ficaria verna) | Sharp macro of a single yellow star-shaped flower on green stem, side view, smooth blurred brown-green background; strong colour, shallow depth of field | `plants/flowers/2014_03_09_23_Kaefertaler_Wald_Mannheim_Fruehlings_Scharbockskraut.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.6 | Lesser celandine (Ficaria verna) | Sharp macro of a single yellow star-shaped flower on green stem, side view, smooth blurred brown-green background; strong colour, shallow depth of field | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/2014_03_09_23_Kaefertaler_Wald_Mannheim_Fruehlings_Scharbockskraut.jpg` |
 
 ### plants/flowers/cactus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.9 | Echinopsis oxygona flowers on potted cactus | Pink trumpet flowers on a spiny globular cactus in pot, garden setting; busy surroundings | `plants/flowers_quality/20200809_EchinopsisOxygona_DSC03184_2_PtrQs.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.9 | Echinopsis oxygona flowers on potted cactus | Pink trumpet flowers on a spiny globular cactus in pot, garden setting; busy surroundings | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/20200809_EchinopsisOxygona_DSC03184_2_PtrQs.jpg` |
 
 ### plants/flowers/capeweed
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | African daisy (Arctotheca calendula) | Pale-yellow daisy with dark disc, dark background; clean, centred | `plants/flowers_quality/Arctotheca_April_2013_3.jpg` |
-| 7 (B) | 5.5 | Arctotheca calendula, Lisbon | Sulphur-yellow daisy filling frame, dark green background; clear and well centred | `plants/flowers_quality/Arctotheca_March_2008_3.jpg` |
-| 6 (B) | 3.5 | Capeweed (Arctotheca calendula) | Yellow daisy with dark centre among grass; moderately sharp | `plants/flowers_quality/Arctotheca_April_2010_5.jpg` |
-| 6 (B) | 6.0 | Capeweed flowers (Arctotheca calendula) | Two yellow daisies with dark centres on green foliage; vertical, moderate detail | `plants/flowers_quality/Arctotheca_April_2013_1.jpg` |
-| 6 (B) | 5.3 | Arctotheca calendula | Yellow daisy with dark disc against green grass, off-centre composition | `plants/flowers_quality/Arctotheca_April_2013_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | African daisy (Arctotheca calendula) | Pale-yellow daisy with dark disc, dark background; clean, centred | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Arctotheca_April_2013_3.jpg` |
+| 7 (B) | 5.5 | Arctotheca calendula, Lisbon | Sulphur-yellow daisy filling frame, dark green background; clear and well centred | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Arctotheca_March_2008_3.jpg` |
+| 6 (B) | 3.5 | Capeweed (Arctotheca calendula) | Yellow daisy with dark centre among grass; moderately sharp | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Arctotheca_April_2010_5.jpg` |
+| 6 (B) | 6.0 | Capeweed flowers (Arctotheca calendula) | Two yellow daisies with dark centres on green foliage; vertical, moderate detail | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Arctotheca_April_2013_1.jpg` |
+| 6 (B) | 5.3 | Arctotheca calendula | Yellow daisy with dark disc against green grass, off-centre composition | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Arctotheca_April_2013_2.jpg` |
 
 ### plants/flowers/chamomile
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Yellow chamomile (Anthemis tinctoria) | Round-on daisy, saturated yellow with brown blurred background; clean, slightly low resolution | `plants/flowers_quality/Anthemis_tinctoria_May_2007.jpg` |
-| 6 (B) | 4.2 | Yellow chamomile (Anthemis tinctoria) | Single golden daisy with feathery leaves, soft purple/green bokeh; slightly soft focus | `plants/flowers_quality/Anthemis_April_2010_1.jpg` |
-| 6 (B) | 3.9 | Yellow chamomile (Cota tinctoria) | Bright yellow daisy on dark foliage; moderate sharpness, dark background | `plants/flowers_quality/Anthemis_april_2013_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Yellow chamomile (Anthemis tinctoria) | Round-on daisy, saturated yellow with brown blurred background; clean, slightly low resolution | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Anthemis_tinctoria_May_2007.jpg` |
+| 6 (B) | 4.2 | Yellow chamomile (Anthemis tinctoria) | Single golden daisy with feathery leaves, soft purple/green bokeh; slightly soft focus | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers_quality/Anthemis_April_2010_1.jpg` |
+| 6 (B) | 3.9 | Yellow chamomile (Cota tinctoria) | Bright yellow daisy on dark foliage; moderate sharpness, dark background | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Anthemis_april_2013_2.jpg` |
 
 ### plants/flowers/citrus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.6 | Lemon tree flower and bud (Citrus limon) | White petals with orange stamens and pink bud against green leaves; razor-sharp, vibrant | `plants/other_plants/Citrus_flower_2019_06_13_09_54_06_C_PSD.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.6 | Lemon tree flower and bud (Citrus limon) | White petals with orange stamens and pink bud against green leaves; razor-sharp, vibrant | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/other_plants/Citrus_flower_2019_06_13_09_54_06_C_PSD.jpg` |
 
 ### plants/flowers/clematis
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.9 | Clematis 'Parisienne' flower interior | Purple petals with water droplets and magenta stamen crown; excellent macro, saturated | `plants/other_plants/Clematis_Parisienne_2019_05_29_09_20_43_C.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.9 | Clematis 'Parisienne' flower interior | Purple petals with water droplets and magenta stamen crown; excellent macro, saturated | sustainability-and-nature, growth-and-renewal | `plants/other_plants/Clematis_Parisienne_2019_05_29_09_20_43_C.jpg` |
 
 ### plants/flowers/coffee-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 4 (C) | 3.7 | Arachnothryx leucophylla | Small pink flower cluster among narrow leaves; low sharpness, cluttered, small subject | `plants/flowers_quality/Arachnothryx_leucophylla_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4 (C) | 3.7 | Arachnothryx leucophylla | Small pink flower cluster among narrow leaves; low sharpness, cluttered, small subject | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Arachnothryx_leucophylla_01.jpg` |
 
 ### plants/flowers/columbine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.0 | Columbine 'Blue Butterflies' (Aquilegia) | Violet-white spurred flower in sharp focus on soft grey-green background | `plants/flowers_quality/Aquilegia_Blue_Butterflies_Flower_2671px.jpg` |
-| 6 (B) | 4.9 | Columbine cultivar (Aquilegia cv.) | Blue-violet nodding blooms among plants in botanical garden; busy composition | `plants/flowers_quality/Aquilegia_cv_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.0 | Columbine 'Blue Butterflies' (Aquilegia) | Violet-white spurred flower in sharp focus on soft grey-green background | sustainability-and-nature, growth-and-renewal, transformation-and-change | `plants/flowers_quality/Aquilegia_Blue_Butterflies_Flower_2671px.jpg` |
+| 6 (B) | 4.9 | Columbine cultivar (Aquilegia cv.) | Blue-violet nodding blooms among plants in botanical garden; busy composition | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Aquilegia_cv_01.jpg` |
 
 ### plants/flowers/daisy-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 5.8 | White Cape daisy (Osteospermum barberiae) | Radially symmetric white daisy with blue-purple centre on dark foliage; very clean and graphic | `plants/flowers/African_Cape_Daisy_Osteospermum_barberiae.jpg` |
-| 8 (A) | 5.1 | Crown daisy (Glebionis coronaria) bicolour and yellow forms | Side-by-side white-yellow and golden daisies, crisp, dark green background; good colour | `plants/flowers_quality/Asteraceae_April_2010_1.jpg` |
-| 7 (B) | 5.0 | Fringed pod toothache plant (Acmella ciliata) | Yellow cone-shaped flower head with small petals on green blur; clean minimal | `plants/flowers_quality/Acmella_ciliata_by_Kadavoor.jpg` |
-| 7 (B) | 5.8 | White Cape daisy (Osteospermum ecklonis) | White daisy with orange centre, front-on, soft green-red background; slightly soft | `plants/flowers_quality/Asteracea_April_2020_1.jpg` |
-| 7 (B) | 5.3 | Southern daisy (Bellis sp.) | White many-rayed daisy with yellow centre among green leaves; clean, centred | `plants/flowers_quality/Bellis_2007_1.jpg` |
-| 6 (B) | 7.6 | Poster of twelve Asteraceae flower species | Grid of 12 isolated numbered flower heads (yellow, white, pink, blue) on black background; useful educational reference, individual flowers small | `plants/flowers/Asteracea_poster_3.jpg` |
-| 6 (B) | 3.6 | Aphid inside common hawkweed flower | Extreme close-up of orange-yellow petals with tiny green aphid; abstract, high saturation, overexposed brightness | `plants/flowers_quality/Aphid_2007_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | White Cape daisy (Osteospermum barberiae) | Radially symmetric white daisy with blue-purple centre on dark foliage; very clean and graphic | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/African_Cape_Daisy_Osteospermum_barberiae.jpg` |
+| 8 (A) | 5.1 | Crown daisy (Glebionis coronaria) bicolour and yellow forms | Side-by-side white-yellow and golden daisies, crisp, dark green background; good colour | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Asteraceae_April_2010_1.jpg` |
+| 7 (B) | 5.0 | Fringed pod toothache plant (Acmella ciliata) | Yellow cone-shaped flower head with small petals on green blur; clean minimal | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Acmella_ciliata_by_Kadavoor.jpg` |
+| 7 (B) | 5.8 | White Cape daisy (Osteospermum ecklonis) | White daisy with orange centre, front-on, soft green-red background; slightly soft | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Asteracea_April_2020_1.jpg` |
+| 7 (B) | 5.3 | Southern daisy (Bellis sp.) | White many-rayed daisy with yellow centre among green leaves; clean, centred | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Bellis_2007_1.jpg` |
+| 6 (B) | 7.6 | Poster of twelve Asteraceae flower species | Grid of 12 isolated numbered flower heads (yellow, white, pink, blue) on black background; useful educational reference, individual flowers small | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Asteracea_poster_3.jpg` |
+| 6 (B) | 3.6 | Aphid inside common hawkweed flower | Extreme close-up of orange-yellow petals with tiny green aphid; abstract, high saturation, overexposed brightness | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Aphid_2007_1.jpg` |
 
 ### plants/flowers/dandelion
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.9 | Dandelion seed head with dew (Taraxacum officinale) | Spherical pappus covered in water droplets, crisp detail against green bokeh | `plants/flowers/2017_10_15_14_Kirschgartshaeuser_Schlaege_Mannheim_Gewoehnlicher_Loewenzahn_Pusteblume.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.9 | Dandelion seed head with dew (Taraxacum officinale) | Spherical pappus covered in water droplets, crisp detail against green bokeh | sustainability-and-nature, growth-and-renewal, leadership-and-vision | `plants/flowers/2017_10_15_14_Kirschgartshaeuser_Schlaege_Mannheim_Gewoehnlicher_Loewenzahn_Pusteblume.jpg` |
 
 ### plants/flowers/desert-rose
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.1 | Desert rose (Adenium obesum) | Pink-white striped trumpet flower on succulent shrub, slightly busy background | `plants/flowers_quality/Adenium_obesum_02.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.1 | Desert rose (Adenium obesum) | Pink-white striped trumpet flower on succulent shrub, slightly busy background | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Adenium_obesum_02.jpg` |
 
 ### plants/flowers/dried-flowers
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 7.3 | Dried bluebeard (Caryopteris incana 'Jason') | Golden-brown dried seed clusters on pale background; textured but monotone | `plants/flowers_quality/Bluebeard_Caryopleris_incana_Jason_Dried_Flowers_2000px.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 7.3 | Dried bluebeard (Caryopteris incana 'Jason') | Golden-brown dried seed clusters on pale background; textured but monotone | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers_quality/Bluebeard_Caryopleris_incana_Jason_Dried_Flowers_2000px.jpg` |
 
 ### plants/flowers/flowering-quince
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.9 | Japanese quince (Chaenomeles x superba 'Nicolina') | Bright red blossoms with yellow stamens on bare twig, soft warm background; bright saturated red | `plants/flowers/Bloemen_van_een_Chaenomeles_x_superba_nicolina_chinese_kwee_20_04_2021_actm_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.9 | Japanese quince (Chaenomeles x superba 'Nicolina') | Bright red blossoms with yellow stamens on bare twig, soft warm background; bright saturated red | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers/Bloemen_van_een_Chaenomeles_x_superba_nicolina_chinese_kwee_20_04_2021_actm_01.jpg` |
 
 ### plants/flowers/geranium
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.4 | Meadow crane's-bill (Geranium pratense) | Blue-violet five-petal flower with dark veins, perfect focus, soft green background | `plants/flowers/2017_06_05_32_Anglerteiche_Rimbach_Wiesen_Storchschnabel.jpg` |
-| 8 (A) | 4.3 | Marsh crane's-bill (Geranium palustre) | Magenta flower on slender stem against smooth dark-green blur; small subject in frame, vivid colour | `plants/flowers/2017_06_17_16_Reinheimer_Teich_Reinheim_Sumpf_Storchschnabel.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.4 | Meadow crane's-bill (Geranium pratense) | Blue-violet five-petal flower with dark veins, perfect focus, soft green background | sustainability-and-nature, growth-and-renewal | `plants/flowers/2017_06_05_32_Anglerteiche_Rimbach_Wiesen_Storchschnabel.jpg` |
+| 8 (A) | 4.3 | Marsh crane's-bill (Geranium palustre) | Magenta flower on slender stem against smooth dark-green blur; small subject in frame, vivid colour | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers/2017_06_17_16_Reinheimer_Teich_Reinheim_Sumpf_Storchschnabel.jpg` |
 
 ### plants/flowers/ginger
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.4 | Red ginger (Alpinia purpurata) | Red bracted flower spike over dark water with leaves; dark, moderately sharp | `plants/flowers_quality/Alpinia_purpurata.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.4 | Red ginger (Alpinia purpurata) | Red bracted flower spike over dark water with leaves; dark, moderately sharp | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Alpinia_purpurata.jpg` |
 
 ### plants/flowers/hyacinth-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 6.8 | Bellevalia desertorum in Negev | Small lilac flower spike between two curled leaves on dry soil next to a stone; desert habitat, small subject | `plants/flowers_quality/Bellevalia_desertorum_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 6.8 | Bellevalia desertorum in Negev | Small lilac flower spike between two curled leaves on dry soil next to a stone; desert habitat, small subject | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Bellevalia_desertorum_1.jpg` |
 
 ### plants/flowers/kangaroo-paw
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.3 | Kangaroo paw 'Bush Pizzazz' (Anigozanthos) | Red velvety tubular flowers opening into yellow-green star; vivid texture, Australian native | `plants/flowers_quality/Anigozanthos_Bush_Pizzazz.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Kangaroo paw 'Bush Pizzazz' (Anigozanthos) | Red velvety tubular flowers opening into yellow-green star; vivid texture, Australian native | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Anigozanthos_Bush_Pizzazz.jpg` |
 
 ### plants/flowers/legume
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.0 | Spiny broom (Calicotome spinosa) flowers | Yellow pea flowers isolated on black (dark exposure), crisp and striking | `plants/flowers_quality/Calicotome_spinosa_flowers.jpg` |
-| 7 (B) | 5.8 | Alpine milkvetch (Astragalus alpinus) | Slender spike of violet-white pea flowers in tundra vegetation, Norway; small subject, natural habitat shot | `plants/flowers/Astragalus_alpinus_LC0319.jpg` |
-| 7 (B) | 8.0 | White bean (Phaseolus) flower on stake | Close-up of a white butterfly-shaped pea flower on green stem and wooden post; sharp, harsh light | `plants/flowers_quality/2011_07_25_21_30_17_flower.jpg` |
-| 7 (B) | 8.0 | Bird of paradise (Caesalpinia gilliesii), Paris | Yellow blooms with red stamens among fern-like leaves in evening light; sharp, shadowed | `plants/flowers_quality/Caesalpinia_gilliesii_JdP.jpg` |
-| 6 (B) | 6.5 | Mexican bird of paradise (Erythrostemon gilliesii) | Yellow flowers with long red stamens above feathery leaves; vertical, lawn background, small subject | `plants/flowers_quality/Caesalpinia_July_2011_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.0 | Spiny broom (Calicotome spinosa) flowers | Yellow pea flowers isolated on black (dark exposure), crisp and striking | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Calicotome_spinosa_flowers.jpg` |
+| 7 (B) | 5.8 | Alpine milkvetch (Astragalus alpinus) | Slender spike of violet-white pea flowers in tundra vegetation, Norway; small subject, natural habitat shot | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Astragalus_alpinus_LC0319.jpg` |
+| 7 (B) | 8.0 | White bean (Phaseolus) flower on stake | Close-up of a white butterfly-shaped pea flower on green stem and wooden post; sharp, harsh light | sustainability-and-nature, growth-and-renewal, transformation-and-change | `plants/flowers_quality/2011_07_25_21_30_17_flower.jpg` |
+| 7 (B) | 8.0 | Bird of paradise (Caesalpinia gilliesii), Paris | Yellow blooms with red stamens among fern-like leaves in evening light; sharp, shadowed | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Caesalpinia_gilliesii_JdP.jpg` |
+| 6 (B) | 6.5 | Mexican bird of paradise (Erythrostemon gilliesii) | Yellow flowers with long red stamens above feathery leaves; vertical, lawn background, small subject | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Caesalpinia_July_2011_1.jpg` |
+
+### plants/flowers/lehua
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 9.5 | Lehua blossom (Metrosideros) on the Alaka'i Swamp Trail, Kaua'i | Red pompom flower among ferns and leathery leaves; flower close-up, not a terrain scene | sustainability-and-nature, growth-and-renewal | `plants/hazard_terrain/cc0_Lehua_flower_Alaka_i_Swamp_Trail_Kaua_i.jpg` |
 
 ### plants/flowers/lily-anatomy
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.9 | Old stamen of Natal lily (Crinum moorei) | Close-up of a dried anther on a filament against dark red background; scientific macro, abstract, limited decorative use | `plants/flowers/Old_Stamen_Crinum_Moorei_Ooty_Sep26_A7CR_13386_413_zsp.jpg` |
-| 5 (C) | 6.1 | Stamen with pollen of Natal lily (Crinum moorei) | Tiny anther against pale lilac petals, soft abstract macro, very high-res; subject minimal | `plants/flowers/Stamen_Pollen_Crinum_Moorei_Petals_Ooty_Sep26_A7CR_13350_380_zsp.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.9 | Old stamen of Natal lily (Crinum moorei) | Close-up of a dried anther on a filament against dark red background; scientific macro, abstract, limited decorative use | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Old_Stamen_Crinum_Moorei_Ooty_Sep26_A7CR_13386_413_zsp.jpg` |
+| 5 (C) | 6.1 | Stamen with pollen of Natal lily (Crinum moorei) | Tiny anther against pale lilac petals, soft abstract macro, very high-res; subject minimal | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Stamen_Pollen_Crinum_Moorei_Petals_Ooty_Sep26_A7CR_13350_380_zsp.jpg` |
 
 ### plants/flowers/lily-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.0 | Yellow mariposa lily (Calochortus luteus) | Open yellow cup flower with red markings against grass; pleasant colour, slightly soft | `plants/flowers_quality/Calochortus_luteus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.0 | Yellow mariposa lily (Calochortus luteus) | Open yellow cup flower with red markings against grass; pleasant colour, slightly soft | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Calochortus_luteus.jpg` |
 
 ### plants/flowers/lily-of-the-valley-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 6.9 | Angular Solomon's-seal (Polygonatum odoratum) | Arching stem with hanging white bell flowers on limestone rock; subject small, pale, soft detail | `plants/flowers_quality/Angular_solomons_seal_Polygonatum_odoratum.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 6.9 | Angular Solomon's-seal (Polygonatum odoratum) | Arching stem with hanging white bell flowers on limestone rock; subject small, pale, soft detail | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Angular_solomons_seal_Polygonatum_odoratum.jpg` |
 
 ### plants/flowers/mallow-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.9 | Abelmoschus sagittifolius | Red-white five-petal flower on lobed green leaves over dry soil; soft focus, plain background | `plants/flowers_quality/Abelmoschus_sagittifolius_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.9 | Abelmoschus sagittifolius | Red-white five-petal flower on lobed green leaves over dry soil; soft focus, plain background | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Abelmoschus_sagittifolius_01.jpg` |
 
 ### plants/flowers/masterwort
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.8 | Great masterwort (Astrantia major) | White-green star-shaped flower heads on very dark green background; elegant, dark low-key exposure | `plants/flowers/Astrantia_major_Mitterbach_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.8 | Great masterwort (Astrantia major) | White-green star-shaped flower heads on very dark green background; elegant, dark low-key exposure | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Astrantia_major_Mitterbach_01.jpg` |
 
 ### plants/flowers/mock-orange
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.1 | Jasmine/mock orange (Philadelphus microphyllus) | White four-petal flowers with yellow stamens among leaves, crisp, natural green bokeh | `plants/flowers/Bloemen_van_de_Boerenjasmijn_Philadelphus_microphyllus_Locatie_Tuinreservaat_Jonkervallei_.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.1 | Jasmine/mock orange (Philadelphus microphyllus) | White four-petal flowers with yellow stamens among leaves, crisp, natural green bokeh | sustainability-and-nature, growth-and-renewal | `plants/flowers/Bloemen_van_de_Boerenjasmijn_Philadelphus_microphyllus_Locatie_Tuinreservaat_Jonkervallei_.jpg` |
 
 ### plants/flowers/morning-glory
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.0 | Hairy morning glory (Argyreia hirsuta) | Pink funnel flower with deep magenta throat among large green leaves; high resolution, crisp | `plants/flowers_quality/Argyreia_hirsuta_Silent_Valley_2016_08_15_001.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.0 | Hairy morning glory (Argyreia hirsuta) | Pink funnel flower with deep magenta throat among large green leaves; high resolution, crisp | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Argyreia_hirsuta_Silent_Valley_2016_08_15_001.jpg` |
 
 ### plants/flowers/myrtle-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.4 | Pineapple guava flower (Acca sellowiana) | Edible white-pink petals with red stamen brush, silvery leaves; sharp, interesting form | `plants/flowers_quality/Acca_sellowiana_IMG_0248.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.4 | Pineapple guava flower (Acca sellowiana) | Edible white-pink petals with red stamen brush, silvery leaves; sharp, interesting form | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Acca_sellowiana_IMG_0248.jpg` |
 
 ### plants/flowers/orchid
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 6.7 | Man orchid (Orchesis/Aceras anthropophora) | Tall spike of yellow-green hooded flowers, good detail, slightly busy background | `plants/flowers/Aceras_anthropophora_detail.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.7 | Man orchid (Orchesis/Aceras anthropophora) | Tall spike of yellow-green hooded flowers, good detail, slightly busy background | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Aceras_anthropophora_detail.jpg` |
 
 ### plants/flowers/poppy
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.9 | Common poppy interior (Papaver rhoeas) | Vivid red crinkled petals surrounding dark blue-black base and green stigma; stunning saturation, very sharp | `plants/other_plants/Mohnbl_te_2019_05_30_11_00_41_C.jpg` |
-| 7 (B) | 3.8 | Mexican prickly poppy (Argemone mexicana) | Bright yellow cup flower with spiny blue-green leaves; clear, slightly soft, natural habitat | `plants/flowers_quality/Argemone_mexicana_flower_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.9 | Common poppy interior (Papaver rhoeas) | Vivid red crinkled petals surrounding dark blue-black base and green stigma; stunning saturation, very sharp | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/other_plants/Mohnbl_te_2019_05_30_11_00_41_C.jpg` |
+| 7 (B) | 3.8 | Mexican prickly poppy (Argemone mexicana) | Bright yellow cup flower with spiny blue-green leaves; clear, slightly soft, natural habitat | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Argemone_mexicana_flower_2.jpg` |
 
 ### plants/flowers/primrose-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.8 | Scarlet pimpernel, blue form (Anagallis arvensis), Mallorca | Carpet of small blue flowers on yellow-green foliage; busy but vivid | `plants/flowers_quality/Anagallis_arvensis_habitus.jpg` |
-| 5 (C) | 5.6 | Scarlet pimpernel (Anagallis arvensis) in field | Small orange-red flowers on blue-green leaves over bare soil; low contrast, cluttered ground | `plants/flowers_quality/Anagallis_arvensis_near_i_ovick_kam_k.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.8 | Scarlet pimpernel, blue form (Anagallis arvensis), Mallorca | Carpet of small blue flowers on yellow-green foliage; busy but vivid | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Anagallis_arvensis_habitus.jpg` |
+| 5 (C) | 5.6 | Scarlet pimpernel (Anagallis arvensis) in field | Small orange-red flowers on blue-green leaves over bare soil; low contrast, cluttered ground | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Anagallis_arvensis_near_i_ovick_kam_k.jpg` |
 
 ### plants/flowers/rose
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 1.9 | Hybrid tea rose 'Kardinal' on black background | Perfect red rose with velvety petals isolated against pure black; elegant low-key studio style | `plants/flowers/Red_rose_with_black_background.jpg` |
-| 9 (A) | 4.0 | Rosa 'Nostalgie' bicolour hybrid tea | Cream centre with crimson-edged petals, glossy leaves, sharp, strong contrasting colours | `plants/flowers/Rosa_Nostalgie_d_j_b_02.jpg` |
-| 9 (A) | 5.7 | Rosa 'Rosengräfin Marie Henriette' | Old-fashioned many-petalled lilac-pink rose, extremely detailed, dark soil background; very sharp | `plants/flowers/Rosa_Rosengr_fin_Marie_Henriette_actm.jpg` |
-| 8 (A) | 6.7 | Edible rose, Laquenexy garden (Rosa hybrid) | Peach-pink double rose in full bloom amid dark foliage; good detail, slightly dark/moody tone | `plants/flowers/Comestible_rose_in_the_Laquenexy_orchard_garden_Moselle_France_01.jpg` |
-| 8 (A) | 5.4 | Burnet/dune rose (Rosa pimpinellifolia), Lauwersmeer | Pale pink wild rose open to camera on green leaves, clean natural light | `plants/flowers/Duinroos_Rosa_pimpinellifolia_Locatie_Nationaal_Park_Lauwersmeer_01.jpg` |
-| 8 (A) | 7.3 | English rose bud 'The Reeve' with hoarfrost | Rose bud and thorny stem covered in frost crystals plus spiderweb on dark background; focus-stacked, striking winter macro | `plants/flowers/Englische_Rose_The_Reeve_Raureif_20191205_RM_091334.jpg` |
-| 8 (A) | 8.1 | English rose bud 'The Reeve' with raindrops | Pink bud with water droplets on stem, soft green bokeh, focus stack of 18 shots | `plants/flowers/Englische_Rose_The_Reeve_Tropfen_RM_20190821_01.jpg` |
-| 8 (A) | 4.3 | Rosa 'Knock Out' (shrub rose), Vienna Volksgarten | Single deep-red double bloom on dark green foliage; saturated colour, subject well framed, slightly dark | `plants/flowers/Knock_Out_OriginalIMG_3830_Edit.jpg` |
-| 8 (A) | 7.4 | Bourbon rose (Rosa 'Borbonica') | Ruffled coral-pink double rose with buds on stem, golden bokeh background; sharp and pleasing | `plants/flowers/Rosa_Borbonica.jpg` |
-| 8 (A) | 5.8 | Rosa 'Exotic Sunset' | Semi-double pink rose with orange-gold centre, sharp, natural garden background | `plants/flowers/Rosa_Exotic_Sunset_d_j_b.jpg` |
-| 8 (A) | 6.0 | Rosa 'Kent' ground-cover rose | Semi-double white flower with golden stamens on green leaves; bright and crisp | `plants/flowers/Rosa_Kent_d_j_b_01.jpg` |
-| 7 (B) | 4.5 | Burnet rose (Rosa pimpinellifolia) | Single pink five-petal wild rose with yellow stamens among serrated leaves; dark, moody exposure | `plants/flowers/Duinroos_Rosa_pimpinellifolia_Locatie_De_Kruidhof_Kruidentuin_in_Friesland.jpg` |
-| 7 (B) | 6.8 | Red rose in Cathedral of Christ the Saviour park, Moscow | Compact crimson rose with glossy green leaves in sunlight, soft background; good colour, slightly clipped highlights | `plants/flowers/Moscow_2025_Rosa_in_the_Park_of_the_Cathedral_of_Christ_the_Saviour8.jpg` |
-| 7 (B) | 3.0 | Hybrid tea rose 'Mrs. Herbert Stevens' (1910) | Cream-white rose among thorny stems, low-res and slightly soft but natural | `plants/flowers/Mrs_Herbert_Stevens_May_2008.jpg` |
-| 7 (B) | 3.8 | Rosa 'Gold Glow', San Jose Heritage Rose Garden | Yellow rose with dewdrops in dense foliage; smaller file, slightly soft | `plants/flowers/Rosa_Gold_Glow_2.jpg` |
-| 6 (B) | 9.7 | Cut pink roses in a yellow tyre (Indian wedding decoration) | Dense mass of pink roses arranged in a yellow Michelin tyre; quirky, rich colour, subject cropped | `plants/flowers/Flower_decorations_at_a_wedding_in_India_04.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 1.9 | Hybrid tea rose 'Kardinal' on black background | Perfect red rose with velvety petals isolated against pure black; elegant low-key studio style | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Red_rose_with_black_background.jpg` |
+| 9 (A) | 4.0 | Rosa 'Nostalgie' bicolour hybrid tea | Cream centre with crimson-edged petals, glossy leaves, sharp, strong contrasting colours | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Nostalgie_d_j_b_02.jpg` |
+| 9 (A) | 5.7 | Rosa 'Rosengräfin Marie Henriette' | Old-fashioned many-petalled lilac-pink rose, extremely detailed, dark soil background; very sharp | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Rosengr_fin_Marie_Henriette_actm.jpg` |
+| 8 (A) | 6.7 | Edible rose, Laquenexy garden (Rosa hybrid) | Peach-pink double rose in full bloom amid dark foliage; good detail, slightly dark/moody tone | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Comestible_rose_in_the_Laquenexy_orchard_garden_Moselle_France_01.jpg` |
+| 8 (A) | 5.4 | Burnet/dune rose (Rosa pimpinellifolia), Lauwersmeer | Pale pink wild rose open to camera on green leaves, clean natural light | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Duinroos_Rosa_pimpinellifolia_Locatie_Nationaal_Park_Lauwersmeer_01.jpg` |
+| 8 (A) | 7.3 | English rose bud 'The Reeve' with hoarfrost | Rose bud and thorny stem covered in frost crystals plus spiderweb on dark background; focus-stacked, striking winter macro | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Englische_Rose_The_Reeve_Raureif_20191205_RM_091334.jpg` |
+| 8 (A) | 8.1 | English rose bud 'The Reeve' with raindrops | Pink bud with water droplets on stem, soft green bokeh, focus stack of 18 shots | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Englische_Rose_The_Reeve_Tropfen_RM_20190821_01.jpg` |
+| 8 (A) | 4.3 | Rosa 'Knock Out' (shrub rose), Vienna Volksgarten | Single deep-red double bloom on dark green foliage; saturated colour, subject well framed, slightly dark | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Knock_Out_OriginalIMG_3830_Edit.jpg` |
+| 8 (A) | 7.4 | Bourbon rose (Rosa 'Borbonica') | Ruffled coral-pink double rose with buds on stem, golden bokeh background; sharp and pleasing | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Borbonica.jpg` |
+| 8 (A) | 5.8 | Rosa 'Exotic Sunset' | Semi-double pink rose with orange-gold centre, sharp, natural garden background | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Exotic_Sunset_d_j_b.jpg` |
+| 8 (A) | 6.0 | Rosa 'Kent' ground-cover rose | Semi-double white flower with golden stamens on green leaves; bright and crisp | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Kent_d_j_b_01.jpg` |
+| 7 (B) | 4.5 | Burnet rose (Rosa pimpinellifolia) | Single pink five-petal wild rose with yellow stamens among serrated leaves; dark, moody exposure | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers/Duinroos_Rosa_pimpinellifolia_Locatie_De_Kruidhof_Kruidentuin_in_Friesland.jpg` |
+| 7 (B) | 6.8 | Red rose in Cathedral of Christ the Saviour park, Moscow | Compact crimson rose with glossy green leaves in sunlight, soft background; good colour, slightly clipped highlights | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Moscow_2025_Rosa_in_the_Park_of_the_Cathedral_of_Christ_the_Saviour8.jpg` |
+| 7 (B) | 3.0 | Hybrid tea rose 'Mrs. Herbert Stevens' (1910) | Cream-white rose among thorny stems, low-res and slightly soft but natural | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Mrs_Herbert_Stevens_May_2008.jpg` |
+| 7 (B) | 3.8 | Rosa 'Gold Glow', San Jose Heritage Rose Garden | Yellow rose with dewdrops in dense foliage; smaller file, slightly soft | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Rosa_Gold_Glow_2.jpg` |
+| 6 (B) | 9.7 | Cut pink roses in a yellow tyre (Indian wedding decoration) | Dense mass of pink roses arranged in a yellow Michelin tyre; quirky, rich colour, subject cropped | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Flower_decorations_at_a_wedding_in_India_04.jpg` |
 
 ### plants/flowers/rose-family
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.8 | Blackberry flower (Rubus fruticosus) | Open white-pink flower with long stamens and hairy bud, sharp detail, green background | `plants/flowers_quality/Blackberry_flower_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.8 | Blackberry flower (Rubus fruticosus) | Open white-pink flower with long stamens and hairy bud, sharp detail, green background | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers_quality/Blackberry_flower_01.jpg` |
 
 ### plants/flowers/sea-lavender
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 5.4 | Acantholimon libanoticum cushion | Small lilac flowers on spiky grey-green cushion plant, rocky habitat; moderately sharp | `plants/flowers_quality/Acantholimon_libanoticum_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 5.4 | Acantholimon libanoticum cushion | Small lilac flowers on spiky grey-green cushion plant, rocky habitat; moderately sharp | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Acantholimon_libanoticum_1.jpg` |
 
 ### plants/flowers/snapdragon
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.6 | Snapdragon (Antirrhinum majus), San Antonio | Red-orange spikes among green foliage; sharp, garden density, somewhat cluttered | `plants/flowers_quality/Antirrhinum_majus_San_Antonio.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.6 | Snapdragon (Antirrhinum majus), San Antonio | Red-orange spikes among green foliage; sharp, garden density, somewhat cluttered | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Antirrhinum_majus_San_Antonio.jpg` |
 
 ### plants/flowers/still-life-painting
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.7 | Flowers in a terracotta vase (Brandt, 1810-24) | Dutch-style still-life oil painting of mixed bouquet (roses, lilac, tulips) in vase on ledge; very high resolution scan, muted palette | `plants/flowers/Bloemen_in_een_terracotta_vaas_Albertus_Jonas_Brandt_Eelke_Jelles_Eelkema_1810_1824_Zoeken.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.7 | Flowers in a terracotta vase (Brandt, 1810-24) | Dutch-style still-life oil painting of mixed bouquet (roses, lilac, tulips) in vase on ledge; very high resolution scan, muted palette | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Bloemen_in_een_terracotta_vaas_Albertus_Jonas_Brandt_Eelke_Jelles_Eelkema_1810_1824_Zoeken.jpg` |
 
 ### plants/flowers/succulent
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.9 | Aeonium dodrantale flower | Green-yellow flower rosette with curled buds against dark background; good detail | `plants/flowers_quality/Aeonium_dodrantale_PICT1759.jpg` |
-| 7 (B) | 6.8 | Aeonium leucoblepharum inflorescence | Red-orange flower stalk against grey cobblestones; vivid, sharp | `plants/flowers_quality/Aeonium_leucobleferum_PICT0923.jpg` |
-| 6 (B) | 7.5 | Tree houseleek inflorescence (Aeonium arboreum) | Yellow conical flower cluster growing on rocky slope, Gran Canaria; subject small | `plants/flowers_quality/Aeonium_arboreum_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.9 | Aeonium dodrantale flower | Green-yellow flower rosette with curled buds against dark background; good detail | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers_quality/Aeonium_dodrantale_PICT1759.jpg` |
+| 7 (B) | 6.8 | Aeonium leucoblepharum inflorescence | Red-orange flower stalk against grey cobblestones; vivid, sharp | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers_quality/Aeonium_leucobleferum_PICT0923.jpg` |
+| 6 (B) | 7.5 | Tree houseleek inflorescence (Aeonium arboreum) | Yellow conical flower cluster growing on rocky slope, Gran Canaria; subject small | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/flowers_quality/Aeonium_arboreum_01.jpg` |
 
 ### plants/flowers/sunflower
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.9 | Teddy-bear sunflower (Helianthus annuus), Moscow | Fluffy golden double sunflower with bee, sharp, saturated, nicely framed | `plants/flowers/Sunflower_in_Zaryadye_Park_Moscow_July_2026.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.9 | Teddy-bear sunflower (Helianthus annuus), Moscow | Fluffy golden double sunflower with bee, sharp, saturated, nicely framed | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/Sunflower_in_Zaryadye_Park_Moscow_July_2026.jpg` |
 
 ### plants/flowers/thrift
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.3 | Thrift bud (Armeria macrophylla) | Papery bud topped by lilac florets against grey-black background; soft, subject small | `plants/flowers_quality/Armeria_June_2013_3.jpg` |
-| 4 (C) | 4.9 | Thrift bud (Armeria macrophylla) | Papery flower bud with a few lilac florets on thin stem; very soft focus, cluttered background | `plants/flowers_quality/Armeria_June_2013_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.3 | Thrift bud (Armeria macrophylla) | Papery bud topped by lilac florets against grey-black background; soft, subject small | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Armeria_June_2013_3.jpg` |
+| 4 (C) | 4.9 | Thrift bud (Armeria macrophylla) | Papery flower bud with a few lilac florets on thin stem; very soft focus, cluttered background | sustainability-and-nature, growth-and-renewal | `plants/flowers_quality/Armeria_June_2013_1.jpg` |
 
 ### plants/flowers/trumpet-vine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.9 | Golden trumpet (Allamanda cathartica) | Yellow five-petal flower on glossy dark leaves; moderate sharpness | `plants/flowers_quality/Allamanda_cathartica_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.9 | Golden trumpet (Allamanda cathartica) | Yellow five-petal flower on glossy dark leaves; moderate sharpness | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers_quality/Allamanda_cathartica_01.jpg` |
 
 ### plants/flowers/tulip-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.8 | Tulip tree flower (Liriodendron tulipifera) | Yellow-green cup flower among distinctive lobed leaves; crisp and natural | `plants/flowers_quality/2015_Kwiat_tulipanowca_ameryka_skiego.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.8 | Tulip tree flower (Liriodendron tulipifera) | Yellow-green cup flower among distinctive lobed leaves; crisp and natural | sustainability-and-nature, growth-and-renewal, trust-and-stability | `plants/flowers_quality/2015_Kwiat_tulipanowca_ameryka_skiego.jpg` |
 
 ### plants/flowers/violet
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.6 | Early dog-violet (Viola reichenbachiana) | Single deep violet flower with white veined throat, sharply focused against green leaves; saturated colour, clean composition | `plants/flowers/2014_03_29_19_Mannheim_Neckarau_Waldpark_Wald_Veilchen.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.6 | Early dog-violet (Viola reichenbachiana) | Single deep violet flower with white veined throat, sharply focused against green leaves; saturated colour, clean composition | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/flowers/2014_03_29_19_Mannheim_Neckarau_Waldpark_Wald_Veilchen.jpg` |
 
 ### plants/flowers/water-lily
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 6.7 | White water lily (Nymphaea alba) | Top-down view of a white lily with yellow centre on dark green pads; sharp petals, strong symmetry and contrast | `plants/flowers/2016_Kwiat_grzybieni_bia_ych_2.jpg` |
-| 9 (A) | 6.5 | White water lily with water reflection (Nymphaea alba) | Side view of white lily mirrored on dark water; elegant symmetric reflection, high contrast | `plants/flowers/2017_07_03_22_Glubig_Melang_Fliess_Wendisch_Rietz_Weisse_Seerose.jpg` |
-| 8 (A) | 5.9 | Cream-yellow water lily cultivar (Nymphaea) | Open pale yellow lily with orange-yellow stamens amid green pads; good colour, slightly lower sharpness | `plants/flowers/Adarga_Nymphaea_alba_Ciudad_Ho_Chi_Minh_Vietnam_2013_08_14_DD_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.7 | White water lily (Nymphaea alba) | Top-down view of a white lily with yellow centre on dark green pads; sharp petals, strong symmetry and contrast | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/2016_Kwiat_grzybieni_bia_ych_2.jpg` |
+| 9 (A) | 6.5 | White water lily with water reflection (Nymphaea alba) | Side view of white lily mirrored on dark water; elegant symmetric reflection, high contrast | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/flowers/2017_07_03_22_Glubig_Melang_Fliess_Wendisch_Rietz_Weisse_Seerose.jpg` |
+| 8 (A) | 5.9 | Cream-yellow water lily cultivar (Nymphaea) | Open pale yellow lily with orange-yellow stamens amid green pads; good colour, slightly lower sharpness | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Adarga_Nymphaea_alba_Ciudad_Ho_Chi_Minh_Vietnam_2013_08_14_DD_01.jpg` |
 
 ## plants / forests
 
 
 ### plants/forests/pine-forest
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 8.5 | Pine forest path, Meenikunno reserve | Scots pines along a sandy walking trail, warm light, clear; good depth | `plants/other_plants/Meenikunno_maastikukaiteala.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.5 | Pine forest path, Meenikunno reserve | Scots pines along a sandy walking trail, warm light, clear; good depth | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/other_plants/Meenikunno_maastikukaiteala.jpg` |
 
 ### plants/forests/winter-landscape
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.7 | Frosted taiga forest at sunrise, Karula, Estonia | Aerial/high viewpoint of snow-covered spruce forest with orange horizon; very sharp, cool-warm contrast | `plants/other_plants/Karula_vaade.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.7 | Frosted taiga forest at sunrise, Karula, Estonia | Aerial/high viewpoint of snow-covered spruce forest with orange horizon; very sharp, cool-warm contrast | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/other_plants/Karula_vaade.jpg` |
 
 ### plants/forests/woodland
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.7 | Beech park woodland in autumn mist, Kłodzko | Tall trunks in misty park with leaf-covered ground; atmospheric, high resolution, good depth | `plants/other_plants/2014_Park_w_K_odzku.jpg` |
-| 8 (A) | 9.3 | Nature reserve Am Enteborn, Dülmen | Sunlit green deciduous woodland with undergrowth; sharp, lush colour, good depth | `plants/other_plants/D_lmen_Naturschutzgebiet_Am_Enteborn_2014_0202.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.7 | Beech park woodland in autumn mist, Kłodzko | Tall trunks in misty park with leaf-covered ground; atmospheric, high resolution, good depth | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/other_plants/2014_Park_w_K_odzku.jpg` |
+| 8 (A) | 9.3 | Nature reserve Am Enteborn, Dülmen | Sunlit green deciduous woodland with undergrowth; sharp, lush colour, good depth | sustainability-and-nature, trust-and-stability, creativity-and-arts | `plants/other_plants/D_lmen_Naturschutzgebiet_Am_Enteborn_2014_0202.jpg` |
 
 ## plants / fruit
 
 
 ### plants/fruit/citrus
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.0 | Ambersweet oranges | Whole and halved oranges in wooden bowl on black backdrop; vivid orange colour, studio lighting | `plants/other_plants/Ambersweet_oranges.jpg` |
-| 8 (A) | 4.8 | Backlit citrus slices | Overhead mosaic of lime, lemon and orange slices on white backlight; translucent, graphic, vivid | `plants/other_plants/Citrus_fruits.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Ambersweet oranges | Whole and halved oranges in wooden bowl on black backdrop; vivid orange colour, studio lighting | sustainability-and-nature, leadership-and-vision, growth-and-renewal | `plants/other_plants/Ambersweet_oranges.jpg` |
+| 8 (A) | 4.8 | Backlit citrus slices | Overhead mosaic of lime, lemon and orange slices on white backlight; translucent, graphic, vivid | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/other_plants/Citrus_fruits.jpg` |
 
 ### plants/fruit/kiwi
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.8 | Kiwifruit (Actinidia chinensis 'Hayward') | Whole and halved kiwis on white background; clean isolation, strong colour | `plants/other_plants/Kiwi_Actinidia_chinensis_1_Luc_Viatour.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.8 | Kiwifruit (Actinidia chinensis 'Hayward') | Whole and halved kiwis on white background; clean isolation, strong colour | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/other_plants/Kiwi_Actinidia_chinensis_1_Luc_Viatour.jpg` |
 
 ### plants/fruit/nuts
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.6 | Pile of hazelnuts (Corylus avellana) | Filled frame of brown hazelnuts, texture/pattern; good detail, even light | `plants/trees/Hazelnuts.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.6 | Pile of hazelnuts (Corylus avellana) | Filled frame of brown hazelnuts, texture/pattern; good detail, even light | sustainability-and-nature, growth-and-renewal | `plants/trees/Hazelnuts.jpg` |
 
 ### plants/fruit/peach
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 4.1 | Autumn Red peaches | Halved peach with red pit cavity against red cloth, saturated colour, clean studio shot | `plants/other_plants/Autumn_Red_peaches.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.1 | Autumn Red peaches | Halved peach with red pit cavity against red cloth, saturated colour, clean studio shot | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/other_plants/Autumn_Red_peaches.jpg` |
 
 ### plants/fruit/pepper
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 1.4 | Baby bell pepper (Capsicum annuum) on black | Green-orange small pepper isolated on black; unusual shape, dark exposure, slightly low-res | `plants/other_plants/IleBaby_Bell_pepper_Capsicum_annuum_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 1.4 | Baby bell pepper (Capsicum annuum) on black | Green-orange small pepper isolated on black; unusual shape, dark exposure, slightly low-res | sustainability-and-nature, growth-and-renewal | `plants/other_plants/IleBaby_Bell_pepper_Capsicum_annuum_2.jpg` |
 
 ## plants / gardens
 
 
 ### plants/gardens/panorama
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 9.7 | Volksgarten rose garden panorama, Vienna | Ultra-wide 23853x5078 panorama of formal garden with lawn, rose beds and trees; hard to use at 1280px, tiny details | `plants/flowers/Volksgarten_6652_Pano_gro_80.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 9.7 | Volksgarten rose garden panorama, Vienna | Ultra-wide 23853x5078 panorama of formal garden with lawn, rose beds and trees; hard to use at 1280px, tiny details | sustainability-and-nature, excellence-and-achievement, trust-and-stability | `plants/flowers/Volksgarten_6652_Pano_gro_80.jpg` |
 
 ### plants/gardens/park
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 8.6 | Buldern Castle across lily pond | Manor house reflected in pond with trees; architecture and water garden, pleasant | `plants/trees/Buldern_Schloss_Buldern_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.6 | Buldern Castle across lily pond | Manor house reflected in pond with trees; architecture and water garden, pleasant | sustainability-and-nature, teamwork-and-community, excellence-and-achievement | `plants/trees/Buldern_Schloss_Buldern_2.jpg` |
 
 ### plants/gardens/topiary
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 9.2 | Topiary gardener trimming a bear-shaped hedge, Tulcán cemetery | Worker on ladder shaping a green topiary figure against blue sky; unusual, high resolution; person in frame | `plants/other_plants/Cementerio_Tulc_n_Ecuador_2015_07_21_DD_60.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.2 | Topiary gardener trimming a bear-shaped hedge, Tulcán cemetery | Worker on ladder shaping a green topiary figure against blue sky; unusual, high resolution; person in frame | sustainability-and-nature, freedom-and-ambition | `plants/other_plants/Cementerio_Tulc_n_Ecuador_2015_07_21_DD_60.jpg` |
 
 ## plants / grasses
 
 
 ### plants/grasses/awned-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 6.5 | Radiating awned seed head held in hand | Star-shaped brown head with long awns, sharp, good structure | `plants/grasses/gbif_6130479776_Spinifex_sericeus.jpg` |
-| 6 (B) | 3.1 | Wheatgrass spike pinched in fingers | Golden crested spike, warm light, clear | `plants/grasses/gbif_6133475233_Hilaria_rigida.jpg` |
-| 6 (B) | 8.1 | Awned grass clump in a rock crack | Plume of long awns against pale volcanic rock, clear | `plants/grasses/gbif_6320535095_Elymus_elymoides.jpg` |
-| 5 (C) | 5.7 | Wheatgrass-type spike in a hand | Golden spikelets, soft background | `plants/grasses/gbif_6130713570_Elymus_canadensis.jpg` |
-| 5 (C) | 5.1 | Two awned grass heads held in a hand | Golden heads pinched in fingers, shallow detail | `plants/grasses/gbif_6919403789_Danthonia_intermedia.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 6.5 | Radiating awned seed head held in hand | Star-shaped brown head with long awns, sharp, good structure | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6130479776_Spinifex_sericeus.jpg` |
+| 6 (B) | 3.1 | Wheatgrass spike pinched in fingers | Golden crested spike, warm light, clear | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_6133475233_Hilaria_rigida.jpg` |
+| 6 (B) | 8.1 | Awned grass clump in a rock crack | Plume of long awns against pale volcanic rock, clear | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/grasses/gbif_6320535095_Elymus_elymoides.jpg` |
+| 5 (C) | 5.7 | Wheatgrass-type spike in a hand | Golden spikelets, soft background | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_6130713570_Elymus_canadensis.jpg` |
+| 5 (C) | 5.1 | Two awned grass heads held in a hand | Golden heads pinched in fingers, shallow detail | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_6919403789_Danthonia_intermedia.jpg` |
 
 ### plants/grasses/blade-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 6.0 | Grass leaf sheath and ligule detail | Macro of blade and sheath junction, soft | `plants/grasses/gbif_5938061448_Phragmites_australis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 6.0 | Grass leaf sheath and ligule detail | Macro of blade and sheath junction, soft | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_5938061448_Phragmites_australis.jpg` |
 
 ### plants/grasses/bristle-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 3.9 | Bristle grass seed spike in golden light | Fuzzy spike on blurred golden field, attractive bokeh, sharp head | `plants/grasses/gbif_6163039294_Polypogon_monspeliensis.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.9 | Bristle grass seed spike in golden light | Fuzzy spike on blurred golden field, attractive bokeh, sharp head | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_6163039294_Polypogon_monspeliensis.jpg` |
 
 ### plants/grasses/bunch-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 2.0 | Bunch grass with a seed head | Fine foliage and one pale seed head, soft focus | `plants/grasses/gbif_5153649747_Tribolium_uniolae.jpg` |
-| 5 (C) | 7.9 | Young bunch grass clump | Green tuft with pale stalk, bare ground, soft | `plants/grasses/gbif_6185103475_Dichanthelium_laxiflorum.jpg` |
-| 5 (C) | 7.1 | Small grass tufts among rocks and flowers | Macro of reddish-green tufts and small flowers, busy | `plants/grasses/gbif_6195284883_Aira_praecox.jpg` |
-| 5 (C) | 7.5 | Grass tussocks on volcanic rock | Scattered clumps on dark rock face | `plants/grasses/gbif_6195673457_Arundo_formosana.jpg` |
-| 5 (C) | 7.8 | Fine-leaved bunch grass with seedheads | Dense tuft among shrubs, tall crop | `plants/grasses/gbif_6252923785_Aristida_stricta.jpg` |
-| 5 (C) | 7.9 | Prostrate grass cushion on bare soil | Spiky blue-green tuft, clear texture, top-down | `plants/grasses/gbif_6551285198_Munroa_squarrosa.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 2.0 | Bunch grass with a seed head | Fine foliage and one pale seed head, soft focus | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_5153649747_Tribolium_uniolae.jpg` |
+| 5 (C) | 7.9 | Young bunch grass clump | Green tuft with pale stalk, bare ground, soft | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6185103475_Dichanthelium_laxiflorum.jpg` |
+| 5 (C) | 7.1 | Small grass tufts among rocks and flowers | Macro of reddish-green tufts and small flowers, busy | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/grasses/gbif_6195284883_Aira_praecox.jpg` |
+| 5 (C) | 7.5 | Grass tussocks on volcanic rock | Scattered clumps on dark rock face | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/grasses/gbif_6195673457_Arundo_formosana.jpg` |
+| 5 (C) | 7.8 | Fine-leaved bunch grass with seedheads | Dense tuft among shrubs, tall crop | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6252923785_Aristida_stricta.jpg` |
+| 5 (C) | 7.9 | Prostrate grass cushion on bare soil | Spiky blue-green tuft, clear texture, top-down | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6551285198_Munroa_squarrosa.jpg` |
 
 ### plants/grasses/cereal
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.2 | Awned wheat-like spike in hand | Golden spike with long awns held on palm, sharp spikelet detail | `plants/grasses/gbif_4535991689_Leymus_racemosus.jpg` |
-| 6 (B) | 7.8 | Tall wheatgrass stand with a spike held up | Blue sky and golden stems, hand grips seed head, clear | `plants/grasses/gbif_6251696317_Secale_cereale.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 4.2 | Awned wheat-like spike in hand | Golden spike with long awns held on palm, sharp spikelet detail | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_4535991689_Leymus_racemosus.jpg` |
+| 6 (B) | 7.8 | Tall wheatgrass stand with a spike held up | Blue sky and golden stems, hand grips seed head, clear | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/grasses/gbif_6251696317_Secale_cereale.jpg` |
 
 ### plants/grasses/crested-dogstail
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.3 | Pale-green crested dogstail seed heads | Close-up of seed heads, vivid green-yellow tones, sharp | `plants/grasses/gbif_6184828931_Rostraria_cristata.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.3 | Pale-green crested dogstail seed heads | Close-up of seed heads, vivid green-yellow tones, sharp | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/grasses/gbif_6184828931_Rostraria_cristata.jpg` |
 
 ### plants/grasses/dew
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.6 | Dew drops on grass blade (Luc Viatour) | Diagonal green blade with crisp water droplets, smooth bokeh; classic macro, clean | `plants/other_plants/Dew_on_grass_Luc_Viatour.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.6 | Dew drops on grass blade (Luc Viatour) | Diagonal green blade with crisp water droplets, smooth bokeh; classic macro, clean | sustainability-and-nature, growth-and-renewal | `plants/other_plants/Dew_on_grass_Luc_Viatour.jpg` |
 
 ### plants/grasses/finger-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.3 | Finger grass umbel held in a hand | Radiating spikes spread like fingers, green background, sharp | `plants/grasses/gbif_6179299328_Chloris_gayana.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Finger grass umbel held in a hand | Radiating spikes spread like fingers, green background, sharp | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6179299328_Chloris_gayana.jpg` |
 
 ### plants/grasses/foxtail-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.5 | Long narrow spike on an open hand | Green-brown spike, scale present, soft background | `plants/grasses/gbif_6178783983_Setaria_sphacelata.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.5 | Long narrow spike on an open hand | Green-brown spike, scale present, soft background | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6178783983_Setaria_sphacelata.jpg` |
 
 ### plants/grasses/meadow-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.0 | Golden grass panicles in raking sunlight | Large cloud of pale panicles glowing against green, sharp and atmospheric | `plants/grasses/gbif_6498741295_Thysanolaena_latifolia.jpg` |
-| 8 (A) | 4.9 | Grass inflorescence with pink anthers | Macro of a flowering spike on clean green background, sharp, attractive colour | `plants/grasses/gbif_6551701551_Sporobolus_indicus.jpg` |
-| 6 (B) | 3.0 | Red-brown panicle spread on a palm | Fine branching panicle laid flat, sharp with scale ring | `plants/grasses/gbif_6130844079_Melinis_repens.jpg` |
-| 5 (C) | 4.4 | Loose grass panicle held in fingers | Green inflorescence, soft background | `plants/grasses/gbif_4868016390_Festuca_paradoxa.jpg` |
-| 5 (C) | 7.3 | Feathery grass panicle in hand | Pink-brown airy panicle, soft background | `plants/grasses/gbif_5938609316_Bromus_japonicus.jpg` |
-| 5 (C) | 4.6 | Meadow grass panicle held against dry field | Sparse panicle, soft | `plants/grasses/gbif_6252985974_Sporobolus_michauxianus.jpg` |
-| 5 (C) | 8.3 | Brome-type panicle on a knee | Golden panicle spread on grey cloth, clear | `plants/grasses/gbif_6352504066_Bromus_erectus.jpg` |
-| 5 (C) | 6.8 | Dense red-green grass stand | Texture study, tall stems | `plants/grasses/gbif_6413205487_Parapholis_strigosa.jpg` |
-| 5 (C) | 7.9 | Fine panicle spread on a palm | Delicate branching, soft | `plants/grasses/gbif_6481215797_Agrostis_capillaris.jpg` |
-| 5 (C) | 7.6 | Tall green grass stand | Dense stand of blades, flat light | `plants/grasses/gbif_6519762218_Urochloa_mutica.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.0 | Golden grass panicles in raking sunlight | Large cloud of pale panicles glowing against green, sharp and atmospheric | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/grasses/gbif_6498741295_Thysanolaena_latifolia.jpg` |
+| 8 (A) | 4.9 | Grass inflorescence with pink anthers | Macro of a flowering spike on clean green background, sharp, attractive colour | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/grasses/gbif_6551701551_Sporobolus_indicus.jpg` |
+| 6 (B) | 3.0 | Red-brown panicle spread on a palm | Fine branching panicle laid flat, sharp with scale ring | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6130844079_Melinis_repens.jpg` |
+| 5 (C) | 4.4 | Loose grass panicle held in fingers | Green inflorescence, soft background | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_4868016390_Festuca_paradoxa.jpg` |
+| 5 (C) | 7.3 | Feathery grass panicle in hand | Pink-brown airy panicle, soft background | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_5938609316_Bromus_japonicus.jpg` |
+| 5 (C) | 4.6 | Meadow grass panicle held against dry field | Sparse panicle, soft | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6252985974_Sporobolus_michauxianus.jpg` |
+| 5 (C) | 8.3 | Brome-type panicle on a knee | Golden panicle spread on grey cloth, clear | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/grasses/gbif_6352504066_Bromus_erectus.jpg` |
+| 5 (C) | 6.8 | Dense red-green grass stand | Texture study, tall stems | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6413205487_Parapholis_strigosa.jpg` |
+| 5 (C) | 7.9 | Fine panicle spread on a palm | Delicate branching, soft | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6481215797_Agrostis_capillaris.jpg` |
+| 5 (C) | 7.6 | Tall green grass stand | Dense stand of blades, flat light | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6519762218_Urochloa_mutica.jpg` |
 
 ### plants/grasses/millet-like-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 3.8 | Green drooping panicles held in hand | Dense green branches, close and clear | `plants/grasses/gbif_6170811974_Panicum_dichotomiflorum.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 3.8 | Green drooping panicles held in hand | Dense green branches, close and clear | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6170811974_Panicum_dichotomiflorum.jpg` |
 
 ### plants/grasses/reed-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 7.6 | Purple small-reed (Calamagrostis arundinacea) clump | Leafy clump in woodland, tall crop, cluttered | `plants/grasses/gbif_6519405672_Calamagrostis_arundinacea.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 7.6 | Purple small-reed (Calamagrostis arundinacea) clump | Leafy clump in woodland, tall crop, cluttered | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6519405672_Calamagrostis_arundinacea.jpg` |
 
 ### plants/grasses/sedge-like-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 3.2 | Dense green spike on a palm | Spiked inflorescence on hand with scale ring, sharp | `plants/grasses/gbif_5938276279_Cenchrus_echinatus.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 3.2 | Dense green spike on a palm | Spiked inflorescence on hand with scale ring, sharp | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_5938276279_Cenchrus_echinatus.jpg` |
 
 ### plants/grasses/silhouette
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.3 | Grass blades at sunrise, Dülmen | Silhouetted grass seedheads against peach-orange misty sky; calm, minimal, good for backgrounds | `plants/other_plants/D_lmen_Kirchspiel_B_rnste_Feld_2017_3171.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.3 | Grass blades at sunrise, Dülmen | Silhouetted grass seedheads against peach-orange misty sky; calm, minimal, good for backgrounds | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/other_plants/D_lmen_Kirchspiel_B_rnste_Feld_2017_3171.jpg` |
 
 ### plants/grasses/tropical-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 4.6 | Tropical broad-leaved grass in undergrowth | Leaf clump among ferns, no inflorescence | `plants/grasses/gbif_4973921355_Paspalum_paniculatum.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 4.6 | Tropical broad-leaved grass in undergrowth | Leaf clump among ferns, no inflorescence | sustainability-and-nature, growth-and-renewal, creativity-and-arts | `plants/grasses/gbif_4973921355_Paspalum_paniculatum.jpg` |
 
 ### plants/grasses/tussock-grass
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.3 | Needle-and-thread tussock on open steppe | Large silvery tussock with plumes, blue sky and mesa behind, sharp and well framed | `plants/grasses/gbif_6252080476_Stipagrostis_ciliata.jpg` |
-| 7 (B) | 7.7 | Dry tussock grasses on a hillside | Pale plumes in sunlight with valley behind; good habitat shot | `plants/grasses/gbif_6147663211_Agropyron_cristatum.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.3 | Needle-and-thread tussock on open steppe | Large silvery tussock with plumes, blue sky and mesa behind, sharp and well framed | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/grasses/gbif_6252080476_Stipagrostis_ciliata.jpg` |
+| 7 (B) | 7.7 | Dry tussock grasses on a hillside | Pale plumes in sunlight with valley behind; good habitat shot | sustainability-and-nature, growth-and-renewal | `plants/grasses/gbif_6147663211_Agropyron_cristatum.jpg` |
 
 ## plants / landscapes
 
 
 ### plants/landscapes/frost
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 9.6 | Frosty wooden bridge over ditch, Langweerderwielen | Hoarfrost on reeds and shrubs near small footbridge; muted, atmospheric, very sharp | `plants/other_plants/Bruggetje_in_fietspad_naar_Langweerderwielen_Locatie_Langweerderwielen_Langwarder_Wielen_e.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.6 | Frosty wooden bridge over ditch, Langweerderwielen | Hoarfrost on reeds and shrubs near small footbridge; muted, atmospheric, very sharp | sustainability-and-nature, resilience-and-endurance | `plants/other_plants/Bruggetje_in_fietspad_naar_Langweerderwielen_Locatie_Langweerderwielen_Langwarder_Wielen_e.jpg` |
 
 ### plants/landscapes/lone-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 7.0 | Solitary cork oak in wheat field, Alentejo (summer) | Ultra-wide pano with tiny tree on golden field; very wide aspect, little content at 1280px | `plants/trees/Campilhas_July_2015_1.jpg` |
-| 6 (B) | 9.0 | Solitary cork oak on green hills, Alentejo (spring) | Ultra-wide pano of green undulating field with tiny tree under pale sky; minimal | `plants/trees/Campilhas_March_2015_1a.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 7.0 | Solitary cork oak in wheat field, Alentejo (summer) | Ultra-wide pano with tiny tree on golden field; very wide aspect, little content at 1280px | sustainability-and-nature, resilience-and-endurance, excellence-and-achievement | `plants/trees/Campilhas_July_2015_1.jpg` |
+| 6 (B) | 9.0 | Solitary cork oak on green hills, Alentejo (spring) | Ultra-wide pano of green undulating field with tiny tree under pale sky; minimal | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/trees/Campilhas_March_2015_1a.jpg` |
 
 ### plants/landscapes/reeds
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.7 | Reeds at sunset, Oedlerteich | Dark reed silhouettes against golden sun reflecting on pond; sharp, atmospheric | `plants/other_plants/D_lmen_Kirchspiel_Oedlerteich_2016_1949.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.7 | Reeds at sunset, Oedlerteich | Dark reed silhouettes against golden sun reflecting on pond; sharp, atmospheric | sustainability-and-nature, excellence-and-achievement | `plants/other_plants/D_lmen_Kirchspiel_Oedlerteich_2016_1949.jpg` |
+
+### plants/landscapes/swamp
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.2 | Snow-covered swamp by Hill Road, Charlton, Massachusetts | Frozen marsh with ice-covered shrubs under bright sky, crisp and atmospheric | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Snow_covered_swamp_by_Hill_Road_Charlton_MA_2025_01_20.jpg` |
+| 8 (A) | 9.3 | Three Sisters Swamp, bald cypress and still dark water | Mirrored water among cypress trunks, deep green; classic swamp scene, sharp | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Three_Sisters_Swamp_2020.jpg` |
+| 8 (A) | 8.9 | Tupelo/bald cypress swamp, McGehee Arkansas | Tall cypress stand rising from still black water with reflections, tall format | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Tupelo_swamp_in_Wiley_A_McGehee_Park_in_McGehee_AR.jpg` |
+| 7 (B) | 9.4 | Taupō Swamp, New Zealand | Flax and sedge swamp vegetation with green hills behind; boggy ground, bright light | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Taup_Swamp_2026.jpg` |
+| 6 (B) | 9.2 | Flooded bare-tree swamp, Big Swamp, Henrico | Still water among leafless trunks in winter, hazy light; clear mire-like terrain, slightly flat | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Big_Swamp_Henrico.jpg` |
+| 6 (B) | 8.3 | Seven Devils Swamp Natural Area | Tall trees standing in dark wet forest floor, tall crop, moody | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Seven_Devils_Swamp_Natural_Area_005.jpg` |
+| 5 (C) | 7.7 | Swamp and pandanus trees, EcoPark Ancol | Green water edge with tropical pandanus, tidy park-like setting | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_EcoPark_Ancol_swamp_and_trees.jpg` |
+| 5 (C) | 8.4 | Green swamp pond with pandanus, EcoPark Ancol (tall crop) | Dark green water and hanging vegetation, vertical crop | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Green_swamp.jpg` |
+| 4 (C) | 8.6 | Long Swamp watercourse | Muddy stream bank with bare scrub, dull late-winter tones | **risk-management / market-conditions** (swamp) | `plants/hazard_terrain/cc0_Long_Swamp_watercourse.jpg` |
+
+### plants/landscapes/wetland-park
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.1 | Hillside valley view toward a town and river (Atago, 'swamp' in file title) | Bright green forested slopes, town in the distance; scenic, not a hazardous swamp scene despite the title | sustainability-and-nature, trust-and-stability, creativity-and-arts | `plants/hazard_terrain/cc0_Atago_swamp.jpg` |
+| 7 (B) | 9.2 | Park pond with lawns and trees (Atago, 'swamp' in file title) | Pleasant calm park pond and tree; not a hazardous swamp despite the title | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/hazard_terrain/cc0_Atago_swamp_2.jpg` |
 
 ## plants / off-topic
 
 
 ### plants/off-topic/architecture
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 4 (C) | 9.2 | Pink house with aloe plants, Wale Street, Cape Town | Colourful facade with painted/plant motifs; urban architecture, not a plant subject | `plants/trees/Cape_Town_ZA_Wale_Street_2024_3536.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4 (C) | 9.2 | Pink house with aloe plants, Wale Street, Cape Town | Colourful facade with painted/plant motifs; urban architecture, not a plant subject | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Cape_Town_ZA_Wale_Street_2024_3536.jpg` |
 
 ## plants / other
 
 
 ### plants/other/bulb-sprout
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 8.5 | Germinating bulbil of Natal lily (Crinum moorei) | Golden bulbil with pink emerging root on grey studio background; botanical documentation, very high resolution, plain composition | `plants/flowers/Bulbil_Root_Right_Crinum_Moorei_Ooty_Jul26_A7CR_12081_116_zsp.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 8.5 | Germinating bulbil of Natal lily (Crinum moorei) | Golden bulbil with pink emerging root on grey studio background; botanical documentation, very high resolution, plain composition | sustainability-and-nature, growth-and-renewal, excellence-and-achievement | `plants/flowers/Bulbil_Root_Right_Crinum_Moorei_Ooty_Jul26_A7CR_12081_116_zsp.jpg` |
 
 ### plants/other/microscopy
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.0 | Hazelnut male flower, autofluorescence microscopy | Green fluorescent cross-section on black; scientific, abstract and visually striking, little relevance to plain asset use | `plants/trees/Hazelnut_male_flower_overlay_of_7_channel_autofluorescence_microscopy_30458886372.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.0 | Hazelnut male flower, autofluorescence microscopy | Green fluorescent cross-section on black; scientific, abstract and visually striking, little relevance to plain asset use | sustainability-and-nature | `plants/trees/Hazelnut_male_flower_overlay_of_7_channel_autofluorescence_microscopy_30458886372.jpg` |
 
 ### plants/other/shoot
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.7 | Young blackberry-type shoot with dewdrops (Rubus caesius) | Focus-stacked green shoot with dew on near-black background; very sharp macro, dark and elegant | `plants/other_plants/Brombeerl_tter_Rubus_caesius_stack32_20190819_RM_8191922.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.7 | Young blackberry-type shoot with dewdrops (Rubus caesius) | Focus-stacked green shoot with dew on near-black background; very sharp macro, dark and elegant | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/other_plants/Brombeerl_tter_Rubus_caesius_stack32_20190819_RM_8191922.jpg` |
 
 ## plants / trees
 
 
 ### plants/trees/acacia
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 8.2 | Acacia tree in Ein Khadra desert oasis, Sinai | Single umbrella tree on sandy ground with red rocks and sky; bright, slightly harsh light | `plants/trees/Acacia_in_Ein_Khadra_Desert_Oasis_00_87.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.2 | Acacia tree in Ein Khadra desert oasis, Sinai | Single umbrella tree on sandy ground with red rocks and sky; bright, slightly harsh light | **risk-management / market-conditions** (arid-desert) | `plants/trees/Acacia_in_Ein_Khadra_Desert_Oasis_00_87.jpg` |
 
 ### plants/trees/acorn
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.7 | Holm oak acorn with frost (Quercus ilex) | Frosted spiny leaves and acorn on branch, soft light, sharp macro | `plants/trees/Jard_n_Bot_nico_Olarizu_Bellota_de_encina_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.7 | Holm oak acorn with frost (Quercus ilex) | Frosted spiny leaves and acorn on branch, soft light, sharp macro | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Jard_n_Bot_nico_Olarizu_Bellota_de_encina_01.jpg` |
 
 ### plants/trees/autumn
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.3 | Golden oak in November backlight, Bonfeld | Single yellow tree on green hillside with farmland; vivid autumn colour, high resolution | `plants/trees/Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dlich_vom_Weg_im_November_mit_Gegenlicht.jpg` |
-| 8 (A) | 7.9 | Copper beech in autumn (Fagus sylvatica 'Purpurea'), Wallonia | Monumental tree with orange-red foliage and clipped shrubs; rich colour, minor distortion | `plants/trees/Fagus_sylvatica_Purpurea_JPG4a.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.3 | Golden oak in November backlight, Bonfeld | Single yellow tree on green hillside with farmland; vivid autumn colour, high resolution | sustainability-and-nature, resilience-and-endurance, excellence-and-achievement | `plants/trees/Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dlich_vom_Weg_im_November_mit_Gegenlicht.jpg` |
+| 8 (A) | 7.9 | Copper beech in autumn (Fagus sylvatica 'Purpurea'), Wallonia | Monumental tree with orange-red foliage and clipped shrubs; rich colour, minor distortion | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Fagus_sylvatica_Purpurea_JPG4a.jpg` |
 
 ### plants/trees/avenue
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.9 | Misty tree avenue in autumn, Dahlem | Line of bare-branched trees along leaf-covered path, soft blue fog; atmospheric and sharp | `plants/trees/2019_11_30_Marienallee_Dahlem_7978.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.9 | Misty tree avenue in autumn, Dahlem | Line of bare-branched trees along leaf-covered path, soft blue fog; atmospheric and sharp | sustainability-and-nature, trust-and-stability | `plants/trees/2019_11_30_Marienallee_Dahlem_7978.jpg` |
 
 ### plants/trees/bare-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.6 | Dead tree above Altenburg hill, Bamberg | Bare tree against blue sky with hill and castle tower; strong silhouette, saturated sky | `plants/trees/Altenburg_310053_PSD.jpg` |
-| 7 (B) | 8.9 | Wind-bent tree on former seabed, Oostvaardersplassen | Lone sparse tree in golden reeds under blue sky; harsh but clear | `plants/trees/Bomen_hebben_het_moeilijk_in_het_winderige_klimaat_op_de_voormalige_zeebodem_Locatie_Oostv.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.6 | Dead tree above Altenburg hill, Bamberg | Bare tree against blue sky with hill and castle tower; strong silhouette, saturated sky | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Altenburg_310053_PSD.jpg` |
+| 7 (B) | 8.9 | Wind-bent tree on former seabed, Oostvaardersplassen | Lone sparse tree in golden reeds under blue sky; harsh but clear | sustainability-and-nature, freedom-and-ambition, excellence-and-achievement | `plants/trees/Bomen_hebben_het_moeilijk_in_het_winderige_klimaat_op_de_voormalige_zeebodem_Locatie_Oostv.jpg` |
 
 ### plants/trees/bark
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 5.9 | Plane tree bark (Platanus) | Camouflage-like patches of cream, green and rust-red bark; strong pattern, usable as texture | `plants/trees/2018_04_29_corce_de_platane.jpg` |
-| 7 (B) | 9.5 | Tree trunk with hollow, Stelvio National Park | Red-brown bark around a cavity, highly textured, close-up; limited context | `plants/trees/Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_Itali_Wond_van_een_.jpg` |
-| 6 (B) | 6.4 | Birch bark texture | Grey-white bark with dark lenticels, close crop; useful texture, flat lighting | `plants/trees/2018_04_29_corce_de_bouleau.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.9 | Plane tree bark (Platanus) | Camouflage-like patches of cream, green and rust-red bark; strong pattern, usable as texture | sustainability-and-nature, trust-and-stability | `plants/trees/2018_04_29_corce_de_platane.jpg` |
+| 7 (B) | 9.5 | Tree trunk with hollow, Stelvio National Park | Red-brown bark around a cavity, highly textured, close-up; limited context | sustainability-and-nature, trust-and-stability | `plants/trees/Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_Itali_Wond_van_een_.jpg` |
+| 6 (B) | 6.4 | Birch bark texture | Grey-white bark with dark lenticels, close crop; useful texture, flat lighting | sustainability-and-nature, trust-and-stability | `plants/trees/2018_04_29_corce_de_bouleau.jpg` |
 
 ### plants/trees/birch
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.7 | Silver birch woodland in snow (Betula pendula) | White-trunked birches on snow with blue-sky shadows; crisp winter light, clean composition | `plants/other_plants/Birchwood_Slavnoe_2012_G1.jpg` |
-| 8 (A) | 8.3 | Birches on heathland, Deelerwoud | Two leaning bare birches on heath under cloudy sky; clean composition | `plants/trees/Deelerwoud_09_05_2024_actm_04.jpg` |
-| 8 (A) | 8.9 | Bare birches on heath, Delleboersterheide | Tall weeping birches in winter on dry grassland, grey sky; subtle palette, detailed | `plants/trees/Delleboersterheide_natuurgebied_van_het_It_Fryske_Gea_25_12_2019_actm_23.jpg` |
-| 7 (B) | 8.3 | Dead birch on heathland, Deelerwoud | Gaunt dead birch trunk with sparse branches against clouds; simple, slightly flat light | `plants/trees/Deelerwoud_09_05_2024_d_j_b_02.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.7 | Silver birch woodland in snow (Betula pendula) | White-trunked birches on snow with blue-sky shadows; crisp winter light, clean composition | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/other_plants/Birchwood_Slavnoe_2012_G1.jpg` |
+| 8 (A) | 8.3 | Birches on heathland, Deelerwoud | Two leaning bare birches on heath under cloudy sky; clean composition | sustainability-and-nature, freedom-and-ambition, trust-and-stability | `plants/trees/Deelerwoud_09_05_2024_actm_04.jpg` |
+| 8 (A) | 8.9 | Bare birches on heath, Delleboersterheide | Tall weeping birches in winter on dry grassland, grey sky; subtle palette, detailed | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Delleboersterheide_natuurgebied_van_het_It_Fryske_Gea_25_12_2019_actm_23.jpg` |
+| 7 (B) | 8.3 | Dead birch on heathland, Deelerwoud | Gaunt dead birch trunk with sparse branches against clouds; simple, slightly flat light | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Deelerwoud_09_05_2024_d_j_b_02.jpg` |
 
 ### plants/trees/black-white
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.0 | Two Portuguese oaks, Vitoria (Quercus faginea) | Monochrome pair of leafless trees on a hillside under cloudy sky; high detail, dramatic | `plants/trees/Antiguo_Puerto_de_Vitoria_Quejigos_01.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.0 | Two Portuguese oaks, Vitoria (Quercus faginea) | Monochrome pair of leafless trees on a hillside under cloudy sky; high detail, dramatic | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `plants/trees/Antiguo_Puerto_de_Vitoria_Quejigos_01.jpg` |
 
 ### plants/trees/blossom-urban
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 9.8 | Cherry blossom beside Sterntor tower, Bonn | Pink flowering cherry in front of medieval gate tower and buildings; architecture dominates | `plants/trees/Bonn_Sterntor_2020_6505.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 9.8 | Cherry blossom beside Sterntor tower, Bonn | Pink flowering cherry in front of medieval gate tower and buildings; architecture dominates | sustainability-and-nature, growth-and-renewal, trust-and-stability | `plants/trees/Bonn_Sterntor_2020_6505.jpg` |
 
 ### plants/trees/dead-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.0 | Dead camel thorn tree, Dead Vlei, Namibia (1) | Skeletal black tree against orange dune and cobalt sky on white clay pan; iconic, extremely high resolution | `plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_085.jpg` |
-| 9 (A) | 8.7 | Dead camel thorn tree, Dead Vlei, Namibia (2) | Lone gnarled dead tree with dune behind, strong colour blocking; high resolution | `plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_086.jpg` |
-| 8 (A) | 9.9 | Dead Vlei central tree with clouds | Dead tree on clay pan under blue sky with wispy clouds; good colour, slightly cluttered ground | `plants/trees/Dead_Vlei_Tree_central.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.0 | Dead camel thorn tree, Dead Vlei, Namibia (1) | Skeletal black tree against orange dune and cobalt sky on white clay pan; iconic, extremely high resolution | **risk-management / market-conditions** (arid-desert) | `plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_085.jpg` |
+| 9 (A) | 8.7 | Dead camel thorn tree, Dead Vlei, Namibia (2) | Lone gnarled dead tree with dune behind, strong colour blocking; high resolution | **risk-management / market-conditions** (arid-desert) | `plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_086.jpg` |
+| 8 (A) | 9.9 | Dead Vlei central tree with clouds | Dead tree on clay pan under blue sky with wispy clouds; good colour, slightly cluttered ground | **risk-management / market-conditions** (arid-desert) | `plants/trees/Dead_Vlei_Tree_central.jpg` |
 
 ### plants/trees/deadwood
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 7.8 | Hollow tree stump, Stelvio National Park | Weathered cracked stump in grass; textured, detail rich, brownish palette | `plants/trees/Bergtocht_van_Cogolo_di_Peio_naar_M_ga_Levi_in_het_Nationaal_park_Stelvio_Itali_25_A.jpg` |
-| 7 (B) | 9.7 | Gnarled old pine stump with moss, Tschiertschen | Twisted weathered trunk on mossy alpine meadow, spruce forest behind; textured, sharp | `plants/trees/Bergtocht_van_Tschiertschen_1350_meter_via_Ruchtobel_richting_Ochsenalp_016.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.8 | Hollow tree stump, Stelvio National Park | Weathered cracked stump in grass; textured, detail rich, brownish palette | sustainability-and-nature, trust-and-stability | `plants/trees/Bergtocht_van_Cogolo_di_Peio_naar_M_ga_Levi_in_het_Nationaal_park_Stelvio_Itali_25_A.jpg` |
+| 7 (B) | 9.7 | Gnarled old pine stump with moss, Tschiertschen | Twisted weathered trunk on mossy alpine meadow, spruce forest behind; textured, sharp | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Bergtocht_van_Tschiertschen_1350_meter_via_Ruchtobel_richting_Ochsenalp_016.jpg` |
 
 ### plants/trees/forest
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.6 | Beech avenue in autumn light, Börnste | Tall trunks and golden foliage arching over a path with fog light; very atmospheric | `plants/trees/D_lmen_B_rnste_Waldweg_2015_4649.jpg` |
-| 8 (A) | 8.8 | Beech and ostrich ferns, Gullmarsskogen | Lush green forest floor with ferns and beech trunks; vibrant, high detail | `plants/trees/Beech_and_ferns_in_Gullmarsskogen.jpg` |
-| 8 (A) | 8.0 | Beech forest in winter, Mátra mountains | Bare beech trunks with light snow and warm morning light; clean, balanced | `plants/trees/Beech_forest_M_tra_in_winter.jpg` |
-| 8 (A) | 9.3 | Moss-covered oaks in Bothe-Napa Valley State Park | Twisted lichen- and moss-covered oak trunks with soft light; richly textured | `plants/trees/Bothe_Napa_Valley_State_Park_01811.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.6 | Beech avenue in autumn light, Börnste | Tall trunks and golden foliage arching over a path with fog light; very atmospheric | sustainability-and-nature, teamwork-and-community, excellence-and-achievement | `plants/trees/D_lmen_B_rnste_Waldweg_2015_4649.jpg` |
+| 8 (A) | 8.8 | Beech and ostrich ferns, Gullmarsskogen | Lush green forest floor with ferns and beech trunks; vibrant, high detail | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Beech_and_ferns_in_Gullmarsskogen.jpg` |
+| 8 (A) | 8.0 | Beech forest in winter, Mátra mountains | Bare beech trunks with light snow and warm morning light; clean, balanced | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `plants/trees/Beech_forest_M_tra_in_winter.jpg` |
+| 8 (A) | 9.3 | Moss-covered oaks in Bothe-Napa Valley State Park | Twisted lichen- and moss-covered oak trunks with soft light; richly textured | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Bothe_Napa_Valley_State_Park_01811.jpg` |
 
 ### plants/trees/fruit
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 6.4 | Unripe common walnuts (Juglans regia) | Three green walnuts among compound leaves; sharp, natural light | `plants/trees/Juglans_regia_2009_G2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.4 | Unripe common walnuts (Juglans regia) | Three green walnuts among compound leaves; sharp, natural light | sustainability-and-nature, trust-and-stability, growth-and-renewal | `plants/trees/Juglans_regia_2009_G2.jpg` |
 
 ### plants/trees/leaf-bud
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 7.3 | Maple leaf bud (Acer), focus stack | Emerging green bud with fine ridges on smooth bright-green bokeh; very sharp, vivid | `plants/trees/Bladknop_van_een_esdoorn_Acer_13_04_2023_d_j_b_01.jpg` |
-| 7 (B) | 6.3 | Swelling beech leaf bud (Fagus sylvatica) | Single green-gold bud on deep brown backdrop; clean, high contrast, vertical | `plants/trees/Beuk_Fagus_sylvatica_zwellende_bladknop_24_04_2022_d_j_b.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.3 | Maple leaf bud (Acer), focus stack | Emerging green bud with fine ridges on smooth bright-green bokeh; very sharp, vivid | sustainability-and-nature, growth-and-renewal, trust-and-stability | `plants/trees/Bladknop_van_een_esdoorn_Acer_13_04_2023_d_j_b_01.jpg` |
+| 7 (B) | 6.3 | Swelling beech leaf bud (Fagus sylvatica) | Single green-gold bud on deep brown backdrop; clean, high contrast, vertical | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/trees/Beuk_Fagus_sylvatica_zwellende_bladknop_24_04_2022_d_j_b.jpg` |
 
 ### plants/trees/leaves
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.9 | Dry beech leaves after drizzle (Fagus sylvatica) | Brown leaves clinging to lichen-covered twig with water drops, warm bokeh; sharp macro | `plants/trees/Dor_blad_van_beuk_Fagus_sylvatica_na_langdurige_motregen_in_maart_01.jpg` |
-| 8 (A) | 8.7 | Fallen beech leaf (Fagus sylvatica) | Single orange-red leaf on dark rough bark/ground, very sharp texture | `plants/trees/Blad_van_beuk_Fagus_sylvatica_02.jpg` |
-| 8 (A) | 8.5 | Young leaf of copper beech (Fagus sylvatica 'Purpurea') | Purple-red translucent new leaves against smooth green background; delicate, sharp | `plants/trees/Jong_blad_van_rode_beuk_Fagus_sylvatica_Purpurea_Locatie_De_Famberhorst_01.jpg` |
-| 8 (A) | 7.3 | Hoarfrost-covered oak leaf (Quercus) | Single dried leaf coated in rime hanging from twig on pale background; minimal, delicate | `plants/trees/Met_rijp_bedekt_eikenblad_Quercus_02.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.9 | Dry beech leaves after drizzle (Fagus sylvatica) | Brown leaves clinging to lichen-covered twig with water drops, warm bokeh; sharp macro | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Dor_blad_van_beuk_Fagus_sylvatica_na_langdurige_motregen_in_maart_01.jpg` |
+| 8 (A) | 8.7 | Fallen beech leaf (Fagus sylvatica) | Single orange-red leaf on dark rough bark/ground, very sharp texture | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Blad_van_beuk_Fagus_sylvatica_02.jpg` |
+| 8 (A) | 8.5 | Young leaf of copper beech (Fagus sylvatica 'Purpurea') | Purple-red translucent new leaves against smooth green background; delicate, sharp | sustainability-and-nature, growth-and-renewal, teamwork-and-community | `plants/trees/Jong_blad_van_rode_beuk_Fagus_sylvatica_Purpurea_Locatie_De_Famberhorst_01.jpg` |
+| 8 (A) | 7.3 | Hoarfrost-covered oak leaf (Quercus) | Single dried leaf coated in rime hanging from twig on pale background; minimal, delicate | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Met_rijp_bedekt_eikenblad_Quercus_02.jpg` |
 
 ### plants/trees/lone-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.8 | Lone frosted tree in fog, Carinthia | Single hoar-frosted tree in grey mist; minimalist, calm | `plants/trees/Baum_in_K_rnten_037.jpg` |
-| 8 (A) | 8.5 | Pear tree in snowy field at dusk, Beilstein | Bare spreading tree on snow with pink dusk sky; ultra high resolution, serene | `plants/trees/Beilstein_Kaisersbach_Oberes_H_llw_ldle_Birnbaum_mit_Blick_ber_Schmidbachtal_1.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.8 | Lone frosted tree in fog, Carinthia | Single hoar-frosted tree in grey mist; minimalist, calm | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Baum_in_K_rnten_037.jpg` |
+| 8 (A) | 8.5 | Pear tree in snowy field at dusk, Beilstein | Bare spreading tree on snow with pink dusk sky; ultra high resolution, serene | sustainability-and-nature, freedom-and-ambition, trust-and-stability | `plants/trees/Beilstein_Kaisersbach_Oberes_H_llw_ldle_Birnbaum_mit_Blick_ber_Schmidbachtal_1.jpg` |
 
 ### plants/trees/mimosa
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 5 (C) | 9.9 | Silk tree (Albizia) crown in June | Wide crop of tree canopy with pink pom-pom blossoms against blue sky; subject only partly visible | `plants/flowers_quality/Albizia_in_June.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 9.9 | Silk tree (Albizia) crown in June | Wide crop of tree canopy with pink pom-pom blossoms against blue sky; subject only partly visible | sustainability-and-nature, growth-and-renewal, freedom-and-ambition | `plants/flowers_quality/Albizia_in_June.jpg` |
 
 ### plants/trees/mist
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.9 | Twisted larch trunk in fog, Valle d'Aosta | Forked old trunk emerging from foggy slope, soft pale background; atmospheric and detailed | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_Bomen_langs_bergpad_in_dichte_mist_0_18cec.jpg` |
-| 7 (B) | 6.7 | Larch above a cliff in dense mist, Valle d'Aosta | Misty rock slope with a larch silhouette; muted, atmospheric, low contrast | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_Bomen_langs_bergpad_in_dichte_mist_0.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.9 | Twisted larch trunk in fog, Valle d'Aosta | Forked old trunk emerging from foggy slope, soft pale background; atmospheric and detailed | **risk-management / market-conditions** (precipitous-cliff-in-fog) | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_Bomen_langs_bergpad_in_dichte_mist_0_18cec.jpg` |
+| 7 (B) | 6.7 | Larch above a cliff in dense mist, Valle d'Aosta | Misty rock slope with a larch silhouette; muted, atmospheric, low contrast | **risk-management / market-conditions** (precipitous-cliff-in-fog) | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_Bomen_langs_bergpad_in_dichte_mist_0.jpg` |
 
 ### plants/trees/mountain
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.4 | Rowan tree in autumn above valley, Cuolm Sura | Orange-leaved tree on rocky ridge, alpine peaks behind, blue sky; sharp and colourful | `plants/trees/Cuolm_Sura_1585m_21_09_2022_actm_02.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.4 | Rowan tree in autumn above valley, Cuolm Sura | Orange-leaved tree on rocky ridge, alpine peaks behind, blue sky; sharp and colourful | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Cuolm_Sura_1585m_21_09_2022_actm_02.jpg` |
 
 ### plants/trees/nuts
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.1 | Sweet chestnut in opened spiny husk (Castanea sativa) | Glossy brown chestnut in yellow spiny burr with green leaf; sharp, vivid macro | `plants/trees/Frucht_der_Edelkastanie.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.1 | Sweet chestnut in opened spiny husk (Castanea sativa) | Glossy brown chestnut in yellow spiny burr with green leaf; sharp, vivid macro | sustainability-and-nature, trust-and-stability, growth-and-renewal | `plants/trees/Frucht_der_Edelkastanie.jpg` |
 
 ### plants/trees/oak
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.6 | Oak with young leaves and fallen deadwood, Deelerwoud | Lone oak and fallen log over heather under dramatic clouds; sharp, balanced | `plants/trees/Deelerwoud_09_05_2024_d_j_b_16.jpg` |
-| 7 (B) | 9.5 | Autumn oak on grove meadow, Bamberg | Single orange-leaved oak with long shadows under blue sky; slightly flat composition | `plants/trees/Hain_Eiche_Herbst_121696.jpg` |
-| 7 (B) | 9.7 | Old oak branch in Kniphorstbos heath forest | Twisted horizontal oak limb over green heath; natural, slightly cluttered | `plants/trees/Hondsrug_De_Strubben_Kniphorstbosch_004.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.6 | Oak with young leaves and fallen deadwood, Deelerwoud | Lone oak and fallen log over heather under dramatic clouds; sharp, balanced | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/trees/Deelerwoud_09_05_2024_d_j_b_16.jpg` |
+| 7 (B) | 9.5 | Autumn oak on grove meadow, Bamberg | Single orange-leaved oak with long shadows under blue sky; slightly flat composition | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Hain_Eiche_Herbst_121696.jpg` |
+| 7 (B) | 9.7 | Old oak branch in Kniphorstbos heath forest | Twisted horizontal oak limb over green heath; natural, slightly cluttered | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Hondsrug_De_Strubben_Kniphorstbosch_004.jpg` |
 
 ### plants/trees/orchard
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.9 | Frosty orchard meadow, Bad Wimpfen | Old fruit trees on frosted grass under pale sky; muted tones, excellent detail | `plants/trees/Bad_Wimpfen_LSG_Altenberg_Mittelberg_Streuobstwiese_mit_Raureif.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.9 | Frosty orchard meadow, Bad Wimpfen | Old fruit trees on frosted grass under pale sky; muted tones, excellent detail | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Bad_Wimpfen_LSG_Altenberg_Mittelberg_Streuobstwiese_mit_Raureif.jpg` |
 
 ### plants/trees/pine
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 9.2 | Scots pine on heath, Delleboersterheide | Wide-spreading pine silhouette on moorland, overcast sky; strong form | `plants/trees/Delleboersterheide_natuurgebied_van_het_It_Fryske_Gea_25_12_2019_actm_10.jpg` |
-| 7 (B) | 9.4 | Burimun gate and pine, Beomeosa temple, Busan | Korean temple gate with pine tree under blue sky; architectural, vivid colour | `plants/trees/Burimun_gate_and_pine_under_blue_sky_at_Beomeosa_temple_in_Busan_South_Korea.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.2 | Scots pine on heath, Delleboersterheide | Wide-spreading pine silhouette on moorland, overcast sky; strong form | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Delleboersterheide_natuurgebied_van_het_It_Fryske_Gea_25_12_2019_actm_10.jpg` |
+| 7 (B) | 9.4 | Burimun gate and pine, Beomeosa temple, Busan | Korean temple gate with pine tree under blue sky; architectural, vivid colour | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/Burimun_gate_and_pine_under_blue_sky_at_Beomeosa_temple_in_Busan_South_Korea.jpg` |
 
 ### plants/trees/rain-tree
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.3 | Rain tree trunk over the Mekong at golden hour (Albizia saman) | Large leaning trunk and canopy lit by warm light above river; rich colour and depth | `plants/trees/Albizia_saman_trunk_leaning_over_the_water_on_a_Mekong_bank_in_sunshine_at_golden_hour_2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.3 | Rain tree trunk over the Mekong at golden hour (Albizia saman) | Large leaning trunk and canopy lit by warm light above river; rich colour and depth | sustainability-and-nature, excellence-and-achievement, trust-and-stability | `plants/trees/Albizia_saman_trunk_leaning_over_the_water_on_a_Mekong_bank_in_sunshine_at_golden_hour_2.jpg` |
 
 ### plants/trees/roots
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 9.0 | Bald cypress knees beside water | Group of knobby pneumatophores on shoreline; sharp, odd subject | `plants/trees/Ademwortels_pneumatoforen_van_een_moerascipres_Taxodium_distichum_09_02_2023_d_j_b.jpg` |
-| 6 (B) | 9.2 | Pneumatophores of bald cypress (Taxodium distichum) | Orange knobbly knee-root with moss on forest floor; detailed, abstract subject | `plants/trees/Ademwortel_pneumatoforen_van_een_moerascipres_Taxodium_distichum_18_03_2024_d_j_b.jpg` |
-| 6 (B) | 7.6 | Underwater roots of black alder (Alnus glutinosa) | Red fibrous alder roots trailing in clear stream among pebbles; abstract, busy | `plants/trees/Alnus_glutinosa_02_by_dpc.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.0 | Bald cypress knees beside water | Group of knobby pneumatophores on shoreline; sharp, odd subject | sustainability-and-nature, teamwork-and-community, trust-and-stability | `plants/trees/Ademwortels_pneumatoforen_van_een_moerascipres_Taxodium_distichum_09_02_2023_d_j_b.jpg` |
+| 6 (B) | 9.2 | Pneumatophores of bald cypress (Taxodium distichum) | Orange knobbly knee-root with moss on forest floor; detailed, abstract subject | sustainability-and-nature, trust-and-stability | `plants/trees/Ademwortel_pneumatoforen_van_een_moerascipres_Taxodium_distichum_18_03_2024_d_j_b.jpg` |
+| 6 (B) | 7.6 | Underwater roots of black alder (Alnus glutinosa) | Red fibrous alder roots trailing in clear stream among pebbles; abstract, busy | sustainability-and-nature, trust-and-stability | `plants/trees/Alnus_glutinosa_02_by_dpc.jpg` |
 
 ### plants/trees/silhouette
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 9.6 | Misty morning trees, Welte, Dülmen | Tree group silhouetted against pastel sky with sunrays and mist; very atmospheric, clean | `plants/other_plants/D_lmen_Umland_2014_7056.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.6 | Misty morning trees, Welte, Dülmen | Tree group silhouetted against pastel sky with sunrays and mist; very atmospheric, clean | sustainability-and-nature, teamwork-and-community, freedom-and-ambition | `plants/other_plants/D_lmen_Umland_2014_7056.jpg` |
 
 ### plants/trees/sunset
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.0 | Backlit tree at sunset, Margarita Island | Silhouetted flat-top tree with sun rays, orange sky; warm and moody | `plants/trees/Backlit_Margarita_Island_Sunset_in_Las_Guevaras_Venezuela_CaptureNX2.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.0 | Backlit tree at sunset, Margarita Island | Silhouetted flat-top tree with sun rays, orange sky; warm and moody | sustainability-and-nature, freedom-and-ambition, trust-and-stability | `plants/trees/Backlit_Margarita_Island_Sunset_in_Las_Guevaras_Venezuela_CaptureNX2.jpg` |
 
 ### plants/trees/trunk
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 8.9 | Pine trunk with burl in mist, Valle d'Aosta | Pine bole with knot, moss and fog; moody green-yellow tones, sharp | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_012.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 8.9 | Pine trunk with burl in mist, Valle d'Aosta | Pine bole with knot, moss and fog; moody green-yellow tones, sharp | **risk-management / market-conditions** (precipitous-cliff-in-fog) | `plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_012.jpg` |
 
 ### plants/trees/tunnel
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 7 (B) | 9.9 | Natural tree tunnel in winter, Hartelholz | Arching bare hornbeam/branches forming a tunnel over a path; textured, monochrome-ish | `plants/other_plants/T_nel_natural_Hartelholz_M_nich_Alemania_2016_04_03_DD_05.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 9.9 | Natural tree tunnel in winter, Hartelholz | Arching bare hornbeam/branches forming a tunnel over a path; textured, monochrome-ish | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/other_plants/T_nel_natural_Hartelholz_M_nich_Alemania_2016_04_03_DD_05.jpg` |
 
 ### plants/trees/winter-forest
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 9 (A) | 8.4 | Rime-frosted pines in Brakelund, Sweden | Snow-laden pine grove at dusk in soft pastel pink-blue light; ultra-high resolution, serene | `plants/trees/Brakelund_Burial_Ground_1.jpg` |
-| 8 (A) | 8.1 | Frosty oak pasture forest, Langå (Quercus robur) | Gnarled oaks in snow and mist; muted tone, atmospheric | `plants/trees/Langaa_egeskov_rimfrost.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.4 | Rime-frosted pines in Brakelund, Sweden | Snow-laden pine grove at dusk in soft pastel pink-blue light; ultra-high resolution, serene | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Brakelund_Burial_Ground_1.jpg` |
+| 8 (A) | 8.1 | Frosty oak pasture forest, Langå (Quercus robur) | Gnarled oaks in snow and mist; muted tone, atmospheric | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Langaa_egeskov_rimfrost.jpg` |
 
 ### plants/trees/winter-trees
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 8.9 | Two common walnut trees in winter, Blanzac | Leafless trees silhouetted in blue haze; clean, calm, great sharpness | `plants/trees/Blanzac_Porcheresse_16_Noyers_2008.jpg` |
-| 8 (A) | 9.5 | Bare trees in wildlife park at sunrise, Dülmen | Leafless trees with sun star behind trunk and blue sky; crisp and well balanced | `plants/trees/D_lmen_Wildpark_2019_3216_22.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.9 | Two common walnut trees in winter, Blanzac | Leafless trees silhouetted in blue haze; clean, calm, great sharpness | sustainability-and-nature, resilience-and-endurance, trust-and-stability | `plants/trees/Blanzac_Porcheresse_16_Noyers_2008.jpg` |
+| 8 (A) | 9.5 | Bare trees in wildlife park at sunrise, Dülmen | Leafless trees with sun star behind trunk and blue sky; crisp and well balanced | sustainability-and-nature, resilience-and-endurance, freedom-and-ambition | `plants/trees/D_lmen_Wildpark_2019_3216_22.jpg` |
 
 ### plants/trees/winter-twig
 
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 8 (A) | 5.8 | Twig with buds encased in ice | Thin horizontal twig with icicles on white sky; minimalist high-key, crisp | `plants/trees/20210131_twig_withBuds_coveredByIce_DSC05404_PtrQs.jpg` |
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.8 | Twig with buds encased in ice | Thin horizontal twig with icicles on white sky; minimalist high-key, crisp | sustainability-and-nature, growth-and-renewal, resilience-and-endurance | `plants/trees/20210131_twig_withBuds_coveredByIce_DSC05404_PtrQs.jpg` |

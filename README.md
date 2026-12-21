@@ -2,16 +2,16 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**864 images, 243 MB.**
+**896 images, 273 MB.**
 
 ## Contents
 
 | Group | Subject | Images |
 |---|---|---|
-| animals | amphibians | 15 |
-| animals | birds | 51 |
-| animals | mammals | 33 |
-| animals | reptiles | 20 |
+| animals | amphibians | 11 |
+| animals | birds | 84 |
+| animals | mammals | 27 |
+| animals | reptiles | 12 |
 | greek | 01_neolithic_early_bronze | 41 |
 | greek | 02_minoan | 41 |
 | greek | 03_mycenaean | 43 |
@@ -19,11 +19,12 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | greek | 05_archaic | 72 |
 | greek | 06_classical | 123 |
 | greek | 07_hellenistic | 74 |
-| greek | 08_roman_greece | 49 |
+| greek | 08_roman_greece | 50 |
 | greek | 09_reception | 22 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
+| plants | hazard_terrain | 16 |
 | plants | other_plants | 23 |
 | plants | trees | 60 |
 
@@ -34,7 +35,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 648
+- CC0 1.0: 680
 - CC BY-SA 4.0: 123
 - CC BY-SA 3.0: 50
 - Public domain: 14
@@ -51,11 +52,15 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Status
 
-Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 153 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). These are citizen-science snapshots, so quality is uneven: images scoring below 5 were discarded, but many remaining ones score 5–6 (tier C/B); filter by `quality_score` in `assets/catalog.csv` for the best. **Plants/insects:** 209 Wikimedia Commons images. **Not yet done:** a curated high-quality set of mammals and birds (e.g. from museum/zoo photo collections or Wikimedia Featured pictures, which are mostly CC BY-SA, not CC0), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
+Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 122 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). The GBIF/iNaturalist photos are citizen-science snapshots with uneven quality (animals below score 6 were discarded). The better animal and bird shots are Commons Quality-image photos released as CC0 (files prefixed `cc0_`). **Plants/insects and Commons CC0 animals:** 272 Wikimedia Commons images. **Not yet done:** more CC0 mammals, reptiles, amphibians and grasses (the Commons harvest was stopped early because of rate limiting), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
 
 ## Quality scores and classes
 
 Every image has a 1–10 visual score, a feature description, tags and a class path (`domain/category/class`, e.g. `plants/flowers/rose`, `animals/insects/butterfly`) in `CATALOG.md` and `assets/catalog.csv`. Files keep their original download folders; `class_path` is the authoritative classification, and `suggested_folder` marks images filed under a different theme than their true subject (e.g. bees found in flower categories).
+
+## Corporate-culture usage
+
+All assets carry application metadata (`culture_values`, `applications`, `scenarios`, `login_screen_fit`, `terrain_hazard`, ...) in `assets/catalog.csv`; see `CULTURE_USAGE.md` for login-screen portraits, the company-history arc and the risk-management / market-condition (hazardous terrain such as swamps) set.
 
 ## Metadata
 
