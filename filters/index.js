@@ -1,0 +1,72 @@
+// Registry and convenience helpers for all filters.
+import * as blackWhite from './blackWhite.js';
+import * as sketch from './sketch.js';
+import * as cyberpunk from './cyberpunk.js';
+import * as parchment from './parchment.js';
+import * as halftone from './halftone.js';
+import * as sepia from './sepia.js';
+import * as duotone from './duotone.js';
+import * as pixelate from './pixelate.js';
+import * as posterize from './posterize.js';
+import * as vignette from './vignette.js';
+import * as comic from './comic.js';
+
+export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic };
+
+/** [{ name, description, defaults }, ...] */
+export function listFilters() {
+  return Object.values(filters).map(({ name, description, defaults }) => ({ name, description, defaults }));
+}
+
+/**
+ * Apply one filter to an image ({width,height,data:RGBA}) and return a new image.
+ * name may also be an array of names / {name, options} steps to chain filters.
+ */
+export function applyFilter(name, img, options = {}) {
+  if (Array.isArray(name)) {
+    return name.reduce((cur, step) => {
+      const s = typeof step === 'string' ? { name: step } : step;
+      return applyFilter(s.name, cur, s.options);
+    }, img);
+  }
+  const f = filters[name];
+  if (!f) throw new Error(`Unknown filter "${name}". Available: ${Object.keys(filters).join(', ')}`);
+  return f.apply(img, options);
+}
+
+// ---- Browser helpers (use canvas; not needed in Node) ----
+
+/** Reads an <img>, <canvas>, ImageBitmap or URL string into {width,height,data}. maxSide downsizes large photos. */
+export async function loadImageData(source, maxSide = 0) {
+  let el = source;
+  if (typeof source === 'string') {
+    el = new Image();
+    el.crossOrigin = 'anonymous';
+    el.src = source;
+    await el.decode();
+  }
+  let w = el.naturalWidth || el.width, h = el.naturalHeight || el.height;
+  if (maxSide && Math.max(w, h) > maxSide) { const k = maxSide / Math.max(w, h); w = Math.round(w * k); h = Math.round(h * k); }
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const ctx = c.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(el, 0, 0, w, h);
+  return ctx.getImageData(0, 0, w, h);
+}
+
+/** Draws an {width,height,data} image onto a canvas (resizing the canvas). */
+export function drawToCanvas(canvas, img) {
+  canvas.width = img.width; canvas.height = img.height;
+  const data = img instanceof ImageData ? img : new ImageData(new Uint8ClampedArray(img.data), img.width, img.height);
+  canvas.getContext('2d').putImageData(data, 0, 0);
+  return canvas;
+}
+
+/** Convenience: filter a canvas in place. */
+export function applyToCanvas(canvas, name, options = {}) {
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  const out = applyFilter(name, ctx.getImageData(0, 0, canvas.width, canvas.height), options);
+  return drawToCanvas(canvas, out);
+}
+
+export default filters;

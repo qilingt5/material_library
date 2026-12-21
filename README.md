@@ -4,6 +4,10 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **896 images, 273 MB.**
 
+## Image filters
+
+`filters/` holds dependency-free JavaScript modules (browser and Node) that restyle any asset: hand-drawn sketch, black-and-white, cyberpunk, parchment, halftone newspaper (mono and CMYK), sepia, duotone, pixelate, posterize, comic and vignette. See [`filters/README.md`](filters/README.md) for usage, options and a demo page.
+
 ## Contents
 
 | Group | Subject | Images |

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Filters demo</title>
+<style>
+  body { margin: 0; font: 14px system-ui, sans-serif; background: #15171c; color: #e8e8ec; }
+  header { padding: 12px 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  input[type=text] { flex: 1 1 360px; padding: 6px 8px; background: #20232b; color: inherit; border: 1px solid #3a3f4b; border-radius: 4px; }
+  button { padding: 6px 12px; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0 16px 16px; }
+  figure { margin: 0; background: #20232b; border-radius: 6px; overflow: hidden; }
+  figcaption { padding: 6px 10px; font-size: 12px; color: #aab; }
+  canvas { width: 100%; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <label>Image URL <input id="url" type="text" value="../assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg"></label>
+  <button id="go">Apply all filters</button>
+  <span id="status"></span>
+</header>
+<div id="grid"></div>
+<script type="module">
+import { listFilters, applyFilter, loadImageData, drawToCanvas } from './index.js';
+
+const grid = document.getElementById('grid');
+const status = document.getElementById('status');
+
+async function run() {
+  const url = new URLSearchParams(location.search).get('img') || document.getElementById('url').value;
+  document.getElementById('url').value = url;
+  grid.textContent = '';
+  const src = await loadImageData(url, 640);
+  const add = (label, img) => {
+    const fig = document.createElement('figure');
+    const c = document.createElement('canvas');
+    drawToCanvas(c, img);
+    const cap = document.createElement('figcaption');
+    cap.textContent = label;
+    fig.append(c, cap);
+    grid.append(fig);
+  };
+  add('original', src);
+  for (const f of listFilters()) {
+    const t = performance.now();
+    const res = applyFilter(f.name, src);
+    add(`${f.name} (${Math.round(performance.now() - t)} ms)`, res);
+    await new Promise((r) => setTimeout(r));
+  }
+  add('halftone (cmyk)', applyFilter('halftone', src, { mode: 'cmyk' }));
+  status.textContent = 'done';
+  window.__done = true;
+}
+document.getElementById('go').onclick = run;
+run().catch((e) => { status.textContent = String(e); window.__error = String(e); });
+</script>
+</body>
+</html>
