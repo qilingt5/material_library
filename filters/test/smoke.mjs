@@ -12,6 +12,7 @@ function testImage(w = 96, h = 72) {
   return { width: w, height: h, data };
 }
 
+const ALPHA_OK = new Set(['cutout', 'finish']);   // these produce transparency by design
 const src = testImage();
 const before = Uint8ClampedArray.from(src.data);
 let failures = 0;
@@ -23,7 +24,7 @@ for (const { name } of listFilters()) {
     assert.deepEqual(a.data, b.data, 'deterministic output');
     assert.deepEqual(src.data, before, 'input must not be mutated');
     let sum = 0, min = 255, max = 0;
-    for (let i = 0; i < a.data.length; i += 4) { const v = a.data[i] + a.data[i + 1] + a.data[i + 2]; sum += v; min = Math.min(min, a.data[i]); max = Math.max(max, a.data[i]); assert.equal(a.data[i + 3], 255); }
+    for (let i = 0; i < a.data.length; i += 4) { const v = a.data[i] + a.data[i + 1] + a.data[i + 2]; sum += v; min = Math.min(min, a.data[i]); max = Math.max(max, a.data[i]); if (!ALPHA_OK.has(name)) assert.equal(a.data[i + 3], 255); }
     assert.ok(max > min, 'output must not be flat');
     console.log(`ok   ${name.padEnd(11)} mean=${(sum / (a.data.length / 4) / 3).toFixed(1)} range=${min}..${max}`);
   } catch (e) { failures++; console.error(`FAIL ${name}: ${e.message}`); }

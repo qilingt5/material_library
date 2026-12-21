@@ -26,9 +26,10 @@ import * as adjust from './adjust.js';
 import * as finish from './finish.js';
 import * as colorMatch from './colorMatch.js';
 import * as recolor from './palette.js';
+import * as cutout from './cutout.js';
 
 export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
-  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor };
+  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout };
 
 /** [{ name, description, defaults }, ...] */
 export function listFilters() {

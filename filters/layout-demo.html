@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Layout + cutout demo</title>
+<style>
+  body { margin: 0; font: 13px system-ui, sans-serif; background: #15171c; color: #e8e8ec; }
+  .row { display: flex; gap: 10px; padding: 10px; flex-wrap: wrap; align-items: flex-start; }
+  figure { margin: 0; } figcaption { font-size: 11px; color: #899; padding-top: 3px; max-width: 420px; }
+  canvas { display: block; background: #000; border-radius: 4px; }
+</style></head><body>
+<div id="out"></div>
+<script type="module">
+import { loadImageData, drawToCanvas, applyFilter } from './index.js';
+import { loginLayout, smartCrop, fitCover, saliency, scale } from './layout.js';
+import { matte } from './cutout.js';
+import { fillBackground, gradient, checker } from './compose.js';
+
+const urls = (new URLSearchParams(location.search).get('img') || '').split('|').filter(Boolean);
+const out = document.getElementById('out');
+const fig = (row, img, cap, w = 300, overlay = null) => {
+  const f = document.createElement('figure'), c = document.createElement('canvas'); drawToCanvas(c, img);
+  c.style.width = w + 'px'; if (overlay) overlay(c.getContext('2d'), img);
+  const k = document.createElement('figcaption'); k.textContent = cap; f.append(c, k); row.append(f);
+};
+const text = (side, box) => (ctx, img) => {
+  const x = side === 'left' ? img.width * 0.06 : box.x + img.width * 0.04, s = img.height / 12;
+  ctx.fillStyle = '#fff'; ctx.font = `700 ${s}px system-ui`; ctx.fillText('Welcome back', x, img.height * 0.42);
+  ctx.font = `400 ${s * 0.45}px system-ui`; ctx.fillText('Wisdom, craft and integrity since 1998', x, img.height * 0.52);
+  ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fillRect(x, img.height * 0.6, img.width * 0.28, s * 0.9);
+};
+for (const u of urls) {
+  const src = await loadImageData(u, 900), row = document.createElement('div'); row.className = 'row'; out.append(row);
+  fig(row, src, 'original', 220);
+  const t0 = performance.now(), { alpha } = matte(src), t1 = performance.now();
+  const cut = applyFilter('cutout', src);
+  fig(row, fillBackground(cut, checker(src.width, src.height)), `cutout on checker (${Math.round(t1 - t0)} ms)`, 220);
+  fig(row, fillBackground(applyFilter('finish', cut, { shadow: 1, shadowBlur: 0.04, shadowOffsetY: 0.02 }), gradient(src.width + 200, src.height + 200, [[0, '#1b2a49'], [1, '#6a4c93']], 60)).constructor === Object ? applyFilter('finish', cut, { shadow: 1 }) : cut, 'cutout + shadow (alpha)', 220);
+  const t2 = performance.now(), L = loginLayout(src, { width: 1280, height: 720 }), t3 = performance.now();
+  fig(row, L.image, `loginLayout auto → text ${L.side}, contrast ${L.contrast.ratio} ${L.contrast.passes ? 'PASS' : 'FAIL'} (${Math.round(t3 - t2)} ms)`, 420, text(L.side, L.box));
+  const L2 = loginLayout(src, { width: 1280, height: 720, side: 'right', blur: 8, textColor: '#ffffff' });
+  fig(row, L2.image, `side=right, blur 8, contrast ${L2.contrast.ratio}`, 420, text('right', L2.box));
+  fig(row, fitCover(src, 540, 960), 'fitCover 9:16 (phone)', 160);
+  fig(row, fitCover(src, 600, 600), 'fitCover 1:1', 220);
+}
+window.__done = true;
+</script></body></html>
