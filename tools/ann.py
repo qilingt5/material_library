@@ -1,7 +1,7 @@
 # usage: ann.py  < lines "n|score|class|subject|features|tags"
 import json, sys, os
 A="/home/user/material_library/assets"
-files=json.load(open("" + os.path.dirname(os.path.abspath(__file__)) + "/batch.json"))
+files=json.load(open("/tmp/claude-0/s/924189800458/scratchpad/batch.json"))
 n=0
 with open(A+"/annotations.jsonl","a") as out:
     for line in sys.stdin:

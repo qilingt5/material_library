@@ -1,7 +1,7 @@
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont
 A="/home/user/material_library/assets"
-SC="" + os.path.dirname(os.path.abspath(__file__)) + ""
+SC="/tmp/claude-0/s/924189800458/scratchpad"
 N=int(sys.argv[1]) if len(sys.argv)>1 else 12
 ann=set()
 if os.path.exists(A+"/annotations.jsonl"):
@@ -25,4 +25,4 @@ M=json.load(open(A+"/.metrics.json"))
 print(f"remaining incl. this batch: {len(recs)}")
 for i,r in enumerate(batch):
     mt=M.get(r["file"],{})
-    print(f'{i+1}. {r["file"]} | {r["title"][5:70]} | cat:{r["category"][:40]} | {r["orig_width"]}x{r["orig_height"]} sharp={mt.get("sharp_p90")} br={mt.get("brightness")} | {r["description"][:110]}')
+    print(f'{i+1}. {r["file"]} | {(r["title"][5:] if r["title"].startswith("File:") else r["title"])[:70]} | {r.get("date_text","")[:22]} {r.get("culture","")[:16]} {r.get("medium","")[:24]} | cat:{r["category"][:28]} | {r["orig_width"]}x{r["orig_height"]} sharp={mt.get("sharp_p90")} br={mt.get("brightness")} ')
