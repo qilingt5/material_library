@@ -98,4 +98,6 @@ export function applyToCanvas(canvas, name, options = {}) {
   return drawToCanvas(canvas, out);
 }
 
+export { presets, listPresets, applyPreset, presetSteps, recommend } from './presets.js';
+
 export default filters;
