@@ -42,13 +42,22 @@ async function run() {
     grid.append(fig);
   };
   add('original', src);
-  for (const f of listFilters()) {
+  const only = new URLSearchParams(location.search).get('only');
+  const names = only ? only.split(',') : null;
+  const list = listFilters().filter((f) => !names || names.includes(f.name));
+  for (const f of list) {
     const t = performance.now();
     const res = applyFilter(f.name, src);
     add(`${f.name} (${Math.round(performance.now() - t)} ms)`, res);
     await new Promise((r) => setTimeout(r));
   }
-  add('halftone (cmyk)', applyFilter('halftone', src, { mode: 'cmyk' }));
+  const variants = [
+    ['halftone', { mode: 'cmyk' }], ['vasepainting', { mode: 'black-figure', border: true }], ['vasepainting', { border: true }],
+    ['blueprint', { mode: 'neon' }], ['mosaic', { palette: 'roman' }], ['material', { material: 'bronze' }], ['material', { material: 'marble' }],
+    ['material', { material: 'silver' }], ['engraving', { crosshatch: 0 }], ['recolor', { palette: ['#0b132b', '#1c7c54', '#f2e8cf'] }],
+    ['finish', { radius: 0.06, border: 6, shadow: 1 }],
+  ];
+  for (const [n, op] of variants) if (!names || names.includes(n)) add(`${n} ${JSON.stringify(op).slice(0, 40)}`, applyFilter(n, src, op));
   status.textContent = 'done';
   window.__done = true;
 }

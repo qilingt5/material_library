@@ -11,8 +11,24 @@ import * as posterize from './posterize.js';
 import * as vignette from './vignette.js';
 import * as comic from './comic.js';
 import * as glitch from './glitch.js';
+import * as oilpaint from './oilpaint.js';
+import * as watercolor from './watercolor.js';
+import * as engraving from './engraving.js';
+import * as mosaic from './mosaic.js';
+import * as stainedglass from './stainedglass.js';
+import * as lowpoly from './lowpoly.js';
+import * as blueprint from './blueprint.js';
+import * as vasepainting from './vasepainting.js';
+import * as material from './material.js';
+import * as sharpen from './sharpen.js';
+import * as denoise from './denoise.js';
+import * as adjust from './adjust.js';
+import * as finish from './finish.js';
+import * as colorMatch from './colorMatch.js';
+import * as recolor from './palette.js';
 
-export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch };
+export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
+  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor };
 
 /** [{ name, description, defaults }, ...] */
 export function listFilters() {
