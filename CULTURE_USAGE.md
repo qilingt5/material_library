@@ -8,27 +8,27 @@ The tags are rule-generated from each image's class, subject, features and tags 
 
 | Scenario | Meaning | Assets |
 |---|---|---|
-| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 879 |
+| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 1024 |
 | `risk-management;market-conditions` | Depicts hazardous terrain (mire, swamp, desert, precipitous cliff in fog, dangerous wetland wildlife): use for risk-management and market-condition scenes, such as risk dashboards, volatility reports and scenario planning | 17 |
 
 ## Culture values and where they apply
 
 | Value | Typical applications | Assets |
 |---|---|---|
-| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 107 |
-| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 13 |
-| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 5 |
-| `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 101 |
-| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 386 |
-| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 504 |
-| `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 139 |
-| `excellence-and-achievement` | awards-and-recognition, sales-kickoff, milestone-celebration | 96 |
+| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 252 |
+| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 18 |
+| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 88 |
+| `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 145 |
+| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 462 |
+| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 521 |
+| `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 146 |
+| `excellence-and-achievement` | awards-and-recognition, sales-kickoff, milestone-celebration | 128 |
 | `growth-and-renewal` | onboarding-welcome, new-year-message, sustainability-report, wellbeing-page | 171 |
-| `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 78 |
-| `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 91 |
-| `transformation-and-change` | change-management-sequence, transformation-programme-intro | 11 |
-| `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 206 |
-| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 75 |
+| `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 124 |
+| `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 104 |
+| `transformation-and-change` | change-management-sequence, transformation-programme-intro | 14 |
+| `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 298 |
+| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 128 |
 | `trade-and-value` | finance-and-value-slides, market-overview-slides, procurement-and-partnership-page | 33 |
 | `freedom-and-ambition` | careers-page, vision-statement-sequence, keynote-opener | 47 |
 | `risk-awareness-and-resilience` | risk-management-dashboard, scenario-planning-slides, crisis-simulation-training, market-volatility-report | 17 |
@@ -45,30 +45,76 @@ The tags are rule-generated from each image's class, subject, features and tags 
 | 10 | landscape (1.5) | The Death of Socrates (Jacques-Louis David, 1787) | heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | [`met_436105_The_Death_of_Socrates.jpg`](assets/greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg) |
 | 9 | portrait (0.81) | Marble head of an athlete (ca. 138–192 CE, Roman) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_248579_Marble_head_of_an_athlete.jpg`](assets/greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg) |
 | 9 | square (1.0) | Marble head of a woman wearing diadem and veil (425–400 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_258079_Marble_head_of_a_woman_wearing_diadem`](assets/greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg) |
+| 9 | square (0.87) | Alexander von Humboldt seated before a Andean volcano | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_437640_baron_alexander_von_humboldt_1769_185`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg) |
 | 9 | landscape (1.31) | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | heritage-and-tradition, wisdom-and-learning, dialogue-and-collaboration | [`met_716834_The_School_of_Athens_after_the_fresco`](assets/greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg) |
+| 9 | portrait (0.76) | Antoine and Marie-Anne Lavoisier, David double portrait | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_436106_antoine_laurent_lavoisier_1743_1794_a`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg) |
 | 9 | portrait (0.75) | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | heritage-and-tradition, wisdom-and-learning | [`met_252887_Marble_head_of_a_philosopher.jpg`](assets/greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg) |
+| 9 | portrait (0.74) | Victor Hugo by Rodin, bronze bust | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) |
 | 9 | portrait (0.75) | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | heritage-and-tradition, wisdom-and-learning, leadership-and-vision | [`met_251493_Marble_head_of_a_Greek_general.jpg`](assets/greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg) |
+| 9 | portrait (0.78) | Sir John Herschel, three-quarter study | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_283097_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_283097_sir_john_herschel.jpg) |
+| 9 | portrait (0.77) | Sir John Herschel, warm-toned albumen print | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_282064_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_282064_sir_john_herschel.jpg) |
 | 9 | portrait (0.83) | Marble head from a herm (late 5th c. BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_255016_Marble_head_from_a_herm.jpg`](assets/greek/06_classical/sculpture/met_255016_Marble_head_from_a_herm.jpg) |
+| 9 | portrait (0.76) | William Shakespeare, Droeshout-type engraving | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) |
+| 9 | portrait (0.8) | Sir John Herschel by Julia Margaret Cameron, carbon print | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) |
+| 9 | portrait (0.79) | Sir John Herschel, Cameron carbon print, grey tone | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) |
+| 9 | portrait (0.59) | Oscar Wilde, fur-collared portrait by Sarony | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) |
+| 9 | portrait (0.79) | Walt Whitman, oil portrait with white beard | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) |
 | 9 | portrait (0.86) | Marble head of a bearded man from a herm, Attic (c.450–425 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_255420_Marble_head_of_a_bearded_man_from_a_h`](assets/greek/06_classical/sculpture/met_255420_Marble_head_of_a_bearded_man_from_a_herm.jpg) |
+| 9 | portrait (0.76) | Gustav Mahler by Rodin, bronze head | wisdom-and-learning, creativity-and-arts, teamwork-and-community | [`met_490027_gustav_mahler.jpg`](assets/people/musicians/gustav_mahler/met_490027_gustav_mahler.jpg) |
+| 9 | portrait (0.81) | Benjamin Franklin by Duplessis, red fur-collared coat | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_436238_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_436238_benjamin_franklin_1706_1790.jpg) |
+| 9 | portrait (0.78) | Benjamin Franklin, Houdon marble bust | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_208578_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_208578_benjamin_franklin_1706_1790.jpg) |
+| 9 | portrait (0.75) | Archimedes thoughtful, Domenico Fetti painting | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | [`commons_Domenico_Fetti_Archimedes_1620.jpg`](assets/people/mathematicians/archimedes/commons_Domenico_Fetti_Archimedes_1620.jpg) |
+| 9 | portrait (0.65) | Voltaire, marble head against blue | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_205459_voltaire_fran_ois_marie_arouet_1694_1`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) |
+| 8 | portrait (0.75) | Benjamin Franklin by Duplessis in ornate gilt frame | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_436236_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_436236_benjamin_franklin_1706_1790.jpg) |
+| 8 | portrait (0.74) | Euclid, Italian Baroque painting | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | [`commons_Italian_Euclid_Google_Art_Project.jpg`](assets/people/mathematicians/euclid/commons_Italian_Euclid_Google_Art_Project.jpg) |
 | 8 | square (1.0) | Terracotta head of a woman (3rd c. BCE, Attic) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_255612_Terracotta_head_of_a_woman.jpg`](assets/greek/07_hellenistic/terracotta/met_255612_Terracotta_head_of_a_woman.jpg) |
 | 8 | square (1.0) | Marble female herm (1st c. CE, Roman, Hellenistic style) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_254498_Marble_female_herm.jpg`](assets/greek/08_roman_greece/sculpture/met_254498_Marble_female_herm.jpg) |
 | 8 | square (1.0) | Marble head of Herakles (1st–2nd c. CE, Roman) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_250678_Marble_head_of_Herakles.jpg`](assets/greek/08_roman_greece/sculpture/met_250678_Marble_head_of_Herakles.jpg) |
 | 8 | square (0.94) | Carnelian gem with a portrait of Socrates (Roman, 1st c. BCE–CE) | heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | [`met_244952_Carnelian_engraved_gem_with_a_portrai`](assets/greek/06_classical/portraits_thinkers/met_244952_Carnelian_engraved_gem_with_a_portrait_of_Sokrates.jpg) |
+| 8 | portrait (0.82) | Head of Balzac, Rodin bronze | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_207515_head_of_balzac.jpg`](assets/people/writers/honor_de_balzac/met_207515_head_of_balzac.jpg) |
 | 8 | portrait (0.79) | Terracotta head of Dionysos (1st c. BCE, Greek or Roman) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_248106_Terracotta_head_of_Dionysos.jpg`](assets/greek/07_hellenistic/portraits_thinkers/met_248106_Terracotta_head_of_Dionysos.jpg) |
+| 8 | portrait (0.79) | Gioachino Rossini, terracotta bust | wisdom-and-learning, creativity-and-arts, teamwork-and-community | [`met_817184_gioachino_rossini_1792_1868.jpg`](assets/people/musicians/gioachino_rossini/met_817184_gioachino_rossini_1792_1868.jpg) |
 | 8 | landscape (1.16) | The Death of Socrates (etching, 1790) | heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | [`met_700444_The_Death_of_Socrates.jpg`](assets/greek/09_reception/prints_drawings/met_700444_The_Death_of_Socrates.jpg) |
 | 8 | landscape (1.33) | Head of a youth from a marble grave stele, Attic (c.525 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_254479_Head_of_a_youth_from_a_marble_stele_g`](assets/greek/05_archaic/sculpture/met_254479_Head_of_a_youth_from_a_marble_stele_grave_marker.jpg) |
 | 8 | portrait (0.75) | Marble head of Athena (ca. 27 BCE–68 CE, Roman, archaizing) | heritage-and-tradition, wisdom-and-learning, leadership-and-vision | [`met_248642_Marble_head_of_Athena.jpg`](assets/greek/08_roman_greece/sculpture/met_248642_Marble_head_of_Athena.jpg) |
 | 8 | portrait (0.75) | Marble head of Herakles (1st c. CE, Roman, Parian?) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_252932_Marble_head_of_Herakles.jpg`](assets/greek/08_roman_greece/sculpture/met_252932_Marble_head_of_Herakles.jpg) |
+| 8 | portrait (0.69) | Pythagoras, marble herm bust | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | [`commons_Pythagoras_in_the_Roman_Forum_Colosseum.`](assets/people/mathematicians/pythagoras/commons_Pythagoras_in_the_Roman_Forum_Colosseum.jpg) |
+| 8 | portrait (0.86) | Benjamin Franklin, hand-coloured aquatint | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_722451_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_722451_benjamin_franklin.jpg) |
 | 8 | portrait (0.77) | Marble head of a youth, Greek (c.490 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_250744_Marble_head_of_a_youth.jpg`](assets/greek/05_archaic/sculpture/met_250744_Marble_head_of_a_youth.jpg) |
+| 8 | portrait (0.82) | Benjamin Franklin, oval mezzotint with inscription | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_371976_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_371976_benjamin_franklin.jpg) |
+| 8 | portrait (0.7) | Mary Shelley, marble bust | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_830891_mary_shelley_1797_1851.jpg`](assets/people/writers/mary_shelley/met_830891_mary_shelley_1797_1851.jpg) |
 | 8 | portrait (0.75) | The Group, from Raphael's 'The School of Athens' (engraving, 1523) | heritage-and-tradition, dialogue-and-collaboration, wisdom-and-learning | [`met_342969_The_Group_from_Raphael_s_The_School_o`](assets/greek/09_reception/prints_drawings/met_342969_The_Group_from_Raphael_s_The_School_of_Athens.jpg) |
+| 8 | portrait (0.76) | Gioacchino Rossini by Nadar, 1856 | wisdom-and-learning, creativity-and-arts, teamwork-and-community | [`met_266902_gioacchino_rossini.jpg`](assets/people/musicians/gioachino_rossini/met_266902_gioacchino_rossini.jpg) |
 | 8 | portrait (0.74) | Diogenes seated before his barrel (chiaroscuro woodcut, Italian Renaissance) | heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | [`met_354611_Diogenes_seated_before_his_barrel_rea`](assets/greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg) |
+| 8 | portrait (0.68) | Bust of 'Pseudo-Seneca', Rubens red-chalk-and-ink drawing | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_459195_bust_of_pseudo_seneca.jpg`](assets/people/writers/seneca/met_459195_bust_of_pseudo_seneca.jpg) |
+| 8 | portrait (0.67) | Benjamin Franklin, framed gold miniature | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_15056_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_15056_benjamin_franklin.jpg) |
+| 8 | portrait (0.79) | Edgar Allan Poe, Manet etching in a circle | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_336385_portrait_of_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/met_336385_portrait_of_edgar_allan_poe.jpg) |
+| 8 | portrait (0.72) | Andreas Vesalius, anatomist, woodcut half-length | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_692287_portrait_of_andreas_vesalius_half_len`](assets/people/scientists/andreas_vesalius/met_692287_portrait_of_andreas_vesalius_half_length_in_profil.jpg) |
+| 8 | landscape (1.64) | Ovid among the Scythians, Delacroix | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_439631_ovid_among_the_scythians.jpg`](assets/people/writers/ovid/met_439631_ovid_among_the_scythians.jpg) |
 | 8 | landscape (1.45) | Plato's Symposium: Socrates and his companions seated around a table (engraving, 1648) | heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | [`met_399895_Plato_s_symposium_Socrates_and_his_co`](assets/greek/09_reception/prints_drawings/met_399895_Plato_s_symposium_Socrates_and_his_companions_seated_around_a_table_di.jpg) |
+| 8 | portrait (0.68) | William Shakespeare, oval engraving with crest and verse | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_708308_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708308_william_shakespeare.jpg) |
+| 8 | portrait (0.65) | William Shakespeare, oval engraving with musical trophies | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_708367_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708367_william_shakespeare.jpg) |
+| 8 | portrait (0.7) | Benjamin Franklin seated, engraving with Latin motto | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_720447_portrait_of_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_720447_portrait_of_benjamin_franklin.jpg) |
+| 8 | portrait (0.63) | Seneca bust in a stonework niche, engraved | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_771134_the_bust_of_seneca_in_a_stonework_nic`](assets/people/writers/seneca/met_771134_the_bust_of_seneca_in_a_stonework_niche.jpg) |
+| 8 | portrait (0.76) | Dante Alighieri, engraved portrait with allegories | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_724632_portrait_of_dante_alighieri.jpg`](assets/people/writers/dante_alighieri/met_724632_portrait_of_dante_alighieri.jpg) |
+| 8 | square (0.91) | Benjamin Franklin ivory miniature in ebony frame | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_436109_benjamin_franklin_1706_1790_after_a_p`](assets/people/scientists/benjamin_franklin/met_436109_benjamin_franklin_1706_1790_after_a_painting_by_gr.jpg) |
+| 8 | portrait (0.75) | John Milton aged 62, Faithorne engraving | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_826755_john_milton.jpg`](assets/people/writers/john_milton/met_826755_john_milton.jpg) |
+| 8 | portrait (0.76) | Galileo Galilei in an ornamental cartouche | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_358902_portrait_of_galileo_galilei_set_withi`](assets/people/scientists/galileo_galilei/met_358902_portrait_of_galileo_galilei_set_within_an_elaborat.jpg) |
+| 8 | portrait (0.56) | Sir Isaac Newton, cigarette-card chromolithograph | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_420685_sir_isaac_newton_printer_s_sample_for`](assets/people/scientists/isaac_newton/met_420685_sir_isaac_newton_printer_s_sample_for_the_world_s_.jpg) |
+| 8 | portrait (0.57) | Galileo, cigarette-card chromolithograph | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_420663_galileo_galilei_printer_s_sample_for_`](assets/people/scientists/galileo_galilei/met_420663_galileo_galilei_printer_s_sample_for_the_world_s_i.jpg) |
 | 8 | square (0.98) | Bronze head of a youth, Greek (c.480–470 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_251481_Bronze_head_of_a_youth.jpg`](assets/greek/06_classical/bronze/met_251481_Bronze_head_of_a_youth.jpg) |
 | 8 | square (0.87) | Marble head of Zeus Ammon (ca. 120–160 CE, Roman) | heritage-and-tradition, wisdom-and-learning, leadership-and-vision | [`met_257864_Marble_head_of_Zeus_Ammon.jpg`](assets/greek/08_roman_greece/sculpture/met_257864_Marble_head_of_Zeus_Ammon.jpg) |
 | 8 | portrait (0.84) | Marble head of a god, probably Dionysos (1st–2nd c. CE, Roman) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_251347_Marble_head_of_a_god_probably_Dionyso`](assets/greek/08_roman_greece/sculpture/met_251347_Marble_head_of_a_god_probably_Dionysos.jpg) |
 | 8 | portrait (0.82) | Marble herm head of a bearded deity (Dionysos?), Attic (c.450 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_256121_Marble_herm_head_of_a_bearded_deity.j`](assets/greek/06_classical/sculpture/met_256121_Marble_herm_head_of_a_bearded_deity.jpg) |
 | 8 | landscape (1.33) | Limestone head of Apollo (Cypriot) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_242389_Limestone_head_of_Apollo.jpg`](assets/greek/07_hellenistic/portraits_thinkers/met_242389_Limestone_head_of_Apollo.jpg) |
+| 8 | portrait (0.78) | John Milton, oval engraving after Faithorne | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_735051_john_milton.jpg`](assets/people/writers/john_milton/met_735051_john_milton.jpg) |
+| 8 | portrait (0.7) | Voltaire, marble bust with open collar | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_195532_voltaire.jpg`](assets/people/writers/voltaire/met_195532_voltaire.jpg) |
+| 8 | portrait (0.75) | Jean-Jacques Rousseau, bust | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_190711_jean_jacques_rousseau_1712_1778.jpg`](assets/people/writers/jean_jacques_rousseau/met_190711_jean_jacques_rousseau_1712_1778.jpg) |
+| 8 | portrait (0.69) | Charles Darwin, painted-plaster bust | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | [`met_187137_charles_darwin.jpg`](assets/people/scientists/charles_darwin/met_187137_charles_darwin.jpg) |
+| 8 | portrait (0.73) | Voltaire, Houdon bronze bust | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_190710_voltaire_marie_fran_ois_arouet_1694_1`](assets/people/writers/voltaire/met_190710_voltaire_marie_fran_ois_arouet_1694_1778.jpg) |
+| 8 | portrait (0.72) | Sophocles, engraved herm portrait | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_398619_sophocles.jpg`](assets/people/writers/sophocles/met_398619_sophocles.jpg) |
 | 8 | portrait (0.7) | The bust of Plato in a niche (etching and engraving, ca. 1620) | heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | [`met_387849_The_bust_of_Plato_in_a_niche.jpg`](assets/greek/09_reception/prints_drawings/met_387849_The_bust_of_Plato_in_a_niche.jpg) |
+| 8 | portrait (0.74) | Seneca bust in a niche, Rubens-school engraving | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | [`met_387848_the_bust_of_seneca_in_a_niche.jpg`](assets/people/writers/seneca/met_387848_the_bust_of_seneca_in_a_niche.jpg) |
 | 8 | portrait (0.75) | Terracotta head of a woman (late 4th c. BCE, Boeotian) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_330008_Terracotta_head.jpg`](assets/greek/07_hellenistic/portraits_thinkers/met_330008_Terracotta_head.jpg) |
 | 7 | square (1.0) | Terracotta relief bust of a woman, East Greek (c.400 BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_249087_Terracotta_relief_with_bust_of_a_woma`](assets/greek/06_classical/terracotta/met_249087_Terracotta_relief_with_bust_of_a_woman.jpg) |
 | 7 | square (1.0) | Terracotta relief bust of a woman, East Greek (2nd half 5th c. BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_252637_Terracotta_relief_bust_of_a_woman.jpg`](assets/greek/06_classical/terracotta/met_252637_Terracotta_relief_bust_of_a_woman.jpg) |
@@ -84,10 +130,10 @@ The tags are rule-generated from each image's class, subject, features and tags 
 | 7 | portrait (0.69) | Wood roundel with a bust of Dionysos (2nd c. BCE) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_256902_Wood_roundel_with_a_bust_of_Dionysos.`](assets/greek/07_hellenistic/other/met_256902_Wood_roundel_with_a_bust_of_Dionysos.jpg) |
 | 7 | portrait (0.68) | Marble head of a woman (ca. 2nd c. BCE, from Egypt) | heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | [`met_330010_Marble_head_of_a_woman.jpg`](assets/greek/07_hellenistic/sculpture/met_330010_Marble_head_of_a_woman.jpg) |
 
-**Candidates** (smaller or weaker): Terracotta portrait head of a philosopher?; Henning with a cast of the Parthenon frieze; Limestone grave stele of Sogenes, son of Sokrates; Twenty portraits of classical thinkers; Sixteen portraits of classical poets and thinkers; Dangerous plants lithograph with Socratic poisoning scene; Trompe-l'oeil quodlibet with portraits and antique heads; Old bearded man and youth in Greek-style clothing; Death of Socrates; Socrates quote graffiti on wooden desk
+**Candidates** (smaller or weaker): Terracotta portrait head of a philosopher?; Henning with a cast of the Parthenon frieze; Limestone grave stele of Sogenes, son of Sokrates; Twenty portraits of classical thinkers; Sixteen portraits of classical poets and thinkers; Dangerous plants lithograph with Socratic poisoning scene; Trompe-l'oeil quodlibet with portraits and antique heads; Old bearded man and youth in Greek-style clothing; Death of Socrates; Socrates quote graffiti on wooden desk; Al-Khwarizmi, monument bust in Madrid; Archimedes, tobacco-card chromolithograph; Blaise Pascal, oval engraving; Leopold Mozart with Wolfgang and Nannerl, engraving; Louis Pasteur, plaster bust; Louis Pasteur, small bronze head on socle; Franklin parian-porcelain bust; Benjamin Franklin, wax profile relief in a black frame; Benjamin Franklin, oval portrait after Greuze; Antonie van Leeuwenhoek, microscopist, pen drawing; Sir John Herschel, mounted albumen print with handwritten note; Sir John Herschel, small print on mount; William Harvey, carte-de-visite albumen print; Alexander von Humboldt, lithograph bust portrait; Franklin cigarette card with lightning bolts; Benjamin Franklin, small oval engraving on a plinth; Leonardo da Vinci, caricature-series portrait; Michael Faraday, stipple engraving; Thomas A. Edison, cigarette-card portrait; Thomas Alva Edison with lightning and bulb; Benjamin Franklin seated, engraving; Dante Alighieri, plaster bust with laurel; Balzac, Rodin terracotta head; Sappho, marble relief tondo; Victor Hugo, bronze bust with name plate; Seated Voltaire, tinted plaster statuette; Lord Byron, parian bust; Voltaire, ceramic bust on ornate base; William Shakespeare, bronze standing statuette; William Shakespeare, parian porcelain bust; Edgar Allan Poe, silhouette cut-paper; Confucius, Japanese hanging-scroll portrait; Mark Twain, oil portrait; Charles Dickens, seated albumen portrait; Oscar Wilde seated by Sarony, 1882; Sappho, Julia Margaret Cameron profile; Victor Hugo in profile, 1852 salted paper print; Edgar Allan Poe, cigarette card with raven; Rousseau, oval engraving with label; Jean-Jacques Rousseau, colour aquatint; John Milton, three-quarter stipple engraving; John Milton aged 21, framed with busts and verse; John Milton as a youth, laurel wreath frame; Victor Hugo, Daumier caricature lithograph; Victor Hugo in a Gothic frame, etching; William Shakespeare, steel engraving with signature; William Shakespeare, Chandos-type mezzotint; John Milton, engraved monument frontispiece; Mark Twain, cigarette card; Murasaki Shikibu at her desk, woodblock parody; William Shakespeare, pictogram-style etching
 
 
-`secondary` (123 assets): human-figure statues and statuettes (kouroi, Tanagra figures, athletes) that work as supporting login or banner art; filter `login_screen_fit=secondary` in the CSV.
+`secondary` (128 assets): human-figure statues and statuettes (kouroi, Tanagra figures, athletes) that work as supporting login or banner art; filter `login_screen_fit=secondary` in the CSV.
 
 
 ## Risk-management and market-condition scenes (hazardous terrain)
@@ -115,6 +161,64 @@ The tags are rule-generated from each image's class, subject, features and tags 
 Images of a true swamp, mire or bog: **9**. Some images show marsh plants (for example a marsh geranium or marsh cinquefoil) but not the terrain; these are tagged as ordinary culture assets, not hazards. Add swamp/mire scenes when sourced.
 
 
+## Historical figures: mathematicians, scientists, writers, musicians
+
+Portraits in `assets/people/` follow the same metadata. Each field maps to default values (`PEOPLE_FIELD` in `tools/culture_tags.py`) and each era to a company-history phase, so a sequence can walk from antiquity to the modern day:
+
+| Field | Default culture values | Typical use |
+|---|---|---|
+| mathematicians | innovation-and-curiosity, trust-and-stability (+ wisdom-and-learning) | trust, rigour and first-principles messaging; analytics and finance slides |
+| scientists | innovation-and-curiosity, resilience-and-endurance (+ wisdom-and-learning) | innovation programme, R&D page, learning portal, resilience stories |
+| writers | creativity-and-arts, dialogue-and-collaboration (+ wisdom-and-learning) | storytelling, brand voice, culture and events pages, values pages |
+| musicians | creativity-and-arts, teamwork-and-community, excellence-and-achievement (+ wisdom-and-learning) | events, team and community pages, recognition, celebration sequences |
+
+| Era | `history_phase` | Use as |
+|---|---|---|
+| antiquity | `origins-and-foundations` | founders' ideas and first principles |
+| medieval | `rebuilding-and-structure` | preserving and rebuilding knowledge |
+| renaissance-early-modern | `emergence-and-institutions` | rebirth of learning, new institutions and methods |
+| enlightenment-romantic | `peak-and-achievement` | age of reason, invention and creative breakthrough |
+| industrial-modern | `expansion-and-reach` | industrial scale, science for everyone |
+| twentieth-century | `legacy-and-continuity` | modern era and living legacy |
+
+`login_screen_fit = primary` people portraits: **46** (clear portrait, score 7.5 or more, 1200 px or larger). Top ones:
+
+| Score | Person | Class | Orientation | File |
+|---|---|---|---|---|
+| 9 | Alexander von Humboldt | portrait-painting | square | [`met_437640_baron_alexander_von_humboldt_1769_185`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg) |
+| 9 | Antoine Lavoisier | portrait-painting | portrait | [`met_436106_antoine_laurent_lavoisier_1743_1794_a`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg) |
+| 9 | Victor Hugo | portrait-bust | portrait | [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) |
+| 9 | John Herschel | portrait-photograph | portrait | [`met_283097_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_283097_sir_john_herschel.jpg) |
+| 9 | John Herschel | portrait-photograph | portrait | [`met_282064_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_282064_sir_john_herschel.jpg) |
+| 9 | William Shakespeare | portrait-print | portrait | [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) |
+| 9 | John Herschel | portrait-photograph | portrait | [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) |
+| 9 | John Herschel | portrait-photograph | portrait | [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) |
+| 9 | Oscar Wilde | portrait-photograph | portrait | [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) |
+| 9 | Walt Whitman | portrait-painting | portrait | [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) |
+| 9 | Gustav Mahler | portrait-bust | portrait | [`met_490027_gustav_mahler.jpg`](assets/people/musicians/gustav_mahler/met_490027_gustav_mahler.jpg) |
+| 9 | Benjamin Franklin | portrait-painting | portrait | [`met_436238_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_436238_benjamin_franklin_1706_1790.jpg) |
+| 9 | Benjamin Franklin | portrait-bust | portrait | [`met_208578_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_208578_benjamin_franklin_1706_1790.jpg) |
+| 9 | Archimedes | portrait-painting | portrait | [`commons_Domenico_Fetti_Archimedes_1620.jpg`](assets/people/mathematicians/archimedes/commons_Domenico_Fetti_Archimedes_1620.jpg) |
+| 9 | Voltaire | portrait-bust | portrait | [`met_205459_voltaire_fran_ois_marie_arouet_1694_1`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) |
+| 8 | Benjamin Franklin | portrait-painting | portrait | [`met_436236_benjamin_franklin_1706_1790.jpg`](assets/people/scientists/benjamin_franklin/met_436236_benjamin_franklin_1706_1790.jpg) |
+| 8 | Euclid | portrait-painting | portrait | [`commons_Italian_Euclid_Google_Art_Project.jpg`](assets/people/mathematicians/euclid/commons_Italian_Euclid_Google_Art_Project.jpg) |
+| 8 | Honoré de Balzac | portrait-bust | portrait | [`met_207515_head_of_balzac.jpg`](assets/people/writers/honor_de_balzac/met_207515_head_of_balzac.jpg) |
+| 8 | Gioachino Rossini | portrait-bust | portrait | [`met_817184_gioachino_rossini_1792_1868.jpg`](assets/people/musicians/gioachino_rossini/met_817184_gioachino_rossini_1792_1868.jpg) |
+| 8 | Pythagoras | portrait-bust | portrait | [`commons_Pythagoras_in_the_Roman_Forum_Colosseum.`](assets/people/mathematicians/pythagoras/commons_Pythagoras_in_the_Roman_Forum_Colosseum.jpg) |
+| 8 | Benjamin Franklin | portrait-print | portrait | [`met_722451_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_722451_benjamin_franklin.jpg) |
+| 8 | Benjamin Franklin | portrait-print | portrait | [`met_371976_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_371976_benjamin_franklin.jpg) |
+| 8 | Mary Shelley | portrait-bust | portrait | [`met_830891_mary_shelley_1797_1851.jpg`](assets/people/writers/mary_shelley/met_830891_mary_shelley_1797_1851.jpg) |
+| 8 | Gioachino Rossini | portrait-photograph | portrait | [`met_266902_gioacchino_rossini.jpg`](assets/people/musicians/gioachino_rossini/met_266902_gioacchino_rossini.jpg) |
+| 8 | Seneca | portrait-drawing | portrait | [`met_459195_bust_of_pseudo_seneca.jpg`](assets/people/writers/seneca/met_459195_bust_of_pseudo_seneca.jpg) |
+| 8 | Benjamin Franklin | portrait-painting | portrait | [`met_15056_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_15056_benjamin_franklin.jpg) |
+| 8 | Edgar Allan Poe | portrait-print | portrait | [`met_336385_portrait_of_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/met_336385_portrait_of_edgar_allan_poe.jpg) |
+| 8 | Andreas Vesalius | portrait-print | portrait | [`met_692287_portrait_of_andreas_vesalius_half_len`](assets/people/scientists/andreas_vesalius/met_692287_portrait_of_andreas_vesalius_half_length_in_profil.jpg) |
+| 8 | Ovid | portrait-painting | landscape | [`met_439631_ovid_among_the_scythians.jpg`](assets/people/writers/ovid/met_439631_ovid_among_the_scythians.jpg) |
+| 8 | William Shakespeare | portrait-print | portrait | [`met_708308_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708308_william_shakespeare.jpg) |
+
+Full list per person: `PEOPLE_GALLERY.md`.
+
+
 ## Company-history narrative (Greek chronology)
 
 The Greek set follows a founding-to-legacy arc that maps to a corporate-history sequence (`history_phase`):
@@ -137,10 +241,10 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **wisdom-and-learning**: Aristotle with a Bust of Homer (10); Marble head of Epikouros (10); The Death of Socrates (10); Marble head of an athlete (9); Bowl on a high openwork stand, Attic (9); Bronze man and centaur, Greek (9)
 
 
-**integrity-and-ethics**: The Death of Socrates (10); Carnelian gem with a portrait of Socrates (8); The Death of Socrates (8); Diogenes seated before his barrel (8); Plato's Symposium: Socrates and his companions s (8); Socrates looking in a mirror (7)
+**integrity-and-ethics**: The Death of Socrates (10); Carnelian gem with a portrait of Socrates (8); The Death of Socrates (8); Diogenes seated before his barrel (8); Bust of 'Pseudo-Seneca', Rubens red-chalk-and-in (8); Ovid among the Scythians, Delacroix (8)
 
 
-**dialogue-and-collaboration**: The School of Athens, after Raphael's fresco (9); Kylix with symposium tondo, Attic red-figure (9); Terracotta group of women seated around a well h (9); The Group, from Raphael's 'The School of Athens' (8); Plato's Symposium: Socrates and his companions s (8)
+**dialogue-and-collaboration**: The School of Athens, after Raphael's fresco (9); Antoine and Marie-Anne Lavoisier, David double p (9); Victor Hugo by Rodin, bronze bust (9); Kylix with symposium tondo, Attic red-figure (9); William Shakespeare, Droeshout-type engraving (9); Oscar Wilde, fur-collared portrait by Sarony (9)
 
 
 **leadership-and-vision**: Marble head of Epikouros (10); The Parthenon (10); Bearded vulture / lammergeier (9); Krater with octopus, Mycenaean (9); Glass alabastron perfume bottle (9); Gold stater of Alexander the Great (9)
@@ -161,13 +265,13 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **growth-and-renewal**: Blanket flower bud opening (9); Lemon tree flower and bud (9); Clematis 'Parisienne' flower interior (9); Common poppy interior (9); Pasque flower (9); Teddy-bear sunflower (9)
 
 
-**resilience-and-endurance**: Dead camel thorn tree, Dead Vlei, Namibia (9); Dead camel thorn tree, Dead Vlei, Namibia (9); Rime-frosted pines in Brakelund, Sweden (9); Bearded vulture / lammergeier (9); Allium rothii flower head (9); Golden oak in November backlight, Bonfeld (8)
+**resilience-and-endurance**: Dead camel thorn tree, Dead Vlei, Namibia (9); Dead camel thorn tree, Dead Vlei, Namibia (9); Rime-frosted pines in Brakelund, Sweden (9); Bearded vulture / lammergeier (9); Alexander von Humboldt seated before a Andean vo (9); Antoine and Marie-Anne Lavoisier, David double p (9)
 
 
 **teamwork-and-community**: Lemon tree flower and bud (9); Teddy-bear sunflower (9); Misty morning trees, Welte, Dülmen (9); Psykter with hoplites, Attic (9); Snowy egret (9); Dry beech leaves after drizzle (9)
 
 
-**transformation-and-change**: High brown fritillary (9); Black-veined white (9); Autumn leaf butterfly (8); Ringlet butterfly (8); Berger's clouded yellow (8); Alpine clouded yellow (8)
+**transformation-and-change**: High brown fritillary (9); Black-veined white (9); Autumn leaf butterfly (8); Ringlet butterfly (8); Berger's clouded yellow (8); Benjamin Franklin seated, engraving with Latin m (8)
 
 
 **creativity-and-arts**: Marble statue of a kouros (10); The Death of Socrates (10); The Parthenon (10); Rain tree trunk over the Mekong at golden hour (9); Common poppy interior (9); High brown fritillary (9)

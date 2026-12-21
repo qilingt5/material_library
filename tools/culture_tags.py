@@ -44,6 +44,16 @@ PHASE={"01_neolithic_early_bronze":("origins-and-foundations","company-history: 
        "07_hellenistic":("expansion-and-reach","company-history: global expansion and cultural exchange"),
        "08_roman_greece":("legacy-and-continuity","company-history: legacy, adoption and continuity"),
        "09_reception":("legacy-and-continuity","company-history: later influence of the founding ideas")}
+PEOPLE_PHASE={"antiquity":("origins-and-foundations","company-history: founders' ideas and first principles"),
+ "medieval":("rebuilding-and-structure","company-history: preserving and rebuilding knowledge"),
+ "renaissance-early-modern":("emergence-and-institutions","company-history: rebirth of learning, new institutions and methods"),
+ "enlightenment-romantic":("peak-and-achievement","company-history: age of reason, invention and creative breakthrough"),
+ "industrial-modern":("expansion-and-reach","company-history: industrial scale, science for everyone"),
+ "twentieth-century":("legacy-and-continuity","company-history: modern era and living legacy")}
+PEOPLE_FIELD={"mathematicians":["innovation-and-curiosity","trust-and-stability"],
+ "scientists":["innovation-and-curiosity","resilience-and-endurance"],
+ "writers":["creativity-and-arts","dialogue-and-collaboration"],
+ "musicians":["creativity-and-arts","teamwork-and-community","excellence-and-achievement"]}
 # terrain hazards confirmed by viewing the images (file substring -> type); None = viewed, NOT hazardous terrain
 HAZARD_OVERRIDES={
  "Reinheimer_Teich":None, "Apis_mellifera_on_Potentilla_palustris":None, "Senecio_paludosus":None,
@@ -91,6 +101,26 @@ def culture(f):
         if login=="none" and has(T,r"statue|statuette|kouros|kore|figure|youth|athlete|torso|goddess|maiden|boy|girl|woman|man\b|man seated|dancer|archer") and not has(cls,r"coin|vase|pottery|jewel|gem|lamp|stele|seal|architectural") and a["score"]>=7: login="secondary"
         if "relevance:low" in a["tags"] and login!="none": login="none"; note.append("Roman-period, not Greek: not used as login portrait")
         hist=ph
+    elif dom=="people":
+        field=r.get("person_field",cat); era_=r.get("era","")
+        hist=PEOPLE_PHASE.get(era_,("legacy-and-continuity","company-history: later influence"))
+        add("wisdom-and-learning")
+        for v in PEOPLE_FIELD.get(field,[]): add(v)
+        if has(T,r"franklin|edison|newton|galileo|faraday|darwin|pasteur|herschel|humboldt|vesalius|lavoisier|leeuwenhoek|leonardo|halley|invent|lightning|apparatus|telescope|microscop"): add("innovation-and-curiosity")
+        if has(T,r"exile|stoic|seneca|dying|confucius|sage|ethic|moral|justice|conscience"): add("integrity-and-ethics")
+        if has(T,r"family|performance|quartet|orchestra|choir|couple|pupils|school"): add("teamwork-and-community"); add("dialogue-and-collaboration")
+        if has(T,r"lightning|invent|bulb|telescope|new\b|reform|revolution|transform"): add("transformation-and-change")
+        if has(T,r"medal|plaque|award|honor|honour|laurel|crown|prize|monument|memorial"): add("excellence-and-achievement")
+        if has(T,r"statesman|leader|emperor|dante|rousseau|voltaire|franklin|hugo"): add("leadership-and-vision")
+        if has(T,r"rodin|houdon|bronze|marble|engraving|etching|mezzotint|stipple|woodcut|handmade|craft|bust|aquatint"): add("craftsmanship-and-quality")
+        if era_=="antiquity" or has(T,r"ancient|classical|greek|laurel|herm"): add("heritage-and-tradition")
+        core=has(" ".join(a["tags"]),r"relevance:core") and not has(" ".join(a["tags"]),r"relevance:(tangential|low)")
+        if has(cls,r"^portrait") and core and not has(T,r"museum-label|faint|tiny|small subject|very small|near-duplicate"):
+            login="primary" if a["score"]>=7.5 else ("candidate" if a["score"]>=6 else "none")
+        elif has(cls,r"^(medal|figurine)") and core and a["score"]>=7: login="secondary"
+        if has(" ".join(a["tags"]),r"idealized"): note.append("idealised or imagined likeness, not a documented portrait")
+        if has(" ".join(a["tags"]),r"relevance:(tangential|low)"): login="none"; note.append("person appears only indirectly (allegory, scene or object): not suited as a portrait")
+        note.append(f"{r.get('person','')} ({r.get('person_years','')}), {r.get('person_role','')}")
     else: hist=None
     # nature
     if dom in("plants","animals"):
@@ -118,7 +148,7 @@ def culture(f):
     apps=[]
     for v in vals:
         for x in VALUES.get(v,[]):
-            if x not in apps: apps.append(x)
+            if x not in apps and x!="login-screen": apps.append(x)
     if login=="primary" and max(w,h)<1200: login="candidate"
     if login in("primary","candidate"): apps.insert(0,"login-screen")
     if login=="secondary" and "login-screen" not in apps: apps.insert(0,"login-screen-secondary")

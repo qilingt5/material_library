@@ -1,6 +1,6 @@
 """CULTURE_USAGE.md: where each asset can be used in corporate-culture visuals."""
 import json, collections
-from culture_tags import VALUES, PHASE
+from culture_tags import VALUES, PHASE, PEOPLE_PHASE, PEOPLE_FIELD
 R="/home/user/material_library"; A=R+"/assets"
 rows=json.load(open(A+"/catalog.json"))
 def L(r): return f"[`{r['file'].split('/')[-1][:48]}`](assets/{r['file']})"
@@ -31,6 +31,19 @@ out+=["| Score | Terrain hazard | Subject | Suggested use | File |","|---|---|--
 for r in haz: out.append(f"| {r['quality_score']:g} | {r['terrain_hazard']} | {r['subject'].replace('|','/')} | risk dashboard, volatility report, scenario planning | {L(r)} |")
 mire=[r for r in haz if r["terrain_hazard"] in("swamp","mire","bog","marsh","quicksand","wetland")]
 out.append(f"\nImages of a true swamp, mire or bog: **{len(mire)}**. Some images show marsh plants (for example a marsh geranium or marsh cinquefoil) but not the terrain; these are tagged as ordinary culture assets, not hazards. Add swamp/mire scenes when sourced.\n")
+
+out.append("\n## Historical figures: mathematicians, scientists, writers, musicians\n")
+out.append("Portraits in `assets/people/` follow the same metadata. Each field maps to default values (`PEOPLE_FIELD` in `tools/culture_tags.py`) and each era to a company-history phase, so a sequence can walk from antiquity to the modern day:\n")
+out+=["| Field | Default culture values | Typical use |","|---|---|---|"]
+use={"mathematicians":"trust, rigour and first-principles messaging; analytics and finance slides","scientists":"innovation programme, R&D page, learning portal, resilience stories","writers":"storytelling, brand voice, culture and events pages, values pages","musicians":"events, team and community pages, recognition, celebration sequences"}
+for k,v in PEOPLE_FIELD.items(): out.append(f"| {k} | {', '.join(v)} (+ wisdom-and-learning) | {use[k]} |")
+out+=["\n| Era | `history_phase` | Use as |","|---|---|---|"]
+for k,(ph,note) in PEOPLE_PHASE.items(): out.append(f"| {k} | `{ph}` | {note.replace('company-history: ','')} |")
+pp=sorted([r for r in rows if r["domain"]=="people" and r["login_screen_fit"]=="primary"],key=lambda r:(-r["quality_score"],-r["megapixels"]))
+out.append(f"\n`login_screen_fit = primary` people portraits: **{len(pp)}** (clear portrait, score 7.5 or more, 1200 px or larger). Top ones:\n")
+out+=["| Score | Person | Class | Orientation | File |","|---|---|---|---|---|"]
+for r in pp[:30]: out.append(f"| {r['quality_score']:g} | {r['person']} | {r['class']} | {r['orientation']} | {L(r)} |")
+out.append("\nFull list per person: `PEOPLE_GALLERY.md`.\n")
 out.append("\n## Company-history narrative (Greek chronology)\n\nThe Greek set follows a founding-to-legacy arc that maps to a corporate-history sequence (`history_phase`):\n")
 out+=["| Greek period | `history_phase` | Use as |","|---|---|---|"]
 for k,(ph,note) in PHASE.items(): out.append(f"| {k} | `{ph}` | {note.replace('company-history: ','')} |")

@@ -2,11 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**896 images, 273 MB.**
-
-## Image filters
-
-`filters/` is a dependency-free JavaScript toolkit (browser and Node) for restyling and animating any asset: 28 looks (hand-drawn sketch, black-and-white, cyberpunk, parchment, halftone newspaper, glitch, oil paint, watercolour, engraving, Greek vase painting, gold/bronze/marble, ...), login-screen layout with a text-contrast guarantee, subject cutout, Ken Burns / parallax / transitions / timelines, 25 presets tied to the culture metadata, a WebGL2 renderer and a batch CLI that writes attribution files. See [`filters/README.md`](filters/README.md).
+**1041 images, 325 MB.**
 
 ## Contents
 
@@ -25,6 +21,10 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | greek | 07_hellenistic | 74 |
 | greek | 08_roman_greece | 50 |
 | greek | 09_reception | 22 |
+| people | mathematicians | 7 |
+| people | musicians | 11 |
+| people | scientists | 46 |
+| people | writers | 81 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -35,19 +35,22 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/plants/` — flowers (incl. roses), trees, forests, fruit, plus incidental insects; `assets/plants/grasses/` — grasses (Poaceae)
 - `assets/animals/` — `mammals/`, `birds/`, `reptiles/`, `amphibians/` (CC0 iNaturalist photos via GBIF)
 - `assets/greek/01_…` to `08_…` — **ancient Greece in chronological order**: Neolithic/Early Bronze, Minoan, Mycenaean, Geometric/Dark Age, Archaic, Classical, Hellenistic, Roman Greece (see `GREEK_TIMELINE.md`); `09_reception/` holds later works about Socrates, Plato and Aristotle (paintings, prints, photographs)
+- `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
+
+**People set:** 145 portraits of 52 historical mathematicians, scientists, writers and musicians (Met CC0 plus public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
 
 ## Licences
 
-- CC0 1.0: 680
+- CC0 1.0: 821
 - CC BY-SA 4.0: 123
 - CC BY-SA 3.0: 50
-- Public domain: 14
+- Public domain: 17
 - CC BY 3.0: 6
 - CC BY 4.0: 5
 - CC BY 2.5: 5
+- CC0: 4
 - CC BY-SA 2.5: 4
-- CC0: 3
 - CC BY 2.0: 2
 - No restrictions: 1
 - CC BY-SA 2.0: 1

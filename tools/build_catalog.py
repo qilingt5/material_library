@@ -44,6 +44,7 @@ for f,r in man.items():
       "login_screen_fit":CT.get(f,{}).get("login_screen_fit",""),"orientation":CT.get(f,{}).get("orientation",""),
       "aspect_ratio":CT.get(f,{}).get("aspect_ratio",""),"animation_fit":CT.get(f,{}).get("animation_fit",""),
       "terrain_hazard":CT.get(f,{}).get("terrain_hazard",""),"culture_note":CT.get(f,{}).get("culture_note",""),
+      "person":r.get("person",""),"person_field":r.get("person_field",""),"person_years":r.get("person_years",""),"person_role":r.get("person_role",""),"era":r.get("era",""),
       "license":r["license"],"author":r["author"],"source_page":r["source_page"],"commons_title":r["title"]})
 rows.sort(key=lambda x:(x["domain"],x["category"],x["class"],-x["quality_score"],x["file"]))
 json.dump(rows,open(A+"/catalog.json","w"),ensure_ascii=False,indent=1)
