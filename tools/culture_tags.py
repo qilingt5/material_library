@@ -50,6 +50,15 @@ PEOPLE_PHASE={"antiquity":("origins-and-foundations","company-history: founders'
  "enlightenment-romantic":("peak-and-achievement","company-history: age of reason, invention and creative breakthrough"),
  "industrial-modern":("expansion-and-reach","company-history: industrial scale, science for everyone"),
  "twentieth-century":("legacy-and-continuity","company-history: modern era and living legacy")}
+ART_PHASE={"old-masters":("emergence-and-institutions","company-history: craft traditions and early institutions"),
+ "neoclassicism":("peak-and-achievement","company-history: order, civic ideals and classical revival"),
+ "romanticism":("peak-and-achievement","company-history: vision, ambition and the sublime"),
+ "realism":("expansion-and-reach","company-history: everyday work and honest observation"),
+ "american-landscape-and-realism":("expansion-and-reach","company-history: frontier ambition and expansion"),
+ "ukiyo-e":("expansion-and-reach","company-history: global exchange and craft in print"),
+ "impressionism":("expansion-and-reach","company-history: modern life, light and new markets"),
+ "post-impressionism":("legacy-and-continuity","company-history: individual vision that reshaped the field"),
+ "symbolism":("legacy-and-continuity","company-history: imagination, myth and inner life")}
 PEOPLE_FIELD={"mathematicians":["innovation-and-curiosity","trust-and-stability"],
  "scientists":["innovation-and-curiosity","resilience-and-endurance"],
  "writers":["creativity-and-arts","dialogue-and-collaboration"],
@@ -121,6 +130,31 @@ def culture(f):
         if has(" ".join(a["tags"]),r"idealized"): note.append("idealised or imagined likeness, not a documented portrait")
         if has(" ".join(a["tags"]),r"relevance:(tangential|low)"): login="none"; note.append("person appears only indirectly (allegory, scene or object): not suited as a portrait")
         note.append(f"{r.get('person','')} ({r.get('person_years','')}), {r.get('person_role','')}")
+    elif dom=="art":
+        mv=cat; tg=" ".join(a["tags"]); gen=cls
+        hist=ART_PHASE.get(mv,("legacy-and-continuity","company-history: cultural heritage and inspiration"))
+        add("creativity-and-arts")
+        if mv in("old-masters","neoclassicism"): add("heritage-and-tradition")
+        if has(gen,r"landscape|mountain|waterfall|pastoral|seascape|rain-scene|snow-scene|jungle|flower|still-life") or has(T,r"tree|forest|river|lake|garden|flower|meadow"): add("sustainability-and-nature")
+        if has(T,r"harvest|wheat|spring|blossom|orchard|baby|child|first-steps|sunrise|dawn|morning|growth|bloom|sprout"): add("growth-and-renewal")
+        if has(T,r"port|harbo|barge|ship|market|trade|commerce|industry|factory|steamboat|voyage|merchant|city|bridge|piazza|canal"): add("trade-and-value")
+        if has(T,r"travellers|journey|voyage|ferry|road|sail|boat|horseman|riders"): add("freedom-and-ambition")
+        if has(T,r"reading|reader|book|learning|contemplat|map|lute|music|library|philosoph|moon|stars|night"): add("wisdom-and-learning")
+        if has(T,r"community|leisure|card-players|figures|family|workers|labour|teamwork|skating|crowd|picnic|group"): add("teamwork-and-community")
+        if has(T,r"card-players|dialogue|conversation|table|seated around"): add("dialogue-and-collaboration")
+        if has(T,r"king|queen|general|officer|leader|leadership|formal|portrait of a man|merchant|monarch"): add("leadership-and-vision")
+        if has(T,r"iconic|masterpiece|finest|great-wave"): add("excellence-and-achievement")
+        if has(T,r"greek-myth|greek-theme|apollo|icarus|theseus|troy|aeneid|classical|virgil|pandora|etruscan"): add("heritage-and-tradition"); add("wisdom-and-learning")
+        if has(T,r"stained|moonlight|night|astronom|swirling|innovat|abstract|geometry|composition|cezanne|pointillism"): add("innovation-and-curiosity")
+        if has(T,r"storm|wave|shipwreck|rain|wind|volcano|eruption|lightning|waterspout|risk|gulf-stream|survival"): add("resilience-and-endurance")
+        core=has(tg,r"relevance:core") and not has(tg,r"relevance:(tangential|low)")
+        if core and has(gen,r"^(landscape|mountain|nocturne|seascape|stormscape|waterfall|rain-scene|snow-scene|cityscape|mountain-landscape|pastoral|jungle|flower-painting|mythology)") and orient=="landscape" and a["score"]>=8.5 and not has(tg,r"scan-target|near-duplicate|museum-label|nudity"): login="secondary"
+        if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
+        if has(tg,r"scan-target"): note.append("scan includes a colour or grey scale bar: crop before use")
+        if has(tg,r"near-duplicate"): note.append("another impression of the same work is in the library")
+        if has(gen,r"^(portrait)") and core and a["score"]>=8 and max(w,h)>=1200: login="candidate"
+        note.append(f"{r.get('artist','')} ({r.get('artist_years','')}), {r.get('date_text','')}")
+        if login=="secondary": note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan); not a portrait")
     else: hist=None
     # nature
     if dom in("plants","animals"):
@@ -141,7 +175,12 @@ def culture(f):
     if ov: haz=ov[0]
     elif any(t.startswith("hazard:") for t in a["tags"]): haz=[t.split(":",1)[1] for t in a["tags"] if t.startswith("hazard:")][0]
     elif DANGER_WATER.search(T) and has(T,r"water|pond|river|swamp|wetland|marsh|mud"): haz="wetland-wildlife"
-    if haz:
+    elif dom=="art" and has(cls,r"^(stormscape|rain-scene)") : haz="storm-conditions"
+    elif dom=="art" and has(T,r"shipwreck|eruption|volcano|waterspout|gulf-stream|great-wave"): haz="storm-conditions"
+    if haz and dom=="art":
+        scen=["corporate-culture","risk-management","market-conditions"]
+        vals=["risk-awareness-and-resilience"]+[v for v in vals if v!="risk-awareness-and-resilience"]
+    elif haz:
         scen=["risk-management","market-conditions"]
         vals=["risk-awareness-and-resilience"]+[v for v in vals if v in("resilience-and-endurance","sustainability-and-nature")]
         login="none"

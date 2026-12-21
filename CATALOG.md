@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**1156 annotated images** · mean score 7.12 · tiers A/B/C = 509/507/140
+**1527 annotated images** · mean score 7.26 · tiers A/B/C = 716/647/164
 
 ## Classification summary
 
@@ -52,7 +52,85 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | animals | reptiles | lizard | 4 | 6.5 |
 | animals | reptiles | snake | 2 | 7.0 |
 | animals | reptiles | turtle | 3 | 6.7 |
+| art | american-landscape-and-realism | allegory | 1 | 8.5 |
+| art | american-landscape-and-realism | animal-study | 1 | 7.5 |
+| art | american-landscape-and-realism | drawing | 9 | 5.9 |
+| art | american-landscape-and-realism | figure-scene | 5 | 7.3 |
+| art | american-landscape-and-realism | landscape | 9 | 7.8 |
+| art | american-landscape-and-realism | mountain-landscape | 7 | 8.4 |
+| art | american-landscape-and-realism | nocturne | 4 | 8.2 |
+| art | american-landscape-and-realism | pastoral | 1 | 9.0 |
+| art | american-landscape-and-realism | print | 1 | 4.5 |
+| art | american-landscape-and-realism | seascape | 6 | 7.9 |
+| art | american-landscape-and-realism | stormscape | 3 | 8.8 |
+| art | american-landscape-and-realism | waterfall | 1 | 8.0 |
+| art | impressionism | cityscape | 6 | 8.7 |
+| art | impressionism | drawing | 3 | 5.7 |
+| art | impressionism | figure-scene | 11 | 8.3 |
+| art | impressionism | flower-painting | 1 | 8.0 |
+| art | impressionism | landscape | 15 | 8.2 |
+| art | impressionism | nocturne | 3 | 7.5 |
+| art | impressionism | portrait | 15 | 7.4 |
+| art | impressionism | still-life | 3 | 8.7 |
+| art | impressionism | study | 5 | 6.3 |
+| art | impressionism | watercolor | 7 | 7.4 |
+| art | neoclassicism | portrait | 1 | 7.5 |
+| art | neoclassicism | study | 1 | 6.5 |
+| art | old-masters | cityscape | 5 | 8.3 |
+| art | old-masters | figure-scene | 5 | 7.4 |
+| art | old-masters | history-scene | 1 | 8.5 |
+| art | old-masters | interior | 4 | 8.9 |
+| art | old-masters | landscape | 12 | 8.3 |
+| art | old-masters | nocturne | 4 | 7.6 |
+| art | old-masters | pastoral | 1 | 9.5 |
+| art | old-masters | portrait | 14 | 7.5 |
+| art | old-masters | print | 6 | 6.9 |
 | art | painting | — | 2 | 6.5 |
+| art | post-impressionism | drawing | 5 | 7.5 |
+| art | post-impressionism | figure-scene | 14 | 8.4 |
+| art | post-impressionism | flower-painting | 3 | 8.8 |
+| art | post-impressionism | interior | 1 | 8.5 |
+| art | post-impressionism | jungle | 1 | 8.5 |
+| art | post-impressionism | landscape | 20 | 8.2 |
+| art | post-impressionism | nocturne | 3 | 9.0 |
+| art | post-impressionism | portrait | 12 | 8.2 |
+| art | post-impressionism | poster | 1 | 8.5 |
+| art | post-impressionism | print | 11 | 6.0 |
+| art | post-impressionism | still-life | 7 | 8.6 |
+| art | realism | figure-scene | 5 | 7.4 |
+| art | realism | landscape | 1 | 8.0 |
+| art | realism | pastoral | 5 | 7.7 |
+| art | realism | portrait | 3 | 7.0 |
+| art | realism | seascape | 1 | 9.0 |
+| art | realism | stormscape | 2 | 8.5 |
+| art | romanticism | drawing | 3 | 6.2 |
+| art | romanticism | landscape | 5 | 8.3 |
+| art | romanticism | nocturne | 5 | 8.4 |
+| art | romanticism | portrait | 3 | 7.0 |
+| art | romanticism | print | 15 | 6.6 |
+| art | romanticism | stormscape | 1 | 8.5 |
+| art | symbolism | drawing | 1 | 6.5 |
+| art | symbolism | figure-scene | 1 | 6.5 |
+| art | symbolism | flower-painting | 3 | 8.7 |
+| art | symbolism | interior | 1 | 8.0 |
+| art | symbolism | landscape | 4 | 6.6 |
+| art | symbolism | mythology | 2 | 8.2 |
+| art | symbolism | nocturne | 3 | 7.7 |
+| art | symbolism | portrait | 3 | 7.7 |
+| art | symbolism | print | 3 | 7.2 |
+| art | symbolism | seascape | 1 | 6.0 |
+| art | symbolism | study | 1 | 5.5 |
+| art | ukiyo-e | animal-study | 1 | 7.0 |
+| art | ukiyo-e | cityscape | 1 | 7.5 |
+| art | ukiyo-e | drawing | 1 | 5.0 |
+| art | ukiyo-e | interior | 1 | 7.5 |
+| art | ukiyo-e | landscape | 13 | 8.2 |
+| art | ukiyo-e | nocturne | 4 | 8.6 |
+| art | ukiyo-e | painting | 13 | 6.3 |
+| art | ukiyo-e | rain-scene | 3 | 9.2 |
+| art | ukiyo-e | seascape | 6 | 8.7 |
+| art | ukiyo-e | snow-scene | 5 | 8.1 |
+| art | ukiyo-e | stormscape | 2 | 9.2 |
 | greek | 01_neolithic_early_bronze | cycladic-figurine | 13 | 7.8 |
 | greek | 01_neolithic_early_bronze | cycladic-pottery | 6 | 7.3 |
 | greek | 01_neolithic_early_bronze | helladic-pottery | 6 | 6.3 |
@@ -718,6 +796,354 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 4.2 | Freshwater turtle basking on a boulder | Small turtle on rock in water, moderately distant | sustainability-and-nature, resilience-and-endurance, teamwork-and-community | `animals/reptiles/gbif_5889665102_Graptemys_versa.jpg` |
 | 6 (B) | 6.9 | Tortoise on white sand | Shell patterns visible from above, bright sand | sustainability-and-nature, resilience-and-endurance, creativity-and-arts | `animals/reptiles/gbif_6185122648_Malaclemys_terrapin.jpg` |
 
+## art / american-landscape-and-realism
+
+
+### art/american-landscape-and-realism/allegory
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.2 | Cole, The Titan's Goblet | Giant stone cup with water and trees above a sunset valley, surreal allegorical landscape | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10499_The_Titan_s_Goblet.jpg` |
+
+### art/american-landscape-and-realism/animal-study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.8 | Homer, Channel Bass (fish watercolour) | Red drum fish swimming in deep teal water, bold wash with white paper gaps | creativity-and-arts | `art/american-landscape-and-realism/met_11114_Channel_Bass.jpg` |
+
+### art/american-landscape-and-realism/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 7.7 | Bierstadt, study of a tree trunk | Tonal graphite and wash study of a gnarled trunk, dense texture, tight crop | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10156_Study_of_a_Tree.jpg` |
+| 6.5 (B) | 6.5 | Cole, wounded figure at a forest spring | Graphite and white gouache on green-grey paper, fallen trees, foxing at margins | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_10494_The_Fountain_No_1_The_Wounded_Indian_Slaking_His_Death_Thirst.jpg` |
+| 6.5 (B) | 6.4 | Homer, Fisherwomen | Charcoal and chalk study of two women with baskets leaning into wind, atmospheric grey | creativity-and-arts, resilience-and-endurance | `art/american-landscape-and-realism/met_11119_Fisherwomen.jpg` |
+| 6 (B) | 3.3 | Bierstadt, graphite study of rocks and trees | Light pencil sketch of boulders by a lake, mostly white paper, faint lines | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10157_Study_of_Rocks_and_Trees_by_a_Lake.jpg` |
+| 6 (B) | 6.4 | Homer, The Bathers (chalk study) | Black and white chalk of a woman holding a figure in shallow water, loose lines, white margin | creativity-and-arts | `art/american-landscape-and-realism/met_11110_The_Bathers.jpg` |
+| 5.5 (C) | 4.4 | Cole, landscape with tower | Small pencil sketch of a ruined tower by rocks on pale paper | creativity-and-arts | `art/american-landscape-and-realism/met_10495_Landscape_with_Tower_from_McGuire_Scrapbook.jpg` |
+| 5.5 (C) | 6.3 | Cole, shipwreck sketch | Black and white graphite sketch of rocks and wreckage, soft tones | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_10498_Shipwreck.jpg` |
+| 5.5 (C) | 2.8 | Homer, A Fisher Girl on the Beach | Light pencil sketch of a woman with a basket wading, soft grey tones | creativity-and-arts | `art/american-landscape-and-realism/met_11118_A_Fisher_Girl_on_Beach_Sketch_for_Illustration_of_The_Incoming_Tide.jpg` |
+| 5 (C) | 5.3 | Homer, The Croquet Players (sketch) | Faint conté crayon sketch on torn tan paper, cut corner, multiple figures | creativity-and-arts, teamwork-and-community | `art/american-landscape-and-realism/met_11115_The_Croquet_Players.jpg` |
+
+### art/american-landscape-and-realism/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.9 | Homer, The Bather | Watercolour of a bather in turquoise water, loose washes and white paper highlights | creativity-and-arts | `art/american-landscape-and-realism/met_11109_The_Bather.jpg` |
+| 7.5 (B) | 4.8 | Homer, Dressing for the Carnival | Group of figures in bright costume and festive yellow coat at a fence, dark surroundings | creativity-and-arts, teamwork-and-community | `art/american-landscape-and-realism/met_11116_Dressing_for_the_Carnival.jpg` |
+| 7.5 (B) | 6.2 | Remington, cavalry charge on the Southern Plains | Riders in full gallop across golden prairie, strong diagonal momentum, saturated colour | creativity-and-arts, freedom-and-ambition | `art/american-landscape-and-realism/met_11867_On_the_Southern_Plains.jpg` |
+| 7 (B) | 4.3 | Remington, canoe in a forest stream | Dark grisaille of a canoe with figures beside a boulder, heavy black margin | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/met_11864_Pitched_It_Sheer_into_the_River_Where_It_Still_Is_Seen_in_the_Summer.jpg` |
+| 6.5 (B) | 5.3 | Remington, riders halting on open grassland | Sepia wash drawing of mounted men and pack horses beside a marsh, low horizon | creativity-and-arts, freedom-and-ambition | `art/american-landscape-and-realism/met_11861_On_the_Head_Waters_Burgess_Finding_a_Ford.jpg` |
+
+### art/american-landscape-and-realism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.8 | Cole, The Mountain Ford | Horseman crossing a stream under a rocky crag, warm sunlit trees, romantic mood | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/met_10496_The_Mountain_Ford.jpg` |
+| 8.5 (A) | 6.6 | Cole, A View near Tivoli (Morning) | Ruined Roman aqueduct arch in a misty plain with mountains, classical ruin theme | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_10500_A_View_near_Tivoli_Morning.jpg` |
+| 8.5 (A) | 5.2 | Cole, View on the Catskill, Early Autumn | Calm river valley framed by autumn trees and soft hills, golden hour | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10501_View_on_the_Catskill_Early_Autumn.jpg` |
+| 8.5 (A) | 4.3 | Inness, Autumn Oaks | Oaks in red and gold beneath a purple storm cloud, cattle in the meadow | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11227_Autumn_Oaks.jpg` |
+| 8.5 (A) | 6.0 | Inness, Delaware Water Gap with rainbow | River valley with a faint rainbow and glowing cloud sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11229_Delaware_Water_Gap.jpg` |
+| 7.5 (B) | 4.5 | Inness, Autumn Meadows | Warm amber haze over a stream with large dark tree, soft and sleepy | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11226_Autumn_Meadows.jpg` |
+| 7 (B) | 4.6 | Inness, Across the Campagna | Flat Roman plain under a heavy blue-violet sky, low horizon, muted greens | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11225_Across_the_Campagna.jpg` |
+| 7 (B) | 4.9 | Inness, Landscape (rolling hills) | Soft green hills and a single tree under a cloudy sky, muted harmony | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11231_Landscape.jpg` |
+| 6.5 (B) | 4.3 | Inness, Peace and Plenty | Hazy golden valley with dark tree clumps, rather dark and low contrast | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11232_Peace_and_Plenty.jpg` |
+
+### art/american-landscape-and-realism/mountain-landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Bierstadt, Merced River in Yosemite Valley | Towering granite cliff over a calm river, golden light on the meadow, grand sense of scale | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10150_Merced_River_Yosemite_Valley.jpg` |
+| 9 (A) | 5.6 | Bierstadt, Rocky Mountains, Lander's Peak | Wide panorama of a green valley with waterfall, encampment and distant snowy range | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg` |
+| 9 (A) | 7.8 | Church, Heart of the Andes | Lush tropical valley with waterfall and distant snow peak, very fine detail | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10481_Heart_of_the_Andes.jpg` |
+| 8.5 (A) | 6.4 | Bierstadt, alpine lake with snow peaks | Glacial lake under snow-capped peaks, conifers on the right and a fallen log in the foreground, soft grey light | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10149_Canadian_Rockies_Lake_Louise.jpg` |
+| 8.5 (A) | 5.2 | Bierstadt, misty mountain lake | Glowing snow peak above a dark wooded island in still water, hazy blue atmosphere | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10151_Mountain_Scene.jpg` |
+| 8.5 (A) | 6.0 | Bierstadt, Sunrise on the Matterhorn | Peak lit pink-orange at dawn behind dark pines in a vertical frame, dramatic colour | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg` |
+| 6 (B) | 6.2 | Bierstadt-style misty conifer gorge (After the Storm) | Monochrome-toned river gorge with tall pines and drifting mist, low contrast | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_12849_After_the_Storm.jpg` |
+
+### art/american-landscape-and-realism/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.1 | Homer, Moonlight, Wood Island Light | Moon and light on churning surf over dark rocks, cold teal and silver night palette | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg` |
+| 8.5 (A) | 6.5 | Remington, A Reconnaissance (moonlit snow) | Riders on a snowy slope under teal moonlight, cold monochrome palette, strong mood of caution | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/american-landscape-and-realism/met_752047_A_Reconnaissance.jpg` |
+| 8 (A) | 4.0 | Inness, Evening at Medfield | Dusk landscape, dark silhouetted trees against a glowing orange sky, one lit window | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11230_Evening_at_Medfield_Massachusetts.jpg` |
+| 7.5 (B) | 4.8 | Homer, Camp Fire | Night camp with a bright fire, lean-to tent in deep darkness, warm firelight | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/met_11112_Camp_Fire.jpg` |
+
+### art/american-landscape-and-realism/pastoral
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.6 | Homer, The Veteran in a New Field | Man scything golden wheat under a blue sky, simple strong composition of renewal after war | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg` |
+
+### art/american-landscape-and-realism/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4.5 (C) | 7.0 | The Century magazine cover, January 1902 | Magazine lithograph cover with title text over a night rider scene | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/met_680855_The_Century_New_Year_s_Number_January.jpg` |
+
+### art/american-landscape-and-realism/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.7 | Homer, The Gulf Stream | Man adrift on a damaged boat among sharks and swells with a waterspout behind, dramatic danger scene | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_11122_The_Gulf_Stream.jpg` |
+| 8.5 (A) | 4.1 | Homer, Cannon Rock | Turquoise surf crashing against dark rocks, square crop, strong energy of the waves | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11113_Cannon_Rock.jpg` |
+| 8 (A) | 5.9 | Homer, Eagle Head, High Tide | Figures and a small dog on a sunlit beach with rolling green surf and headland | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_11117_Eagle_Head_Manchester_Massachusetts_High_Tide.jpg` |
+| 8 (A) | 4.8 | Homer, Inside the Bar | Woman with basket facing a grey stormy shore with boats, loose watercolour | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/met_11125_Inside_the_Bar.jpg` |
+| 7.5 (B) | 6.9 | Bierstadt, sea cove with cypress trees | Sandy beach and cliff with windswept cypress trees under a pastel sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_10155_Sea_Cove.jpg` |
+| 6.5 (B) | 3.3 | Homer, The Beach, Late Afternoon | Very wide, dark olive seascape with tiny figures on the shore, thick black borders | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_11111_The_Beach_Late_Afternoon.jpg` |
+
+### art/american-landscape-and-realism/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 6.8 | Homer, Northeaster | Towering white-cap waves bursting over dark coast rocks, high energy of a storm | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_11130_Northeaster.jpg` |
+| 9 (A) | 6.1 | Cole, The Oxbow (View from Mount Holyoke after a Thunderstorm) | Storm clouds clearing over a river oxbow, wild foreground tree and tiny painter, wide panorama | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_10497_View_from_Mount_Holyoke_Northampton_Massachusetts_after_a_Thunderstorm.jpg` |
+| 8 (A) | 3.4 | Church, The Aegean Sea with rainbow | Dark cliffs and a storm-lit sky with a double rainbow over a Greek-style coast | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_10480_The_Aegean_Sea.jpg` |
+
+### art/american-landscape-and-realism/waterfall
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Bierstadt, Nevada Falls | Vertical composition with white cascade between dark pines and tiny figures on a log | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_10152_Nevada_Falls_Yosemite.jpg` |
+
+## art / impressionism
+
+
+### art/impressionism/cityscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Pissarro, Morning, An Overcast Day, Rouen | Steel bridge, tugboats and factory smoke on the Seine under pearly grey sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437308_Morning_An_Overcast_Day_Rouen.jpg` |
+| 9 (A) | 6.9 | Pissarro, Steamboats in the Port of Rouen | Busy harbour with masts and steam in a pale hazy sky | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/impressionism/met_437309_Steamboats_in_the_Port_of_Rouen.jpg` |
+| 9 (A) | 8.1 | Pissarro, Boulevard Montmartre on a Winter Morning | Grey Parisian boulevard in perspective with carriages and bare trees, soft winter light | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437310_The_Boulevard_Montmartre_on_a_Winter_Morning.jpg` |
+| 8.5 (A) | 8.9 | Pissarro, Rue de l'Épicerie, Rouen (Sunlight) | Crowded market street leading to cathedral towers, warm sunlight | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437311_Rue_de_l_Epicerie_Rouen_Effect_of_Sunlight.jpg` |
+| 8.5 (A) | 4.6 | Renoir, The Bay of Naples | Hazy harbour with sail boats and Vesuvius in pale blue mist | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/impressionism/met_437427_The_Bay_of_Naples.jpg` |
+| 8 (A) | 7.3 | Pissarro, Garden of the Tuileries on a Winter Afternoon | Wide park view with bare trees, pale sky, tiny strollers | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437312_The_Garden_of_the_Tuileries_on_a_Winter_Afternoon.jpg` |
+
+### art/impressionism/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 4.5 | Degas, Manet seated holding his hat | Light graphite portrait of seated bearded man on cream paper | creativity-and-arts, trade-and-value | `art/impressionism/met_333813_douard_Manet_Seated_Holding_His_Hat.jpg` |
+| 6 (B) | 5.9 | Whistler, Cavalier (ink on blue paper) | Cavalier in feathered hat drawn in brown ink on blue-grey paper | creativity-and-arts | `art/impressionism/met_13220_Cavalier_from_Sketchbook.jpg` |
+| 4.5 (C) | 2.3 | Whistler, butterfly monogram signature | Handwritten name and butterfly signature in charcoal, mostly white | creativity-and-arts | `art/impressionism/met_13214_Butterfly_Monogram.jpg` |
+
+### art/impressionism/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Manet, Boating | Couple in a sailboat on bright blue water, white and blue clothes, strong modern composition | creativity-and-arts, freedom-and-ambition, teamwork-and-community | `art/impressionism/met_436947_Boating.jpg` |
+| 8.5 (A) | 7.1 | Sargent, In the Generalife | Painter and two women seated in dark garden shade with dappled light, rich greens and blues | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/impressionism/met_12116_In_the_Generalife.jpg` |
+| 8.5 (A) | 6.0 | Morisot, Young Woman Knitting | Woman in a straw hat sewing on a sunlit garden path, fresh pale brushwork | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437159_Young_Woman_Knitting.jpg` |
+| 8.5 (A) | 7.8 | Pissarro, Two Young Peasant Women | Pointillist-influenced scene of women resting in a sunlit field, pink headscarf | creativity-and-arts, innovation-and-curiosity | `art/impressionism/met_437304_Two_Young_Peasant_Women.jpg` |
+| 8.5 (A) | 8.7 | Pissarro, A Washerwoman at Eragny | Woman washing linen in a flowering garden, dense green and rose touches | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437305_A_Washerwoman_at_Eragny.jpg` |
+| 8.5 (A) | 5.6 | Renoir, By the Seashore | Seated woman in a straw chair with green-blue sea cliffs, bright summer light | creativity-and-arts | `art/impressionism/met_437430_By_the_Seashore.jpg` |
+| 8.5 (A) | 4.4 | Renoir, Madame Charpentier and her Children | Mother in black with two daughters in blue and a dog on a patterned carpet, warm interior | creativity-and-arts, growth-and-renewal, teamwork-and-community | `art/impressionism/met_438815_Madame_Georges_Charpentier_Marguerite_Louise_Lemonnier_1848_1904_and_H.jpg` |
+| 8.5 (A) | 4.9 | Renoir, Two Young Girls at the Piano | Girls at a piano reading music, pink and green colour harmony, flowers on the piano | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/impressionism/met_459112_Two_Young_Girls_at_the_Piano.jpg` |
+| 8 (A) | 5.7 | Renoir, Young Girl Bathing | Nude girl seated in profile with long red-gold hair among green foliage, vertical format | creativity-and-arts | `art/impressionism/met_459110_Young_Girl_Bathing.jpg` |
+| 7.5 (B) | 7.7 | Pissarro, Bather in the Woods | Nude woman at a stream edge inside dense green woods, dappled brushwork | creativity-and-arts | `art/impressionism/met_437306_Bather_in_the_Woods.jpg` |
+| 7 (B) | 5.0 | Manet, The Dead Christ with Angels | Pale body with white cloth and blue-winged angel against dark ground | creativity-and-arts | `art/impressionism/met_436950_The_Dead_Christ_with_Angels.jpg` |
+
+### art/impressionism/flower-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.9 | Caillebotte, Chrysanthemums in the Garden | Dense red, orange and cream chrysanthemums in tall vertical composition | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/impressionism/met_671456_Chrysanthemums_in_the_Garden_at_Petit_Gennevilliers.jpg` |
+
+### art/impressionism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.2 | Sargent, Alpine Pool | Dappled stream pool among rocks and grass, rich blues and greens, impressionist brushwork | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_12028_Alpine_Pool.jpg` |
+| 8.5 (A) | 7.6 | Pissarro, Jalais Hill, Pontoise | Village on a green hillside beneath large white clouds, leading path | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437299_Jalais_Hill_Pontoise.jpg` |
+| 8.5 (A) | 5.5 | Pissarro, Barges at Pontoise | Red-black tugboat and barges on dark green water beneath trees | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437302_Barges_at_Pontoise.jpg` |
+| 8.5 (A) | 8.9 | Pissarro, Poplars, Eragny | Tall poplars and a bright meadow in a vertical frame, fresh green and blue sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437307_Poplars_Eragny.jpg` |
+| 8.5 (A) | 7.1 | Renoir, Hills around the Bay of Moulin Huet, Guernsey | Vibrant green and orange hillsides above a calm blue bay | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437431_Hills_around_the_Bay_of_Moulin_Huet_Guernsey.jpg` |
+| 8.5 (A) | 8.0 | Pissarro, Haystacks, Morning, Eragny | Two haystacks under sunlit green trees with a farm worker, fresh morning light | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_438738_Haystacks_Morning_Eragny.jpg` |
+| 8 (A) | 6.0 | Pissarro, Cowherd at Valhermeil | Sunlit meadow and hillside with tall poplars, cow and cowherd | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437300_A_Cowherd_at_Valhermeil_Auvers_sur_Oise.jpg` |
+| 8 (A) | 6.7 | Pissarro, The Public Garden at Pontoise | Strollers under a tall pine, pale blue sky, broad sandy path | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437301_The_Public_Garden_at_Pontoise.jpg` |
+| 8 (A) | 7.4 | Renoir, Seacoast near Wargemont in Normandy | Golden hills sloping to a blue-green sea, loose airy brushstrokes | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437426_View_of_the_Seacoast_near_Wargemont_in_Normandy.jpg` |
+| 8 (A) | 6.0 | Sisley, The Bridge at Villeneuve-la-Garenne | Suspension bridge and houses beside the Seine, bright blue sky with clouds | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437680_The_Bridge_at_Villeneuve_la_Garenne.jpg` |
+| 8 (A) | 6.2 | Sisley, View of Marly-le-Roi from Coeur-Volant | Autumn trees and a village road, a chalet in the foreground | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437682_View_of_Marly_le_Roi_from_Coeur_Volant.jpg` |
+| 8 (A) | 7.1 | Sisley, Sahurs Meadows in Morning Sun | Golden wheat field and green trees under pale blue sky, quiet rural morning | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437683_Sahurs_Meadows_in_Morning_Sun.jpg` |
+| 8 (A) | 7.6 | Sisley, Road from Moret to Saint-Mammès | Tall slender trees along a road with a red-roofed house, dappled light | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437684_The_Road_from_Moret_to_Saint_Mamm_s.jpg` |
+| 8 (A) | 6.1 | Sisley, Rue Eugène Moussoir at Moret, Winter | Snow-covered street with houses and bare trees, soft blue-grey light | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437686_Rue_Eug_ne_Moussoir_at_Moret_Winter.jpg` |
+| 7.5 (B) | 6.6 | Sisley, Road from Versailles to Louveciennes | Country road beneath a large tree and shifting blue clouds, small walkers | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437685_The_Road_from_Versailles_to_Louveciennes.jpg` |
+
+### art/impressionism/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.1 | Whistler, Nocturne: The Thames at Battersea | Grey-green lithotint of a river skyline with chimneys and a lone boatman in mist | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg` |
+| 7.5 (B) | 4.7 | Whistler, Nocturne (Venice etching) | Fine etching of a ship and silhouetted towers on still lagoon water, silvery tones, wide margin | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_337065_Nocturne.jpg` |
+| 7 (B) | 6.1 | Whistler, Note in Pink and Brown | Venetian facade in warm brown pastel and charcoal with a few lit windows, low contrast | creativity-and-arts, resilience-and-endurance | `art/impressionism/met_13215_Note_in_Pink_and_Brown.jpg` |
+
+### art/impressionism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | Manet, The Spanish Singer | Guitarist in black jacket and grey trousers seated on a green bench, bold light and dark | **login-screen** · creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_436944_The_Spanish_Singer.jpg` |
+| 8.5 (A) | 6.1 | Renoir, Marguerite-Thérèse (Margot) Berard | Child with curly blond hair and a white apron on a deep red ground, tender light | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/met_437425_Marguerite_Th_r_se_Margot_Berard_1874_1956.jpg` |
+| 8.5 (A) | 6.9 | Morisot, The Pink Dress | Young woman in a pink ruffled dress seated on a pale sofa, direct gaze | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_438009_The_Pink_Dress_Albertie_Marguerite_Carr_later_Madame_Ferdinand_Henri_H.jpg` |
+| 8 (A) | 4.8 | Whistler, Portrait of Theodore Duret | Gentleman in evening dress with a pink cloak, hat in hand, refined tonal portrait | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_13211_Arrangement_in_Flesh_Colour_and_Black_Portrait_of_Theodore_Duret.jpg` |
+| 8 (A) | 3.8 | Manet, Mademoiselle V. as an Espada | Woman in a matador costume holding a pink cape, bullring behind | creativity-and-arts, trade-and-value | `art/impressionism/met_436945_Mademoiselle_V_in_the_Costume_of_an_Espada.jpg` |
+| 8 (A) | 4.8 | Manet, Young Lady in 1866 | Woman in a pink gown with a parrot on a perch against a grey wall, elegant pose | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_436964_Young_Lady_in_1866.jpg` |
+| 7.5 (B) | 5.9 | Degas, Violinist (study for The Dance Lesson) | Musician in orange-brown tone on olive paper, pastel and charcoal | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_333807_Violinist_Study_for_The_Dance_Lesson.jpg` |
+| 7.5 (B) | 3.8 | Manet, Boy with a Sword | Child in dark costume holding a sword against a brown wall, dark overall | creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/met_436948_Boy_with_a_Sword.jpg` |
+| 7.5 (B) | 5.7 | Pissarro, Washerwoman (study) | Woman in blue striped blouse and yellow headscarf against green | creativity-and-arts, trade-and-value | `art/impressionism/met_437303_Washerwoman_Study.jpg` |
+| 7.5 (B) | 4.7 | Renoir, Madame Édouard Bernier | Seated woman in a dark coat against orange-red chair, subdued palette | creativity-and-arts, trade-and-value | `art/impressionism/met_437424_Madame_douard_Bernier_Marie_Octavie_St_phanie_Laurens_1838_1920.jpg` |
+| 7.5 (B) | 5.7 | Renoir, Tilla Durieux | Seated woman in white dress with a pink flower in her hair, red backdrop | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437432_Tilla_Durieux_Ottilie_Godeffroy_1880_1971.jpg` |
+| 7 (B) | 4.6 | Whistler, Arrangement in Black No. 3 (Irving as Philip II) | Full-length figure in black doublet against dark ground, tall narrow format | creativity-and-arts, trade-and-value | `art/impressionism/met_13209_Arrangement_in_Black_No_3_Sir_Henry_Irving_as_Philip_II_of_Spain.jpg` |
+| 6.5 (B) | 6.0 | Degas, Madame Dietz-Monnin | Pastel and chalk portrait on grey-green toned paper, rough hatching | creativity-and-arts, trade-and-value | `art/impressionism/met_330129_Portrait_of_Madame_Dietz_Monnin.jpg` |
+| 6 (B) | 2.8 | Whistler, Arrangement in Black, Girl Reading | Nearly black panel with a seated reader barely visible, very low light | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_13210_Arrangement_in_Black_Girl_Reading.jpg` |
+| 4.5 (C) | 3.9 | Whistler, Henry Irving as Philip II (study) | Murky monochrome face study with very low legibility | creativity-and-arts, trade-and-value | `art/impressionism/met_13008_Henry_Irving_as_Philip_II_of_Spain.jpg` |
+
+### art/impressionism/still-life
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.0 | Renoir, Still Life with Peaches | Pile of ripe peaches with pears on a white cloth against ornate tapestry, rich colours | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437429_Still_Life_with_Peaches.jpg` |
+| 8.5 (A) | 5.0 | Manet, The Brioche | Brioche, peaches, plums and a rose on a white cloth, dark background, rich still life | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_436946_The_Brioche.jpg` |
+| 8.5 (A) | 5.7 | Renoir, Still Life with Peaches and Grapes | Peaches in a blue-and-white bowl with grapes on a white cloth, cool blue background | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437428_Still_Life_with_Peaches_and_Grapes.jpg` |
+
+### art/impressionism/study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.7 | Degas, Bather Drying Herself | Charcoal and pastel figure bending, blue and orange accents | creativity-and-arts | `art/impressionism/met_333808_Bather_Drying_Herself.jpg` |
+| 6.5 (B) | 4.6 | Manet, copy after Delacroix's Bark of Dante | Dark, thickly painted copy of a mythic scene with swimming figures, low light | creativity-and-arts, teamwork-and-community | `art/impressionism/met_436949_Copy_after_Delacroix_s_Bark_of_Dante.jpg` |
+| 6 (B) | 7.0 | Sargent, study for Death and Victory | Narrow vertical gouache study of struggling figures in a gold haze | creativity-and-arts, teamwork-and-community | `art/impressionism/met_12030_Study_for_Death_and_Victory.jpg` |
+| 6 (B) | 5.3 | Sargent, Astarte (narrow mural study) | Extremely narrow ornate panel with a dark arch and figure, low legibility | creativity-and-arts | `art/impressionism/met_12037_Astarte.jpg` |
+| 5.5 (C) | 7.0 | Sargent, Balcony Spain and bathers sketch | Brownish double-sided sketch with figures and a balcony, rough and dirty tone | creativity-and-arts, teamwork-and-community | `art/impressionism/met_12038_The_Balcony_Spain_and_Two_Nude_Bathers_Standing_on_a_Wharf.jpg` |
+
+### art/impressionism/watercolor
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.9 | Sargent, Camp with Ambulance | Pale tent and ambulance under trees, loose luminous watercolour | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_12029_Camp_with_Ambulance.jpg` |
+| 8 (A) | 6.4 | Sargent, Mules under willows | Four mules in dappled shade with green fields behind, fluid watercolour | creativity-and-arts | `art/impressionism/met_12036_Mules.jpg` |
+| 7.5 (B) | 4.5 | Sargent, Arab Woman in white drapery | Folded cloth rendered in yellow and blue shadow, expressive vertical composition | creativity-and-arts, innovation-and-curiosity | `art/impressionism/met_12031_Arab_Woman.jpg` |
+| 7.5 (B) | 2.2 | Sargent, Patio de los Leones, Alhambra | Sun-drenched columns and arches, pale sandy washes and soft architecture | creativity-and-arts | `art/impressionism/met_12033_Patio_de_los_Leones_Alhambra.jpg` |
+| 7 (B) | 7.6 | Sargent, Abriès timber barn interior | Watercolour of sunlit wooden beams and snow patches, bold warm light | creativity-and-arts | `art/impressionism/met_12025_Abri_s.jpg` |
+| 7 (B) | 3.0 | Sargent, Bather in Florida | Seated nude figure in loose yellow and violet washes on white paper | creativity-and-arts | `art/impressionism/met_12040_Bather_Florida.jpg` |
+| 6.5 (B) | 4.3 | Sargent, Alhambra cypresses | Dark washy cypress trunks over pale paper in a vertical format | creativity-and-arts | `art/impressionism/met_12027_Alhambra_Granada.jpg` |
+
+## art / neoclassicism
+
+
+### art/neoclassicism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | David, General Étienne-Maurice Gérard | Full-length general in dark uniform with red curtain and balustrade, formal pose | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/neoclassicism/met_436107_General_tienne_Maurice_G_rard_1773_1852.jpg` |
+
+### art/neoclassicism/study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 7.4 | David, Head of a Child (oil sketch) | Rough oil sketch of a child's head in warm browns, unfinished background | creativity-and-arts, heritage-and-tradition, growth-and-renewal | `art/neoclassicism/met_436108_Head_of_a_Child.jpg` |
+
+## art / old-masters
+
+
+### art/old-masters/cityscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.9 | Canaletto, Piazza San Marco | Venetian square with campanile and crowds under a bright blue sky, precise perspective | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_435839_Piazza_San_Marco.jpg` |
+| 8.5 (A) | 8.8 | Canaletto, Campo Santa Maria Zobenigo | Baroque church facade on a sunlit square with figures, deep blue sky | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_438101_Campo_Santa_Maria_Zobenigo_Venice.jpg` |
+| 8.5 (A) | 6.2 | Canaletto, Campo Sant'Angelo | Open square with tower and buildings in perspective, warm stone tones | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_438103_Campo_Sant_Angelo_Venice.jpg` |
+| 8 (A) | 8.4 | Canaletto, Grand Canal looking south toward the Rialto Bridge | Venetian canal with gondolas and palaces under a bright sky; scan colour bar at the bottom | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_438100_The_Grand_Canal_Venice_Looking_South_toward_the_Rialto_Bridge.jpg` |
+| 8 (A) | 8.4 | Canaletto, Grand Canal looking southeast | Canal with campanile and gondolas under a pale blue sky; colour bar at the bottom | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_438102_The_Grand_Canal_Venice_Looking_Southeast_with_the_Campo_della_Carit_to.jpg` |
+
+### art/old-masters/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.8 | La Tour, The Fortune-Teller | Group of richly dressed figures in conversation, strong colour and sly mood, signature at top | creativity-and-arts, heritage-and-tradition, teamwork-and-community | `art/old-masters/met_436838_The_Fortune_Teller.jpg` |
+| 7.5 (B) | 4.2 | Eglon van der Neer, The Reader | Woman in a white head cloth reading at a desk in a dim room, red chair | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/old-masters/met_437193_The_Reader.jpg` |
+| 7 (B) | 4.0 | Gainsborough, A Boy with a Cat, Morning | Child in white standing with a cat in dark woods, low light | creativity-and-arts, heritage-and-tradition, growth-and-renewal | `art/old-masters/met_436433_A_Boy_with_a_Cat_Morning.jpg` |
+| 7 (B) | 4.2 | Gainsborough, Cottage Children (The Wood Gatherers) | Children carrying a baby in a dark woodland, tender but dim | creativity-and-arts, heritage-and-tradition, growth-and-renewal | `art/old-masters/met_436440_Cottage_Children_The_Wood_Gatherers.jpg` |
+| 7 (B) | 4.4 | Rembrandt, Christ and the Woman of Samaria | Small figures at a well beneath a ruined tower in dark brown tonality | creativity-and-arts, heritage-and-tradition, teamwork-and-community | `art/old-masters/met_437403_Christ_and_the_Woman_of_Samaria.jpg` |
+
+### art/old-masters/history-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.4 | Claude Lorrain, The Trojan Women Setting Fire to Their Fleet | Tall ships in a harbour with women and torches, classical epic subject (Virgil) | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_435908_The_Trojan_Women_Setting_Fire_to_Their_Fleet.jpg` |
+
+### art/old-masters/interior
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 4.9 | Vermeer, Young Woman with a Water Pitcher | Woman in white cap and blue gown opening a window, map on the wall, calm morning light | creativity-and-arts, heritage-and-tradition, growth-and-renewal | `art/old-masters/met_437881_Young_Woman_with_a_Water_Pitcher.jpg` |
+| 9 (A) | 3.9 | Vermeer, A Maid Asleep | Young woman resting her head on her hand beside a wine pitcher and a rich carpet, calm interior | creativity-and-arts, heritage-and-tradition | `art/old-masters/met_437878_A_Maid_Asleep.jpg` |
+| 8.5 (A) | 4.4 | Vermeer, Allegory of the Catholic Faith | Woman seated in a luxurious curtained room beneath a crucifix with a chequered floor, fine detail | creativity-and-arts, heritage-and-tradition | `art/old-masters/met_437877_Allegory_of_the_Catholic_Faith.jpg` |
+| 8.5 (A) | 3.4 | Vermeer, Young Woman with a Lute | Woman tuning a lute by a window with a large map behind her, soft light | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/old-masters/met_437880_Young_Woman_with_a_Lute.jpg` |
+
+### art/old-masters/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | van der Neer, Landscape at Sunset | Wide pink and gold sunset sky over a river and village, bare trees at right | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437191_Landscape_at_Sunset.jpg` |
+| 9 (A) | 6.4 | van der Neer, Sports on a Frozen River | Skaters on ice beneath a low red winter sun and grey clouds, bustling community scene | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437192_Sports_on_a_Frozen_River.jpg` |
+| 9 (A) | 6.0 | Ruisdael, Wheat Fields | Towering cumulus clouds over a golden wheat road with tiny travellers, grand sky | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437549_Wheat_Fields.jpg` |
+| 8.5 (A) | 5.8 | Claude Lorrain, Pastoral Landscape: The Roman Campagna | Evening light over a lake and herd, tower and trees framing the scene | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_435906_Pastoral_Landscape_The_Roman_Campagna.jpg` |
+| 8.5 (A) | 4.1 | Claude Lorrain, Sunrise | Soft dawn glow through trees over a quiet valley, golden haze | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_435907_Sunrise.jpg` |
+| 8.5 (A) | 7.1 | Ruisdael, Landscape with a Village in the Distance | Broad oak and heath with a village spire on the horizon, billowing clouds | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437545_Landscape_with_a_Village_in_the_Distance.jpg` |
+| 8.5 (A) | 6.0 | Ruisdael, The Forest Stream | Dense old trees over a rocky stream, cool blue sky glimpsed through leaves | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437546_The_Forest_Stream.jpg` |
+| 8.5 (A) | 8.2 | Canaletto, Lock, column and church by a lagoon | Calm lagoon with a classical column and domed church, wide pale sky | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_438105_A_Lock_a_Column_and_a_Church_beside_a_Lagoon.jpg` |
+| 8 (A) | 5.2 | Claude Lorrain, The Ford | Dark tree masses and a river ford with travellers, soft classical light | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_435905_The_Ford.jpg` |
+| 8 (A) | 6.1 | Ruisdael, Grainfields with windmill | Wide sky, windmill and a track through grain, large cloud mass | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437547_Grainfields.jpg` |
+| 7 (B) | 3.5 | Claude Lorrain, View of La Crescenza | Villa above wooded hills in golden-green evening light, dark borders on scan | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_435909_View_of_La_Crescenza.jpg` |
+| 7 (B) | 6.1 | Ruisdael, Mountain Torrent | Vertical waterfall landscape with a small hut and blue sky; scan has a grey scale bar and black edge | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437548_Mountain_Torrent.jpg` |
+
+### art/old-masters/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.6 | La Tour, The Penitent Magdalen | Woman in white blouse by a candle with its reflection in a mirror, deep darkness and single warm light | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/old-masters/met_436839_The_Penitent_Magdalen.jpg` |
+| 8.5 (A) | 3.7 | van der Neer, The Farrier (moonlit scene) | Moon behind dark clouds over a river with a cottage and a fire, night atmosphere | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_437190_The_Farrier.jpg` |
+| 7 (B) | 8.9 | Rembrandt, The Flight into Egypt: a Night Piece | Etching of a hooded family and lantern emerging from deep black shadow | creativity-and-arts, heritage-and-tradition, freedom-and-ambition | `art/old-masters/met_354629_The_Flight_into_Egypt_a_Night_Piece.jpg` |
+| 6 (B) | 4.9 | Rembrandt, Adoration of the Shepherds: A Night Piece | Almost entirely dark etching with a lantern glow, difficult to read | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/old-masters/met_359896_Adoration_of_the_Shepherds_A_Night_Piece.jpg` |
+
+### art/old-masters/pastoral
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 9.6 | Bruegel, The Harvesters | Golden wheat harvest with workers resting under a tree and sea in the distance, iconic composition of labour and rest | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_435809_The_Harvesters.jpg` |
+
+### art/old-masters/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.4 | Vermeer, Study of a Young Woman | Close portrait of a girl in a blue shawl with a gentle smile against black, luminous skin | **login-screen** · creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437879_Study_of_a_Young_Woman.jpg` |
+| 8 (A) | 5.0 | Gainsborough, Mrs. Grace Dalrymple Elliott | Full-length woman in a gold silk gown before a park landscape, tall format | **login-screen** · creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_436435_Mrs_Grace_Dalrymple_Elliott_1754_1823.jpg` |
+| 8 (A) | 4.1 | Rembrandt, Portrait of a Man (The Auctioneer) | Man in black beret holding a large book or papers, rich gold sleeve and shadow | **login-screen** · creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437406_Portrait_of_a_Man_The_Auctioneer.jpg` |
+| 7.5 (B) | 5.7 | La Tour, Louis XV (pastel preparation) | Pastel head in a powdered wig on blue-grey mount, delicate soft skin tones | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_367557_Pr_paration_for_a_Portrait_of_Louis_XV_1710_1774.jpg` |
+| 7.5 (B) | 4.1 | Gainsborough, Charles Rousseau Burney | Man in a red coat holding a sheet of music, warm brown ground | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_436431_Charles_Rousseau_Burney_1747_1819.jpg` |
+| 7.5 (B) | 4.5 | Gainsborough, Lieutenant Colonel Paul Pechell | Officer in a red coat with epaulettes against a dark ground | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_436434_Lieutenant_Colonel_Paul_Pechell_1724_1800.jpg` |
+| 7.5 (B) | 4.4 | Rembrandt, Head of Christ | Young bearded man with dark hair in warm light against a dark ground | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437404_Head_of_Christ.jpg` |
+| 7.5 (B) | 4.4 | Rembrandt, Portrait of a Woman | Standing woman in a dark dress with gold necklace holding a chair, subdued olive ground | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437409_Portrait_of_a_Woman.jpg` |
+| 7.5 (B) | 4.1 | Rembrandt, Man with a Breastplate and Plumed Hat | Man in armour with a hand extended, dark golden background | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437410_Portrait_of_a_Man_with_a_Breastplate_and_Plumed_Hat.jpg` |
+| 7.5 (B) | 4.1 | Rembrandt, Man with a Steel Gorget | Bearded man in black beret and gold chain with hand held out, dark ground | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437411_Man_with_a_Steel_Gorget.jpg` |
+| 7.5 (B) | 6.5 | La Tour, Jean Charles Garnier d'Isle | Pastel portrait of a man in a blue-grey frogged coat on a taupe ground, soft fine detail | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_438585_Jean_Charles_Garnier_d_Isle_1697_1755.jpg` |
+| 7 (B) | 4.1 | Gainsborough, Queen Charlotte | Soft, loosely painted head in a lace headdress and dark fur trim, muted tones | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_436432_Queen_Charlotte.jpg` |
+| 7 (B) | 4.0 | Rembrandt, Christ with a Staff | Bearded figure with folded hands in deep blue shadow, very dark | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437407_Christ_with_a_Staff.jpg` |
+| 6.5 (B) | 2.0 | Rembrandt, Man in a Beret | Young man in a beret, very dark and low in contrast, smaller image | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_437408_Man_in_a_Beret.jpg` |
+
+### art/old-masters/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.3 | Bruegel, Armed three-master with Daedalus and Icarus in the sky | Engraving of a tall ship on a rough sea while Icarus falls from the sun, a Greek-myth detail | creativity-and-arts, heritage-and-tradition, trade-and-value | `art/old-masters/met_338707_Armed_Three_master_with_Daedalus_and_Icarus_in_the_Sky_from_The_Sailin.jpg` |
+| 8 (A) | 8.0 | Claude Lorrain, The Herd Returning in Stormy Weather | Detailed etching of herdsmen driving cattle past a ruined arch, castle in the distance | creativity-and-arts, heritage-and-tradition, resilience-and-endurance | `art/old-masters/met_365051_The_Herd_Returning_in_Stormy_Weather.jpg` |
+| 7 (B) | 8.6 | Great Beech with two farmers and a dog (etching) | Massive tree etched with fine lines, tiny figures at left | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_359755_The_Great_Beech_Two_Farmers_with_their_Dog.jpg` |
+| 6.5 (B) | 7.9 | Bruegel-circle print, Rustic Market (Large Landscapes) | Fine engraving of a hilly landscape with trees and a market, lettering at foot | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_337342_Rustic_Market_Nundinae_Rusticorum_from_The_Large_Landscapes.jpg` |
+| 6.5 (B) | 8.2 | Large Landscapes, Soldiers at Rest | Engraved landscape with a big tree, travellers and distant valley | creativity-and-arts, heritage-and-tradition, sustainability-and-nature | `art/old-masters/met_337344_Soldiers_at_Rest_Milites_Requiescentes_from_The_Large_Landscapes.jpg` |
+| 5 (C) | 7.6 | Round tower rupturing to reveal a statue (festival design) | Etching of a fiery spectacle structure with fountain-like burst, small and faint on white | creativity-and-arts, heritage-and-tradition | `art/old-masters/met_338408_The_Round_Tower_Ruptured_to_Reveal_the_Statue_of_the_King_of_the_Roman.jpg` |
+
 ## art / painting
 
 
@@ -725,8 +1151,448 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
-| 7 (B) | 8.4 | Leighton "God Speed!" (1900) painting with roses | Pre-Raphaelite painting of a lady handing a rose to departing knight; rich colour, high-resolution reproduction; roses are minor element |  | `plants/flowers/Leighton_God_Speed.jpg` |
-| 6 (B) | 7.2 | Portrait of Mary I of England holding a rose (Antonis Mor, 1554) | Dark Tudor court portrait with ornate dress and a rose in hand; high detail scan, low brightness; art not botanical |  | `plants/flowers/Maria_Tudor1.jpg` |
+| 7 (B) | 8.4 | Leighton "God Speed!" (1900) painting with roses | Pre-Raphaelite painting of a lady handing a rose to departing knight; rich colour, high-resolution reproduction; roses are minor element | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `plants/flowers/Leighton_God_Speed.jpg` |
+| 6 (B) | 7.2 | Portrait of Mary I of England holding a rose (Antonis Mor, 1554) | Dark Tudor court portrait with ornate dress and a rose in hand; high detail scan, low brightness; art not botanical | creativity-and-arts, trade-and-value | `plants/flowers/Maria_Tudor1.jpg` |
+
+## art / post-impressionism
+
+
+### art/post-impressionism/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.5 | Van Gogh, Road in Etten | Tree-lined road with pollarded willows in wash and chalk, winter mood | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/post-impressionism/met_459193_Road_in_Etten.jpg` |
+| 7.5 (B) | 7.3 | Van Gogh, Wheat Field (reed pen) | Dense reed-pen strokes describing a vast wheat field, brown ink on cream, signature texture | creativity-and-arts, growth-and-renewal | `art/post-impressionism/met_335537_Wheat_Field.jpg` |
+| 7.5 (B) | 8.0 | Van Gogh, Street in Saintes-Maries-de-la-Mer | Reed-pen perspective of a narrow lane between thatched cottages | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_336318_Street_in_Saintes_Maries_de_la_Mer.jpg` |
+| 7.5 (B) | 6.7 | Van Gogh, Peasant Woman Kneeling and Pulling Carrots | Strong black chalk study of a kneeling woman on tan paper, heavy mass | creativity-and-arts, teamwork-and-community | `art/post-impressionism/met_829372_Peasant_Woman_Kneeling_and_Pulling_Carrots.jpg` |
+| 7 (B) | 8.6 | Van Gogh, Nursery on Schenkweg | Dark chalk and wash view of a nursery garden with bare trees and buildings | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_335538_Nursery_on_Schenkweg.jpg` |
+
+### art/post-impressionism/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.5 | Cézanne, The Card Players | Four men around a table playing cards, calm concentration, blue and brown palette, iconic composition | creativity-and-arts, teamwork-and-community, dialogue-and-collaboration | `art/post-impressionism/met_435868_The_Card_Players.jpg` |
+| 9 (A) | 7.0 | Gauguin, The Siesta | Women resting on a wooden veranda with a basket, saturated pink, yellow and green | creativity-and-arts | `art/post-impressionism/met_436449_The_Siesta.jpg` |
+| 9 (A) | 5.9 | Seurat, Circus Sideshow (Parade de cirque) | Night-time circus parade in dots of orange and blue, rows of lit lamps and a trombone player | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/post-impressionism/met_437654_Circus_Sideshow_Parade_de_cirque.jpg` |
+| 9 (A) | 5.2 | Seurat, Study for A Sunday on La Grande Jatte | Park crowds along the Seine in small dots of colour, leisure on a sunny afternoon | creativity-and-arts, teamwork-and-community, innovation-and-curiosity | `art/post-impressionism/met_437658_Study_for_A_Sunday_on_La_Grande_Jatte.jpg` |
+| 8.5 (A) | 5.8 | Cézanne, Bathers | Nude figures at a pond among tall trees, geometric blue-green composition | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_435867_Bathers.jpg` |
+| 8.5 (A) | 5.4 | Gauguin, Two Tahitian Women | Two women holding a tray of mangoes, golden skin tones against green-blue ground | creativity-and-arts, teamwork-and-community | `art/post-impressionism/met_436446_Two_Tahitian_Women.jpg` |
+| 8.5 (A) | 7.9 | Seurat, The Gardener | Bent figure in white tending plants in bright yellow-green sun | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_437656_The_Gardener.jpg` |
+| 8.5 (A) | 7.6 | Gauguin, Ia Orana Maria (Hail Mary) | Tahitian figures in a tropical glade with a yellow-green ground, strong decorative colour | creativity-and-arts, teamwork-and-community | `art/post-impressionism/met_438821_Ia_Orana_Maria_Hail_Mary.jpg` |
+| 8 (A) | 5.4 | Van Gogh, First Steps, after Millet | Father kneeling with open arms to a toddler among blossoming trees | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436526_First_Steps_after_Millet.jpg` |
+| 8 (A) | 6.6 | Gauguin, Three Tahitian Women | Three women in red wraps by a stream under trees, bright decorative colour | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_438000_Three_Tahitian_Women.jpg` |
+| 8 (A) | 4.4 | Gauguin, Tahitian Women Bathing | Bathing women on a bright red cloth, orange body against dark blue-green, nude figure | creativity-and-arts | `art/post-impressionism/met_459100_Tahitian_Women_Bathing.jpg` |
+| 8 (A) | 4.0 | Seurat, The Mower | Man scything in a golden wheat field, simple warm palette with black border from the scan | creativity-and-arts, growth-and-renewal, teamwork-and-community | `art/post-impressionism/met_459116_The_Mower.jpg` |
+| 7.5 (B) | 5.8 | Van Gogh, Peasant Woman Cooking by a Fireplace | Dark early work of a woman tending a pot over the hearth, warm firelight | creativity-and-arts, leadership-and-vision | `art/post-impressionism/met_436531_Peasant_Woman_Cooking_by_a_Fireplace.jpg` |
+| 7.5 (B) | 7.5 | Seurat, A Man Leaning on a Parapet | Lone figure with back turned beside a tree and low wall, dusk mood | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_438123_A_Man_Leaning_on_a_Parapet.jpg` |
+
+### art/post-impressionism/flower-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 8.0 | Van Gogh, Irises (Met) | Blue irises in a white jug on pale ground, thick impasto and clear colour contrast | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436528_Irises.jpg` |
+| 8.5 (A) | 8.9 | Van Gogh, Bouquet of Flowers in a Vase | Dense white, yellow and red blooms against a dark blue background | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436525_Bouquet_of_Flowers_in_a_Vase.jpg` |
+| 8.5 (A) | 9.3 | Van Gogh, Roses | White roses in a green vase against a sea-green ground, thick strokes and soft tonal harmony | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436534_Roses.jpg` |
+
+### art/post-impressionism/interior
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.9 | Van Gogh, Corridor in the Asylum | Colourful vaulted corridor receding to red floors in bold oil on paper | creativity-and-arts | `art/post-impressionism/met_336327_Corridor_in_the_Asylum.jpg` |
+
+### art/post-impressionism/jungle
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.9 | Rousseau, The Repast of the Lion | Lion hunched in dense jungle foliage with big orange flowers and a white moon, naive and dreamlike | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/post-impressionism/met_438822_The_Repast_of_the_Lion.jpg` |
+
+### art/post-impressionism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 9.2 | Van Gogh, Wheat Field with Cypresses | Golden wheat, black-green cypress and rolling turquoise clouds, thick swirling impasto | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436535_Wheat_Field_with_Cypresses.jpg` |
+| 9 (A) | 4.0 | Cézanne, The Gulf of Marseille Seen from L'Estaque | Blue bay with mountains, factory chimney and orange roofs, structured colour planes | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/post-impressionism/met_435872_The_Gulf_of_Marseille_Seen_from_L_Estaque.jpg` |
+| 9 (A) | 6.0 | Cézanne, Mont Sainte-Victoire and the Viaduct of the Arc River Valley | Pine framing a green valley with viaduct and blue mountain, ordered structure | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435877_Mont_Sainte_Victoire_and_the_Viaduct_of_the_Arc_River_Valley.jpg` |
+| 9 (A) | 7.8 | Van Gogh, Women Picking Olives | Workers harvesting olives among twisted trees under a pink-patterned sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436536_Women_Picking_Olives.jpg` |
+| 9 (A) | 7.8 | Van Gogh, Cypresses | Flame-shaped dark cypress in front of turquoise clouds and blue hills, swirling brushwork | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_437980_Cypresses.jpg` |
+| 8.5 (A) | 6.1 | Cézanne, Gardanne | Hill village built from orange roofs and cubic forms, forerunner of cubism, vertical | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435871_Gardanne.jpg` |
+| 8.5 (A) | 6.6 | Cézanne, The House with the Cracked Walls | Yellow house tipping above blue-green pines on pale rocks, vertical format | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435874_The_House_with_the_Cracked_Walls.jpg` |
+| 8.5 (A) | 6.5 | Cézanne, Mont Sainte-Victoire | Blue-grey peak over an orange-green plain in small patches of colour, late style | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg` |
+| 8.5 (A) | 9.1 | Van Gogh, Olive Trees | Olive grove with violet ground and dotted pale sky, vibrant texture | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437998_Olive_Trees.jpg` |
+| 8.5 (A) | 9.6 | Seurat, Gray Weather, Grande Jatte | Boats on the river under trees in pointillist dots, framed by a painted purple border | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/post-impressionism/met_438015_Gray_Weather_Grande_Jatte.jpg` |
+| 8 (A) | 6.9 | Cézanne, The Pool at Jas de Bouffan | Tall tree trunks by a pool with a wall and distant mountain, dappled green | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435879_The_Pool_at_Jas_de_Bouffan.jpg` |
+| 8 (A) | 5.5 | Gauguin, A Farm in Brittany | Rural farm under pink-purple clouds with tall poplars and rounded trees | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436448_A_Farm_in_Brittany.jpg` |
+| 8 (A) | 8.5 | Van Gogh, The Flowering Orchard | Vertical orchard of thin trees with new blossom on bright green grass | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436527_The_Flowering_Orchard.jpg` |
+| 8 (A) | 7.9 | Rousseau, The Banks of the Bièvre near Bicêtre | Slim bare trees over a green park path with a tiny figure and fence, naive style | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437512_The_Banks_of_the_Bi_vre_near_Bic_tre.jpg` |
+| 8 (A) | 7.3 | Seurat, View of the Seine | Two figures in a boat on glassy river water, quiet blue palette | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/post-impressionism/met_437659_View_of_the_Seine.jpg` |
+| 8 (A) | 4.5 | Seurat, Study for A Sunday on La Grande Jatte (riverbank) | Light dots of green and blue along the river, relaxed figures on the shore | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_459117_Study_for_A_Sunday_on_La_Grande_Jatte.jpg` |
+| 7.5 (B) | 6.0 | Gauguin, Tahitian Landscape | Vertical view of a tropical clearing with horse, trees and a red path | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436451_Tahitian_Landscape.jpg` |
+| 7.5 (B) | 9.1 | Seurat, The Forest at Pontaubert | Vertical grove of slender birch trunks in yellow-green light, soft dabs | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437655_The_Forest_at_Pontaubert.jpg` |
+| 7.5 (B) | 5.7 | Cézanne, Trees and Houses near the Jas de Bouffan | Bare trees and an orange-roofed house in light washes of oil, unfinished edges | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_459092_Trees_and_Houses_Near_the_Jas_de_Bouffan.jpg` |
+| 6.5 (B) | 4.9 | Seurat, Landscape at Saint-Ouen | Dim grey-green hill and fallen logs in a very muted small panel | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437657_Landscape_at_Saint_Ouen.jpg` |
+
+### art/post-impressionism/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.2 | Van Gogh, The Starry Night | Swirling blue night sky with glowing stars and a yellow crescent moon above a sleeping village, church spire and a dark flame-like cypress in the foreground, thick expressive impasto; the most recognised night-sky painting | creativity-and-arts, wisdom-and-learning, excellence-and-achievement | `art/post-impressionism/commons_Van_Gogh_The_Starry_Night.jpg` |
+| 9.5 (A) | 6.6 | Van Gogh, Starry Night Over the Rhône | Gas-lit town reflected in long yellow ribbons on dark blue river water beneath a sky of star bursts, boats at the shore and a couple walking in the foreground, rich blue-yellow contrast | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/post-impressionism/commons_Van_Gogh_Starry_Night_Over_the_Rhone.jpg` |
+| 7.5 (B) | 8.3 | Seurat, Courbevoie: Factories by Moonlight | Black conté crayon night scene with a glowing white moon and the silhouette of a factory chimney | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/post-impressionism/met_339760_Courbevoie_Factories_by_Moonlight.jpg` |
+
+### art/post-impressionism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.0 | Van Gogh, L'Arlésienne (Madame Ginoux) | Woman in dark clothes leaning on one hand with books, vivid yellow backdrop | **login-screen** · creativity-and-arts, trade-and-value, wisdom-and-learning | `art/post-impressionism/met_436529_L_Arl_sienne_Madame_Joseph_Michel_Ginoux_Marie_Julien_1848_1911.jpg` |
+| 9 (A) | 7.8 | Van Gogh, Self-Portrait with a Straw Hat | Artist in a yellow straw hat with coloured short strokes of blue and orange | **login-screen** · creativity-and-arts, trade-and-value | `art/post-impressionism/met_436532_Self_Portrait_with_a_Straw_Hat_obverse_The_Potato_Peeler.jpg` |
+| 9 (A) | 5.3 | Van Gogh, La Berceuse (Madame Roulin) | Seated woman in green holding the cradle cord against flowered wallpaper, strong red and green contrast | **login-screen** · creativity-and-arts, sustainability-and-nature, trade-and-value | `art/post-impressionism/met_437984_La_Berceuse_Woman_Rocking_a_Cradle_Augustine_Alix_Pellicot_Roulin_1851.jpg` |
+| 8.5 (A) | 6.1 | Cézanne, Madame Cézanne in the Conservatory | Seated woman in dark blue dress against orange-green foliage | **login-screen** · creativity-and-arts, trade-and-value, innovation-and-curiosity | `art/post-impressionism/met_435875_Madame_C_zanne_Hortense_Fiquet_1850_1922_in_the_Conservatory.jpg` |
+| 8.5 (A) | 7.2 | Van Gogh, Madame Roulin and Her Baby | Baby in white held in hands against vivid yellow background, direct thick strokes | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/post-impressionism/met_459123_Madame_Roulin_and_Her_Baby.jpg` |
+| 8 (A) | 9.1 | Van Gogh, The Zouave (ink and colour drawing) | Portrait of a soldier in red cap and blue jacket on a green ground, bold outlines | **login-screen** · creativity-and-arts, trade-and-value | `art/post-impressionism/met_335536_The_Zouave.jpg` |
+| 8 (A) | 8.4 | Cézanne, Antoine-Dominique Sauveur Aubert as a Monk | Uncle in white hood and cross with folded arms, thick palette-knife strokes | **login-screen** · creativity-and-arts, trade-and-value, innovation-and-curiosity | `art/post-impressionism/met_435869_Antoine_Dominique_Sauveur_Aubert_born_1817_the_Artist_s_Uncle_as_a_Mon.jpg` |
+| 8 (A) | 7.9 | Cézanne, Antoine-Dominique Sauveur Aubert (the artist's uncle) | Man in a white jacket and cap, black waistcoat, bold facets | **login-screen** · creativity-and-arts, trade-and-value, innovation-and-curiosity | `art/post-impressionism/met_435870_Antoine_Dominique_Sauveur_Aubert_born_1817_the_Artist_s_Uncle.jpg` |
+| 8 (A) | 4.7 | Cézanne, Madame Cézanne in a Red Dress | Seated woman in red dress and hands in lap against an abstracted patterned wall | **login-screen** · creativity-and-arts, trade-and-value, innovation-and-curiosity | `art/post-impressionism/met_435876_Madame_C_zanne_Hortense_Fiquet_1850_1922_in_a_Red_Dress.jpg` |
+| 8 (A) | 5.7 | Gauguin, Two Women (Tahiti) | Two women in blue and orange blouses against a green field, large flat colour | creativity-and-arts, trade-and-value | `art/post-impressionism/met_438001_Two_Women.jpg` |
+| 7.5 (B) | 4.3 | Cézanne, Gustave Boyer in a Straw Hat | Bearded man in a straw hat, dark clothing, rough textured background | creativity-and-arts, trade-and-value, innovation-and-curiosity | `art/post-impressionism/met_435873_Gustave_Boyer_born_1840_in_a_Straw_Hat.jpg` |
+| 6.5 (B) | 3.6 | Van Gogh, The Potato Peeler | Dark early peasant portrait of a woman peeling potatoes, very dark | creativity-and-arts, trade-and-value | `art/post-impressionism/met_438722_The_Potato_Peeler_reverse_Self_Portrait_with_a_Straw_Hat.jpg` |
+
+### art/post-impressionism/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.4 | Toulouse-Lautrec, Moulin Rouge: La Goulue | Bold colour poster with dancer silhouettes and large red lettering; iconic but text-heavy | creativity-and-arts, excellence-and-achievement | `art/post-impressionism/met_333990_Moulin_Rouge_La_Goulue.jpg` |
+
+### art/post-impressionism/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.8 | Van Gogh, At Eternity's Gate | Lithograph of an old man holding his head in grief, expressive lines | creativity-and-arts | `art/post-impressionism/met_849052_At_Eternity_s_Gate.jpg` |
+| 7 (B) | 5.2 | Toulouse-Lautrec, At Les Ambassadeurs (café-concert) | Colour lithograph of a singer in pink against deep blue, flat Japanese-influenced composition | creativity-and-arts, innovation-and-curiosity | `art/post-impressionism/met_333847_At_Les_Ambassadeurs_Au_Caf_Concert_At_the_Caf_Concert_from_L_Estampe_O.jpg` |
+| 7 (B) | 8.2 | Van Gogh, Gardener by an Apple Tree | Lithograph of a gardener digging beside a bare tree with farm buildings | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_849054_Gardener_by_an_Apple_Tree.jpg` |
+| 7 (B) | 8.2 | Van Gogh, Burning Weeds | Lithograph of farmers clearing a field with a wheelbarrow and fire | creativity-and-arts, teamwork-and-community | `art/post-impressionism/met_849055_Burning_Weeds.jpg` |
+| 7 (B) | 8.2 | Van Gogh, Portrait of Doctor Gachet (etching) | Small etched portrait of a seated man in a pipe-smoking pose on peach paper with signature | creativity-and-arts, trade-and-value, leadership-and-vision | `art/post-impressionism/met_849056_Portrait_of_Doctor_Gachet_or_Man_with_a_Pipe.jpg` |
+| 5.5 (C) | 4.8 | Toulouse-Lautrec, Les Vieilles Histoires cover design | Lithograph of a man walking a bear with typographic title, pinkish paper | creativity-and-arts, leadership-and-vision | `art/post-impressionism/met_330120_Cover_Design_for_Les_Vieilles_Histoires.jpg` |
+| 5.5 (C) | 5.0 | Toulouse-Lautrec, At the Curtain | Pale lithograph of a pianist and stage curtain, low contrast, grey frame | creativity-and-arts | `art/post-impressionism/met_333848_At_the_Curtain_Au_Rideau_from_L_Estampe_Originale.jpg` |
+| 5 (C) | 7.5 | Toulouse-Lautrec, Yvette Guilbert album page with text | Caricature of a singer in a long coat beside a page of printed text | creativity-and-arts | `art/post-impressionism/met_333802_Yvette_Guilbert.jpg` |
+| 5 (C) | 5.3 | Toulouse-Lautrec, scene from La Belle Hélène | Very light lithograph sketch of stage performers on cream paper | creativity-and-arts | `art/post-impressionism/met_333853_A_Scene_from_Offenbach_s_La_Belle_H_l_ne.jpg` |
+| 4.5 (C) | 4.7 | Toulouse-Lautrec, frontispiece Yvette Guilbert | Faint sketch and signature on a mostly empty page | creativity-and-arts | `art/post-impressionism/met_333800_Frontispiece_Yvette_Guilbert_before_the_Prompter_s_Box.jpg` |
+| 4.5 (C) | 4.0 | Toulouse-Lautrec, Marcelle Lender and Eva Lavallière | Very faint pencil-like lithograph on cream paper | creativity-and-arts | `art/post-impressionism/met_333854_Marcelle_Lender_and_Eva_Lavalli_re_in_a_Revue_at_the_Vari_t_s.jpg` |
+
+### art/post-impressionism/still-life
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.3 | Van Gogh, Oleanders | Pink oleander in a vase with books on a table against bright lime-green wall | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/post-impressionism/met_436530_Oleanders.jpg` |
+| 8.5 (A) | 5.6 | Cézanne, Apples | Red and yellow apples piled on a grey-blue cloth, solid modelled forms | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435866_Apples.jpg` |
+| 8.5 (A) | 6.5 | Cézanne, Still Life with Apples and a Pot of Primroses | Apples spilling over a white cloth beside a potted primrose on teal wall | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435882_Still_Life_with_Apples_and_a_Pot_of_Primroses.jpg` |
+| 8.5 (A) | 7.2 | Gauguin, Still Life with fruit and a green vase | Mangoes on a white cloth with decorative dark background and green bottle | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436450_Still_Life.jpg` |
+| 8.5 (A) | 8.3 | Van Gogh, Sunflowers (cut flower heads) | Two thick-painted sunflower heads on a swirling blue ground, textured impasto | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_436524_Sunflowers.jpg` |
+| 8.5 (A) | 8.9 | Van Gogh, Shoes | Worn leather boots on a tiled floor in thick ochre brushstrokes, symbolic of work | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_436533_Shoes.jpg` |
+| 8.5 (A) | 6.9 | Gauguin, Still Life with Teapot and Fruit | Blue teapot, mangoes and spoon on white cloth with yellow flower pattern | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437999_Still_Life_with_Teapot_and_Fruit.jpg` |
+
+## art / realism
+
+
+### art/realism/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.4 | Courbet, Woman with a Parrot | Reclining nude with a parrot on her hand, dark green background, nudity | creativity-and-arts | `art/realism/met_436002_Woman_with_a_Parrot.jpg` |
+| 7.5 (B) | 7.1 | Courbet, The Woman in the Waves | Woman rising from stormy sea with arms over head, nudity, powerful sea texture | creativity-and-arts, resilience-and-endurance | `art/realism/met_436004_The_Woman_in_the_Waves.jpg` |
+| 7.5 (B) | 5.0 | Courbet, After the Hunt | Hunter in red coat tending dogs with game, dark woodland | creativity-and-arts, sustainability-and-nature | `art/realism/met_436007_After_the_Hunt.jpg` |
+| 7.5 (B) | 5.9 | Courbet, Young Ladies of the Village | Three women with a girl and dogs among grazing cows beneath a rocky hill | creativity-and-arts | `art/realism/met_438820_Young_Ladies_of_the_Village.jpg` |
+| 7 (B) | 5.0 | Courbet, The Young Bather | Standing nude in a forest pool, dark tree masses, nudity | creativity-and-arts, sustainability-and-nature | `art/realism/met_436003_The_Young_Bather.jpg` |
+
+### art/realism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.4 | Millet, Autumn Landscape with a Flock of Turkeys | Shepherdess among turkeys under a large bare tree and stormy autumn sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/realism/met_437094_Autumn_Landscape_with_a_Flock_of_Turkeys.jpg` |
+
+### art/realism/pastoral
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.9 | Millet, Haystacks: Autumn | Two huge haystacks and a flock of sheep on a plain under a stormy sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/realism/met_437097_Haystacks_Autumn.jpg` |
+| 8 (A) | 5.9 | Millet, Woman with a Rake | Farm woman raking hay with workers behind, soft hazy field light | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/realism/met_437099_Woman_with_a_Rake.jpg` |
+| 7.5 (B) | 4.3 | Millet, Calling the Cows Home | Herder silhouetted on a hill at sunset calling cattle, orange sky, vertical | creativity-and-arts, sustainability-and-nature | `art/realism/met_437095_Calling_the_Cows_Home.jpg` |
+| 7.5 (B) | 4.2 | Millet, Shepherdess Seated on a Rock | Woman knitting under green foliage near a boulder, quiet muted greens | creativity-and-arts, sustainability-and-nature | `art/realism/met_437098_Shepherdess_Seated_on_a_Rock.jpg` |
+| 7 (B) | 3.8 | Millet, Garden Scene | Two figures working in a farmhouse garden, dark green palette with black border | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/realism/met_437096_Garden_Scene.jpg` |
+
+### art/realism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.4 | Courbet, Jo, La Belle Irlandaise | Woman with red hair and a hand mirror, soft skin, romantic reflection | creativity-and-arts, trade-and-value | `art/realism/met_436001_Jo_La_Belle_Irlandaise.jpg` |
+| 6.5 (B) | 3.4 | Courbet, Madame Frédéric Breyer | Woman in black with folded hands against dark green, very dark scan | creativity-and-arts, trade-and-value | `art/realism/met_436000_Madame_Frederic_Breyer_Fanny_H_l_ne_Van_Bruyssel_1830_1894.jpg` |
+| 6.5 (B) | 4.3 | Courbet, Alphonse Promayet | Bearded violinist in a heavy coat holding his instrument case in dark brown shadow | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/realism/met_436008_Alphonse_Promayet_1822_1872.jpg` |
+
+### art/realism/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.0 | Courbet, The Calm Sea | Flat sand beach, tiny boat and a huge pale cumulus sky, bright calm light | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/realism/met_436005_The_Calm_Sea.jpg` |
+
+### art/realism/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.1 | Courbet, Marine: The Waterspout | Dark rain curtain and surf hitting rocks, storm approaching a cliff coast | **risk-management / market-conditions** (storm-conditions) | `art/realism/met_436006_Marine_The_Waterspout.jpg` |
+| 8 (A) | 5.4 | Millet, Retreat from the Storm | Mother and child bending against wind carrying brushwood under a dark sky | **risk-management / market-conditions** (storm-conditions) | `art/realism/met_438616_Retreat_from_the_Storm.jpg` |
+
+## art / romanticism
+
+
+### art/romanticism/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 6.4 | Young pollards (black chalk) | Soft chalk study of pollarded trees along a country lane, greenish toned paper | creativity-and-arts, sustainability-and-nature | `art/romanticism/met_341073_Young_pollards.jpg` |
+| 6.5 (B) | 6.5 | Roman ruins (drawing) | Wash drawing of ivy-covered arched ruins, soft grey tone | creativity-and-arts | `art/romanticism/met_405720_Roman_ruins_recto_Three_figures_in_classical_robes_verso_Smaller_Itali.jpg` |
+| 5.5 (C) | 4.2 | Derbyshire landscape (gray wash) | Pale wash panorama of a valley with trees, very light on cream paper | creativity-and-arts, sustainability-and-nature | `art/romanticism/met_341075_Derbyshire_landscape.jpg` |
+
+### art/romanticism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.5 | Constable, Salisbury Cathedral from the Bishop's Grounds | Spire framed by large trees with a grassy foreground and cattle, bright white clouds | creativity-and-arts, sustainability-and-nature, dialogue-and-collaboration | `art/romanticism/met_435922_Salisbury_Cathedral_from_the_Bishop_s_Grounds.jpg` |
+| 8.5 (A) | 4.4 | Dahl, View over Hallingdal | Wide Norwegian valley with spruce at left and a pink-orange sky over blue mountains | creativity-and-arts, sustainability-and-nature | `art/romanticism/met_441967_View_over_Hallingdal.jpg` |
+| 8 (A) | 6.8 | Constable, A Mill near Colchester | Windmill and cottage under a dramatic cloud sky in watercolour, energetic blue-yellow | creativity-and-arts, sustainability-and-nature, dialogue-and-collaboration | `art/romanticism/met_375834_A_Mill_Near_Colchester.jpg` |
+| 8 (A) | 6.2 | Constable, Stoke-by-Nayland | Heavy green trees and a church tower below stormy clouds, rough painterly work | creativity-and-arts, sustainability-and-nature, dialogue-and-collaboration | `art/romanticism/met_435923_Stoke_by_Nayland.jpg` |
+| 8 (A) | 5.2 | Dahl, Two Men before a Waterfall at Sunset | Twin tall firs, waterfall and glowing orange sky, small men in the foreground | creativity-and-arts, sustainability-and-nature | `art/romanticism/met_439344_Two_Men_before_a_Waterfall_at_Sunset.jpg` |
+
+### art/romanticism/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 3.9 | Friedrich, Two Men Contemplating the Moon | Two figures beneath gnarled oaks looking at a glowing crescent moon at dusk, silhouetted wanderers, contemplative mood | creativity-and-arts, wisdom-and-learning, teamwork-and-community | `art/romanticism/met_438417_Two_Men_Contemplating_the_Moon.jpg` |
+| 9 (A) | 3.7 | Dahl, Copenhagen Harbor by Moonlight | Moon over a busy harbour with masts and workers, dark blue night sky and silver water | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/romanticism/met_439343_Copenhagen_Harbor_by_Moonlight.jpg` |
+| 9 (A) | 4.5 | Wright of Derby, Virgil's Tomb by Moonlight | Moon behind clouds over a ruined tomb and a seated figure reciting to the rocks, classical theme | creativity-and-arts, wisdom-and-learning, heritage-and-tradition | `art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg` |
+| 7.5 (B) | 4.0 | Dahl, Mother and Child by the Sea (moonlit) | Dark sea with a sailing boat and anchor under heavy clouds, small figures | creativity-and-arts, growth-and-renewal, freedom-and-ambition | `art/romanticism/met_438954_Mother_and_Child_by_the_Sea.jpg` |
+| 7 (B) | 4.7 | Dahl, The River Elbe in Moonlight | Gray wash river horizon with a low moon, atmospheric, soft tonal | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/romanticism/met_359382_The_River_Elbe_in_Moonlight.jpg` |
+
+### art/romanticism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.5 | Mrs. James Pulham Sr. (Frances Amys) | Woman in a dark dress with a fur hat against deep brown ground | creativity-and-arts, trade-and-value, dialogue-and-collaboration | `art/romanticism/met_435921_Mrs_James_Pulham_Sr_Frances_Amys_ca_1766_1856.jpg` |
+| 7.5 (B) | 5.8 | Portrait of a Woman in a pink gown (c. 1770) | Seated woman in pink silk with a fan against a gold drape, formal 18th-century portrait | creativity-and-arts, trade-and-value, leadership-and-vision | `art/romanticism/met_437954_Portrait_of_a_Woman.jpg` |
+| 6 (B) | 4.8 | Portrait of a woman wearing an earring (print) | Monochrome portrait of a woman turned to the right, soft tonal print | creativity-and-arts, trade-and-value | `art/romanticism/met_373917_Portrait_of_a_woman_her_head_turned_to_the_right_wearing_an_earring.jpg` |
+
+### art/romanticism/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Goya, The Colossus (Seated Giant) | Burnished aquatint of a huge dark giant hunched on a horizon beneath a crescent moon, ominous | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/romanticism/met_334002_Seated_Giant.jpg` |
+| 7 (B) | 7.5 | Goya, Charles V spearing a bull (La Tauromaquia) | Etching with aquatint of a mounted horseman in a spotlight of light, large white margin | creativity-and-arts, freedom-and-ambition | `art/romanticism/met_333780_Charles_V_spearing_a_bull_in_the_ring_at_Valladolid_plate_10_from_La_T.jpg` |
+| 7 (B) | 6.2 | Goya, Juanito Apiñani vaulting (La Tauromaquia) | Aquatint of a bullfighter leaping over a bull with a pole | creativity-and-arts | `art/romanticism/met_333781_The_agility_and_audacity_of_Juanito_Api_ani_in_the_ring_at_Madrid_plat.jpg` |
+| 7 (B) | 8.1 | Delacroix, Faust Trying to Seduce Marguerite | Lithograph of cloaked figures on a medieval street, caption text | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/romanticism/met_336607_Faust_Trying_to_Seduce_Marguerite_Goethe_Faust.jpg` |
+| 7 (B) | 9.0 | Delacroix, Mephistopheles presents himself to Martha | Lithograph of figures around a table in dark interior | creativity-and-arts, teamwork-and-community, dialogue-and-collaboration | `art/romanticism/met_336615_Mephistopheles_presents_himself_to_Martha_Goethe_Faust.jpg` |
+| 7 (B) | 6.0 | Delacroix, Theseus Conqueror of the Centaur Eurytus | Lithograph of a nude hero and fallen centaur, Greek myth subject | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/romanticism/met_336616_Theseus_Conqueror_of_the_Centaur_Eurytus.jpg` |
+| 7 (B) | 6.5 | Shipwreck on a Rocky Shore (etching) | Fine etching of waves and a ship breaking apart on rocks | **risk-management / market-conditions** (storm-conditions) | `art/romanticism/met_393392_Shipwreck_on_a_Rocky_Shore.jpg` |
+| 6.5 (B) | 6.4 | Goya, A Moor caught by the bull (La Tauromaquia) | Aquatint of a bullring accident, pale paper | creativity-and-arts | `art/romanticism/met_333782_A_Moor_Caught_by_the_Bull_in_the_ring_plate_8_from_La_Tauromaquia.jpg` |
+| 6.5 (B) | 8.0 | Delacroix, Macbeth Consulting the Witches | Dark lithograph of figures around a cauldron lit by firelight, caption text | creativity-and-arts, wisdom-and-learning, teamwork-and-community | `art/romanticism/met_336603_Macbeth_Consulting_the_Witches.jpg` |
+| 6.5 (B) | 8.3 | Delacroix, Baron Schwiter | Lithograph bust of a young man in a vignette with pale cream paper | creativity-and-arts, trade-and-value | `art/romanticism/met_336605_Baron_Schwiter_Louis_Auguste_Schwiter_1805_1889.jpg` |
+| 6.5 (B) | 6.8 | Peasant's Hut at the Edge of a Forest (etching) | Fine-lined etching of a hut and tall firs with a smoking chimney | creativity-and-arts, sustainability-and-nature, leadership-and-vision | `art/romanticism/met_371798_Peasant_s_Hut_at_the_Edge_of_a_Forest.jpg` |
+| 6 (B) | 5.5 | Goya, A bad night (Los Caprichos) | Etching of a cloaked figure fleeing in a dark storm, small image in wide margin | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/romanticism/met_333783_A_bad_night_Mala_noche_plate_36_from_Los_Caprichos.jpg` |
+| 6 (B) | 5.6 | Goya, Out hunting for teeth (Los Caprichos) | Etching of a woman at a gibbet, small image with caption text | creativity-and-arts | `art/romanticism/met_333784_Out_hunting_for_teeth_A_caza_des_dientes_plate_12_from_Los_Caprichos.jpg` |
+| 5.5 (C) | 5.5 | Footpath with a Bridge (etching) | Tiny etching in a wide paper margin | creativity-and-arts, trade-and-value | `art/romanticism/met_365636_Footpath_with_a_Bridge.jpg` |
+| 5.5 (C) | 8.1 | Site of a Fire (etching) | Tiny etching of ruins and a mill in a wide margin | creativity-and-arts | `art/romanticism/met_365637_Site_of_a_Fire.jpg` |
+
+### art/romanticism/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.2 | Dahl, An Eruption of Vesuvius | Lava glow and a huge ash cloud over the bay at dusk, observers in the foreground | **risk-management / market-conditions** (storm-conditions) | `art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg` |
+
+## art / symbolism
+
+
+### art/symbolism/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 5.0 | Klimt, Half-figure of a Young Woman | Light graphite line study of a dreaming face with braids, cream paper | creativity-and-arts, trade-and-value | `art/symbolism/met_334895_Half_figure_of_a_Young_Woman.jpg` |
+
+### art/symbolism/figure-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 5.3 | Hodler, The Dream of the Shepherd | Tall panel with a kneeling figure above a pale landscape and standing nudes, nudity | creativity-and-arts | `art/symbolism/met_634108_The_Dream_of_the_Shepherd_Der_Traum_des_Hirten.jpg` |
+
+### art/symbolism/flower-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.7 | Redon, Vase of Flowers (Pink Background) | Orange, white and yellow flowers in a pale vase against peach-pink, light and airy | creativity-and-arts, sustainability-and-nature | `art/symbolism/met_437382_Vase_of_Flowers_Pink_Background.jpg` |
+| 8.5 (A) | 5.6 | Redon, Bouquet in a Chinese Vase | Poppy and wildflower bouquet in a white vase on a red-brown ground | creativity-and-arts, sustainability-and-nature | `art/symbolism/met_437378_Bouquet_in_a_Chinese_Vase.jpg` |
+| 8.5 (A) | 7.2 | Redon, Etruscan Vase with Flowers | Ornate Greek-style vase with exotic blooms on a gold-ivory ground | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/symbolism/met_437381_Etruscan_Vase_with_Flowers.jpg` |
+
+### art/symbolism/interior
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.6 | Hammershøi, Moonlight, Strandgade 30 | Empty room with moonlit window pattern on the floor, muted greys and warm pinks, silent mood | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/symbolism/met_441933_Moonlight_Strandgade_30.jpg` |
+
+### art/symbolism/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.9 | Ryder, Landscape (evening pasture) | Acid-green hills and shepherd with flock under bands of dark cloud, striking tonal sky | creativity-and-arts, sustainability-and-nature, leadership-and-vision | `art/symbolism/met_11978_Landscape.jpg` |
+| 7 (B) | 5.5 | Ryder, The Forest of Arden | Grassy path through gnarled trees with small riders, warm moody greens | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/symbolism/met_11977_The_Forest_of_Arden.jpg` |
+| 6 (B) | 3.9 | Ryder, The Bridge | Very wide narrow panel with a viaduct and trees in a dark brown dusk | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/symbolism/met_11975_The_Bridge.jpg` |
+| 5.5 (C) | 7.6 | Ryder, Pasture at Evening (monochrome record) | Black-and-white record image of a pasture with trees, stream and cow, heavy craquelure | creativity-and-arts, sustainability-and-nature | `art/symbolism/met_10035_Pasture_at_Evening.jpg` |
+
+### art/symbolism/mythology
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | Redon, The Chariot of Apollo | Winged horses and chariot dissolving into a turquoise and rose sky, Greek myth subject | creativity-and-arts, heritage-and-tradition, wisdom-and-learning | `art/symbolism/met_437380_The_Chariot_of_Apollo.jpg` |
+| 8 (A) | 6.0 | Redon, Pandora | Tall narrow panel with a glowing figure in a field of flowers, Greek myth subject | creativity-and-arts, sustainability-and-nature, heritage-and-tradition | `art/symbolism/met_437383_Pandora.jpg` |
+
+### art/symbolism/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.4 | Ryder, Under a Cloud | Sailboat tilting beneath a dark cloud with a pale moon, tonal sea in ochre and black | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/symbolism/met_11974_Under_a_Cloud.jpg` |
+| 8.5 (A) | 6.6 | Ryder, Moonlight Marine | Two sail boats against a moon and clouds, dark blue-green night palette | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/symbolism/met_11979_Moonlight_Marine.jpg` |
+| 6 (B) | 6.4 | Figure reading at a table in an interior at night | Very dark charcoal interior with a faint lamp-lit reader and orange table glow | creativity-and-arts, wisdom-and-learning, dialogue-and-collaboration | `art/symbolism/met_406969_Figure_Reading_at_a_Table_in_an_Interior_at_Night.jpg` |
+
+### art/symbolism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.5 | Klimt, Mäda Primavesi | Girl in white dress standing before a lilac field of colourful ornament, decorative pattern | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/symbolism/met_436819_M_da_Primavesi_1903_2000.jpg` |
+| 7.5 (B) | 4.5 | Klimt, Serena Pulitzer Lederer | Tall pale portrait of a woman in a white dress in near-white tones, narrow frame | creativity-and-arts, trade-and-value | `art/symbolism/met_436820_Serena_Pulitzer_Lederer_1867_1943.jpg` |
+| 7 (B) | 3.5 | Hammershøi, Self-Portrait at Spurveskjul | Man in dark clothes beside a white door, dim grey-green interior | creativity-and-arts, trade-and-value | `art/symbolism/met_698749_Self_Portrait_at_Spurveskjul.jpg` |
+
+### art/symbolism/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.7 | Redon, Eyes Closed (lithograph) | Serene face with closed eyes in soft grey line, contemplative portrait | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/symbolism/met_356778_Eyes_Closed.jpg` |
+| 7 (B) | 9.1 | Redon, Haunting (lithograph) | Pale ghostly woman in a long gown with floating masks on a black ground | creativity-and-arts | `art/symbolism/met_340028_Haunting.jpg` |
+| 7 (B) | 9.3 | Redon, Day (Le Jour), Dreams plate VI | Dark lithograph of a window with climbing vine opening to light | creativity-and-arts, resilience-and-endurance | `art/symbolism/met_359761_Day_Le_Jour_from_the_series_Dreams_Songes_plate_VI.jpg` |
+
+### art/symbolism/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 3.6 | Ryder, The Smugglers' Cove | Extremely wide dark panel with a wrecked boat and hut at a golden horizon | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/symbolism/met_11980_The_Smugglers_Cove.jpg` |
+
+### art/symbolism/study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5.5 (C) | 8.0 | Ryder, Curfew Hour | Heavily cracked golden-brown surface, hard to read as a scene | creativity-and-arts, innovation-and-curiosity | `art/symbolism/met_11976_Curfew_Hour.jpg` |
+
+## art / ukiyo-e
+
+
+### art/ukiyo-e/animal-study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.9 | Hokusai, Cranes on a Branch of Snow-covered Pine | Narrow print of two cranes on a snowy pine bough, rich bronze and white | creativity-and-arts | `art/ukiyo-e/met_37107_Cranes_on_Branch_of_Snow_covered_Pine.jpg` |
+
+### art/ukiyo-e/cityscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 8.1 | Hiroshige, Tōto Ryōgoku (Thirty-six Views of Fuji) | Vertical print of a riverside pavilion on a bridge with boats, willow branches and tiny Fuji | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_36536_Toto_Ryogoku_from_the_series_Thirty_six_Views_of_Mount_Fuji_Fugaku_san.jpg` |
+
+### art/ukiyo-e/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5 (C) | 7.4 | Album of sketches by Hokusai and disciples | Mounted sketch of a standing sage and fragmentary drawings on a folded album page | creativity-and-arts | `art/ukiyo-e/met_40011_Album_of_Sketches_by_Katsushika_Hokusai_and_His_Disciples.jpg` |
+
+### art/ukiyo-e/interior
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.5 | Hiroshige, Shimonosuwa Station inn | Travellers resting in a wooden inn, warm brown palette | creativity-and-arts, freedom-and-ambition | `art/ukiyo-e/met_36523_Shimono_Suwa_Station.jpg` |
+
+### art/ukiyo-e/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 6.5 | Hokusai, South Wind, Clear Sky (Red Fuji) | Red-brown Mount Fuji against deep blue and patterned white clouds, iconic bold simplicity | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg` |
+| 9 (A) | 6.2 | Hiroshige, Morning Mist at Mishima | Travellers carrying a palanquin by a torii gate in pale blue mist | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/ukiyo-e/met_36520_Morning_Mist_at_Mishima.jpg` |
+| 8.5 (A) | 5.4 | Hokusai, Reflection in Lake at Misaka | Fuji mirrored in a calm lake with green wooded shores, pale blue-green palette | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36495_Reflection_in_Lake_at_Misaka_in_Kai_Province_K_sh_Misaka_suimen_from_t.jpg` |
+| 8.5 (A) | 4.6 | Hokusai, The Lake at Hakone | Lake with forested hills and distant Fuji, patterned hills in blue and green | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36498_The_Lake_at_Hakone_in_Sagami_Province_S_sh_Hakone_kosui_from_the_serie.jpg` |
+| 8.5 (A) | 6.4 | Hiroshige, Haneda Rakugan (Descending geese) | Birds flying over a marshy bay with a wooded islet and boats at dusk | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36512_Haneda_Rakugan.jpg` |
+| 8.5 (A) | 8.8 | Hiroshige, Cherry Blossoms at Arashiyama | Boatman poling down rapids under cherry trees, diagonal blue current | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/ukiyo-e/met_36515_Cherry_Blossoms_at_Arashiyama_from_the_series_Famous_Places_of_Ky_to.jpg` |
+| 8.5 (A) | 7.4 | Hiroshige, Yase no Sato | Green-yellow hills with travellers under a straw umbrella, soft morning sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/ukiyo-e/met_36516_Yase_no_Sato.jpg` |
+| 8.5 (A) | 6.5 | Hiroshige, Mitsuke ferry on the Tenryū river | Flat boats and distant mist, grey-blue calm river | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36518_Mitsukei_Tenryugawa.jpg` |
+| 8 (A) | 6.0 | Hiroshige, Evening Cherries on Gotenyama | Cherry blossoms on a hill above a bay with boats, coral and blue gradient sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/ukiyo-e/met_36510_Evening_Cherries_on_Gotem_Yama.jpg` |
+| 8 (A) | 5.8 | Hiroshige, Eight Views, Bay with pines | Pines on a shore, sail boats and orange horizon glow, poem cartouche | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36511_Otomo_Kihan.jpg` |
+| 8 (A) | 6.1 | Hokusai, Evening Glow at Jungai | Round wooded promontory with boats at sunset in orange-green hues | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_49939_Evening_Glow_at_Jungai_Jungai_sekish_from_the_series_Eight_Views_of_th.jpg` |
+| 7.5 (B) | 6.5 | Hokusai, Autumn Sky at Chōkō | Long causeway bridge with boat and blue sky; scan scale bar at the bottom | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_49940_Autumn_Sky_at_Ch_k_Ch_k_sh_sei_from_the_series_Eight_Views_of_the_Ry_k.jpg` |
+| 6 (B) | 5.2 | Hiroshige, View of Azuma Wood | Very wide pale print of a distant shoreline with wooded islands, faint colour | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36524_View_of_Azuma_Wood.jpg` |
+
+### art/ukiyo-e/nocturne
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.5 | Hiroshige, Yodogawa (boats under a full moon) | River barges full of passengers beneath a white full moon, deep blue night gradient | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_36517_Yodogawa.jpg` |
+| 9 (A) | 5.6 | Hiroshige, The Autumn Moon at Ishiyama on Lake Biwa | Full moon over temple hillside and calm lake in blue-grey dusk | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/ukiyo-e/met_36527_The_Autumn_Moon_at_Ishiyama_on_Lake_Biwa.jpg` |
+| 8.5 (A) | 6.5 | Hokusai, Viewing the Sunset over Ryōgoku Bridge | Ferry full of passengers on dark water beneath a long bridge, Fuji on the horizon, dusk sky | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/ukiyo-e/met_37319_Viewing_the_Sunset_over_Ry_goku_Bridge_from_the_Onmaya_Embankment_Onma.jpg` |
+| 8 (A) | 4.9 | Hokusai, Evening Moon at Izumizaki | Moon over a blue hill and arched bridge by a lake, yellow-teal tones; grey scale bar at the bottom of the scan | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_49934_Evening_Moon_at_Izumizaki_Izaumizaki_yagetsu_from_the_series_Eight_Vie.jpg` |
+
+### art/ukiyo-e/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.5 | Hokusai, Buddha's Hand Citron | Bright yellow finger citron on grey-green ground, precise fruit study | creativity-and-arts | `art/ukiyo-e/met_48882_Buddha_s_Hand_Citron_Busshukan.jpg` |
+| 7.5 (B) | 5.3 | Hokusai, Gamecocks (hanging scroll) | Two fighting cocks with blue-black and red plumage over bamboo, silk ground and brocade mount | creativity-and-arts | `art/ukiyo-e/met_45816_Gamecocks.jpg` |
+| 7.5 (B) | 5.0 | Hokusai, Wild Geese and Water | Ducks on whitecap waves and geese in flight on a horizontal scroll, silk tones | creativity-and-arts, resilience-and-endurance | `art/ukiyo-e/met_48880_Wild_Geese_and_Water.jpg` |
+| 6.5 (B) | 5.8 | Hokusai, Red Zhong Kui the Demon Queller | Red-ink bearded demon-queller on a gold brocade mount, tall scroll | creativity-and-arts | `art/ukiyo-e/met_45818_Red_Zhong_Kui_the_Demon_Queller.jpg` |
+| 6.5 (B) | 6.0 | Hokusai, In Front of a Shop (snow) | Snow-covered shopfront and figures on a tall scroll, muted tones | creativity-and-arts, trade-and-value, teamwork-and-community | `art/ukiyo-e/met_48878_In_Front_of_a_Shop.jpg` |
+| 6 (B) | 6.0 | Guan Yu, Chinese God of War (hanging scroll) | Tall narrow scroll of a red-faced warrior, faint and mostly mounting | creativity-and-arts | `art/ukiyo-e/met_45813_Guan_Yu_Chinese_God_of_War.jpg` |
+| 6 (B) | 5.9 | Hokusai, Sword Dancer (hanging scroll) | Narrow tall scroll of a dancer on a pedestal framed by blue brocade | creativity-and-arts | `art/ukiyo-e/met_45817_Sword_Dancer.jpg` |
+| 6 (B) | 7.0 | Hokusai, Fisherman (hanging scroll) | Fisherman with a net on a very tall narrow scroll | creativity-and-arts | `art/ukiyo-e/met_45820_Fisherman.jpg` |
+| 6 (B) | 7.2 | Hokusai, Woman Spinning Silk | Tall scroll of a seated woman with birds above, gold brocade mount | creativity-and-arts | `art/ukiyo-e/met_45822_Woman_Spinning_Silk.jpg` |
+| 6 (B) | 7.3 | Hokusai, Shōki the Demon Queller | Demon-queller with red cloth on a tall scroll with brocade | creativity-and-arts | `art/ukiyo-e/met_48885_Sh_ki_the_Demon_Queller.jpg` |
+| 5.5 (C) | 6.3 | Hokusai, Drunken Asaina (fan mounted as scroll) | Small fan painting of a sleeping figure on a wide mounting | creativity-and-arts | `art/ukiyo-e/met_44634_Drunken_Asaina.jpg` |
+| 5.5 (C) | 5.7 | Hokusai, Black Shōki the Demon Queller | Dark ink figure on a very narrow scroll, mostly mounting | creativity-and-arts | `art/ukiyo-e/met_45819_Black_Sh_ki_the_Demon_Queller.jpg` |
+| 4.5 (C) | 4.8 | Hokusai, Kingfisher and Bulrushes | Extremely narrow scroll with a tiny bird, nearly all mount | creativity-and-arts, leadership-and-vision | `art/ukiyo-e/met_48883_Kingfisher_and_Bulrushes.jpg` |
+
+### art/ukiyo-e/rain-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 7.0 | Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake | Pedestrians with umbrellas on a wooden bridge in sheets of rain, bold diagonal composition and deep blue sky | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36461_Sudden_Shower_over_Shin_hashi_Bridge_and_Atake_hashi_Atake_no_y_dachi_.jpg` |
+| 9 (A) | 8.1 | Hiroshige, Sudden Shower at Shōno | Travellers bent under driving diagonal rain over a steep hill, dramatic movement | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36521_Sudden_Shower_at_Sh_no_from_the_series_Fifty_three_Stations_of_the_T_k.jpg` |
+| 9 (A) | 7.2 | Hiroshige, Night Rain at Karasaki | Giant pine in heavy rain streaks above a lake, grey-blue monochrome | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36531_Night_Rain_at_Karasaki_from_the_series_Eight_Views_of_mi_mi_hakkei_no_.jpg` |
+
+### art/ukiyo-e/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.8 | Hokusai, The Great Wave (Under the Wave off Kanagawa), highlight impression | Towering wave with claw-like foam over fishing boats with small Fuji, finest impression, vivid blues | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg` |
+| 9 (A) | 7.5 | Hokusai, The Great Wave (third impression) | Another impression of the wave print, same composition as the finest impression, slightly softer colour | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36491_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_also_known_as_The_Gr.jpg` |
+| 9 (A) | 7.5 | Hokusai, The Great Wave (second impression) | Second impression of the wave print, similar composition to the best impression, slightly less crisp | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_45434_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_also_known_as_The_Gr.jpg` |
+| 8.5 (A) | 7.2 | Hokusai, At Sea off Kazusa | Large wooden cargo ship under sail with Fuji on the horizon, bold blue sea | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_36502_At_Sea_off_Kazusa_Kazusa_no_kairo_from_the_series_Thirty_six_Views_of_.jpg` |
+| 8 (A) | 7.6 | Hokusai, Pines and Waves at Ryūtō | Islands of pines in snow-like foam over a calm sea, pale blue palette | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/ukiyo-e/met_49941_Pines_and_Waves_at_Ry_t_Ry_t_sh_t_from_the_series_Eight_Views_of_the_R.jpg` |
+| 7.5 (B) | 6.4 | Hiroshige, View of Mount Fuji from Seven-ri Beach | Vertical coastline with tea stall and travellers, green headland and Fuji | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36538_View_of_Mount_Fuji_from_Seven_ri_Beach_Province_of_Sagami_S_sh_Shichi_.jpg` |
+
+### art/ukiyo-e/snow-scene
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.0 | Hiroshige, Ōi Station in snow | Travellers in snow-white hoods pass snow-laden pines, quiet muted palette | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36513_i_Station.jpg` |
+| 8.5 (A) | 8.0 | Hiroshige, Evening Snow on Hira, Lake Biwa | Snow-covered mountains above a lake, black sky gradient and grey wash, quiet winter evening | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36533_Evening_Snow_on_Hira_Lake_Biwa.jpg` |
+| 8.5 (A) | 6.5 | Hokusai, Snow on the Sumida River | Snow-laden island shrine and a boat on blue water, pale sky and full moon | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_44981_Snow_on_the_Sumida_River_Sumida_from_the_series_Snow_Moon_and_Flowers_.jpg` |
+| 8 (A) | 6.8 | Hiroshige, Wada Station snow pass | Snow-covered mountain pass with tiny travellers, tan and white tones | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36522_Wada_Station.jpg` |
+| 7 (B) | 7.3 | Hiroshige, The Kiso Mountains in Snow | Triptych of snowy ravines in pale cream and grey, delicate and low contrast | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36545_The_Kiso_Mountains_in_Snow.jpg` |
+
+### art/ukiyo-e/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.0 | Hokusai, Storm below Mount Fuji | Dark base of Fuji with red lightning below a clear peak, thunderstorm beneath calm summit | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36492_Storm_below_Mount_Fuji_Sanka_no_haku_u_from_the_series_Thirty_six_View.jpg` |
+| 9 (A) | 8.0 | Hokusai, Ejiri in Suruga Province (windy field) | Travellers struggling in strong wind as papers and hats fly over rice fields, Fuji small in distance | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg` |
 
 ## greek / 01_neolithic_early_bronze
 

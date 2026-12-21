@@ -32,6 +32,12 @@ for r in haz: out.append(f"| {r['quality_score']:g} | {r['terrain_hazard']} | {r
 mire=[r for r in haz if r["terrain_hazard"] in("swamp","mire","bog","marsh","quicksand","wetland")]
 out.append(f"\nImages of a true swamp, mire or bog: **{len(mire)}**. Some images show marsh plants (for example a marsh geranium or marsh cinquefoil) but not the terrain; these are tagged as ordinary culture assets, not hazards. Add swamp/mire scenes when sourced.\n")
 
+art_rows=[r for r in rows if r["domain"]=="art" and r["category"]!="painting"]
+out.append("\n## Artworks: paintings, prints and drawings\n")
+out.append(f"`assets/art/` holds **{len(art_rows)}** public-domain artworks by movement (see `ART_GALLERY.md`). Art is mapped by genre and tags rather than by person: landscapes feed sustainability and growth, port and city scenes feed trade and value, nocturnes and star skies feed innovation and contemplation, storm scenes feed risk and resilience. Each movement maps to a company-history phase (`ART_PHASE` in `tools/culture_tags.py`), from old masters (institutions and craft) to post-impressionism and symbolism (individual vision and legacy). Humanistic portraits remain the primary login visuals; **wide, sharp paintings are marked `login_screen_fit = secondary` and suit a full-bleed backdrop or a slow pan** (nudity, scan colour bars and duplicate impressions are excluded and flagged in `culture_note`). Storm, sea and rain scenes carry `terrain_hazard = storm-conditions` with the `risk-management` and `market-conditions` scenarios as an extension of the swamp rule.\n")
+bk=sorted([r for r in art_rows if r["login_screen_fit"]=="secondary"],key=lambda r:(-r["quality_score"],-r["megapixels"]))
+out+=["| Score | Work | Artist | Orientation | File |","|---|---|---|---|---|"]
+for r in bk[:20]: out.append(f"| {r['quality_score']:g} | {r['subject'].replace('|','/')} | {r['artist']} | {r['orientation']} | {L(r)} |")
 out.append("\n## Historical figures: mathematicians, scientists, writers, musicians\n")
 out.append("Portraits in `assets/people/` follow the same metadata. Each field maps to default values (`PEOPLE_FIELD` in `tools/culture_tags.py`) and each era to a company-history phase, so a sequence can walk from antiquity to the modern day:\n")
 out+=["| Field | Default culture values | Typical use |","|---|---|---|"]
