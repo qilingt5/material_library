@@ -17,6 +17,9 @@ def auto_score(r,m):
     s_exp=10-min(abs(m["brightness"]-115)/60,1)*6-min((m["clip_bright"]+m["clip_dark"])*20,4)
     return round(0.25*s_res+0.45*s_sharp+0.30*s_exp,1)
 CT={}
+ST={}
+if os.path.exists(A+'/story_tags.jsonl'):
+    ST={r['file']:r for r in map(json.loads,open(A+'/story_tags.jsonl'))}
 if os.path.exists(A+'/culture_tags.jsonl'):
     for l in open(A+'/culture_tags.jsonl'):
         o=json.loads(l); CT[o['file']]=o
@@ -43,7 +46,7 @@ for f,r in man.items():
       "scenarios":";".join(CT.get(f,{}).get("scenarios",[])),"history_phase":CT.get(f,{}).get("history_phase",""),
       "login_screen_fit":CT.get(f,{}).get("login_screen_fit",""),"orientation":CT.get(f,{}).get("orientation",""),
       "aspect_ratio":CT.get(f,{}).get("aspect_ratio",""),"animation_fit":CT.get(f,{}).get("animation_fit",""),
-      "terrain_hazard":CT.get(f,{}).get("terrain_hazard",""),"culture_note":CT.get(f,{}).get("culture_note",""),
+      "story_world":ST.get(f,{}).get("story_world",""),"story_role":ST.get(f,{}).get("story_role",""),"terrain_hazard":CT.get(f,{}).get("terrain_hazard",""),"culture_note":CT.get(f,{}).get("culture_note",""),
       "person":r.get("person",""),"person_field":r.get("person_field",""),"person_years":r.get("person_years",""),"person_role":r.get("person_role",""),"era":r.get("era",""),"artist":r.get("artist",""),"artist_years":r.get("artist_years",""),"date_text":r.get("date_text",""),
       "license":r["license"],"author":r["author"],"source_page":r["source_page"],"commons_title":r["title"]})
 rows.sort(key=lambda x:(x["domain"],x["category"],x["class"],-x["quality_score"],x["file"]))

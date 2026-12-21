@@ -1,0 +1,48 @@
+"""Infinite-flow story tags: a world (instance) and a role for every asset -> assets/story_tags.jsonl
+Run after culture_tags.py and before build_catalog.py. Rules use domain, class form, tags and orientation."""
+import json, re
+A="/home/user/material_library/assets"
+def load(n): return {r["file"]:r for r in map(json.loads,open(f"{A}/{n}"))}
+man=load("manifest.jsonl"); ann=load("annotations.jsonl"); cul=load("culture_tags.jsonl")
+GREEK_PEOPLE={"Pythagoras","Euclid","Archimedes","Homer","Hippocrates","Aristotle","Plato","Socrates","Sappho","Aeschylus","Sophocles","Euripides","Aristophanes","Herodotus","Thucydides","Hypatia","Ptolemy (astronomer)"}
+FIELD_WORLD={"mathematicians":"mathematics-maze","scientists":"laboratory","writers":"library","musicians":"concert-hall"}
+DOMAIN_WORLD={"greek":"greek-academy","legal":"courtroom","conflict":"battlefield","mathematics":"mathematics-maze","art":"painted-world","plants":"wilderness","animals":"wilderness"}
+SCENERY=re.compile(r"^(forest|woodland|swamp|park|avenue|mountain|sunset|mist|winter-forest|winter-trees|winter-landscape|panorama|tunnel|orchard|wetland-park|lone-tree|meadow-grass|reeds|pine-forest|architecture|birch|oak|pine|acacia|rain-tree|autumn|bare-tree|dead-tree|frost)$")
+TEXT=re.compile(r"facsimile|broadside|document|title-page|title page|frontispiece|text-heavy|\bmap\b|tablet|magazine|cover")
+PERSON=re.compile(r"\b(portrait|woman|man|girl|boy|child|lady|justice|moses|philosopher|warrior|soldier|officer|figure)\b")
+def tags(f):
+    a=ann[f]; parts=a["class"].split("/"); dom=parts[0]; cat=parts[1] if len(parts)>1 else ""; form=parts[-1]
+    c=cul.get(f,{}); r=man[f]; T=" ".join([a["subject"]," ".join(a["tags"])]).lower()
+    orient=c.get("orientation",""); login=c.get("login_screen_fit","none")
+    if dom=="people":
+        world="greek-academy" if r.get("person") in GREEK_PEOPLE else FIELD_WORLD.get(r.get("person_field",cat),"library")
+    else: world=DOMAIN_WORLD.get(dom,"painted-world")
+    if c.get("terrain_hazard"): role="hazard"
+    elif dom=="animals": role="creature"
+    elif form.startswith("portrait") and dom!="greek": role="character"
+    elif dom=="people":
+        role="backdrop" if re.match(r"(event-photograph|illustration-print|landscape-print|monument-print)$",form) else "prop"
+    elif dom=="plants": role="backdrop" if SCENERY.match(form) else "prop"
+    elif dom=="greek":
+        if re.match(r"(site-|architecture$)",form): role="backdrop"
+        elif form.startswith("portrait") or (login in("primary","candidate") and re.search(r"sculpture|figurine|terracotta|bronze",form)): role="character"
+        elif re.match(r"(painting|print|photograph|lithograph)$",form): role="backdrop"
+        else: role="prop"
+    elif re.match(r"(object|medal|poster|ceramic|sculpture|still-life|flower-painting|study|animal-study)$",form): role="prop"
+    elif dom=="art":
+        if re.match(r"(print|drawing|painting|watercolor)$",form) and re.search(r"\b(carp|fish|goose|crow|cuckoo|dragon|birds?)\b",T) and not PERSON.search(T): role="prop"
+        elif re.match(r"(print|drawing|painting|watercolor)$",form):
+            role="backdrop" if orient=="landscape" else ("character" if PERSON.search(T) else "prop")
+        else: role="backdrop"
+    else:  # legal, conflict, mathematics pictures
+        if TEXT.search(T): role="prop"
+        elif orient=="portrait" and PERSON.search(T): role="character"
+        else: role="backdrop"
+    return {"file":f,"story_world":world,"story_role":role}
+if __name__=="__main__":
+    out=[tags(f) for f in man if f in ann]
+    open(A+"/story_tags.jsonl","w").writelines(json.dumps(o)+"\n" for o in out)
+    import collections
+    print(len(out)); print(collections.Counter(o["story_role"] for o in out))
+    for w,n in collections.Counter(o["story_world"] for o in out).most_common():
+        print(w,n,dict(collections.Counter(o["story_role"] for o in out if o["story_world"]==w)))

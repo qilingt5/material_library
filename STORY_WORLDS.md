@@ -1,0 +1,367 @@
+# Story worlds for infinite-flow narratives
+
+Every asset has a `story_world` (the instance it belongs to) and a `story_role`, in `assets/catalog.csv`, `assets/catalog.json` and `assets/story_tags.jsonl`. The corporate-culture fields are unchanged.
+
+| Role | Meaning |
+|---|---|
+| character | a person or figure who can appear and speak: portraits, busts, figures |
+| creature | a living animal: companion, guide or threat |
+| backdrop | a scene or place to set the action in |
+| prop | an object, document, artifact, plant detail or item to find or use |
+| hazard | dangerous terrain or weather: swamp, desert, cliff, storm |
+
+The tags are assigned by rules (`tools/story_tags.py`) from each image's domain, form, tags and shape, and were only spot-checked. Change them freely.
+
+## Coverage
+
+| World | character | creature | backdrop | prop | hazard | Total |
+|---|---|---|---|---|---|---|
+| Greek academy (`greek-academy`) | 56 | 0 | 59 | 411 | 0 | 526 |
+| Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
+| Battlefield (`battlefield`) | 12 | 0 | 109 | 15 | 0 | 136 |
+| Mathematics maze (`mathematics-maze`) | 27 | 0 | 16 | 66 | 0 | 109 |
+| Laboratory (`laboratory`) | 89 | 0 | 1 | 10 | 0 | 100 |
+| Library (`library`) | 110 | 0 | 2 | 9 | 0 | 121 |
+| Concert hall (`concert-hall`) | 46 | 0 | 0 | 2 | 0 | 48 |
+| Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
+| Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
+
+## Greek academy
+
+Ancient Greek objects and sites, later works about its thinkers, and portraits of Greek figures.
+
+
+**character** (top 6 of 56)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_248475_Marble_head_of_Epikouros.jpg`](assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg) | Marble head of Epikouros (2nd c. CE, Roman copy of Hellenistic original, Pentelic) | 10 |  |
+| [`met_248579_Marble_head_of_an_athlete.jpg`](assets/greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg) | Marble head of an athlete (ca. 138–192 CE, Roman) | 9 |  |
+| [`met_258079_Marble_head_of_a_woman_wearin`](assets/greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg) | Marble head of a woman wearing diadem and veil (425–400 BCE) | 9 |  |
+| [`met_252887_Marble_head_of_a_philosopher.`](assets/greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg) | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | 9 |  |
+| [`met_251493_Marble_head_of_a_Greek_genera`](assets/greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg) | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | 9 |  |
+| [`met_258540_Marble_portrait_bust_of_Sever`](assets/greek/08_roman_greece/portrait/met_258540_Marble_portrait_bust_of_Severus_Alexander.jpg) | Marble portrait bust of Severus Alexander (ca. 230–235 CE, Roman) | 9 |  |
+
+**backdrop** (top 6 of 59)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_437394_Aristotle_with_a_Bust_of_Home`](assets/greek/09_reception/paintings/met_437394_Aristotle_with_a_Bust_of_Homer.jpg) | Aristotle with a Bust of Homer (Rembrandt, 1653) | 10 |  |
+| [`met_436105_The_Death_of_Socrates.jpg`](assets/greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg) | The Death of Socrates (Jacques-Louis David, 1787) | 10 |  |
+| [`met_10482_The_Parthenon.jpg`](assets/greek/09_reception/paintings/met_10482_The_Parthenon.jpg) | The Parthenon (Frederic Edwin Church, 1871) | 10 |  |
+| [`met_716834_The_School_of_Athens_after_th`](assets/greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg) | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | 9 |  |
+| [`met_814612_Acropolis_Athens_Greece.jpg`](assets/greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg) | The Parthenon from the northwest (albumen/salted print, early 1850s) | 9 |  |
+| [`met_814616_Acropolis_Athens_Greece.jpg`](assets/greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg) | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | 9 |  |
+
+**prop** (top 6 of 411)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_254502_Bronze_statue_of_Eros_sleepin`](assets/greek/07_hellenistic/bronze/met_254502_Bronze_statue_of_Eros_sleeping.jpg) | Bronze statue of Eros sleeping (3rd–2nd c. BCE) | 10 |  |
+| [`met_253370_Marble_statue_of_a_kouros_you`](assets/greek/05_archaic/sculpture/met_253370_Marble_statue_of_a_kouros_youth.jpg) | Marble statue of a kouros (youth), Attic/Naxian (c.590–580 BCE) | 10 |  |
+| [`met_248511_Terracotta_bridge_spouted_jar`](assets/greek/02_minoan/vases/met_248511_Terracotta_bridge_spouted_jar.jpg) | Bridge-spouted jar, Kamares ware (c.1900–1600 BCE) | 9 |  |
+| [`met_247176_Terracotta_krater.jpg`](assets/greek/03_mycenaean/vases/met_247176_Terracotta_krater.jpg) | Krater with octopus, Mycenaean (13th c. BCE) | 9 |  |
+| [`met_254645_Terracotta_neck_amphora_jar.j`](assets/greek/05_archaic/vases/met_254645_Terracotta_neck_amphora_jar.jpg) | Neck-amphora with horseman, Chalcidian (c.540–520 BCE) | 9 |  |
+| [`met_242807_Gold_spiral_with_double_lion_`](assets/greek/06_classical/gold_silver_ivory/met_242807_Gold_spiral_with_double_lion_griffin_head_terminal.jpg) | Gold spiral with double lion-griffin-head terminal (1st half 4th c. BCE) | 9 |  |
+
+## Courtroom
+
+Justice figures, law-givers, courts, founding documents.
+
+
+**character** (top 6 of 27)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_391087_Justice.jpg`](assets/legal/allegory-of-justice/met_391087_Justice.jpg) | Durer, Justice (c. 1499) | 8.5 |  |
+| [`met_386161_Justice_from_The_Virtues_Les_`](assets/legal/allegory-of-justice/met_386161_Justice_from_The_Virtues_Les_Vertus.jpg) | Justice, from Les Vertus (1636) | 8 |  |
+| [`met_394421_Chief_Justice_John_Marshall.j`](assets/legal/courts-and-judges/met_394421_Chief_Justice_John_Marshall.jpg) | Chief Justice John Marshall (1833 engraving) | 8 |  |
+| [`met_837725_Allegory_on_Justice_and_the_P`](assets/legal/allegory-of-justice/met_837725_Allegory_on_Justice_and_the_Pitfalls_of_.jpg) | Allegory on Justice and the Pitfalls of Corruption | 7.5 |  |
+| [`met_625296_Le_Gens_de_Justice_Plate_21_V`](assets/legal/courts-and-judges/met_625296_Le_Gens_de_Justice_Plate_21_Voila_le_min.jpg) | Daumier, Les Gens de Justice, Plate 21 | 7.5 |  |
+| [`met_423841_Justice_from_the_Cardinal_Vir`](assets/legal/allegory-of-justice/met_423841_Justice_from_the_Cardinal_Virtues.jpg) | Justice, from the Cardinal Virtues | 7.5 |  |
+
+**backdrop** (top 6 of 50)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_410925_Justice_Justicia_from_The_Vir`](assets/legal/allegory-of-justice/met_410925_Justice_Justicia_from_The_Virtues.jpg) | Justice (Justicia) from The Virtues (Bruegel) | 8.5 |  |
+| [`met_469878_Roundel_with_Justice.jpg`](assets/legal/allegory-of-justice/met_469878_Roundel_with_Justice.jpg) | Roundel with Justice (c. 1510) | 8.5 |  |
+| [`si_saam_ld1_1643381040022_1643381044109_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044109_1_Sketch_for_Mosaic_Wisconsin_State_Capita.jpg) | Sketch for Mosaic, Wisconsin State Capitol: Justice | 8.5 |  |
+| [`met_411246_Fortitude_and_Justice.jpg`](assets/legal/allegory-of-justice/met_411246_Fortitude_and_Justice.jpg) | Fortitude and Justice (Roundel) | 8 |  |
+| [`met_337768_Earth_Receiving_the_Code_of_R`](assets/legal/allegory-of-justice/met_337768_Earth_Receiving_the_Code_of_Roman_Law_fr.jpg) | Earth Receiving the Code of Roman Law from Emperors Hadrian and Justinian | 8 |  |
+| [`met_399858_Allegory_of_Justice_Sanctity_`](assets/legal/allegory-of-justice/met_399858_Allegory_of_Justice_Sanctity_of_the_Law_.jpg) | Allegory of Justice (Sanctity of the Law): Court Scene | 8 |  |
+
+**prop** (top 6 of 21)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_436913_Moses.jpg`](assets/legal/law-givers-and-codes/met_436913_Moses.jpg) | Moses (c.1408-10, gold-ground panel) | 8.5 |  |
+| [`met_197057_Justice.jpg`](assets/legal/allegory-of-justice/met_197057_Justice.jpg) | Justice (bronze statuette) | 8 |  |
+| [`met_193343_Moses_presenting_the_tablets_`](assets/legal/law-givers-and-codes/met_193343_Moses_presenting_the_tablets_of_law.jpg) | Moses Presenting the Tablets of Law (1532) | 8 |  |
+| [`loc_2018756858_Magna_Carta.jpg`](assets/legal/founding-documents-and-constitutions/loc_2018756858_Magna_Carta.jpg) | Magna Carta (1894 facsimile, colour) | 8 |  |
+| [`met_697953_Moses_receiving_the_Tablets_o`](assets/legal/law-givers-and-codes/met_697953_Moses_receiving_the_Tablets_of_the_Law_f.jpg) | Moses Receiving the Tablets of the Law from God (engraving) | 7.5 |  |
+| [`met_202694_Moses_and_the_Tablets_of_the_`](assets/legal/law-givers-and-codes/met_202694_Moses_and_the_Tablets_of_the_Law.jpg) | Moses and the Tablets of the Law (maiolica plaque, c.1720) | 7.5 |  |
+
+## Battlefield
+
+Battle prints, war photographs, camps, medals and posters.
+
+
+**character** (top 6 of 12)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_857550_Civil_War_Zouave_Soldier_in_C`](assets/conflict/american-civil-war/met_857550_Civil_War_Zouave_Soldier_in_Charging_Pos.jpg) | Civil War Zouave Soldier in Charging Pose | 8 |  |
+| [`met_301943_Union_Cavalry_Officer_Display`](assets/conflict/american-civil-war/met_301943_Union_Cavalry_Officer_Displaying_Sword_H.jpg) | Union Cavalry Officer Displaying Sword (tintype) | 7.5 |  |
+| [`si_nmah_ld1_1643398912743_1643398965563_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965563_0_German_Prisoner_Type.jpg) | German Prisoner Type | 7.5 |  |
+| [`met_299308_Civil_War_Union_Soldier_with_`](assets/conflict/american-civil-war/met_299308_Civil_War_Union_Soldier_with_Rifle_and_C.jpg) | Union Soldier with Rifle and Canteen (tintype) | 7 |  |
+| [`si_nmah_ld1_1643398912743_1643398965768_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965768_0_Boche_Plane_Falling_in_No_Man_s_Land_of_.jpg) | Boche Plane Falling in No Man's Land | 7 |  |
+| [`met_301937_Union_Soldiers_Sitting_on_Ben`](assets/conflict/american-civil-war/met_301937_Union_Soldiers_Sitting_on_Bench_Playing_.jpg) | Union Soldiers Sitting on Bench, Playing Cards (tintype) | 6.5 |  |
+
+**backdrop** (top 6 of 109)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_336829_Battle_Before_Troy.jpg`](assets/conflict/ancient-and-mythic-battles/met_336829_Battle_Before_Troy.jpg) | Battle Before Troy (engraving) | 9 |  |
+| [`met_37948_The_Monkey_Leader_Angada_Steal`](assets/conflict/ancient-and-mythic-battles/met_37948_The_Monkey_Leader_Angada_Steals_Ravana_s.jpg) | Siege of Lanka: Angada Steals Ravana's Crown | 8.5 |  |
+| [`met_362044_Battle_of_Lapiths_and_Centaur`](assets/conflict/ancient-and-mythic-battles/met_362044_Battle_of_Lapiths_and_Centaurs.jpg) | Battle of Lapiths and Centaurs (1623 engraving) | 8.5 |  |
+| [`met_259609_Military_Telegraphic_Corps_Ar`](assets/conflict/american-civil-war/met_259609_Military_Telegraphic_Corps_Army_of_the_P.jpg) | Military Telegraphic Corps, Army of the Potomac | 8 |  |
+| [`met_37947_Rama_Releases_the_Demon_Spies_`](assets/conflict/ancient-and-mythic-battles/met_37947_Rama_Releases_the_Demon_Spies_Shuka_and_.jpg) | Siege of Lanka: Rama Releases the Demon Spies | 8 |  |
+| [`met_436890_Battle_Scene.jpg`](assets/conflict/early-modern-warfare/met_436890_Battle_Scene.jpg) | Battle Scene (1671) | 8 |  |
+
+**prop** (top 6 of 15)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_nmah_ld1_1643398986850_1643398996684_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398996684_0_Libertas_Americana_France_1782_3_Origina.jpg) | Libertas Americana (Franklin medal, 1782) | 8 |  |
+| [`si_nmah_ld1_1643398986850_1643399003640_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643399003640_0_Francois_Louis_Teissedre_de_Fleury_at_St.jpg) | Fleury at Stony Point (medal) | 8 |  |
+| [`si_nmah_ld1_1643399055209_1643399094326_`](assets/conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094326_1_George_Washington_Before_Boston_United_S.jpg) | George Washington Before Boston (medal, obverse) | 8 |  |
+| [`si_nmah_ld1_1643399207586_1643399220849_`](assets/conflict/american-revolution/si_nmah_ld1_1643399207586_1643399220849_0_William_Washington_at_the_Cowpens_France.jpg) | William Washington at the Cowpens (medal) | 8 |  |
+| [`si_nmah_ld1_1643399414441_1643399455952_`](assets/conflict/american-revolution/si_nmah_ld1_1643399414441_1643399455952_0_Horatio_Gates_at_Saratoga_United_States_.jpg) | Horatio Gates at Saratoga (medal) | 8 |  |
+| [`si_nmah_ld1_1643398986850_1643398998800_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398998800_0_John_Stewart_at_Stony_Point_United_State.jpg) | John Stewart at Stony Point (medal) | 7.5 |  |
+
+## Mathematics maze
+
+Instruments, calculating machines, geometric models and mathematicians.
+
+
+**character** (top 6 of 27)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`wellcome_V0001798ER_leonhard_euler.jpg`](assets/people/mathematicians/leonhard_euler/wellcome_V0001798ER_leonhard_euler.jpg) | Leonhard Euler, profile (stipple engraving) | 8.5 |  |
+| [`met_360639_Gulielmus_Oughtred_Anglus_fro`](assets/mathematics/history-of-mathematics/met_360639_Gulielmus_Oughtred_Anglus_frontispiece_f.jpg) | William Oughtred, frontispiece (portrait) | 8 |  |
+| [`wellcome_V0003477_gottfried_leibniz.jpg`](assets/people/mathematicians/gottfried_leibniz/wellcome_V0003477_gottfried_leibniz.jpg) | Gottfried Wilhelm Leibniz (line engraving) | 8 |  |
+| [`wellcome_V0000259_charles_babbage.jpg`](assets/people/mathematicians/charles_babbage/wellcome_V0000259_charles_babbage.jpg) | Charles Babbage, late portrait (wood engraving, 1871) | 8 |  |
+| [`wellcome_L0016620_joseph_louis_lagrange.`](assets/people/mathematicians/joseph_louis_lagrange/wellcome_L0016620_joseph_louis_lagrange.jpg) | Joseph-Louis Lagrange (Belliard lithograph, 1830) | 8 |  |
+| [`si_chndm_009_portrait_of_blaise_pascal_1`](assets/people/mathematicians/blaise_pascal/si_chndm_009_portrait_of_blaise_pascal_1623_1662.jpg) | Blaise Pascal, oval engraving with caption | 8 |  |
+
+**backdrop** (top 6 of 16)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_353700_Opera_Mathematica_ou_Oeuvres_`](assets/mathematics/history-of-mathematics/met_353700_Opera_Mathematica_ou_Oeuvres_Mathematiqu.jpg) | Opera Mathematica (Perspective plate) | 8 |  |
+| [`met_377877_Galileo_and_personifications_`](assets/mathematics/history-of-mathematics/met_377877_Galileo_and_personifications_of_Astronom.jpg) | Galileo and Personifications of Astronomy, Perspective and Geometry | 8 |  |
+| [`met_359981_Garden_of_Mathematical_Scienc`](assets/mathematics/history-of-mathematics/met_359981_Garden_of_Mathematical_Sciences.jpg) | Garden of Mathematical Sciences (17th century) | 7.5 |  |
+| [`met_368744_Allegory_of_Geometry.jpg`](assets/mathematics/geometry-allegory/met_368744_Allegory_of_Geometry.jpg) | Allegory of Geometry (late 16th century drawing) | 7.5 |  |
+| [`met_416156_Geometria_from_The_Seven_Libe`](assets/mathematics/geometry-allegory/met_416156_Geometria_from_The_Seven_Liberal_Arts.jpg) | Geometria, from The Seven Liberal Arts | 7.5 |  |
+| [`met_739495_Geometry_Geometria_XXIIII.jpg`](assets/mathematics/geometry-allegory/met_739495_Geometry_Geometria_XXIIII.jpg) | Geometry (Geometria XXIIII, Tarocchi of Mantegna) | 7 |  |
+
+**prop** (top 6 of 66)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_923639_Astrolabe.jpg`](assets/mathematics/astronomy-instruments/met_923639_Astrolabe.jpg) | Astrolabe (1462) | 8.5 |  |
+| [`si_nmah_ld1_1643398853934_1643398889458_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889458_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (second view) | 8 |  |
+| [`si_nmah_ld1_1643398853934_1643398889449_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (Richard P.) | 8 |  |
+| [`si_nmah_ld1_1643398853934_1643398889696_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889696_0_Geometric_Model_by_A_Harry_Wheeler_Snub_.jpg) | Geometric Model by A. Harry Wheeler: Snub Cube | 8 |  |
+| [`si_nmah_ld1_1643398853934_1643398889798_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889798_0_Geometric_Model_by_A_Harry_Wheeler_Fifte.jpg) | Geometric Model by A. Harry Wheeler: Fifteen-Pointed Star Polyhedron | 8 |  |
+| [`si_nmah_ld1_1643399414441_1643399437387_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437387_0_Polyhedron_Model_by_Michael_Berman_Trunc.jpg) | Polyhedron Model by Michael Berman: Truncated Dodecahedron | 8 |  |
+
+## Laboratory
+
+Scientists and their apparatus.
+
+
+**character** (top 6 of 89)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_437640_baron_alexander_von_humboldt_`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg) | Alexander von Humboldt seated before a Andean volcano | 9 |  |
+| [`met_436106_antoine_laurent_lavoisier_174`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg) | Antoine and Marie-Anne Lavoisier, David double portrait | 9 |  |
+| [`met_283097_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_283097_sir_john_herschel.jpg) | Sir John Herschel, three-quarter study | 9 |  |
+| [`met_282064_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_282064_sir_john_herschel.jpg) | Sir John Herschel, warm-toned albumen print | 9 |  |
+| [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) | Sir John Herschel by Julia Margaret Cameron, carbon print | 9 |  |
+| [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) | Sir John Herschel, Cameron carbon print, grey tone | 9 |  |
+
+**backdrop** (top 1 of 1)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_npg_074_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_074_alexander_graham_bell.jpg) | Bell opens the New York to Chicago line, 1892 | 6 |  |
+
+**prop** (top 6 of 10)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_nmah_043_alexander_graham_bell_experi`](assets/people/scientists/alexander_graham_bell/si_nmah_043_alexander_graham_bell_experimental_telephone.jpg) | Bell experimental telephone, 1876 | 7 |  |
+| [`si_npg_057_edison_s_phonograph.jpg`](assets/people/scientists/thomas_edison/si_npg_057_edison_s_phonograph.jpg) | Edison's Phonograph, c. 1878 advertising poster | 7 |  |
+| [`met_230967_sir_edmund_halley_1656_1742.j`](assets/people/scientists/edmond_halley/met_230967_sir_edmund_halley_1656_1742.jpg) | Sir Edmond Halley, bronze portrait medal | 6 |  |
+| [`met_191303_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_191303_benjamin_franklin.jpg) | Franklin silver medal, profile | 6 |  |
+| [`met_189180_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_189180_benjamin_franklin.jpg) | Franklin medal, obverse and reverse | 6 |  |
+| [`si_nmah_048_edison_new_year_s_eve_lamp.j`](assets/people/scientists/thomas_edison/si_nmah_048_edison_new_year_s_eve_lamp.jpg) | Edison New Year's Eve lamp 1879 | 6 |  |
+
+## Library
+
+Writers and poets.
+
+
+**character** (top 6 of 110)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) | Victor Hugo by Rodin, bronze bust | 9 |  |
+| [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) | William Shakespeare, Droeshout-type engraving | 9 |  |
+| [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) | Oscar Wilde, fur-collared portrait by Sarony | 9 |  |
+| [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) | Walt Whitman, oil portrait with white beard | 9 |  |
+| [`met_205459_voltaire_fran_ois_marie_aroue`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) | Voltaire, marble head against blue | 9 |  |
+| [`si_hmsg_033_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_033_walt_whitman_in_camden_n_j.jpg) | Walt Whitman in Camden, wide chair study (Eakins school) | 9 |  |
+
+**backdrop** (top 2 of 2)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_683216_bust_of_schiller_from_the_ser`](assets/people/writers/friedrich_schiller/met_683216_bust_of_schiller_from_the_series_views_in_central_.jpg) | Bust of Schiller in a park, souvenir print | 4 |  |
+| [`met_720206_frontispiece_from_virgil.jpg`](assets/people/writers/virgil/met_720206_frontispiece_from_virgil.jpg) | Virgil frontispiece, pastoral scene | 3 |  |
+
+**prop** (top 6 of 9)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_855149_dante_alighieri_1265_1321_flo`](assets/people/writers/dante_alighieri/met_855149_dante_alighieri_1265_1321_florentine_poet.jpg) | Dante, Florentine bronze portrait medal | 8 |  |
+| [`met_239523_victor_hugo_1802_1885.jpg`](assets/people/writers/victor_hugo/met_239523_victor_hugo_1802_1885.jpg) | Victor Hugo, large bronze plaque medal | 8 |  |
+| [`met_187545_in_honor_of_victor_hugo_novel`](assets/people/writers/victor_hugo/met_187545_in_honor_of_victor_hugo_novelist.jpg) | Victor Hugo, large bronze medal 1885 | 8 |  |
+| [`met_202438_dante_alighieri_1265_1321.jpg`](assets/people/writers/dante_alighieri/met_202438_dante_alighieri_1265_1321.jpg) | Dante Alighieri, large cast bronze profile medallion | 7 |  |
+| [`si_chndm_012_tile.jpg`](assets/people/writers/walt_whitman/si_chndm_012_tile.jpg) | Walt Whitman, glazed relief tile | 7 |  |
+| [`met_202439_petrarch_1304_1374.jpg`](assets/people/writers/petrarch/met_202439_petrarch_1304_1374.jpg) | Petrarch, bronze portrait medal | 6 |  |
+
+## Concert hall
+
+Composers and musicians.
+
+
+**character** (top 6 of 46)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_490027_gustav_mahler.jpg`](assets/people/musicians/gustav_mahler/met_490027_gustav_mahler.jpg) | Gustav Mahler by Rodin, bronze head | 9 |  |
+| [`si_npg_064_louis_armstrong.jpg`](assets/people/musicians/louis_armstrong/si_npg_064_louis_armstrong.jpg) | Louis Armstrong playing the trumpet, 1947 colour photograph | 9 |  |
+| [`loc_00652636_louis_armstrong_head_and_sh`](assets/people/musicians/louis_armstrong/loc_00652636_louis_armstrong_head_and_shoulders_portrait_facing.jpg) | Louis Armstrong, front-facing 1953 portrait | 9 |  |
+| [`loc_2016872659_johannes_brahms.jpg`](assets/people/musicians/johannes_brahms/loc_2016872659_johannes_brahms.jpg) | Johannes Brahms, bearded close portrait | 9 |  |
+| [`loc_97518323_louis_armstrong_head_and_sh`](assets/people/musicians/louis_armstrong/loc_97518323_louis_armstrong_head_and_shoulders_portrait_facing.jpg) | Louis Armstrong playing the trumpet, 1953 | 9 |  |
+| [`loc_2004671945_johann_sebastian_bach_168`](assets/people/musicians/johann_sebastian_bach/loc_2004671945_johann_sebastian_bach_1685_1750.jpg) | Johann Sebastian Bach, Haussmann-type portrait with score | 9 |  |
+
+**prop** (top 2 of 2)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_188458_gioachino_rossini_1792_1868_i`](assets/people/musicians/gioachino_rossini/met_188458_gioachino_rossini_1792_1868_italian_composer.jpg) | Gioachino Rossini, silver-grey profile medal | 7 |  |
+| [`met_207778_frantz_liszt_1811_1866.jpg`](assets/people/musicians/franz_liszt/met_207778_frantz_liszt_1811_1866.jpg) | Franz Liszt, dark bronze profile medal | 6 |  |
+
+## Painted world
+
+Paintings, prints and drawings to step into.
+
+
+**character** (top 6 of 68)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_437879_Study_of_a_Young_Woman.jpg`](assets/art/old-masters/met_437879_Study_of_a_Young_Woman.jpg) | Vermeer, Study of a Young Woman | 9 |  |
+| [`met_437984_La_Berceuse_Woman_Rocking_a_C`](assets/art/post-impressionism/met_437984_La_Berceuse_Woman_Rocking_a_Cradle_Augustine_Alix_Pellicot_Roulin_1851.jpg) | Van Gogh, La Berceuse (Madame Roulin) | 9 |  |
+| [`met_436529_L_Arl_sienne_Madame_Joseph_Mi`](assets/art/post-impressionism/met_436529_L_Arl_sienne_Madame_Joseph_Michel_Ginoux_Marie_Julien_1848_1911.jpg) | Van Gogh, L'Arlésienne (Madame Ginoux) | 9 |  |
+| [`met_436532_Self_Portrait_with_a_Straw_Ha`](assets/art/post-impressionism/met_436532_Self_Portrait_with_a_Straw_Hat_obverse_The_Potato_Peeler.jpg) | Van Gogh, Self-Portrait with a Straw Hat | 9 |  |
+| [`met_435875_Madame_C_zanne_Hortense_Fique`](assets/art/post-impressionism/met_435875_Madame_C_zanne_Hortense_Fiquet_1850_1922_in_the_Conservatory.jpg) | Cézanne, Madame Cézanne in the Conservatory | 8.5 |  |
+| [`met_438009_The_Pink_Dress_Albertie_Margu`](assets/art/impressionism/met_438009_The_Pink_Dress_Albertie_Marguerite_Carr_later_Madame_Ferdinand_Henri_H.jpg) | Morisot, The Pink Dress | 8.5 |  |
+
+**backdrop** (top 6 of 325)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`commons_Van_Gogh_The_Starry_Night.jpg`](assets/art/post-impressionism/commons_Van_Gogh_The_Starry_Night.jpg) | Van Gogh, The Starry Night | 10 |  |
+| [`met_437881_Young_Woman_with_a_Water_Pitc`](assets/art/old-masters/met_437881_Young_Woman_with_a_Water_Pitcher.jpg) | Vermeer, Young Woman with a Water Pitcher | 9.5 |  |
+| [`met_438417_Two_Men_Contemplating_the_Moo`](assets/art/romanticism/met_438417_Two_Men_Contemplating_the_Moon.jpg) | Friedrich, Two Men Contemplating the Moon | 9.5 |  |
+| [`met_436535_Wheat_Field_with_Cypresses.jp`](assets/art/post-impressionism/met_436535_Wheat_Field_with_Cypresses.jpg) | Van Gogh, Wheat Field with Cypresses | 9.5 |  |
+| [`met_435868_The_Card_Players.jpg`](assets/art/post-impressionism/met_435868_The_Card_Players.jpg) | Cézanne, The Card Players | 9.5 |  |
+| [`met_435809_The_Harvesters.jpg`](assets/art/old-masters/met_435809_The_Harvesters.jpg) | Bruegel, The Harvesters | 9.5 |  |
+
+**prop** (top 6 of 78)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_436528_Irises.jpg`](assets/art/post-impressionism/met_436528_Irises.jpg) | Van Gogh, Irises (Met) | 9.5 |  |
+| [`met_437429_Still_Life_with_Peaches.jpg`](assets/art/impressionism/met_437429_Still_Life_with_Peaches.jpg) | Renoir, Still Life with Peaches | 9 |  |
+| [`met_436530_Oleanders.jpg`](assets/art/post-impressionism/met_436530_Oleanders.jpg) | Van Gogh, Oleanders | 9 |  |
+| [`met_437382_Vase_of_Flowers_Pink_Backgrou`](assets/art/symbolism/met_437382_Vase_of_Flowers_Pink_Background.jpg) | Redon, Vase of Flowers (Pink Background) | 9 |  |
+| [`met_437428_Still_Life_with_Peaches_and_G`](assets/art/impressionism/met_437428_Still_Life_with_Peaches_and_Grapes.jpg) | Renoir, Still Life with Peaches and Grapes | 8.5 |  |
+| [`met_436946_The_Brioche.jpg`](assets/art/impressionism/met_436946_The_Brioche.jpg) | Manet, The Brioche | 8.5 |  |
+
+**hazard** (top 6 of 25)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_39799_Under_the_Wave_off_Kanagawa_Ka`](assets/art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg) | Hokusai, The Great Wave (Under the Wave off Kanagawa), highlight impression | 10 |  |
+| [`met_11130_Northeaster.jpg`](assets/art/american-landscape-and-realism/met_11130_Northeaster.jpg) | Homer, Northeaster | 9.5 |  |
+| [`met_36492_Storm_below_Mount_Fuji_Sanka_n`](assets/art/ukiyo-e/met_36492_Storm_below_Mount_Fuji_Sanka_no_haku_u_from_the_series_Thirty_six_View.jpg) | Hokusai, Storm below Mount Fuji | 9.5 |  |
+| [`met_36461_Sudden_Shower_over_Shin_hashi_`](assets/art/ukiyo-e/met_36461_Sudden_Shower_over_Shin_hashi_Bridge_and_Atake_hashi_Atake_no_y_dachi_.jpg) | Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake | 9.5 |  |
+| [`met_36493_Ejiri_in_Suruga_Province_Sunsh`](assets/art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg) | Hokusai, Ejiri in Suruga Province (windy field) | 9 |  |
+| [`met_10497_View_from_Mount_Holyoke_Northa`](assets/art/american-landscape-and-realism/met_10497_View_from_Mount_Holyoke_Northampton_Massachusetts_after_a_Thunderstorm.jpg) | Cole, The Oxbow (View from Mount Holyoke after a Thunderstorm) | 9 |  |
+
+## Wilderness
+
+Plants, landscapes and animals.
+
+
+**creature** (top 6 of 159)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`cc0_Butorides_striata_striata_in_Petr_po`](assets/animals/birds/cc0_Butorides_striata_striata_in_Petr_polis_Rio_de_Janeiro_Brazil_08.jpg) | Striated heron (Butorides striata) on a stone ledge, Petrópolis | 9 |  |
+| [`cc0_Struthio_camelus_captive_in_Jardim_Z`](assets/animals/birds/cc0_Struthio_camelus_captive_in_Jardim_Zool_gico_de_Curitiba.jpg) | Common ostrich (Struthio camelus) head portrait, Curitiba | 9 |  |
+| [`cc0_Gypaetus_barbatus_in_Alpenzoo_Innsbr`](assets/animals/birds/cc0_Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg) | Bearded vulture / lammergeier (Gypaetus barbatus), Innsbruck | 9 |  |
+| [`Argynnis_adippe_auf_Centaurea_jacea_01.j`](assets/plants/flowers/Argynnis_adippe_auf_Centaurea_jacea_01.jpg) | High brown fritillary (Argynnis adippe) on brown knapweed | 9 |  |
+| [`cc0_Velvet_purple_coronet_Boissonneaua_j`](assets/animals/birds/cc0_Velvet_purple_coronet_Boissonneaua_jardini.jpg) | Velvet-purple coronet (Boissonneaua jardini) on a red ginger flower | 9 |  |
+| [`cc0_Snowy_egret_in_T_rcoles_River.jpg`](assets/animals/birds/cc0_Snowy_egret_in_T_rcoles_River.jpg) | Snowy egret (Egretta thula) wading, Tárcoles River | 9 |  |
+
+**backdrop** (top 6 of 52)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`Brakelund_Burial_Ground_1.jpg`](assets/plants/trees/Brakelund_Burial_Ground_1.jpg) | Rime-frosted pines in Brakelund, Sweden | 9 |  |
+| [`Albizia_saman_trunk_leaning_over_the_wat`](assets/plants/trees/Albizia_saman_trunk_leaning_over_the_water_on_a_Mekong_bank_in_sunshine_at_golden_hour_2.jpg) | Rain tree trunk over the Mekong at golden hour (Albizia saman) | 9 |  |
+| [`D_lmen_B_rnste_Waldweg_2015_4649.jpg`](assets/plants/trees/D_lmen_B_rnste_Waldweg_2015_4649.jpg) | Beech avenue in autumn light, Börnste | 9 |  |
+| [`Beilstein_Kaisersbach_Oberes_H_llw_ldle_`](assets/plants/trees/Beilstein_Kaisersbach_Oberes_H_llw_ldle_Birnbaum_mit_Blick_ber_Schmidbachtal_1.jpg) | Pear tree in snowy field at dusk, Beilstein | 8 |  |
+| [`Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dl`](assets/plants/trees/Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dlich_vom_Weg_im_November_mit_Gegenlicht.jpg) | Golden oak in November backlight, Bonfeld | 8 |  |
+| [`Bad_Wimpfen_LSG_Altenberg_Mittelberg_Str`](assets/plants/trees/Bad_Wimpfen_LSG_Altenberg_Mittelberg_Streuobstwiese_mit_Raureif.jpg) | Frosty orchard meadow, Bad Wimpfen | 8 |  |
+
+**prop** (top 6 of 162)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`Kokardenblume_Gaillardia_aristata_stack2`](assets/plants/other_plants/Kokardenblume_Gaillardia_aristata_stack28_20190721_RM_7210879.jpg) | Blanket flower bud opening (Gaillardia aristata) | 9 |  |
+| [`Citrus_flower_2019_06_13_09_54_06_C_PSD.`](assets/plants/other_plants/Citrus_flower_2019_06_13_09_54_06_C_PSD.jpg) | Lemon tree flower and bud (Citrus limon) | 9 |  |
+| [`Clematis_Parisienne_2019_05_29_09_20_43_`](assets/plants/other_plants/Clematis_Parisienne_2019_05_29_09_20_43_C.jpg) | Clematis 'Parisienne' flower interior | 9 |  |
+| [`Mohnbl_te_2019_05_30_11_00_41_C.jpg`](assets/plants/other_plants/Mohnbl_te_2019_05_30_11_00_41_C.jpg) | Common poppy interior (Papaver rhoeas) | 9 |  |
+| [`K_chenschelle_mit_Wassertropfen_2019_04_`](assets/plants/other_plants/K_chenschelle_mit_Wassertropfen_2019_04_05_20_41_46_C_PSD.jpg) | Pasque flower (Pulsatilla) with water droplets | 9 |  |
+| [`Sunflower_in_Zaryadye_Park_Moscow_July_2`](assets/plants/flowers/Sunflower_in_Zaryadye_Park_Moscow_July_2026.jpg) | Teddy-bear sunflower (Helianthus annuus), Moscow | 9 |  |
+
+**hazard** (top 6 of 17)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`Dead_Vlei_Sossusvlei_Namibia_2018_08_06_`](assets/plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_086.jpg) | Dead camel thorn tree, Dead Vlei, Namibia (2) | 9 |  |
+| [`Dead_Vlei_Sossusvlei_Namibia_2018_08_06_`](assets/plants/trees/Dead_Vlei_Sossusvlei_Namibia_2018_08_06_DD_085.jpg) | Dead camel thorn tree, Dead Vlei, Namibia (1) | 9 |  |
+| [`cc0_Snow_covered_swamp_by_Hill_Road_Char`](assets/plants/hazard_terrain/cc0_Snow_covered_swamp_by_Hill_Road_Charlton_MA_2025_01_20.jpg) | Snow-covered swamp by Hill Road, Charlton, Massachusetts | 8 |  |
+| [`Bergtocht_van_Vens_naar_Bettex_in_Valle_`](assets/plants/trees/Bergtocht_van_Vens_naar_Bettex_in_Valle_d_Aosta_Itali_Bomen_langs_bergpad_in_dichte_mist_0_18cec.jpg) | Twisted larch trunk in fog, Valle d'Aosta | 8 |  |
+| [`Dead_Vlei_Tree_central.jpg`](assets/plants/trees/Dead_Vlei_Tree_central.jpg) | Dead Vlei central tree with clouds | 8 |  |
+| [`cc0_Three_Sisters_Swamp_2020.jpg`](assets/plants/hazard_terrain/cc0_Three_Sisters_Swamp_2020.jpg) | Three Sisters Swamp, bald cypress and still dark water | 8 |  |

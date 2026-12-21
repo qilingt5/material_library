@@ -71,6 +71,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
 
+**Story worlds:** every asset also carries `story_world` and `story_role` for infinite-flow narratives (see `STORY_WORLDS.md`).
+
 **People set:** 313 portraits of 107 historical mathematicians, scientists, writers and musicians (Met, Smithsonian and Cleveland CC0, Wellcome Collection public-domain-mark, Library of Congress no-known-restrictions prints and photographs, and a few public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
 
 ## Licences
