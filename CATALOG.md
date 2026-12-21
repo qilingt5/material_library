@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**1527 annotated images** · mean score 7.26 · tiers A/B/C = 716/647/164
+**1971 annotated images** · mean score 7.22 · tiers A/B/C = 812/966/193
 
 ## Classification summary
 
@@ -54,25 +54,34 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | animals | reptiles | turtle | 3 | 6.7 |
 | art | american-landscape-and-realism | allegory | 1 | 8.5 |
 | art | american-landscape-and-realism | animal-study | 1 | 7.5 |
+| art | american-landscape-and-realism | cityscape | 3 | 7.5 |
 | art | american-landscape-and-realism | drawing | 9 | 5.9 |
-| art | american-landscape-and-realism | figure-scene | 5 | 7.3 |
-| art | american-landscape-and-realism | landscape | 9 | 7.8 |
-| art | american-landscape-and-realism | mountain-landscape | 7 | 8.4 |
-| art | american-landscape-and-realism | nocturne | 4 | 8.2 |
+| art | american-landscape-and-realism | figure-scene | 8 | 7.0 |
+| art | american-landscape-and-realism | landscape | 21 | 7.6 |
+| art | american-landscape-and-realism | mountain-landscape | 15 | 8.2 |
+| art | american-landscape-and-realism | nocturne | 12 | 7.8 |
 | art | american-landscape-and-realism | pastoral | 1 | 9.0 |
+| art | american-landscape-and-realism | portrait | 4 | 6.8 |
 | art | american-landscape-and-realism | print | 1 | 4.5 |
-| art | american-landscape-and-realism | seascape | 6 | 7.9 |
-| art | american-landscape-and-realism | stormscape | 3 | 8.8 |
+| art | american-landscape-and-realism | seascape | 18 | 7.6 |
+| art | american-landscape-and-realism | still-life | 2 | 7.0 |
+| art | american-landscape-and-realism | stormscape | 7 | 8.0 |
+| art | american-landscape-and-realism | study | 4 | 6.1 |
 | art | american-landscape-and-realism | waterfall | 1 | 8.0 |
-| art | impressionism | cityscape | 6 | 8.7 |
+| art | chinese-painting | cityscape | 1 | 7.5 |
+| art | chinese-painting | landscape | 3 | 7.2 |
+| art | impressionism | cityscape | 10 | 8.2 |
 | art | impressionism | drawing | 3 | 5.7 |
-| art | impressionism | figure-scene | 11 | 8.3 |
+| art | impressionism | figure-scene | 18 | 7.9 |
 | art | impressionism | flower-painting | 1 | 8.0 |
-| art | impressionism | landscape | 15 | 8.2 |
-| art | impressionism | nocturne | 3 | 7.5 |
-| art | impressionism | portrait | 15 | 7.4 |
+| art | impressionism | interior | 2 | 6.0 |
+| art | impressionism | landscape | 23 | 8.0 |
+| art | impressionism | nocturne | 6 | 7.2 |
+| art | impressionism | portrait | 19 | 7.6 |
+| art | impressionism | seascape | 7 | 7.3 |
 | art | impressionism | still-life | 3 | 8.7 |
-| art | impressionism | study | 5 | 6.3 |
+| art | impressionism | stormscape | 1 | 7.5 |
+| art | impressionism | study | 6 | 6.2 |
 | art | impressionism | watercolor | 7 | 7.4 |
 | art | neoclassicism | portrait | 1 | 7.5 |
 | art | neoclassicism | study | 1 | 6.5 |
@@ -87,15 +96,16 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | art | old-masters | print | 6 | 6.9 |
 | art | painting | — | 2 | 6.5 |
 | art | post-impressionism | drawing | 5 | 7.5 |
-| art | post-impressionism | figure-scene | 14 | 8.4 |
+| art | post-impressionism | figure-scene | 17 | 8.2 |
 | art | post-impressionism | flower-painting | 3 | 8.8 |
 | art | post-impressionism | interior | 1 | 8.5 |
 | art | post-impressionism | jungle | 1 | 8.5 |
-| art | post-impressionism | landscape | 20 | 8.2 |
+| art | post-impressionism | landscape | 21 | 8.3 |
 | art | post-impressionism | nocturne | 3 | 9.0 |
 | art | post-impressionism | portrait | 12 | 8.2 |
 | art | post-impressionism | poster | 1 | 8.5 |
 | art | post-impressionism | print | 11 | 6.0 |
+| art | post-impressionism | seascape | 1 | 8.0 |
 | art | post-impressionism | still-life | 7 | 8.6 |
 | art | realism | figure-scene | 5 | 7.4 |
 | art | realism | landscape | 1 | 8.0 |
@@ -110,27 +120,49 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | art | romanticism | print | 15 | 6.6 |
 | art | romanticism | stormscape | 1 | 8.5 |
 | art | symbolism | drawing | 1 | 6.5 |
-| art | symbolism | figure-scene | 1 | 6.5 |
+| art | symbolism | figure-scene | 2 | 7.2 |
 | art | symbolism | flower-painting | 3 | 8.7 |
 | art | symbolism | interior | 1 | 8.0 |
 | art | symbolism | landscape | 4 | 6.6 |
 | art | symbolism | mythology | 2 | 8.2 |
-| art | symbolism | nocturne | 3 | 7.7 |
+| art | symbolism | nocturne | 6 | 7.6 |
 | art | symbolism | portrait | 3 | 7.7 |
 | art | symbolism | print | 3 | 7.2 |
 | art | symbolism | seascape | 1 | 6.0 |
+| art | symbolism | stormscape | 2 | 8.2 |
 | art | symbolism | study | 1 | 5.5 |
 | art | ukiyo-e | animal-study | 1 | 7.0 |
 | art | ukiyo-e | cityscape | 1 | 7.5 |
-| art | ukiyo-e | drawing | 1 | 5.0 |
+| art | ukiyo-e | drawing | 5 | 6.8 |
 | art | ukiyo-e | interior | 1 | 7.5 |
-| art | ukiyo-e | landscape | 13 | 8.2 |
+| art | ukiyo-e | landscape | 14 | 8.2 |
 | art | ukiyo-e | nocturne | 4 | 8.6 |
-| art | ukiyo-e | painting | 13 | 6.3 |
+| art | ukiyo-e | painting | 19 | 6.4 |
 | art | ukiyo-e | rain-scene | 3 | 9.2 |
 | art | ukiyo-e | seascape | 6 | 8.7 |
 | art | ukiyo-e | snow-scene | 5 | 8.1 |
 | art | ukiyo-e | stormscape | 2 | 9.2 |
+| conflict | american-civil-war | drawing | 1 | 5.5 |
+| conflict | american-civil-war | photograph | 29 | 6.6 |
+| conflict | american-civil-war | portrait | 9 | 6.3 |
+| conflict | american-civil-war | print | 13 | 7.0 |
+| conflict | american-revolution | medal | 8 | 7.8 |
+| conflict | american-revolution | print | 4 | 7.1 |
+| conflict | ancient-and-mythic-battles | drawing | 1 | 4.5 |
+| conflict | ancient-and-mythic-battles | painting | 2 | 8.2 |
+| conflict | ancient-and-mythic-battles | print | 3 | 8.5 |
+| conflict | early-modern-warfare | drawing | 3 | 6.2 |
+| conflict | early-modern-warfare | painting | 4 | 7.8 |
+| conflict | early-modern-warfare | print | 6 | 7.4 |
+| conflict | franco-prussian-war | print | 3 | 7.8 |
+| conflict | peninsular-war-and-napoleon | print | 15 | 6.9 |
+| conflict | thirty-years-war | print | 10 | 7.2 |
+| conflict | world-war-i | drawing | 10 | 7.3 |
+| conflict | world-war-i | object | 1 | 6.5 |
+| conflict | world-war-i | photograph | 9 | 5.9 |
+| conflict | world-war-i | portrait | 1 | 7.5 |
+| conflict | world-war-i | poster | 3 | 6.5 |
+| conflict | world-war-ii | poster | 1 | 6.5 |
 | greek | 01_neolithic_early_bronze | cycladic-figurine | 13 | 7.8 |
 | greek | 01_neolithic_early_bronze | cycladic-pottery | 6 | 7.3 |
 | greek | 01_neolithic_early_bronze | helladic-pottery | 6 | 6.3 |
@@ -244,6 +276,46 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 09_reception | print-page | 1 | 3.0 |
 | greek | 09_reception | quotation | 1 | 3.0 |
 | greek | off-topic | — | 1 | 3.0 |
+| legal | allegory-of-justice | drawing | 9 | 6.6 |
+| legal | allegory-of-justice | medal | 1 | 6.5 |
+| legal | allegory-of-justice | object | 2 | 7.2 |
+| legal | allegory-of-justice | painting | 3 | 7.5 |
+| legal | allegory-of-justice | poster | 1 | 7.0 |
+| legal | allegory-of-justice | print | 16 | 7.3 |
+| legal | allegory-of-justice | sculpture | 1 | 8.0 |
+| legal | courts-and-judges | drawing | 2 | 6.5 |
+| legal | courts-and-judges | photograph | 4 | 7.6 |
+| legal | courts-and-judges | portrait | 5 | 6.9 |
+| legal | courts-and-judges | print | 15 | 7.2 |
+| legal | courts-and-judges | stained-glass | 1 | 8.5 |
+| legal | founding-documents-and-constitutions | painting | 2 | 7.0 |
+| legal | founding-documents-and-constitutions | photograph | 3 | 6.3 |
+| legal | founding-documents-and-constitutions | portrait | 1 | 6.5 |
+| legal | founding-documents-and-constitutions | print | 13 | 7.3 |
+| legal | law-givers-and-codes | ceramic | 1 | 7.5 |
+| legal | law-givers-and-codes | drawing | 1 | 8.0 |
+| legal | law-givers-and-codes | painting | 2 | 7.8 |
+| legal | law-givers-and-codes | print | 3 | 7.0 |
+| legal | law-givers-and-codes | stained-glass | 1 | 8.0 |
+| legal | legal-architecture | drawing | 1 | 7.0 |
+| legal | legal-architecture | painting | 1 | 7.0 |
+| legal | legal-architecture | photograph | 2 | 7.0 |
+| legal | legal-architecture | print | 2 | 7.2 |
+| legal | treaties-and-legal-architecture | object | 1 | 6.0 |
+| legal | treaties-and-legal-architecture | print | 4 | 7.1 |
+| mathematics | astronomy-instruments | object | 12 | 6.7 |
+| mathematics | calculating-machines | object | 14 | 6.9 |
+| mathematics | geometric-models | object | 19 | 7.3 |
+| mathematics | geometry-allegory | drawing | 2 | 6.5 |
+| mathematics | geometry-allegory | print | 4 | 6.8 |
+| mathematics | history-of-mathematics | object | 1 | 7.0 |
+| mathematics | history-of-mathematics | photograph | 7 | 6.4 |
+| mathematics | history-of-mathematics | portrait | 4 | 7.6 |
+| mathematics | history-of-mathematics | poster | 1 | 7.5 |
+| mathematics | history-of-mathematics | print | 5 | 7.5 |
+| mathematics | history-of-mathematics | sculpture | 1 | 7.5 |
+| mathematics | measuring-and-drafting | object | 16 | 6.5 |
+| mathematics | perspective-and-geometry | print | 1 | 7.0 |
 | people | mathematicians | portrait-bust | 2 | 7.5 |
 | people | mathematicians | portrait-painting | 2 | 8.5 |
 | people | mathematicians | portrait-print | 6 | 7.5 |
@@ -811,6 +883,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 7.5 (B) | 5.8 | Homer, Channel Bass (fish watercolour) | Red drum fish swimming in deep teal water, bold wash with white paper gaps | creativity-and-arts | `art/american-landscape-and-realism/met_11114_Channel_Bass.jpg` |
 
+### art/american-landscape-and-realism/cityscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.6 | Tanner, Palace of Justice, Tangier | Pale blue-white palace facade with two riders on a donkey in foreground; cool misty tonality, a legal-architecture subject | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055085_1_Palace_of_Justice_Tangier.jpg` |
+| 7.5 (B) | 5.6 | Tanner, Street in Tangier | Blue-washed archway and street with figures in robes, sunlit; vivid Moroccan blue | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055089_1_Street_in_Tangier.jpg` |
+| 7 (B) | 6.5 | Tanner, Gateway, Tangier | Sun-lit horseshoe arch in a cream wall with white-robed figure; warm Moroccan view | creativity-and-arts, trade-and-value | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055071_0_Gateway_Tangier.jpg` |
+
 ### art/american-landscape-and-realism/drawing
 
 | Score | Auto | Subject | Features | Culture use | File |
@@ -833,7 +913,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 7.5 (B) | 4.8 | Homer, Dressing for the Carnival | Group of figures in bright costume and festive yellow coat at a fence, dark surroundings | creativity-and-arts, teamwork-and-community | `art/american-landscape-and-realism/met_11116_Dressing_for_the_Carnival.jpg` |
 | 7.5 (B) | 6.2 | Remington, cavalry charge on the Southern Plains | Riders in full gallop across golden prairie, strong diagonal momentum, saturated colour | creativity-and-arts, freedom-and-ambition | `art/american-landscape-and-realism/met_11867_On_the_Southern_Plains.jpg` |
 | 7 (B) | 4.3 | Remington, canoe in a forest stream | Dark grisaille of a canoe with figures beside a boulder, heavy black margin | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/met_11864_Pitched_It_Sheer_into_the_River_Where_It_Still_Is_Seen_in_the_Summer.jpg` |
+| 7 (B) | 5.4 | Eakins, Woman Knitting | Elderly woman knitting in shadow, warm dark tones, tender subject | creativity-and-arts | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859674_0_Woman_Knitting.jpg` |
+| 7 (B) | 3.0 | Homer, Army Boots | Soldiers resting inside a canvas tent among gear, Civil War camp; warm browns | creativity-and-arts | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399860608_0_Army_Boots.jpg` |
 | 6.5 (B) | 5.3 | Remington, riders halting on open grassland | Sepia wash drawing of mounted men and pack horses beside a marsh, low horizon | creativity-and-arts, freedom-and-ambition | `art/american-landscape-and-realism/met_11861_On_the_Head_Waters_Burgess_Finding_a_Ford.jpg` |
+| 5.5 (C) | 6.5 | Bannister, The Drinking Pool | Women at water edge in dark green foliage; murky, low contrast | creativity-and-arts, leadership-and-vision | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040785_0_The_Drinking_Pool_three_women_at_water.jpg` |
 
 ### art/american-landscape-and-realism/landscape
 
@@ -844,10 +927,22 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 5.2 | Cole, View on the Catskill, Early Autumn | Calm river valley framed by autumn trees and soft hills, golden hour | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10501_View_on_the_Catskill_Early_Autumn.jpg` |
 | 8.5 (A) | 4.3 | Inness, Autumn Oaks | Oaks in red and gold beneath a purple storm cloud, cattle in the meadow | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11227_Autumn_Oaks.jpg` |
 | 8.5 (A) | 6.0 | Inness, Delaware Water Gap with rainbow | River valley with a faint rainbow and glowing cloud sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11229_Delaware_Water_Gap.jpg` |
+| 8 (A) | 3.0 | Cole, Subsiding of the Waters of the Deluge | Cave mouth framing misty spires of rock after the flood, glowing light; dramatic biblical landscape | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043700_1_The_Subsiding_of_the_Waters_of_the_Delug.jpg` |
+| 8 (A) | 3.7 | Duncanson, The Rainbow | Wide river valley with rainbow arc, cattle and tree under lavender sky; serene panorama | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045031_0_The_Rainbow.jpg` |
+| 8 (A) | 4.1 | Duncanson, Pompeii | Ruined column and temple in a lunette view with Vesuvius and pale sky; antique ruin theme, ties to Greco-Roman culture | creativity-and-arts, sustainability-and-nature, heritage-and-tradition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045035_0_Pompeii.jpg` |
+| 8 (A) | 5.1 | Duncanson, Vesuvius and Pompeii | Ruined temple columns before Vesuvius, blue sky and lake; classical ruin scene, sharp | creativity-and-arts, sustainability-and-nature, heritage-and-tradition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045040_0_Vesuvius_and_Pompeii.jpg` |
+| 8 (A) | 3.8 | Duncanson, Waterfall on Mont-Morency | White waterfall dropping from a forested cliff in golden sky; romantic Canadian view | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045041_0_Waterfall_on_Mont_Morency.jpg` |
 | 7.5 (B) | 4.5 | Inness, Autumn Meadows | Warm amber haze over a stream with large dark tree, soft and sleepy | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11226_Autumn_Meadows.jpg` |
+| 7.5 (B) | 3.1 | Duncanson, Mountain Pool | Small waterfall dropping into dark forest pool, figures on rocks; romantic wooded gorge | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045033_1_Mountain_Pool.jpg` |
+| 7.5 (B) | 3.2 | Duncanson, Scotch Highlands | Hilltop castle above a wide glowing river with boat, soft golden haze | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045038_0_Scotch_Highlands.jpg` |
 | 7 (B) | 4.6 | Inness, Across the Campagna | Flat Roman plain under a heavy blue-violet sky, low horizon, muted greens | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11225_Across_the_Campagna.jpg` |
 | 7 (B) | 4.9 | Inness, Landscape (rolling hills) | Soft green hills and a single tree under a cloudy sky, muted harmony | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11231_Landscape.jpg` |
+| 7 (B) | 4.9 | Bannister, Landscape (1899) | Clump of green trees on open meadow under pale sky; calm | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040791_1_Landscape.jpg` |
+| 7 (B) | 7.3 | Bannister, The Salute | Tall trees over a sunlit hollow with small figures; tonal Barbizon style | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040813_0_The_Salute.jpg` |
+| 7 (B) | 3.9 | Bierstadt, San Francisco Bay | Wide pale bay with curving sandy shore and distant hills under a calm sky; quiet low-key colour | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041565_1_San_Francisco_Bay.jpg` |
+| 7 (B) | 4.3 | Homer, A North Woods Lake | Calm lake with dark conifer points and pink-grey mist; small oil, tonal | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050689_0_A_North_Woods_Lake.jpg` |
 | 6.5 (B) | 4.3 | Inness, Peace and Plenty | Hazy golden valley with dark tree clumps, rather dark and low contrast | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_11232_Peace_and_Plenty.jpg` |
+| 6.5 (B) | 3.2 | Bannister, Fishing Shacks | Thatched hut and boat on a sandy shore, warm light; painterly | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040789_0_Fishing_Shacks.jpg` |
 
 ### art/american-landscape-and-realism/mountain-landscape
 
@@ -856,9 +951,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9 (A) | 7.1 | Bierstadt, Merced River in Yosemite Valley | Towering granite cliff over a calm river, golden light on the meadow, grand sense of scale | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10150_Merced_River_Yosemite_Valley.jpg` |
 | 9 (A) | 5.6 | Bierstadt, Rocky Mountains, Lander's Peak | Wide panorama of a green valley with waterfall, encampment and distant snowy range | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg` |
 | 9 (A) | 7.8 | Church, Heart of the Andes | Lush tropical valley with waterfall and distant snow peak, very fine detail | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10481_Heart_of_the_Andes.jpg` |
+| 9 (A) | 4.2 | Bierstadt, Among the Sierra Nevada, California | Sunlit storm clouds breaking over granite cliffs, waterfall, lake and deer; grand romantic Western landscape, sharp and vivid | creativity-and-arts, sustainability-and-nature, leadership-and-vision | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041565_0_Among_the_Sierra_Nevada_California.jpg` |
 | 8.5 (A) | 6.4 | Bierstadt, alpine lake with snow peaks | Glacial lake under snow-capped peaks, conifers on the right and a fallen log in the foreground, soft grey light | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10149_Canadian_Rockies_Lake_Louise.jpg` |
 | 8.5 (A) | 5.2 | Bierstadt, misty mountain lake | Glowing snow peak above a dark wooded island in still water, hazy blue atmosphere | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/met_10151_Mountain_Scene.jpg` |
 | 8.5 (A) | 6.0 | Bierstadt, Sunrise on the Matterhorn | Peak lit pink-orange at dawn behind dark pines in a vertical frame, dramatic colour | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg` |
+| 8.5 (A) | 4.2 | Church, Cotopaxi | Snow cone of Cotopaxi with smoke plume over golden Andean plain, hacienda and blue sky; crisp, luminous | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_1_Cotopaxi.jpg` |
+| 8.5 (A) | 4.7 | Bierstadt, Gates of the Yosemite | Granite domes framing a winding river and pines; crisp, golden light | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066695_0_Gates_of_the_Yosemite.jpg` |
+| 8 (A) | 5.5 | Duncanson, Loch Long | Scottish loch with blue hills, slim trees and pale sky; soft and detailed | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045032_1_Loch_Long.jpg` |
+| 8 (A) | 4.2 | Bierstadt, Cathedral Rocks, Yosemite Valley | Hazy granite spires over river bank with tall pines; soft atmosphere | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066695_1_Cathedral_Rocks_Yosemite_Valley.jpg` |
+| 7.5 (B) | 3.9 | Bierstadt, Alaskan Coast Range | Snowy peaks over a still pale-blue fjord, soft atmospheric haze; calm and wide | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041563_1_Alaskan_Coast_Range.jpg` |
+| 7.5 (B) | 1.9 | Bierstadt, Sunrise in the Sierras | Alpenglow on jagged orange peaks above dark foreground; strong light contrast | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041566_0_Sunrise_in_the_Sierras.jpg` |
+| 7.5 (B) | 4.2 | Homer, Upper Ausable Lake | Green mountains over a flat golden lake and reeds; warm sky, quiet | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050690_0_Upper_Ausable_Lake.jpg` |
 | 6 (B) | 6.2 | Bierstadt-style misty conifer gorge (After the Storm) | Monochrome-toned river gorge with tall pines and drifting mist, low contrast | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_12849_After_the_Storm.jpg` |
 
 ### art/american-landscape-and-realism/nocturne
@@ -866,15 +969,32 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 5.1 | Homer, Moonlight, Wood Island Light | Moon and light on churning surf over dark rocks, cold teal and silver night palette | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg` |
+| 9 (A) | 2.7 | Church, Aurora Borealis | Green and red auroral curtains and searchlight rays over dark icy headland with a small ship; striking night-sky painting | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_0_Aurora_Borealis.jpg` |
 | 8.5 (A) | 6.5 | Remington, A Reconnaissance (moonlit snow) | Riders on a snowy slope under teal moonlight, cold monochrome palette, strong mood of caution | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/american-landscape-and-realism/met_752047_A_Reconnaissance.jpg` |
+| 8.5 (A) | 4.6 | Tanner, Abraham's Oak | Moonlit blue-grey gnarled oak with a figure under a glowing moon; atmospheric night scene | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055060_0_Abraham_s_Oak.jpg` |
 | 8 (A) | 4.0 | Inness, Evening at Medfield | Dusk landscape, dark silhouetted trees against a glowing orange sky, one lit window | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11230_Evening_at_Medfield_Massachusetts.jpg` |
 | 7.5 (B) | 4.8 | Homer, Camp Fire | Night camp with a bright fire, lean-to tent in deep darkness, warm firelight | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/met_11112_Camp_Fire.jpg` |
+| 7.5 (B) | 6.4 | Bellows, The Warships | Moonlit-gold river at dusk with dark bluffs, small figures in white on a green bank and navy ships; vivid colour but busy | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858507_0_The_Warships.jpg` |
+| 7.5 (B) | 5.2 | Tanner, Angels Appearing before the Shepherds | Blue-toned hillside with luminous angel forms; abstract mystical night | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055061_0_Angels_Appearing_before_the_Shepherds.jpg` |
+| 7 (B) | 3.7 | Bannister, Sunrise | Golden sunrise glow above dark green trees and still water | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040817_1_Sunrise.jpg` |
+| 7 (B) | 3.0 | Bannister, Sunset | Glowing amber sun through hazy trees over a reed pond; warm tonal Barbizon mood | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040819_0_Sunset.jpg` |
+| 7 (B) | 2.7 | Tanner, Flight into Egypt | Dark green night with a haloed moon above a tiny rider figure; murky, mystic | creativity-and-arts, wisdom-and-learning, innovation-and-curiosity | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055069_0_Flight_into_Egypt.jpg` |
+| 6.5 (B) | 4.0 | Duncanson, Romantic Landscape | Narrow panoramic strip with pink clouds over dark hillside at dusk; small size, moody | creativity-and-arts | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045036_1_Romantic_Landscape.jpg` |
 
 ### art/american-landscape-and-realism/pastoral
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 7.6 | Homer, The Veteran in a New Field | Man scything golden wheat under a blue sky, simple strong composition of renewal after war | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg` |
+
+### art/american-landscape-and-realism/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 2.5 | Eakins, Self-Portrait | Frontal serious self-portrait in dark tones, strong psychological presence | creativity-and-arts, trade-and-value | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859649_0_Self_Portrait.jpg` |
+| 7 (B) | 2.3 | Eakins, Portrait of William Merritt Chase | Bearded man in profile in dark suit with flower in lapel on near-black ground; restrained, tonal | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859646_1_Portrait_of_William_Merritt_Chase.jpg` |
+| 6.5 (B) | 2.9 | Eakins, Study for the Referee | Young man in white collar looking down, warm brown ground; study quality | creativity-and-arts, trade-and-value, leadership-and-vision | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859647_1_Study_for_the_Referee_in_Taking_the_Coun.jpg` |
+| 6 (B) | 3.7 | The Black Orchid | Woman in green gown with black panther cubs among foliage; allegorical, academic | creativity-and-arts, trade-and-value | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043564_0_The_Black_Orchid.jpg` |
 
 ### art/american-landscape-and-realism/print
 
@@ -890,8 +1010,27 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 4.1 | Homer, Cannon Rock | Turquoise surf crashing against dark rocks, square crop, strong energy of the waves | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_11113_Cannon_Rock.jpg` |
 | 8 (A) | 5.9 | Homer, Eagle Head, High Tide | Figures and a small dog on a sunlit beach with rolling green surf and headland | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_11117_Eagle_Head_Manchester_Massachusetts_High_Tide.jpg` |
 | 8 (A) | 4.8 | Homer, Inside the Bar | Woman with basket facing a grey stormy shore with boats, loose watercolour | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/met_11125_Inside_the_Bar.jpg` |
+| 8 (A) | 4.3 | Hopper, Tramp Steamer | Black steamer cutting through blue swell with white wake; crisp and graphic | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399860624_0_Tramp_Steamer.jpg` |
+| 8 (A) | 5.0 | Homer, Sun and Clouds (Watercolour) | Two women watching surf on dark rocks under heavy grey sky; luminous watercolour | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_nmaa_ld1_1643390182193_1643390188699_0_Sun_and_Clouds.jpg` |
+| 8 (A) | 6.2 | Homer, High Cliff, Coast of Maine | Surf bursting over dark diagonal rocks; strong dynamic composition, sharp | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381047023_1_High_Cliff_Coast_of_Maine.jpg` |
+| 8 (A) | 5.1 | Thayer, Cornish Headlands | Turquoise sea below green grassy headlands and grey cliffs; clean luminous colour | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055228_0_Cornish_Headlands.jpg` |
+| 8 (A) | 5.7 | Bellows, Vine Clad Shore, Monhegan Island | Bold blue sea and white surf over green vine-covered rocks; strong colour and brushwork | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381062100_0_Vine_Clad_Shore_Monhegan_Island.jpg` |
+| 8 (A) | 3.8 | Homer, Boys in a Dory | Boy seated in a small boat on pale sea with distant sails; airy watercolour | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066135_0_Boys_in_a_Dory.jpg` |
 | 7.5 (B) | 6.9 | Bierstadt, sea cove with cypress trees | Sandy beach and cliff with windswept cypress trees under a pastel sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/american-landscape-and-realism/met_10155_Sea_Cove.jpg` |
+| 7.5 (B) | 4.2 | Bannister, Morning on the Shore | Pale yellow shoreline with sailboat and two figures; light watercolour feel | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040801_0_Morning_on_the_Shore.jpg` |
+| 7.5 (B) | 4.0 | Tanner, Crossing the Atlantic | Pale green ocean with a black smoke trail from a steamer; minimalist watery wash | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055065_1_Crossing_the_Atlantic_Return_Home.jpg` |
+| 7 (B) | 7.2 | Tanner, The Wreck | Thickly painted beached hulk in pale green water; strong impasto | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055099_0_The_Wreck.jpg` |
 | 6.5 (B) | 3.3 | Homer, The Beach, Late Afternoon | Very wide, dark olive seascape with tiny figures on the shore, thick black borders | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_11111_The_Beach_Late_Afternoon.jpg` |
+| 6.5 (B) | 3.5 | Bradford, Iceberg | Small pale iceberg on a flat grey sea under grey sky; very quiet, low contrast | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858553_0_Iceberg.jpg` |
+| 6.5 (B) | 3.2 | Bierstadt, Farralones Islands | Brown sea-arch rocks with surf under blue sky; rough sketch | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858555_0_Farralones_Islands_Pacific_Ocean.jpg` |
+| 6.5 (B) | 4.4 | Evening on the Thames | Low yellow-grey tidal flats and distant bank at dusk; soft and faint | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050687_0_Evening_on_the_Thames.jpg` |
+
+### art/american-landscape-and-realism/still-life
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | Thayer, Roses | White-pink roses in a blue-grey jar on neutral ground; delicate, muted | creativity-and-arts, sustainability-and-nature | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055238_0_Roses.jpg` |
+| 6.5 (B) | 3.9 | Duncanson, Roses Still Life | Bouquet of dark red and yellow roses on dark ground; flat but striking | creativity-and-arts, sustainability-and-nature, leadership-and-vision | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045037_1_Roses_Still_Life.jpg` |
 
 ### art/american-landscape-and-realism/stormscape
 
@@ -900,12 +1039,42 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9.5 (A) | 6.8 | Homer, Northeaster | Towering white-cap waves bursting over dark coast rocks, high energy of a storm | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_11130_Northeaster.jpg` |
 | 9 (A) | 6.1 | Cole, The Oxbow (View from Mount Holyoke after a Thunderstorm) | Storm clouds clearing over a river oxbow, wild foreground tree and tiny painter, wide panorama | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_10497_View_from_Mount_Holyoke_Northampton_Massachusetts_after_a_Thunderstorm.jpg` |
 | 8 (A) | 3.4 | Church, The Aegean Sea with rainbow | Dark cliffs and a storm-lit sky with a double rainbow over a Greek-style coast | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/met_10480_The_Aegean_Sea.jpg` |
+| 8 (A) | 7.6 | Bellows, A Cloudy Day (Coming Squall) | Heavy dark clouds and sun shafts over a wide Hudson River, silvery water and a dark far shore; strong dramatic sky | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858503_0_A_Cloudy_Day_Hudson_River_Coming_Squall.jpg` |
+| 8 (A) | 4.1 | Tanner, Fishermen at Sea | Small boat tilted on dark blue breaking waves with white foam; dramatic vertical composition | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055068_0_Fishermen_at_Sea.jpg` |
+| 7 (B) | 2.7 | Bierstadt, Gathering Storm | Dark storm cloud mass sweeping over a mountain slope with green scrub; loose oil sketch | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858554_0_Gathering_Storm.jpg` |
+| 6.5 (B) | 3.3 | Bannister, After the Shower | Blue-grey clearing sky over a rust and brown heath; textured, soft | **risk-management / market-conditions** (storm-conditions) | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040778_0_After_the_Shower.jpg` |
+
+### art/american-landscape-and-realism/study
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Thayer, Roseate Spoonbills | Pink spoonbills among reeds under lilac sky; camouflage study, soft pastel | creativity-and-arts | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055237_1_Roseate_Spoonbills_study_for_book_Concea.jpg` |
+| 6.5 (B) | 3.9 | Thayer, Red Flamingoes | Orange flamingo bodies against dark purple ground; stylised camouflage study | creativity-and-arts | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055236_0_Red_Flamingoes_study_for_book_Concealing.jpg` |
+| 6 (B) | 5.3 | Thayer, Copperhead Snake on Dead Leaves | Camouflage study: snake nearly invisible among tan leaves; interesting but low contrast | creativity-and-arts | `art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055235_1_Copperhead_Snake_on_Dead_Leaves_study_fo.jpg` |
+| 5 (C) | 5.6 | Eakins, Study for Between Rounds | Small grey monochrome sketch of boxing ring, low detail | creativity-and-arts | `art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859653_1_Study_for_Between_Rounds.jpg` |
 
 ### art/american-landscape-and-realism/waterfall
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 8 (A) | 5.5 | Bierstadt, Nevada Falls | Vertical composition with white cascade between dark pines and tiny figures on a log | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/american-landscape-and-realism/met_10152_Nevada_Falls_Yosemite.jpg` |
+
+## art / chinese-painting
+
+
+### art/chinese-painting/cityscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.9 | Imperial Palaces (handscroll) | Dense blue-green mountains with rows of red-roofed palace buildings on yellow mount; detailed and colourful | creativity-and-arts, trade-and-value | `art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186541_0_Imperial_palaces.jpg` |
+
+### art/chinese-painting/landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.5 | Spring Festival on the River (handscroll) | Green-blue peaks and trees above a town and river, figures at festival; fine detail, wide | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/chinese-painting/si_nmaa_ld1_1643390182193_1643390188960_0_Spring_festival_on_the_river.jpg` |
+| 7 (B) | 3.9 | Mountain Mist, Spring Morning (handscroll) | Long silk handscroll of blue-green hills, pines and thatched houses in pale mist; wide panoramic crop with seals | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186515_0_Mountain_mist_spring_morning.jpg` |
+| 7 (B) | 4.9 | Landscape: pavilions on a mountainside | Round fan-shape ink painting with pines on a cliff and tiny pavilion; elegant shape, dark silk | creativity-and-arts, sustainability-and-nature | `art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186578_0_Landscape_pavilions_on_a_mountain_side_a.jpg` |
 
 ## art / impressionism
 
@@ -920,6 +1089,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 8.9 | Pissarro, Rue de l'Épicerie, Rouen (Sunlight) | Crowded market street leading to cathedral towers, warm sunlight | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437311_Rue_de_l_Epicerie_Rouen_Effect_of_Sunlight.jpg` |
 | 8.5 (A) | 4.6 | Renoir, The Bay of Naples | Hazy harbour with sail boats and Vesuvius in pale blue mist | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/impressionism/met_437427_The_Bay_of_Naples.jpg` |
 | 8 (A) | 7.3 | Pissarro, Garden of the Tuileries on a Winter Afternoon | Wide park view with bare trees, pale sky, tiny strollers | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/met_437312_The_Garden_of_the_Tuileries_on_a_Winter_Afternoon.jpg` |
+| 8 (A) | 3.6 | Hassam, Ponte Santa Trinita | Pale arched bridge in sun with gondola-like boats; hazy pastel Florence | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/impressionism/si_saam_ld1_1643381040022_1643381046632_0_Ponte_Santa_Trinit.jpg` |
+| 8 (A) | 3.4 | Bellows-era, Cumulus Clouds, East River | Fiery sunset clouds over a dark New York riverfront with ships and tall building | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/si_saam_ld1_1643381040022_1643381060606_1_Cumulus_Clouds_East_River.jpg` |
+| 7 (B) | 4.0 | Whistler, An Orange Note: Sweet Shop | Shopfront with lit window and two girls at door; small, warm | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184806_0_An_Orange_Note_Sweet_Shop.jpg` |
+| 6.5 (B) | 3.5 | Whistler, London Bridge | Faint watercolour of bridge and smoke over the Thames in grey-olive haze | creativity-and-arts, trade-and-value | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185030_0_London_Bridge.jpg` |
 
 ### art/impressionism/drawing
 
@@ -942,14 +1115,28 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 4.4 | Renoir, Madame Charpentier and her Children | Mother in black with two daughters in blue and a dog on a patterned carpet, warm interior | creativity-and-arts, growth-and-renewal, teamwork-and-community | `art/impressionism/met_438815_Madame_Georges_Charpentier_Marguerite_Louise_Lemonnier_1848_1904_and_H.jpg` |
 | 8.5 (A) | 4.9 | Renoir, Two Young Girls at the Piano | Girls at a piano reading music, pink and green colour harmony, flowers on the piano | creativity-and-arts, sustainability-and-nature, wisdom-and-learning | `art/impressionism/met_459112_Two_Young_Girls_at_the_Piano.jpg` |
 | 8 (A) | 5.7 | Renoir, Young Girl Bathing | Nude girl seated in profile with long red-gold hair among green foliage, vertical format | creativity-and-arts | `art/impressionism/met_459110_Young_Girl_Bathing.jpg` |
+| 8 (A) | 4.9 | Whistler, Variations in Flesh Colour and Green: The Balcony | Women in kimonos on a flower-patterned blue balcony above a river; Japonisme, bright colour | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_nmaa_ld1_1643390182193_1643390182330_0_Variations_in_Flesh_Colour_and_Green_The.jpg` |
 | 7.5 (B) | 7.7 | Pissarro, Bather in the Woods | Nude woman at a stream edge inside dense green woods, dappled brushwork | creativity-and-arts | `art/impressionism/met_437306_Bather_in_the_Woods.jpg` |
+| 7.5 (B) | 6.8 | Henri, In the Sunlight | Two Breton women in white caps and aprons seated in sun; colourful and sharp | creativity-and-arts | `art/impressionism/si_hmsg_ld1_1643399857816_1643399860506_0_In_the_Sunlight.jpg` |
+| 7.5 (B) | 4.6 | Whistler, Pink Note: Shelling Peas | Girl in pink seated in a doorway under vine; soft small vertical sketch | creativity-and-arts | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184122_0_Pink_Note_Shelling_Peas.jpg` |
+| 7.5 (B) | 6.5 | Hassam, Tanagra (The Builders, New York) | Woman in pale gown beside a gold screen holding a small Tanagra figurine; Greek-art inspired, warm gold tones | creativity-and-arts | `art/impressionism/si_saam_ld1_1643381040022_1643381046637_0_Tanagra_The_Builders_New_York.jpg` |
+| 7.5 (B) | 5.4 | Sargent, Stable at Cuenca | Horses in a dark cave-like stable with bright highlights; dramatic painterly light | creativity-and-arts, dialogue-and-collaboration | `art/impressionism/si_saam_ld1_1643381040022_1643381068698_1_Stable_at_Cuenca.jpg` |
 | 7 (B) | 5.0 | Manet, The Dead Christ with Angels | Pale body with white cloth and blue-winged angel against dark ground | creativity-and-arts | `art/impressionism/met_436950_The_Dead_Christ_with_Angels.jpg` |
+| 7 (B) | 4.5 | Whistler, Note in Pink and Purple: The Studio | Light pastel sketch of two women at a table under blue drapery; delicate | creativity-and-arts, dialogue-and-collaboration | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184120_0_Note_in_Pink_and_Purple_The_Studio.jpg` |
+| 7 (B) | 3.6 | Whistler, Breakfast in the Garden | Woman in white seated at a table under trees, soft greens; delicate watercolour | creativity-and-arts, sustainability-and-nature, dialogue-and-collaboration | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185036_0_Breakfast_in_the_Garden.jpg` |
 
 ### art/impressionism/flower-painting
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 8 (A) | 5.9 | Caillebotte, Chrysanthemums in the Garden | Dense red, orange and cream chrysanthemums in tall vertical composition | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/impressionism/met_671456_Chrysanthemums_in_the_Garden_at_Petit_Gennevilliers.jpg` |
+
+### art/impressionism/interior
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 2.1 | Henri, Normandy Interior | Dark rustic hearth with seated woman and candlesticks; very dark | creativity-and-arts | `art/impressionism/si_hmsg_ld1_1643399857816_1643399860529_0_Normandy_Interior.jpg` |
+| 6 (B) | 6.7 | Whistler, Harmony in Green and Rose: The Music Room | Women in a wallpapered music room, photographed in a gold frame; interior is small | creativity-and-arts, wisdom-and-learning | `art/impressionism/si_nmaa_ld1_1643390182193_1643390190056_0_Harmony_in_Green_and_Rose_The_Music_Room.jpg` |
 
 ### art/impressionism/landscape
 
@@ -961,6 +1148,9 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 8.9 | Pissarro, Poplars, Eragny | Tall poplars and a bright meadow in a vertical frame, fresh green and blue sky | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437307_Poplars_Eragny.jpg` |
 | 8.5 (A) | 7.1 | Renoir, Hills around the Bay of Moulin Huet, Guernsey | Vibrant green and orange hillsides above a calm blue bay | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437431_Hills_around_the_Bay_of_Moulin_Huet_Guernsey.jpg` |
 | 8.5 (A) | 8.0 | Pissarro, Haystacks, Morning, Eragny | Two haystacks under sunlit green trees with a farm worker, fresh morning light | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_438738_Haystacks_Morning_Eragny.jpg` |
+| 8.5 (A) | 6.9 | Hassam, Thaxter's Garden | Hollyhocks and wildflowers in a dense sunlit garden; vivid, sharp, very decorative | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381046621_0_Thaxter_s_Garden.jpg` |
+| 8.5 (A) | 6.6 | Hassam, In the Garden (Celia Thaxter in Her Garden) | Woman in white among red poppies with sea in background; luminous floral scene | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381046625_0_In_the_Garden_Celia_Thaxter_in_Her_Garde.jpg` |
+| 8.5 (A) | 5.6 | Hassam, Spring, Navesink Highlands | Golden-green hillside with tall trees reflected in still pond; fresh spring colour | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/si_saam_ld1_1643381040022_1643381046636_0_Spring_Navesink_Highlands.jpg` |
 | 8 (A) | 6.0 | Pissarro, Cowherd at Valhermeil | Sunlit meadow and hillside with tall poplars, cow and cowherd | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437300_A_Cowherd_at_Valhermeil_Auvers_sur_Oise.jpg` |
 | 8 (A) | 6.7 | Pissarro, The Public Garden at Pontoise | Strollers under a tall pine, pale blue sky, broad sandy path | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437301_The_Public_Garden_at_Pontoise.jpg` |
 | 8 (A) | 7.4 | Renoir, Seacoast near Wargemont in Normandy | Golden hills sloping to a blue-green sea, loose airy brushstrokes | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437426_View_of_the_Seacoast_near_Wargemont_in_Normandy.jpg` |
@@ -969,15 +1159,23 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8 (A) | 7.1 | Sisley, Sahurs Meadows in Morning Sun | Golden wheat field and green trees under pale blue sky, quiet rural morning | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/impressionism/met_437683_Sahurs_Meadows_in_Morning_Sun.jpg` |
 | 8 (A) | 7.6 | Sisley, Road from Moret to Saint-Mammès | Tall slender trees along a road with a red-roofed house, dappled light | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437684_The_Road_from_Moret_to_Saint_Mamm_s.jpg` |
 | 8 (A) | 6.1 | Sisley, Rue Eugène Moussoir at Moret, Winter | Snow-covered street with houses and bare trees, soft blue-grey light | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437686_Rue_Eug_ne_Moussoir_at_Moret_Winter.jpg` |
+| 8 (A) | 7.2 | Hassam, The Garden in Its Glory | Flower-covered arbour over steps with a woman in doorway; colour-rich | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381046626_1_The_Garden_in_Its_Glory.jpg` |
 | 7.5 (B) | 6.6 | Sisley, Road from Versailles to Louveciennes | Country road beneath a large tree and shifting blue clouds, small walkers | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_437685_The_Road_from_Versailles_to_Louveciennes.jpg` |
+| 7.5 (B) | 7.4 | Chase, Good Friends | Sunny villa garden with white dog and woman on green lawn, flower beds; bright and airy | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_hmsg_ld1_1643399857816_1643399858946_0_Good_Friends.jpg` |
+| 7.5 (B) | 4.1 | Chase, Shinnecock Hills | Rolling green dunes with winding road under cumulus sky; fresh and open | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/si_saam_ld1_1643381040022_1643381043495_1_Shinnecock_Hills.jpg` |
+| 7.5 (B) | 4.7 | Sargent, Marble Fountain in Italy | White marble fountain against strong blue sky and cypresses; bright watercolour | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381054149_0_Marble_Fountain_in_Italy.jpg` |
+| 5.5 (C) | 6.1 | Whistler, Green and Silver: The Devonshire Cottages | Cottages under dark sky in a wide gold frame; small image area | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185369_0_Green_and_Silver_The_Devonshire_Cottages.jpg` |
 
 ### art/impressionism/nocturne
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 8 (A) | 6.1 | Whistler, Nocturne: The Thames at Battersea | Grey-green lithotint of a river skyline with chimneys and a lone boatman in mist | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg` |
+| 8 (A) | 4.0 | Whistler, Nocturne: Black and Red - Back Canal, Holland | Dark nocturne of lit windows along a canal, glowing red shutters; atmospheric | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184116_0_Nocturne_Black_and_Red_Back_Canal_Hollan.jpg` |
 | 7.5 (B) | 4.7 | Whistler, Nocturne (Venice etching) | Fine etching of a ship and silhouetted towers on still lagoon water, silvery tones, wide margin | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_337065_Nocturne.jpg` |
 | 7 (B) | 6.1 | Whistler, Note in Pink and Brown | Venetian facade in warm brown pastel and charcoal with a few lit windows, low contrast | creativity-and-arts, resilience-and-endurance | `art/impressionism/met_13215_Note_in_Pink_and_Brown.jpg` |
+| 7 (B) | 3.2 | Whistler, Erith - Evening | Low grey estuary with ships at dusk, hazy and pale | creativity-and-arts, trade-and-value | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184124_0_Erith_Evening.jpg` |
+| 6 (B) | 7.3 | Whistler, Nocturne: Blue and Silver-Bognor | Deep blue sea and sky band in a heavy gold frame; frame dominates, nocturne is dark | creativity-and-arts | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185289_0_Nocturne_Blue_and_Silver_Bognor.jpg` |
 
 ### art/impressionism/portrait
 
@@ -986,9 +1184,13 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 5.1 | Manet, The Spanish Singer | Guitarist in black jacket and grey trousers seated on a green bench, bold light and dark | **login-screen** · creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_436944_The_Spanish_Singer.jpg` |
 | 8.5 (A) | 6.1 | Renoir, Marguerite-Thérèse (Margot) Berard | Child with curly blond hair and a white apron on a deep red ground, tender light | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/met_437425_Marguerite_Th_r_se_Margot_Berard_1874_1956.jpg` |
 | 8.5 (A) | 6.9 | Morisot, The Pink Dress | Young woman in a pink ruffled dress seated on a pale sofa, direct gaze | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_438009_The_Pink_Dress_Albertie_Marguerite_Carr_later_Madame_Ferdinand_Henri_H.jpg` |
+| 8.5 (A) | 4.0 | Cassatt, Sara in a Green Bonnet | Smiling child in large green bonnet and orange dress; bright, clear portrait | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/si_saam_ld1_1643381040022_1643381042712_0_Sara_in_a_Green_Bonnet.jpg` |
 | 8 (A) | 4.8 | Whistler, Portrait of Theodore Duret | Gentleman in evening dress with a pink cloak, hat in hand, refined tonal portrait | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_13211_Arrangement_in_Flesh_Colour_and_Black_Portrait_of_Theodore_Duret.jpg` |
 | 8 (A) | 3.8 | Manet, Mademoiselle V. as an Espada | Woman in a matador costume holding a pink cape, bullring behind | creativity-and-arts, trade-and-value | `art/impressionism/met_436945_Mademoiselle_V_in_the_Costume_of_an_Espada.jpg` |
 | 8 (A) | 4.8 | Manet, Young Lady in 1866 | Woman in a pink gown with a parrot on a perch against a grey wall, elegant pose | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/met_436964_Young_Lady_in_1866.jpg` |
+| 8 (A) | 4.9 | Cassatt, The Caress | Mother in green with a nude child embracing her; warm tender colour, strong composition | **login-screen** · creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/si_saam_ld1_1643381040022_1643381042711_0_The_Caress.jpg` |
+| 8 (A) | 4.6 | Cassatt, Spanish Dancer Wearing a Lace Mantilla | Woman in lace veil holding a fan on a dark ground; rich dark tones | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/si_saam_ld1_1643381040022_1643381042713_0_Spanish_Dancer_Wearing_a_Lace_Mantilla.jpg` |
+| 8 (A) | 3.2 | Sargent, Elizabeth Winthrop Chanler | Woman in black gown with puffed sleeves seated on a patterned cushion; confident society portrait | **login-screen** · creativity-and-arts, trade-and-value | `art/impressionism/si_saam_ld1_1643381040022_1643381054148_0_Elizabeth_Winthrop_Chanler_Mrs_John_Jay_.jpg` |
 | 7.5 (B) | 5.9 | Degas, Violinist (study for The Dance Lesson) | Musician in orange-brown tone on olive paper, pastel and charcoal | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_333807_Violinist_Study_for_The_Dance_Lesson.jpg` |
 | 7.5 (B) | 3.8 | Manet, Boy with a Sword | Child in dark costume holding a sword against a brown wall, dark overall | creativity-and-arts, growth-and-renewal, trade-and-value | `art/impressionism/met_436948_Boy_with_a_Sword.jpg` |
 | 7.5 (B) | 5.7 | Pissarro, Washerwoman (study) | Woman in blue striped blouse and yellow headscarf against green | creativity-and-arts, trade-and-value | `art/impressionism/met_437303_Washerwoman_Study.jpg` |
@@ -999,6 +1201,18 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 2.8 | Whistler, Arrangement in Black, Girl Reading | Nearly black panel with a seated reader barely visible, very low light | creativity-and-arts, trade-and-value, wisdom-and-learning | `art/impressionism/met_13210_Arrangement_in_Black_Girl_Reading.jpg` |
 | 4.5 (C) | 3.9 | Whistler, Henry Irving as Philip II (study) | Murky monochrome face study with very low legibility | creativity-and-arts, trade-and-value | `art/impressionism/met_13008_Henry_Irving_as_Philip_II_of_Spain.jpg` |
 
+### art/impressionism/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.8 | Hassam, The South Ledges, Appledore | Woman with white hat on rocks above sparkling blue surf; bright, high-contrast, excellent colour | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381046634_0_The_South_Ledges_Appledore.jpg` |
+| 8 (A) | 6.8 | Hassam, Noon above Newburgh | Hudson hills and sparkling water under cloudy sky; light watercolour feel | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_saam_ld1_1643381040022_1643381046630_0_Noon_above_Newburgh.jpg` |
+| 7.5 (B) | 5.9 | Chase, Harbor Scene | Pale green-gold bay with anchored ships and a small rowboat; calm luminous | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/impressionism/si_hmsg_ld1_1643399857816_1643399858947_0_Harbor_Scene.jpg` |
+| 7.5 (B) | 2.8 | Whistler, Note in Blue and Opal: Jersey | Pale sand flats and glassy sea under a soft sky; airy and minimal | creativity-and-arts, sustainability-and-nature | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184642_0_Note_in_Blue_and_Opal_Jersey.jpg` |
+| 6.5 (B) | 3.8 | Whistler, Low Tide | Beach with boats and huts under pale sky; low contrast olive tones | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/si_nmaa_ld1_1643390182193_1643390184113_1_Low_Tide.jpg` |
+| 6.5 (B) | 2.8 | Whistler, St. Ives: Cornwall | Pale watercolour of curving seafront road and bay with tiny figures | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185032_0_St_Ives_Cornwall.jpg` |
+| 6 (B) | 2.7 | Whistler, A Little Red Note: Dordrecht | Faint watercolour of flat shore with windmill and red roofs under cloudy sky | creativity-and-arts, sustainability-and-nature, resilience-and-endurance | `art/impressionism/si_nmaa_ld1_1643390182193_1643390186074_0_A_Little_Red_Note_Dordrecht.jpg` |
+
 ### art/impressionism/still-life
 
 | Score | Auto | Subject | Features | Culture use | File |
@@ -1006,6 +1220,12 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9 (A) | 7.0 | Renoir, Still Life with Peaches | Pile of ripe peaches with pears on a white cloth against ornate tapestry, rich colours | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437429_Still_Life_with_Peaches.jpg` |
 | 8.5 (A) | 5.0 | Manet, The Brioche | Brioche, peaches, plums and a rose on a white cloth, dark background, rich still life | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_436946_The_Brioche.jpg` |
 | 8.5 (A) | 5.7 | Renoir, Still Life with Peaches and Grapes | Peaches in a blue-and-white bowl with grapes on a white cloth, cool blue background | creativity-and-arts, sustainability-and-nature | `art/impressionism/met_437428_Still_Life_with_Peaches_and_Grapes.jpg` |
+
+### art/impressionism/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.4 | Hassam, East River Embankment, Winter | Snow falling on an embankment and grey river with ships; moody cold palette | **risk-management / market-conditions** (storm-conditions) | `art/impressionism/si_hmsg_ld1_1643399857816_1643399860537_0_East_River_Embankment_Winter.jpg` |
 
 ### art/impressionism/study
 
@@ -1015,6 +1235,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6.5 (B) | 4.6 | Manet, copy after Delacroix's Bark of Dante | Dark, thickly painted copy of a mythic scene with swimming figures, low light | creativity-and-arts, teamwork-and-community | `art/impressionism/met_436949_Copy_after_Delacroix_s_Bark_of_Dante.jpg` |
 | 6 (B) | 7.0 | Sargent, study for Death and Victory | Narrow vertical gouache study of struggling figures in a gold haze | creativity-and-arts, teamwork-and-community | `art/impressionism/met_12030_Study_for_Death_and_Victory.jpg` |
 | 6 (B) | 5.3 | Sargent, Astarte (narrow mural study) | Extremely narrow ornate panel with a dark arch and figure, low legibility | creativity-and-arts | `art/impressionism/met_12037_Astarte.jpg` |
+| 6 (B) | 3.7 | Whistler, Resting in Bed | Loose pale wash sketch of a figure in a bedroom, very light | creativity-and-arts | `art/impressionism/si_nmaa_ld1_1643390182193_1643390185581_0_Resting_in_Bed.jpg` |
 | 5.5 (C) | 7.0 | Sargent, Balcony Spain and bathers sketch | Brownish double-sided sketch with figures and a balcony, rough and dirty tone | creativity-and-arts, teamwork-and-community | `art/impressionism/met_12038_The_Balcony_Spain_and_Two_Nude_Bathers_Standing_on_a_Wharf.jpg` |
 
 ### art/impressionism/watercolor
@@ -1183,8 +1404,11 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8 (A) | 6.6 | Gauguin, Three Tahitian Women | Three women in red wraps by a stream under trees, bright decorative colour | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/met_438000_Three_Tahitian_Women.jpg` |
 | 8 (A) | 4.4 | Gauguin, Tahitian Women Bathing | Bathing women on a bright red cloth, orange body against dark blue-green, nude figure | creativity-and-arts | `art/post-impressionism/met_459100_Tahitian_Women_Bathing.jpg` |
 | 8 (A) | 4.0 | Seurat, The Mower | Man scything in a golden wheat field, simple warm palette with black border from the scan | creativity-and-arts, growth-and-renewal, teamwork-and-community | `art/post-impressionism/met_459116_The_Mower.jpg` |
+| 8 (A) | 7.2 | Prendergast, Summer, New England | Crowd of figures in summer dress under tall trees by the sea; decorative patchwork | creativity-and-arts, sustainability-and-nature, teamwork-and-community | `art/post-impressionism/si_saam_ld1_1643381040022_1643381053228_0_Summer_New_England.jpg` |
 | 7.5 (B) | 5.8 | Van Gogh, Peasant Woman Cooking by a Fireplace | Dark early work of a woman tending a pot over the hearth, warm firelight | creativity-and-arts, leadership-and-vision | `art/post-impressionism/met_436531_Peasant_Woman_Cooking_by_a_Fireplace.jpg` |
 | 7.5 (B) | 7.5 | Seurat, A Man Leaning on a Parapet | Lone figure with back turned beside a tree and low wall, dusk mood | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_438123_A_Man_Leaning_on_a_Parapet.jpg` |
+| 7.5 (B) | 6.8 | Prendergast, Holiday in New England | Pastel watercolour of a crowded seashore with umbrellas and horses; busy and soft | creativity-and-arts, teamwork-and-community | `art/post-impressionism/si_saam_ld1_1643381040022_1643381053224_1_Holiday_in_New_England.jpg` |
+| 7 (B) | 5.1 | Prendergast, Beach at Saint-Malo | Colourful beach crowd with parasols and soldiers; mosaic-like, photographed on white mount | creativity-and-arts, teamwork-and-community | `art/post-impressionism/si_hmsg_ld1_1643399857816_1643399862206_0_Beach_at_Saint_Malo.jpg` |
 
 ### art/post-impressionism/flower-painting
 
@@ -1220,6 +1444,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 6.5 | Cézanne, Mont Sainte-Victoire | Blue-grey peak over an orange-green plain in small patches of colour, late style | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg` |
 | 8.5 (A) | 9.1 | Van Gogh, Olive Trees | Olive grove with violet ground and dotted pale sky, vibrant texture | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_437998_Olive_Trees.jpg` |
 | 8.5 (A) | 9.6 | Seurat, Gray Weather, Grande Jatte | Boats on the river under trees in pointillist dots, framed by a painted purple border | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/post-impressionism/met_438015_Gray_Weather_Grande_Jatte.jpg` |
+| 8.5 (A) | 6.0 | Prendergast, New England Coastal Village | Pastel-coloured houses and round trees above a blue harbour with sails; cheerful, vivid | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/post-impressionism/si_saam_ld1_1643381040022_1643381053226_0_New_England_Coastal_Village.jpg` |
 | 8 (A) | 6.9 | Cézanne, The Pool at Jas de Bouffan | Tall tree trunks by a pool with a wall and distant mountain, dappled green | creativity-and-arts, sustainability-and-nature, innovation-and-curiosity | `art/post-impressionism/met_435879_The_Pool_at_Jas_de_Bouffan.jpg` |
 | 8 (A) | 5.5 | Gauguin, A Farm in Brittany | Rural farm under pink-purple clouds with tall poplars and rounded trees | creativity-and-arts, sustainability-and-nature | `art/post-impressionism/met_436448_A_Farm_in_Brittany.jpg` |
 | 8 (A) | 8.5 | Van Gogh, The Flowering Orchard | Vertical orchard of thin trees with new blossom on bright green grass | creativity-and-arts, sustainability-and-nature, growth-and-renewal | `art/post-impressionism/met_436527_The_Flowering_Orchard.jpg` |
@@ -1277,6 +1502,12 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 5 (C) | 5.3 | Toulouse-Lautrec, scene from La Belle Hélène | Very light lithograph sketch of stage performers on cream paper | creativity-and-arts | `art/post-impressionism/met_333853_A_Scene_from_Offenbach_s_La_Belle_H_l_ne.jpg` |
 | 4.5 (C) | 4.7 | Toulouse-Lautrec, frontispiece Yvette Guilbert | Faint sketch and signature on a mostly empty page | creativity-and-arts | `art/post-impressionism/met_333800_Frontispiece_Yvette_Guilbert_before_the_Prompter_s_Box.jpg` |
 | 4.5 (C) | 4.0 | Toulouse-Lautrec, Marcelle Lender and Eva Lavallière | Very faint pencil-like lithograph on cream paper | creativity-and-arts | `art/post-impressionism/met_333854_Marcelle_Lender_and_Eva_Lavalli_re_in_a_Revue_at_the_Vari_t_s.jpg` |
+
+### art/post-impressionism/seascape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.8 | Prendergast, Inlet with Sailboat, Maine | Schooner in a blue inlet beyond green round trees and white shore; fresh flat colours | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/post-impressionism/si_saam_ld1_1643381040022_1643381053225_0_Inlet_with_Sailboat_Maine.jpg` |
 
 ### art/post-impressionism/still-life
 
@@ -1418,6 +1649,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 8 (A) | 7.9 | Ryder, Pegasus Departing | White winged horse rising from foam-like clouds with figures; mythic Greek subject, thick surface | creativity-and-arts, teamwork-and-community, heritage-and-tradition | `art/symbolism/si_saam_ld1_1643381040022_1643381054061_1_Pegasus_Departing.jpg` |
 | 6.5 (B) | 5.3 | Hodler, The Dream of the Shepherd | Tall panel with a kneeling figure above a pale landscape and standing nudes, nudity | creativity-and-arts | `art/symbolism/met_634108_The_Dream_of_the_Shepherd_Der_Traum_des_Hirten.jpg` |
 
 ### art/symbolism/flower-painting
@@ -1456,6 +1688,9 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 8.5 (A) | 7.4 | Ryder, Under a Cloud | Sailboat tilting beneath a dark cloud with a pale moon, tonal sea in ochre and black | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/symbolism/met_11974_Under_a_Cloud.jpg` |
 | 8.5 (A) | 6.6 | Ryder, Moonlight Marine | Two sail boats against a moon and clouds, dark blue-green night palette | creativity-and-arts, freedom-and-ambition, wisdom-and-learning | `art/symbolism/met_11979_Moonlight_Marine.jpg` |
+| 8.5 (A) | 6.9 | Ryder, Moonlight (The Lonely Ship) | Dark sea with small boat under a pale moon and black cloud streaks; strongly graphic night scene | creativity-and-arts, trade-and-value, freedom-and-ambition | `art/symbolism/si_saam_ld1_1643381040022_1643381054056_1_Moonlight.jpg` |
+| 7 (B) | 3.6 | Ryder, King Cophetua and the Beggar Maid | Dark scene of rider and white-clad maid in a gorge at night; legend subject, low light | creativity-and-arts, wisdom-and-learning, teamwork-and-community | `art/symbolism/si_saam_ld1_1643381040022_1643381054054_0_King_Cophetua_and_the_Beggar_Maid.jpg` |
+| 7 (B) | 4.0 | Ryder, The Lorelei | Moon over dark crag valley, sparse detail, very dark | creativity-and-arts, wisdom-and-learning | `art/symbolism/si_saam_ld1_1643381040022_1643381067947_0_The_Lorelei.jpg` |
 | 6 (B) | 6.4 | Figure reading at a table in an interior at night | Very dark charcoal interior with a faint lamp-lit reader and orange table glow | creativity-and-arts, wisdom-and-learning, dialogue-and-collaboration | `art/symbolism/met_406969_Figure_Reading_at_a_Table_in_an_Interior_at_Night.jpg` |
 
 ### art/symbolism/portrait
@@ -1479,6 +1714,13 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 6 (B) | 3.6 | Ryder, The Smugglers' Cove | Extremely wide dark panel with a wrecked boat and hut at a golden horizon | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/symbolism/met_11980_The_Smugglers_Cove.jpg` |
+
+### art/symbolism/stormscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.6 | Ryder, Flying Dutchman | Ghost ship on churning sea under glowing cloud-lit moon; dramatic, thick impasto | **risk-management / market-conditions** (storm-conditions) | `art/symbolism/si_saam_ld1_1643381040022_1643381054050_0_Flying_Dutchman.jpg` |
+| 8 (A) | 6.8 | Ryder, Jonah | Swirling stormy sea with rocky shoreline and moonlit sky; turbulent textures | **risk-management / market-conditions** (storm-conditions) | `art/symbolism/si_saam_ld1_1643381040022_1643381054053_0_Jonah.jpg` |
 
 ### art/symbolism/study
 
@@ -1505,6 +1747,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 7.5 (B) | 6.1 | Hokusai, Lady Holding a Cat | Single-line ink drawing of seated woman cuddling a cat; very graceful | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184767_0_Lady_Holding_a_Cat.jpg` |
+| 7.5 (B) | 6.2 | Hokusai, Swimming Carp | Two carp drawn in large bold ink lines with scale texture on light paper; graphic and decorative | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184901_0_Swimming_carp.jpg` |
+| 7 (B) | 6.2 | Hokusai, The Lion Dance | Fine ink line figures of lion dancers in costume; pale paper, delicate | creativity-and-arts, teamwork-and-community | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184752_0_The_Lion_Dance.jpg` |
+| 7 (B) | 6.2 | Hokusai, Travelers | Ink sketch of a traveller bending forward with shield and staff; delicate lines | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184779_0_Travelers.jpg` |
 | 5 (C) | 7.4 | Album of sketches by Hokusai and disciples | Mounted sketch of a standing sage and fragmentary drawings on a folded album page | creativity-and-arts | `art/ukiyo-e/met_40011_Album_of_Sketches_by_Katsushika_Hokusai_and_His_Disciples.jpg` |
 
 ### art/ukiyo-e/interior
@@ -1529,6 +1775,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8 (A) | 5.8 | Hiroshige, Eight Views, Bay with pines | Pines on a shore, sail boats and orange horizon glow, poem cartouche | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_36511_Otomo_Kihan.jpg` |
 | 8 (A) | 6.1 | Hokusai, Evening Glow at Jungai | Round wooded promontory with boats at sunset in orange-green hues | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/met_49939_Evening_Glow_at_Jungai_Jungai_sekish_from_the_series_Eight_Views_of_th.jpg` |
 | 7.5 (B) | 6.5 | Hokusai, Autumn Sky at Chōkō | Long causeway bridge with boat and blue sky; scan scale bar at the bottom | creativity-and-arts, sustainability-and-nature, trade-and-value | `art/ukiyo-e/met_49940_Autumn_Sky_at_Ch_k_Ch_k_sh_sei_from_the_series_Eight_Views_of_the_Ry_k.jpg` |
+| 7.5 (B) | 5.2 | Hokusai, Country Scenes and Mount Fuji | Six-panel screen with Fuji and travellers in pastel land, pine-framed | creativity-and-arts, sustainability-and-nature, freedom-and-ambition | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184015_0_Country_scenes_and_Mount_Fuji_one_of_a_p.jpg` |
 | 6 (B) | 5.2 | Hiroshige, View of Azuma Wood | Very wide pale print of a distant shoreline with wooded islands, faint colour | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/met_36524_View_of_Azuma_Wood.jpg` |
 
 ### art/ukiyo-e/nocturne
@@ -1547,6 +1794,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8 (A) | 4.5 | Hokusai, Buddha's Hand Citron | Bright yellow finger citron on grey-green ground, precise fruit study | creativity-and-arts | `art/ukiyo-e/met_48882_Buddha_s_Hand_Citron_Busshukan.jpg` |
 | 7.5 (B) | 5.3 | Hokusai, Gamecocks (hanging scroll) | Two fighting cocks with blue-black and red plumage over bamboo, silk ground and brocade mount | creativity-and-arts | `art/ukiyo-e/met_45816_Gamecocks.jpg` |
 | 7.5 (B) | 5.0 | Hokusai, Wild Geese and Water | Ducks on whitecap waves and geese in flight on a horizontal scroll, silk tones | creativity-and-arts, resilience-and-endurance | `art/ukiyo-e/met_48880_Wild_Geese_and_Water.jpg` |
+| 7.5 (B) | 2.8 | Hokusai, Goose | Loose brush sketch of a grey goose with orange feet on warm paper; bold simple strokes | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184747_0_Goose.jpg` |
+| 7 (B) | 3.5 | Hokusai, Young Crow and Maple Leaves | Fan painting of a young crow with red maple leaves on pale paper; elegant ink on fan shape | creativity-and-arts, wisdom-and-learning | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390183153_0_Young_crow_and_maple_leaves.jpg` |
+| 7 (B) | 3.2 | Hokusai, Thunder God | Hanging scroll in mount with dark red thunder god in swirling cloud; thin vertical, mount dominant | creativity-and-arts, innovation-and-curiosity | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390183699_0_Thunder_god.jpg` |
+| 7 (B) | 4.8 | Hokusai, Boy Fishing from the Limb of a Tree | Tall hanging scroll of a boy fishing on a branch over water; elegant but narrow | creativity-and-arts, sustainability-and-nature | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184179_0_Boy_fishing_from_the_limb_of_a_tree.jpg` |
 | 6.5 (B) | 5.8 | Hokusai, Red Zhong Kui the Demon Queller | Red-ink bearded demon-queller on a gold brocade mount, tall scroll | creativity-and-arts | `art/ukiyo-e/met_45818_Red_Zhong_Kui_the_Demon_Queller.jpg` |
 | 6.5 (B) | 6.0 | Hokusai, In Front of a Shop (snow) | Snow-covered shopfront and figures on a tall scroll, muted tones | creativity-and-arts, trade-and-value, teamwork-and-community | `art/ukiyo-e/met_48878_In_Front_of_a_Shop.jpg` |
 | 6 (B) | 6.0 | Guan Yu, Chinese God of War (hanging scroll) | Tall narrow scroll of a red-faced warrior, faint and mostly mounting | creativity-and-arts | `art/ukiyo-e/met_45813_Guan_Yu_Chinese_God_of_War.jpg` |
@@ -1556,6 +1807,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 7.3 | Hokusai, Shōki the Demon Queller | Demon-queller with red cloth on a tall scroll with brocade | creativity-and-arts | `art/ukiyo-e/met_48885_Sh_ki_the_Demon_Queller.jpg` |
 | 5.5 (C) | 6.3 | Hokusai, Drunken Asaina (fan mounted as scroll) | Small fan painting of a sleeping figure on a wide mounting | creativity-and-arts | `art/ukiyo-e/met_44634_Drunken_Asaina.jpg` |
 | 5.5 (C) | 5.7 | Hokusai, Black Shōki the Demon Queller | Dark ink figure on a very narrow scroll, mostly mounting | creativity-and-arts | `art/ukiyo-e/met_45819_Black_Sh_ki_the_Demon_Queller.jpg` |
+| 5.5 (C) | 2.5 | Hokusai, Flying Cuckoo (mounted scroll) | Fan painting mounted on a hanging scroll; subject tiny in the mount | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184718_0_Flying_Cuckoo.jpg` |
+| 5.5 (C) | 2.9 | Hokusai, Descending Dragon (mounted scroll) | Narrow dark dragon ink in a tall hanging scroll with rollers; subject small | creativity-and-arts | `art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184720_0_Descending_dragon.jpg` |
 | 4.5 (C) | 4.8 | Hokusai, Kingfisher and Bulrushes | Extremely narrow scroll with a tiny bird, nearly all mount | creativity-and-arts, leadership-and-vision | `art/ukiyo-e/met_48883_Kingfisher_and_Bulrushes.jpg` |
 
 ### art/ukiyo-e/rain-scene
@@ -1593,6 +1846,274 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9.5 (A) | 5.0 | Hokusai, Storm below Mount Fuji | Dark base of Fuji with red lightning below a clear peak, thunderstorm beneath calm summit | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36492_Storm_below_Mount_Fuji_Sanka_no_haku_u_from_the_series_Thirty_six_View.jpg` |
 | 9 (A) | 8.0 | Hokusai, Ejiri in Suruga Province (windy field) | Travellers struggling in strong wind as papers and hats fly over rice fields, Fuji small in distance | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg` |
+
+## conflict / american-civil-war
+
+
+### conflict/american-civil-war/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 5.5 (C) | 2.7 | Soldier with Sword and Pipe (1862 sketch) | Pencil line drawing of a standing soldier with pipe; light sketch | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-civil-war/si_chndm_ld1_1643399887910_1643399892888_0_Soldier_with_Sword_and_Pipe.jpg` |
+
+### conflict/american-civil-war/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.4 | Military Telegraphic Corps, Army of the Potomac | Large group of telegraph workers with a pole-climber and reel wagon in an open field; lively documentary scene, caption at bottom | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_259609_Military_Telegraphic_Corps_Army_of_the_P.jpg` |
+| 8 (A) | 6.8 | Army Wagons and Transports, City Point, Virginia | Panorama of a crowded river harbour with transport ships and warehouse roofs; very rich detail | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_268291_Army_Wagons_and_Transports_City_Point_Vi.jpg` |
+| 7.5 (B) | 8.5 | Military Railroad Camp, City Point, Virginia | Wall tents on a wooded slope with soldiers and a tethered horse; well-composed | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_268240_Military_Railroad_Camp_City_Point_Virgin.jpg` |
+| 7.5 (B) | 4.6 | Cannon, Fortress Monroe | Large iron cannon on its carriage with two soldiers; high-resolution print | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_286441_Cannon_Fortress_Monroe.jpg` |
+| 7.5 (B) | 8.6 | Civil War View: Camp Buildings | Wooden huts and tents in a bare yard among tall trees; sharp 1860s albumen print | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_711640_Civil_War_View.jpg` |
+| 7.5 (B) | 9.6 | Civil War View: Pine Camp | Tents and pines along a dirt road with soldiers; peaceful encampment | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_711644_Civil_War_View.jpg` |
+| 7 (B) | 7.0 | Civil War Camp Scene: Company Kitchen | Log cookhouse with soldiers, barrels and cut timber; clear albumen print | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2012649042_Civil_War_camp_scene_showing_company_kit.jpg` |
+| 7 (B) | 6.6 | Antietam, Md.: Antietam Bridge on the Sharpsburg-Boonsboro Road | Three-arch stone bridge over a rocky creek, trees beyond; strong composition, glass-plate borders | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2018666236_Antietam_Md_Antietam_Bridge_on_the_Sharp.jpg` |
+| 7 (B) | 6.3 | Antietam, Md.: Another View of Antietam Bridge | Bridge reflecting in the creek among meadows; clean tonal range, glass plate borders | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2018666237_Antietam_Md_Another_view_of_Antietam_bri.jpg` |
+| 7 (B) | 7.0 | Army Wagons and Forge, City Point, Virginia | Parked supply wagons and forge cart in a camp yard; clean tones, logistics theme | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_268066_Army_Wagons_and_Forge_City_Point_Virgini.jpg` |
+| 7 (B) | 7.0 | Headquarters, 10th Army Corps, Hatcher's Farm | Tall flagpole in a dirt yard flanked by horses and wooden huts | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/met_268145_Headquarters_10th_Army_Corps_Hatcher_s_F.jpg` |
+| 7 (B) | 6.4 | Grand Army Review, Washington, D.C. | Troops on parade past a tall building with US flag; high resolution | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/met_285846_Grand_Army_Review_Washington_D_C.jpg` |
+| 7 (B) | 8.4 | Civil War View: Brick Building | Four-storey brick building on a dirt street with troops; documentary townscape | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/met_711642_Civil_War_View.jpg` |
+| 7 (B) | 6.7 | Trestle Work (No. 1) on City Point and Army Rail Road | Long wooden trestle across flooded land with trees; captioned mount | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_830957_Trestle_Work_No_1_on_City_Point_Army_Rai.jpg` |
+| 6.5 (B) | 5.0 | Brady's Incidents of the War: Fort Richardson | Cannon battery and soldiers behind earth parapet, mounted print | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2011647354_Brady_s_incidents_of_the_war_Fort_Richar.jpg` |
+| 6.5 (B) | 4.6 | Brady's Incidents of the War: Camp, Fort Richardson | Camp with US flag over parapet and tents, wide print on card | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2011647355_Brady_s_incidents_of_the_war_Fort_Richar.jpg` |
+| 6.5 (B) | 4.1 | Lincoln's Gettysburg Address, Gettysburg | Dense crowd at the 1863 dedication; grainy, historic documentary view | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/loc_2012648250_Lincoln_s_Gettysburg_Address_Gettysburg.jpg` |
+| 6.5 (B) | 6.7 | Grand Army Review, Pennsylvania Avenue, Washington | Infantry marching down a tree-lined avenue, May 1865; soft and hazy | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/met_283204_Grand_Army_Review_Pennsylvania_Avenue_Wa.jpg` |
+| 6.5 (B) | 4.3 | Fortifications, Manassas (Incidents of the War) | Earthworks and soldiers on a pale plain, mounted print with caption | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_286099_Fortifications_Manassas.jpg` |
+| 6 (B) | 5.9 | Antietam Bridge, Maryland (albumen print) | Stone bridge over Antietam Creek, 1862, photographed on an album page with margin | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2002713092_Antietam_bridge_Maryland.jpg` |
+| 6 (B) | 5.2 | Camp at Gettysburg (1913 reunion) | Rows of white tents on a hillside, seen from above; made for the 1913 veterans reunion, black plate border | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2014693853_Camp_Gettysburg.jpg` |
+| 6 (B) | 6.1 | Bull Run, Va.: View of the Battlefield | Open field with split-rail fence in the foreground, 1862; bleak and quiet, plate edges visible | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2018666113_Bull_Run_Va_View_of_the_battlefield.jpg` |
+| 6 (B) | 3.9 | Catalogue of Relics from Gettysburg Battlefield | Cabinet display of shells, canteens and bullets in a glass-front case; cabinet card | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2019633430_Catalogue_of_relics_from_Gettysburg_batt.jpg` |
+| 5.5 (C) | 7.4 | Parapet, Fort Sumter (stereograph) | Stereo pair of a sloped brick parapet with cannon; two small half-frames | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2005677486_Parapet_Fort_Sumter.jpg` |
+| 5.5 (C) | 5.8 | The Original Monitor after Her Fight (stereograph) | Stereo pair of the Monitor turret with crew; small halves, captioned | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2011660498_The_original_Monitor_after_her_fight_wit.jpg` |
+| 5.5 (C) | 5.1 | Camp at Gettysburg (1913 reunion, 2) | Tents on a grassy field under pale sky, plate edges visible; near duplicate of #1 | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2014693854_Camp_Gettysburg.jpg` |
+| 5 (C) | 7.0 | Parapet, Fort Sumter (stereograph, 2) | Stereo pair of damaged fort wall with rubble; near duplicate of #11 | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2005677489_Parapet_Fort_Sumter.jpg` |
+| 5 (C) | 6.8 | Fort Sumter Celebration | Stereo pair of crowd and flagpole at a ceremony, 1865; small halves | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2009631337_Fort_Sumter_celebration.jpg` |
+| 5 (C) | 5.2 | Bodies of Soldiers on a Battlefield (stereograph) | Stereo pair showing dead on open ground; sensitive casualties content, small halves | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/loc_2025167166_Bodies_of_soldiers_on_a_battlefield_duri.jpg` |
+
+### conflict/american-civil-war/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.4 | Civil War Zouave Soldier in Charging Pose | Hand-coloured portrait of a Zouave in red trousers and fez charging with bayonet, among trees; vivid colour, oval format | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/met_857550_Civil_War_Zouave_Soldier_in_Charging_Pos.jpg` |
+| 7.5 (B) | 8.0 | Union Cavalry Officer Displaying Sword (tintype) | Seated officer with sword and hat in a gilt oval, red velvet case; hand-tinted details | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/met_301943_Union_Cavalry_Officer_Displaying_Sword_H.jpg` |
+| 7 (B) | 6.9 | Union Soldier with Rifle and Canteen (tintype) | Standing soldier in gilt oval mat inside a dark hinged case; small subject, charming period object | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/met_299308_Civil_War_Union_Soldier_with_Rifle_and_C.jpg` |
+| 6.5 (B) | 8.4 | Union Soldiers Sitting on Bench, Playing Cards (tintype) | Two soldiers at cards in a case with orange velvet; casual, small subject | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_301937_Union_Soldiers_Sitting_on_Bench_Playing_.jpg` |
+| 6 (B) | 5.9 | Pennsylvania Zouave Soldiers in Field (tintype) | Soldiers with rifle in outdoor backdrop within green velvet case; faint subject | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_301953_Pennsylvania_Zouave_Soldiers_in_Field.jpg` |
+| 6 (B) | 4.6 | Union Civil War General (tintype) | Standing general in elaborate uniform in a small frame on black; tiny subject | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/met_831006_Union_Civil_War_General_Standing_in_Stud.jpg` |
+| 6 (B) | 7.8 | Six Union Soldiers in Studio (tintype) | Group of six soldiers in a gilt oval, purple velvet case; small | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/met_831007_Six_Union_Civil_War_Soldiers_in_Studio.jpg` |
+| 5 (C) | 4.4 | Civil War Veteran and WWI Soldier | Studio cabinet card of an old and a young soldier seated together; low drama, generational link | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2017659668_Unidentified_Civil_War_veteran_and_unide.jpg` |
+| 5 (C) | 2.9 | Civil War Veteran and WWI Soldier (2) | Studio print of two uniformed men on a mount; near duplicate of #4 | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2018652935_Unidentified_Civil_War_veteran_and_unide.jpg` |
+
+### conflict/american-civil-war/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.8 | Homer, The Army of the Potomac: A Sharpshooter on Picket Duty | Sharpshooter perched in a pine aiming a scoped rifle; strong diagonal composition, engraved | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062935_0_The_Army_of_the_Potomac_A_Sharpshooter_o.jpg` |
+| 7.5 (B) | 6.8 | The Union Cavalry and Artillery Starting in Pursuit (Homer print) | Wide wood-engraving of galloping cavalry and tents in open field; dynamic composition | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062932_0_The_Union_Cavalry_and_Artillery_Starting.jpg` |
+| 7.5 (B) | 7.6 | Homer, Winter Quarters in Camp | Soldiers around a blazing hearth in a log hut; strong light-dark contrast | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062937_1_Winter_quarters_in_Camp_The_inside_of_a_.jpg` |
+| 7 (B) | 7.5 | Sherman's March to the Sea (engraving) | Dramatic engraving of troops and generals on horseback amid smoke and railway destruction | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/loc_2003679761_Sherman_s_march_to_the_sea.jpg` |
+| 7 (B) | 6.7 | The Monitors and the Merrimac (colour illustration) | Colour book plate of ironclads firing amid heavy smoke, Hampton Roads | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2011649125_The_monitors_and_the_Merrimac.jpg` |
+| 7 (B) | 7.1 | Filling Cartridges at the U.S. Arsenal (Harper's Weekly) | Cover showing workers filling cartridges in an arsenal hall, rifles above; busy and detailed | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062910_0_Filling_Cartridges_at_the_United_States_.jpg` |
+| 7 (B) | 6.6 | Our Army before Yorktown, Virginia (Harper's Weekly) | Multi-panel engraved page of marching columns, camps and fortifications; busy but informative | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062984_1_Our_Army_before_Yorktown_Virginia_from_H.jpg` |
+| 7 (B) | 6.7 | Homer, News from the War | Oval vignette composition of letters, family and soldiers; many small scenes | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062985_0_News_from_the_War_from_Harper_s_Weekly_J.jpg` |
+| 7 (B) | 6.8 | Homer, Our Women and the War | Women nursing and writing letters in a hospital; vignette style engraving | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062987_1_Our_Women_and_the_War_from_Harper_s_Week.jpg` |
+| 6.5 (B) | 5.5 | Sherman's March to the Sea (engraving, 1883 print) | Similar composition to the c1868 engraving; near-duplicate, with title caption below | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/loc_96512373_Sherman_s_march_to_the_sea.jpg` |
+| 6.5 (B) | 6.6 | The Seceding South Carolina Delegation (Harper's Weekly) | Magazine cover with eight engraved portrait heads; masthead and text, 1860 | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062904_0_The_Seceding_South_Carolina_Delegation_f.jpg` |
+| 6.5 (B) | 6.5 | The Seceding Mississippi Delegation (Harper's Weekly) | Cover with engraved portraits of seven delegates under masthead; text-heavy | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062906_0_The_Seceding_Mississippi_Delegation_in_C.jpg` |
+| 6 (B) | 5.7 | Merrimac and Monitor (painting reproduction) | Smoke and spray in an ironclad clash, photographed in a framed mat with damaged corners | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-civil-war/loc_2016817261_Merrimac_Monitor.jpg` |
+
+## conflict / american-revolution
+
+
+### conflict/american-revolution/medal
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.9 | Libertas Americana (Franklin medal, 1782) | Bronze medal with flowing-haired Liberty profile and Phrygian cap; high detail, round on white | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/american-revolution/si_nmah_ld1_1643398986850_1643398996684_0_Libertas_Americana_France_1782_3_Origina.jpg` |
+| 8 (A) | 5.6 | Fleury at Stony Point (medal) | Bronze medal of a Roman-armoured warrior stepping over fallen; Latin legend, sharp relief | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/american-revolution/si_nmah_ld1_1643398986850_1643399003640_0_Francois_Louis_Teissedre_de_Fleury_at_St.jpg` |
+| 8 (A) | 5.2 | George Washington Before Boston (medal, obverse) | Bronze Washington profile with Latin inscription; crisp relief | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094326_1_George_Washington_Before_Boston_United_S.jpg` |
+| 8 (A) | 5.4 | William Washington at the Cowpens (medal) | Cavalryman charging with winged Victory above and fallen below; dynamic bronze relief | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/si_nmah_ld1_1643399207586_1643399220849_0_William_Washington_at_the_Cowpens_France.jpg` |
+| 8 (A) | 4.1 | Horatio Gates at Saratoga (medal) | Red-bronze Gates bust with Latin inscription; crisp, strong colour | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/si_nmah_ld1_1643399414441_1643399455952_0_Horatio_Gates_at_Saratoga_United_States_.jpg` |
+| 7.5 (B) | 5.0 | John Stewart at Stony Point (medal) | Silvery medal with soldier presenting a palm branch; Latin inscription | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/american-revolution/si_nmah_ld1_1643398986850_1643398998800_0_John_Stewart_at_Stony_Point_United_State.jpg` |
+| 7.5 (B) | 5.0 | George Washington Before Boston (medal, obverse variant) | Golden bronze Washington profile; near-duplicate of #13 | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094327_0_George_Washington_Before_Boston_United_S.jpg` |
+| 7.5 (B) | 5.1 | William Washington at the Cowpens (medal, variant) | Second striking of same medal; near-duplicate of #15 | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/si_nmah_ld1_1643399207586_1643399258469_0_William_Washington_at_the_Cowpens_France.jpg` |
+
+### conflict/american-revolution/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.4 | Homer, The Battle of Bunker Hill: Watching the Fight from Copp's Hill | Spectators on a rooftop watching the distant battle; atmospheric engraving | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062974_1_The_Battle_of_Bunker_Hill_Watching_the_F.jpg` |
+| 7.5 (B) | 5.4 | The Battle at Bunker's Hill (c.1875 lithograph) | Burning town and ships firing, redcoats advancing; pale tinted lithograph with mat and caption | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/american-revolution/loc_2006691566_The_Battle_at_Bunker_s_Hill.jpg` |
+| 7 (B) | 5.3 | Battle of Bunker Hill (painting reproduction) | Dramatic black-and-white copy of Trumbull-style death of Warren scene, plate border visible | risk-awareness-and-resilience, resilience-and-endurance | `conflict/american-revolution/loc_2016819272_Battle_of_Bunker_Hill.jpg` |
+| 6.5 (B) | 2.6 | Battle of the Brandywine (1898 illustration) | Lines of soldiers firing, officers on horse; halftone illustration, small | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/american-revolution/loc_90713897_Battle_of_the_Brandywine.jpg` |
+
+## conflict / ancient-and-mythic-battles
+
+
+### conflict/ancient-and-mythic-battles/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 4.5 (C) | 6.6 | Siege of Lanka: Rama and Lakshmana Overwhelmed by Arrows (underdrawing) | Faint outline of crowded monkey army; hard to read | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/ancient-and-mythic-battles/met_37950_Rama_and_Lakshmana_Overwhelmed_by_Arrows.jpg` |
+
+### conflict/ancient-and-mythic-battles/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.2 | Siege of Lanka: Angada Steals Ravana's Crown | Miniature with leaping monkey warriors over a yellow palace wall; rich colour and action | risk-awareness-and-resilience, resilience-and-endurance, heritage-and-tradition | `conflict/ancient-and-mythic-battles/met_37948_The_Monkey_Leader_Angada_Steals_Ravana_s.jpg` |
+| 8 (A) | 7.4 | Siege of Lanka: Rama Releases the Demon Spies | Indian miniature, vivid yellow fortress and green hills with figures, red border; flat saturated colour | risk-awareness-and-resilience, resilience-and-endurance, heritage-and-tradition | `conflict/ancient-and-mythic-battles/met_37947_Rama_Releases_the_Demon_Spies_Shuka_and_.jpg` |
+
+### conflict/ancient-and-mythic-battles/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.4 | Battle Before Troy (engraving) | Huge crowded engraving of chariots, horses and warriors before city walls; very detailed Renaissance battle | risk-awareness-and-resilience, resilience-and-endurance, heritage-and-tradition | `conflict/ancient-and-mythic-battles/met_336829_Battle_Before_Troy.jpg` |
+| 8.5 (A) | 8.9 | Battle of Lapiths and Centaurs (1623 engraving) | Chaotic furious melee of centaurs and Lapiths; dense and dramatic, Greek myth subject | risk-awareness-and-resilience, resilience-and-endurance, heritage-and-tradition | `conflict/ancient-and-mythic-battles/met_362044_Battle_of_Lapiths_and_Centaurs.jpg` |
+| 8 (A) | 7.4 | Battle of Amazons (1547 engraving) | Frieze of fighting Amazons and fallen warriors, horses at right; Greek myth subject | risk-awareness-and-resilience, resilience-and-endurance, heritage-and-tradition | `conflict/ancient-and-mythic-battles/met_337633_Battle_of_Amazons.jpg` |
+
+## conflict / early-modern-warfare
+
+
+### conflict/early-modern-warfare/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.0 | Louis XIV at the Siege of Douai | Grey wash view of tents and a mounted royal party before a distant city; elegant and clear | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_347501_Louis_XIV_at_the_Siege_of_Douai_Seen_fro.jpg` |
+| 6 (B) | 6.6 | Copley, Study for The Siege of Gibraltar: The Wrecked Longboat | Light pencil study of figures in a capsized boat; photographed on white | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_10547_Study_for_The_Siege_of_Gibraltar_The_Wre.jpg` |
+| 5.5 (C) | 5.1 | Copley, Study for The Siege of Gibraltar: Three Figures | Faint blue-paper pencil study of three reclining figures with grid; faint | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_13362_Study_for_The_Siege_of_Gibraltar_Three_F.jpg` |
+
+### conflict/early-modern-warfare/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Battle Scene (1671) | Cavalry clash below a round tower under heavy storm sky; atmospheric, dark browns | risk-awareness-and-resilience, resilience-and-endurance | `conflict/early-modern-warfare/met_436890_Battle_Scene.jpg` |
+| 8 (A) | 4.4 | A Cavalry Engagement | Mounted soldiers in a sharp skirmish beneath large trees and a bright cloudy sky; vivid | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/early-modern-warfare/met_437074_A_Cavalry_Engagement.jpg` |
+| 8 (A) | 8.1 | Soldiers Bivouacking | Soldiers resting under big tree beside horses and tents, wide landscape with golden foliage; detailed | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/early-modern-warfare/met_437697_Soldiers_Bivouacking.jpg` |
+| 7 (B) | 5.1 | The Battle of Vercellae | Dark dynamic melee of Romans and Cimbri with banners; dark and damaged corner | risk-awareness-and-resilience, resilience-and-endurance | `conflict/early-modern-warfare/met_437794_The_Battle_of_Vercellae.jpg` |
+
+### conflict/early-modern-warfare/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.2 | Naval Battle (17th century) | Etching of sailing warships exchanging fire among clouds of smoke; clean and sharp | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_381311_Naval_Battle.jpg` |
+| 7.5 (B) | 7.7 | The Siege of a Fortress | Wide panoramic etching of troops and a bastion fort; very detailed | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_387590_The_Siege_of_a_Fortress.jpg` |
+| 7.5 (B) | 8.0 | Grand'Garde (Souvenir of the Siege of Paris) | Etching of a hooded soldier on guard duty in snow near a gate; strong atmosphere | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_395419_Grand_Garde_Souvenir_of_the_Siege_of_Par.jpg` |
+| 7.5 (B) | 8.9 | Battle in a Burning City | Dense engraved street fight at a tower gate with a crocodile in foreground; dramatic | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_692122_Battle_in_a_Burning_City.jpg` |
+| 7 (B) | 8.1 | Siege of Saint-Omer (1638 map-view) | Large engraved plan of siege lines with legend key and figures; stained but highly detailed | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_381716_Siege_of_Saint_Omer.jpg` |
+| 7 (B) | 8.2 | The Battle of Antioch | Engraved clash of cavalry and infantry with ships at left; busy and sharp | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/early-modern-warfare/met_819342_The_Battle_of_Antioch.jpg` |
+
+## conflict / franco-prussian-war
+
+
+### conflict/franco-prussian-war/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.7 | Daumier, Dismayed with Her Legacy (L'Album du Siège, 1871) | Draped figure of France standing among corpses beneath the year 1871; stark, iconic | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/franco-prussian-war/met_351271_Dismayed_with_her_legacy_published_in_L_.jpg` |
+| 8 (A) | 7.8 | Daumier, Poor France! The Trunk Is Blasted but the Roots Hold | Blasted tree trunk against stormy sky as symbol of France; strong lithograph | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/franco-prussian-war/met_383994_Poor_France_The_trunk_is_blasted_but_the.jpg` |
+| 7.5 (B) | 7.7 | Daumier, The Empire Means Peace | Ruined burning house under smoke, caption below; bleak lithograph | risk-awareness-and-resilience, resilience-and-endurance, trust-and-stability | `conflict/franco-prussian-war/met_757189_The_Empire_means_Peace_from_News_of_the_.jpg` |
+
+## conflict / peninsular-war-and-napoleon
+
+
+### conflict/peninsular-war-and-napoleon/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.1 | Napoleon Defeating the Mamelukes at the Battle of the Pyramids | Hand-coloured print of palms, smoke and cavalry clash with distant pyramids; lively colour | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/loc_2013646791_Napoleon_defeating_the_Mamelukes_at_the_.jpg` |
+| 7 (B) | 6.7 | Surrender of Napoleon III, Sedan, 1870 | Lithograph of Napoleon III shaking hands with Prussian commanders beside a balcony, battle smoke behind; German caption | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/loc_2006680103_Surrender_of_Napoleon_III_on_Sepr_2d_187.jpg` |
+| 7 (B) | 7.5 | Napoleon at the Battle of the Pyramids | Dark mezzotint of Napoleon on horseback amid fallen horsemen; dramatic, worn edges | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/loc_2014645167_Napoleon_at_the_battle_of_the_pyramids_J.jpg` |
+| 7 (B) | 7.8 | Goya, Disasters of War, Plate 44 | Etching of a woman dragging a figure while others flee; muted tonal print | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_333964_Plate_44_from_The_Disasters_of_War_Los_D.jpg` |
+| 7 (B) | 7.8 | Goya, Disasters of War, Plate 30 | Collapsed building and bodies in rubble after bombardment; dense tonal etching | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_333967_Plate_30_from_The_Disasters_of_War_Los_D.jpg` |
+| 7 (B) | 7.8 | Goya, Disasters of War, Plate 15 | Blindfolded condemned man on a hillside with the dead; stark and symbolic | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_333977_Plate_15_from_The_Disasters_of_War_Los_D.jpg` |
+| 7 (B) | 7.9 | Goya, Disasters of War, Plate 36: Not in this case either | Hanged figure against a tree with watching soldiers; strong vertical composition | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_334470_Not_in_this_case_either_Tampoco_plate_36.jpg` |
+| 7 (B) | 7.9 | Goya, Disasters of War, Plate 3 | Man with axe among victims in violent struggle; warm sepia etching | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_371421_Plate_3_from_The_Disasters_of_War_Los_De.jpg` |
+| 7 (B) | 7.4 | Goya, Disasters of War, Plate 7 | Woman firing a cannon over fallen soldiers; defiant icon of resistance | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_380642_Plate_7_from_The_Disasters_of_War_Los_De.jpg` |
+| 7 (B) | 7.9 | Goya, Disasters of War, Plate 39 | Soldiers hanging victims from a tree; shocking and dynamic | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_381365_Plate_39_from_The_Disasters_of_War_Los_D.jpg` |
+| 7 (B) | 7.8 | Goya, Disasters of War, Plate 80 | Radiating burst of light and figures in dark clouds; abstract and symbolic | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_381420_Plate_80_from_The_Disasters_of_War_Los_D.jpg` |
+| 6.5 (B) | 7.7 | Goya, Disasters of War, Plate 13 | Figures huddled beneath an arch; light etching | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_333975_Plate_13_from_The_Disasters_of_War_Los_D.jpg` |
+| 6.5 (B) | 7.9 | Goya, Disasters of War, Plate 56: To the Cemetery | Bodies carried toward a wall; thin line work, pale | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_334161_Plate_56_To_the_cemetery_Al_cementerio_f.jpg` |
+| 6.5 (B) | 6.9 | Goya, Disasters of War, Plate 26 | Crowd huddled in dark shadow under a wall; deep tone etching | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_361851_Plate_26_from_The_Disasters_of_War_Los_D.jpg` |
+| 6.5 (B) | 6.3 | Goya, Disasters of War, Plate 48 | Woman at a wall with the dead on the ground; sparse light etching | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/peninsular-war-and-napoleon/met_381405_Plate_48_from_The_Disasters_of_War_Los_D.jpg` |
+
+## conflict / thirty-years-war
+
+
+### conflict/thirty-years-war/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.4 | Callot, Great Miseries of War, Plate 7: A Town Being Sacked | Etching of burning village and soldiers looting with caption verses; crisp fine line | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_397614_Plate_7_A_town_being_sacked_with_church_.jpg` |
+| 7.5 (B) | 6.7 | Callot, Little Miseries of War: Le Campement | Army camp under big tree, tents, wagon and soldiers; very fine detail | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420764_Le_Campement_The_Camp_plate_1_from_Les_P.jpg` |
+| 7.5 (B) | 7.0 | Callot, Little Miseries of War: The Strappado | Crowd around a tall gallows-like frame in a camp square; busy and sharp | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420786_L_Estrapade_The_Strappado_plate_10_from_.jpg` |
+| 7 (B) | 7.1 | Callot, Great Miseries of War, Frontispiece | Title cartouche with soldiers and trophies, text panel; decorative etching | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420753_Frontispiece_plate_1_from_Les_Mis_res_et.jpg` |
+| 7 (B) | 6.7 | Callot, Little Miseries of War: L'Attaque sur la Route | Highway robbery of travellers with hanged victim above; fine etching | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/thirty-years-war/met_420765_L_Attaque_sur_la_Route_estampe_appel_e_a.jpg` |
+| 7 (B) | 6.8 | Callot, Little Miseries of War: Pillage et Incendie d'un Village | Soldiers pillaging a burning village with church and wagon; clean detail | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420766_Pillage_et_Incendie_d_un_Village_Looting.jpg` |
+| 7 (B) | 6.7 | Callot, Little Miseries of War: Devastation of a Monastery | Soldiers storming a church, roof broken, crowd fleeing; fine etching with verse | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420767_D_vastation_d_un_Monast_re_Devastation_o.jpg` |
+| 7 (B) | 6.3 | Callot, Little Miseries of War: The Revenge of the Peasants | Peasants attacking soldiers in a village under trees; small figures, delicate | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420768_Le_Revanche_des_Paysans_The_Revenge_of_t.jpg` |
+| 7 (B) | 6.3 | Callot, Little Miseries of War: The Hospital | Ruined town street with sick and wounded on the ground; verse caption | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/thirty-years-war/met_420769_L_Hopital_The_Hospital_plate_6_from_Les_.jpg` |
+| 7 (B) | 7.1 | Callot, Little Miseries of War: Pilfering | Soldiers raiding a farmhouse under a tree; clean line | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/thirty-years-war/met_420790_La_Maraude_Pilfering_from_Les_Mis_res_et.jpg` |
+
+## conflict / world-war-i
+
+
+### conflict/world-war-i/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Billeting Village Near Neufchateau | Watercolour of hill-street French village with tile roofs; fresh colour, label strip at bottom | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965545_0_Billeting_Village_Near_Neufchateau.jpg` |
+| 8 (A) | 5.4 | The River at Neufchateau | Church and houses above a river with trees; calm and well composed, label strip | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965591_0_The_River_at_Neufch_teau.jpg` |
+| 7.5 (B) | 4.7 | Street in Neufchateau | Pastel watercolour of a narrow village street with shop sign; label strip | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965577_0_Street_in_Neufch_teau.jpg` |
+| 7.5 (B) | 6.4 | In the Argonne Forest | Charcoal drawing of shattered bare trees and craters in a battlefield forest; haunting, atmospheric | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965819_0_In_the_Argonne_Forest.jpg` |
+| 7.5 (B) | 7.1 | On the Gas Alert | Crowded charcoal scene of masked helmeted soldiers in a trench; dramatic grey tonality | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398966345_0_On_the_Gas_Alert.jpg` |
+| 7 (B) | 5.2 | Billeting Village Near Neufchateau: Farm | Watercolour of a battered farm house with broken roof; light, with label | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965550_0_Billeting_Village_Near_Neufchateau_Farm_.jpg` |
+| 7 (B) | 5.9 | Boche Plane Falling in No Man's Land | Crashing aircraft diving over a wrecked trench, grey wash; dramatic inverted composition | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965768_0_Boche_Plane_Falling_in_No_Man_s_Land_of_.jpg` |
+| 7 (B) | 6.9 | Barracks at Battalion Headquarters | Pen and wash drawing of earth-banked huts and tiny soldiers under a hill; clear | risk-awareness-and-resilience, resilience-and-endurance, leadership-and-vision | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965877_0_Barracks_at_Battalion_Headquarters_on_th.jpg` |
+| 7 (B) | 6.2 | German Dugouts, Cheppy | Ink drawing of a wooden-frame dugout and a trench wall with rubble; fine detail | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965909_0_German_Dugouts_Cheppy.jpg` |
+| 7 (B) | 4.8 | A Square in Neufmaisons | Watercolour of a village square with smoke, carts and soldiers; colour chart edge and caption in photo | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398966098_0_A_Square_in_Neufmaisons.jpg` |
+
+### conflict/world-war-i/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 3.0 | Helmet Frontpiece, Veteran Philadelphia (fire helmet) | Leather helmet front with VETERAN PHILADELPHIA lettering on a grey ground; museum object, not battle-related | risk-awareness-and-resilience, resilience-and-endurance | `conflict/world-war-i/si_nmah_ld1_1643399134763_1643399190597_0_Helmet_Frontpiece_Veteran_Philadelphia.jpg` |
+
+### conflict/world-war-i/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.6 | Russian Trenches (1915) | Line of Russian soldiers prone in grass aiming rifles in a long diagonal; clear dynamic composition, caption bar at top | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/loc_2014698625_Russian_trenches.jpg` |
+| 7 (B) | 5.2 | Naval Recruiting Office Decorated with WWI Posters | Office interior with recruiters, desks and posters on the wall; period documentary | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-i/loc_2016645643_Naval_recruiting_office_decorated_with_W.jpg` |
+| 6 (B) | 4.8 | San Diego: World War I Posters (1942 window display) | Shop window with Save Your Child and War Savings Stamps posters, negative number visible | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-i/loc_2017818268_San_Diego_California_World_War_I_posters.jpg` |
+| 6 (B) | 4.9 | San Diego: World War I Posters (1942, Liberty Loan) | Window with Third Liberty Loan and Boys and Girls posters; negative border | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-i/loc_2017818269_San_Diego_California_World_War_I_posters.jpg` |
+| 5.5 (C) | 5.1 | In the French Trenches (stereograph) | Stereo pair of a soldier in a trench; two small half-frames on grey card | risk-awareness-and-resilience, resilience-and-endurance | `conflict/world-war-i/loc_2023637089_In_the_French_trenches_European_War.jpg` |
+| 5.5 (C) | 5.1 | French Infantry Excavating for Trenches (stereograph) | Stereo pair of dug-out soldiers among bare trees; small halves | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/loc_2023637092_French_infantry_excavating_for_trenches_.jpg` |
+| 5.5 (C) | 7.5 | A French Departure Trench Just Before Zero Hour (stereograph) | Stereo pair of soldiers packed in a trench; small halves | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/loc_93511146_A_French_departure_trench_just_before_ze.jpg` |
+| 5.5 (C) | 6.3 | Three British Soldiers in Trench Under Fire (stereograph) | Stereo pair with shell burst behind sandbags; small halves | risk-awareness-and-resilience, resilience-and-endurance, teamwork-and-community | `conflict/world-war-i/loc_96505409_Three_British_soldiers_in_trench_under_f.jpg` |
+| 5 (C) | 5.0 | San Diego: World War I Posters (1942, third) | Window glimpses of posters with newspaper masthead; cropped | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-i/loc_2017818270_San_Diego_California_World_War_I_posters.jpg` |
+
+### conflict/world-war-i/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.1 | German Prisoner Type | Portrait head of bearded man in cap, light wash on blank paper; characterful | risk-awareness-and-resilience, resilience-and-endurance, craftsmanship-and-quality | `conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965563_0_German_Prisoner_Type.jpg` |
+
+### conflict/world-war-i/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.8 | Strike Two! Help Strike Out Military Autocracy (Liberty Bond poster, 1917) | Bold red/blue lettering with a Liberty Loan button in hand and cartoon kaiser; clear graphic poster | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_00652362_Strike_two_Help_strike_out_military_auto.jpg` |
+| 6.5 (B) | 5.9 | Can Vegetables, Fruit, and the Kaiser Too (WWI poster) | Orange food-garden poster with sword and canning jar; photographed with colour bars and black border | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2003652822_Can_vegetables_fruit_and_the_kaiser_too_.jpg` |
+| 6 (B) | 7.3 | An das deutsche Volk! (German WWI broadside) | Text-heavy German appeal with allegorical figure and eagle; colour bars, dark border | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2004666118_An_das_deutsche_Volk_Hellflammende_Entr_.jpg` |
+
+## conflict / world-war-ii
+
+
+### conflict/world-war-ii/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 5.8 | United We Are Strong, United We Will Win (1943) | Allied-flag artillery shells in orange-lit sky, bold slogan; photographed with border and colour bars | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg` |
 
 ## greek / 01_neolithic_early_bronze
 
@@ -2692,6 +3213,430 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 3 (C) | 6.7 | Living statue performer holding a rose, Annecy | Street performer in silver make-up and hat holding a red rose; not a plant or animal asset, unrelated to library themes | heritage-and-tradition | `plants/flowers/Homme_statue_214.jpg` |
+
+## legal / allegory-of-justice
+
+
+### legal/allegory-of-justice/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.7 | Cartoon for Mural of Minnesota State Capitol: Institute of Justice | Wide lunette in brown line of three enthroned women, central Justice with scales; sharp and decorative | integrity-and-ethics, trust-and-stability, creativity-and-arts | `legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044090_1_Cartoon_for_mural_of_Minnesota_State_Cap.jpg` |
+| 7.5 (B) | 4.9 | Fra Angelico-circle, Justice (c. 1440 drawing) | Seated Justice with sword in soft red chalk; delicate but faint | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_459466_Justice.jpg` |
+| 7.5 (B) | 3.5 | Study for Justice, Lunette in Hudson County Courthouse | Enthroned Justice with scales in a circular brown-tone drawing; strong symmetry | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399932973_1_Study_for_Justice_Lunette_in_Hudson_Coun.jpg` |
+| 7 (B) | 7.5 | Study for a Pendentive: Justice and Charity | Chalk study of two winged figures in a curved pendentive; light and sketchy | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_399873_Study_for_a_pendentive_depicting_Justice.jpg` |
+| 6.5 (B) | 4.0 | Parmigianino, Justice Holding Scales | Brown pen drawing of a draped standing figure with scales; delicate lines | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_340439_Justice_Holding_Scales.jpg` |
+| 6.5 (B) | 6.2 | Justice and Strength: Project for Two Octagonal Wall Paintings | Two grey-brown wash octagon designs with robed female figures; light, small subject | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399889279_2_Justice_and_Strength_Project_for_Two_Oct.jpg` |
+| 6 (B) | 6.3 | Fortitude and Justice (drawing) | Pale sepia sketch of floating virtue figures; faint and diffuse | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_337937_Fortitude_and_Justice.jpg` |
+| 5 (C) | 4.3 | Vaulted Panel Design, Allegory of Justice (Quirinale) | Tiny trapezoid design with three medallions on blank paper; small subject | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399909135_0_Vaulted_Panel_Design_Allegory_of_Justice.jpg` |
+| 5 (C) | 2.6 | The Common Law, Study for Left Panel of The Reign of Law | Faint pencil figure sketches in a gold frame on a blue-grey mat | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399930869_1_The_Common_Law_Study_for_Left_Panel_of_T.jpg` |
+
+### legal/allegory-of-justice/medal
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 3.3 | The Triumph of Virtues: Justice, Peace and Abundance | Silvery relief plaque of a lion-drawn chariot with allegorical women; low contrast, white ground | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_207639_The_Triumph_of_Virtues_Justice_Peace_and.jpg` |
+
+### legal/allegory-of-justice/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.6 | Model for a Pendant with a Figure of Justice | Gilt openwork pendant with a seated figure of Justice, scales and gems; crisp on grey | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/met_207791_Model_for_a_pendant_with_a_figure_of_Jus.jpg` |
+| 7 (B) | 6.1 | Overdoor Panel with Allegory of Justice | Carved wood panel with seated woman and putti at a loom; warm carved relief, damaged frame edges | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_189440_Overdoor_panel_with_allegory_of_Justice_.jpg` |
+
+### legal/allegory-of-justice/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.6 | Sketch for Mosaic, Wisconsin State Capitol: Justice | Colourful roundel of Justice in red robe with scales on turquoise ground, Greek-key border; vivid | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044109_1_Sketch_for_Mosaic_Wisconsin_State_Capita.jpg` |
+| 8 (A) | 6.0 | Study for Mosaic, Wisconsin State Capitol: Justice | Gold-background roundel of Justice in red with scales and laurel; Greek-key border, rich colour | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044115_0_Study_for_Mosaic_Wisconsin_State_Capital.jpg` |
+| 6 (B) | 6.5 | Roma, la giustizia (Raphael Stanze fresco, photo) | Black-and-white photo of the seated figure of Justice from the Stanza; white mat border | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/loc_2003668349_Roma_la_giustizia_Penni_stanze_di_Raffae.jpg` |
+
+### legal/allegory-of-justice/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Justice Demands the Vote (1909 suffrage image) | Women in red and dark robes with scales; vertical poster-like, strong red tones | integrity-and-ethics, trust-and-stability, freedom-and-ambition | `legal/allegory-of-justice/loc_2001695227_Justice_demands_the_vote.jpg` |
+
+### legal/allegory-of-justice/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.4 | Durer, Justice (c. 1499) | Haloed seated Justice with sword and scales on a lion; iconic Renaissance engraving, very sharp | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_391087_Justice.jpg` |
+| 8 (A) | 8.6 | Justice, from Les Vertus (1636) | Standing robed Justice with sword and scales before a city; Latin motto beneath, crisp detail | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_386161_Justice_from_The_Virtues_Les_Vertus.jpg` |
+| 8 (A) | 8.0 | Fortitude and Justice (Roundel) | Circular engraving of two robed women, one with column; elegant | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_411246_Fortitude_and_Justice.jpg` |
+| 8 (A) | 6.9 | Allegory of Fortuna and Justice (1534) | Justice with scales at centre between armoured figures and Fortuna on a globe; banners with Latin; richly detailed engraving | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_703195_Allegory_of_Fortuna_and_Justice.jpg` |
+| 7.5 (B) | 5.8 | Strenuous Justice (1902 cartoon) | Pen cartoon of Justice weighing the sugar trust against tariff law on huge scales; sharp black line | integrity-and-ethics, trust-and-stability, creativity-and-arts | `legal/allegory-of-justice/loc_2013651731_Strenuous_justice.jpg` |
+| 7.5 (B) | 6.8 | Justice, from The Seven Virtues and Knowledge (1579) | Full-length Justice with sword and scales under trees, caption IVSTICIA; fine line | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_398787_Justice_from_The_Seven_Virtues_and_Knowl.jpg` |
+| 7.5 (B) | 8.5 | Justice, from the Cardinal Virtues | Justice with sword and scales inside an oval ornamented frame; formal and clear | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_423841_Justice_from_the_Cardinal_Virtues.jpg` |
+| 7.5 (B) | 7.2 | Hans Burgkmair, Justice (Die Gerechtikait) | Armoured Justice with sword and scales as a standing figure, vertical woodcut | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_430804_Justice_Die_Gerechtikait_from_The_Seven_.jpg` |
+| 7.5 (B) | 7.6 | Allegory on Justice and the Pitfalls of Corruption | Oval engraving of Justice with sword and scales, grasping figure beside; Latin verses | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_837725_Allegory_on_Justice_and_the_Pitfalls_of_.jpg` |
+| 7 (B) | 6.1 | The Law-Mills Again at Work (Puck cover, 1900) | Colour cartoon of Lady Justice buried under papers beside a temple; Puck masthead | integrity-and-ethics, trust-and-stability, creativity-and-arts | `legal/allegory-of-justice/loc_2010651290_The_law_mills_again_at_work.jpg` |
+| 7 (B) | 5.9 | "Due Process of Law" (Puck cover, 1903) | Colour cartoon of Justice sitting unhappily on a snail on a rocky path; humour about legal delays | integrity-and-ethics, trust-and-stability, creativity-and-arts | `legal/allegory-of-justice/loc_2010652330_Due_process_of_law.jpg` |
+| 7 (B) | 5.9 | The One-Man Power in Our Jury System (Puck, 1886) | Large chromolithograph of a judge and jurors balanced on giant scales; busy and colourful | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/loc_2011661381_The_one_man_power_in_our_jury_system.jpg` |
+| 7 (B) | 6.7 | Justice Out of a Job (Puck, 1883) | Colour cartoon with a sleeping Justice and chaos in a courtroom; Puck masthead | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/loc_2012645487_Justice_out_of_a_job.jpg` |
+| 6.5 (B) | 7.4 | Lucas van Leyden, Justice (The Virtues) | Nude Justice seated with scales and sword, putto with crown above; fine engraving | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_364651_Justice_from_the_series_The_Virtues.jpg` |
+| 6.5 (B) | 8.6 | Der Welt Lauf (Sleeping Justice) | Reclining sleeping Justice with armed soldiers and a town behind; sharp engraving, includes nudity | integrity-and-ethics, trust-and-stability, creativity-and-arts | `legal/allegory-of-justice/met_392894_Der_Welt_Lauf_Sleeping_Justice_copy.jpg` |
+| 5.5 (C) | 7.1 | Southern Justice and the President's Veto (Harper's spread) | Two-page magazine spread with vignettes and central Justice figure; small scenes, text columns | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/loc_2008680979_Southern_justice_and_the_president_s_vet.jpg` |
+
+### legal/allegory-of-justice/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Justice (bronze statuette) | Standing bronze figure with scales on a red marble base, plain grey ground; clear and elegant | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/allegory-of-justice/met_197057_Justice.jpg` |
+
+## legal / courts-and-judges
+
+
+### legal/courts-and-judges/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.8 | Overhead View of Courtroom | Pen-and-ink overhead sketch of judge's bench, jury box and benches; bold black lines, white ground | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2019646714_Overhead_view_of_courtroom.jpg` |
+| 6 (B) | 7.0 | Overhead View of Courtroom at New York State Supreme Court, Brooklyn | Pencil plan view of courtroom layout with figures; grey and faint | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2019646712_Overhead_view_of_courtroom_at_New_York_S.jpg` |
+
+### legal/courts-and-judges/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Supreme Court, U.S. Taft Court | Formal group portrait of nine justices in black robes before drapes; sharp, classic | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2016861486_SUPREME_COURT_U_S_TAFT_COURT.jpg` |
+| 8 (A) | 4.8 | Supreme Court, U.S. Hughes Court | Nine justices in robes seated and standing before dark drape; very clear tone | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2016861498_SUPREME_COURT_U_S_HUGHES_COURT.jpg` |
+| 7.5 (B) | 6.1 | Supreme Court, U.S. Stone Court | Nine justices in robes seated before dark curtain; crisp, plate-edge visible | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2016862734_SUPREME_COURT_U_S_STONE_COURT.jpg` |
+| 7 (B) | 3.8 | Group Shot of Supreme Court (1957) | Nine justices in robes in front of tall drapes, wide frame, moody tones | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2019633533_Group_shot_of_Supreme_Court.jpg` |
+
+### legal/courts-and-judges/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.9 | Chief Justice John Marshall (1833 engraving) | Steel engraving of seated Marshall in dark coat; sharp, dignified | **login-screen** · integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_394421_Chief_Justice_John_Marshall.jpg` |
+| 7.5 (B) | 5.7 | Chief Justice Theophilus Parsons (portrait miniature) | Small framed portrait miniature of a man with curly hair in dark coat, gold frame; intimate | **login-screen** · integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/si_saam_ld1_1643381040022_1643381046183_0_Chief_Justice_Theophilus_Parsons.jpg` |
+| 7 (B) | 7.0 | Chief Justice Marshall (engraving with caption) | Seated Marshall at table, engraved page with caption beneath; clean | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/si_saam_ld1_1643381040022_1643381048508_0_Marshall_Chief_Justice_19th.jpg` |
+| 7 (B) | 3.6 | Chief Justice Edward D. White | Etched portrait of a bald man in dark suit on dark ground; strong face, plain mat | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/si_saam_ld1_1643381040022_1643381054301_0_Chief_Justice_Edward_D_White.jpg` |
+| 5 (C) | 6.7 | Supreme Court Justice (profile silhouettes, damaged plate) | Two round profile portraits of a justice on a damaged glass plate with black edges | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2016712640_Supreme_Court_Justice.jpg` |
+
+### legal/courts-and-judges/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.6 | Justice (Justicia) from The Virtues (Bruegel) | Huge crowded scene of trials, torture and prisons in a town; highly detailed moral engraving | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/met_410925_Justice_Justicia_from_The_Virtues.jpg` |
+| 8 (A) | 7.7 | Allegory of Justice (Sanctity of the Law): Court Scene | Wide classical courtroom scene with judge, soldiers and a condemned man at columns; very detailed engraving | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/met_399858_Allegory_of_Justice_Sanctity_of_the_Law_.jpg` |
+| 8 (A) | 7.2 | Daumier, Une peroraison a la Demosthene (Les Gens de Justice, 33) | Barristers in black robes and an orator at full gesture; strong tonal lithograph | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_625297_Une_p_roraison_la_D_mosth_ne_plate_33_fr.jpg` |
+| 7.5 (B) | 7.8 | Allegory of Justice (Sanctity of the Law): Court Scene (second impression) | Second impression of the same courtroom scene with Latin verses below; near-duplicate of #12 | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/met_650768_Allegory_of_Justice_Sanctity_of_the_Law_.jpg` |
+| 7.5 (B) | 7.5 | Daumier, Les Gens de Justice, Plate 21 | Two barristers whispering in a court; punchy lithograph with caption | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_625296_Le_Gens_de_Justice_Plate_21_Voila_le_min.jpg` |
+| 7.5 (B) | 8.3 | The Corrupt Judge (Bruegel-school engraving) | King on throne with judges and a dog below; Latin inscription, symmetric, detailed | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_625612_The_Corrupt_Judge.jpg` |
+| 7.5 (B) | 7.8 | Homer, Jurors Listening to Counsel, Supreme Court, New York | Wood-engraved courtroom with jury in boxes and counsel speaking; very detailed | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/si_saam_ld1_1643381040022_1643381062952_0_Jurors_Listening_to_Counsel_Supreme_Cour.jpg` |
+| 7 (B) | 8.0 | The Justice of Trajan (Delacroix-school lithograph, 1840) | Dramatic lithograph of the emperor halting for a widow petitioner amid soldiers and a temple; strong chiaroscuro | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/met_354624_The_Justice_of_Trajan_plate_for_l_Album_.jpg` |
+| 7 (B) | 7.8 | Cambyses Appointing Otanes Judge | Dark crowded scene of the Persian king installing a judge before onlookers; black-and-white reproduction, dramatic | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_437539_Cambyses_Appointing_Otanes_Judge.jpg` |
+| 7 (B) | 8.4 | Divine Justice (1808 engraving) | Tumbled mass of figures beneath divine light; dark swirling composition | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_729239_Divine_Justice.jpg` |
+| 7 (B) | 8.2 | Daumier, The Defendant Whispering to His Lawyer | Seated defendant and barrister talk in court with public behind; lithograph | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_755081_The_defendant_whispering_to_his_lawyer_A.jpg` |
+| 7 (B) | 8.2 | Daumier, Your Client Is a Scoundrel | Two lawyers in robes at a table, hat on peg; caption below | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_755148_Your_client_is_a_scoundrel_from_Sketches.jpg` |
+| 6.5 (B) | 6.6 | A Justice of the Peace (costume print, c.1798) | Hand-coloured costume plate of a magistrate with staff and plumed hat, white ground; small but neat | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_371357_A_Justice_of_the_Peace.jpg` |
+| 6.5 (B) | 2.8 | Daumier, Woman Pleading for Justice | Lithograph of a lawyer in robe with a woman at his side; museum accession number in the photo, faint | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/met_460378_Woman_Pleading_For_Justice.jpg` |
+| 5.5 (C) | 4.9 | Scene in a Courtroom | Small framed engraving of a robed judge, advocates and court; tiny on a large mount | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2003665017_Scene_in_a_courtroom.jpg` |
+
+### legal/courts-and-judges/stained-glass
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.4 | Roundel with Justice (c. 1510) | Stained-glass roundel of Justice enthroned judging two men before a dock; warm yellow and brown tones, sharp, round black frame | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/allegory-of-justice/met_469878_Roundel_with_Justice.jpg` |
+
+## legal / founding-documents-and-constitutions
+
+
+### legal/founding-documents-and-constitutions/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.6 | Writing the Declaration of Independence, 1776 (Ferris) | Colour print of Jefferson, Franklin and Adams at a table in a bright room; scanned with colour bars | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2002719535_Writing_the_Declaration_of_Independence_.jpg` |
+| 6.5 (B) | 5.5 | The Foundation of American Government | Colour painting of founders around a table signing; colour bars and border in scan | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_93504023_The_foundation_of_American_government.jpg` |
+
+### legal/founding-documents-and-constitutions/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 6.2 | Public Views Magna Carta (Library of Congress, 1939) | Dense crowd in a marble hall around the display; documentary press photo | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2016876673_Public_views_Magna_Carta_after_deposited.jpg` |
+| 6.5 (B) | 5.1 | Chief Justice with British Ambassador at Magna Carta Display | Close press portrait of two men in suits; Magna Carta ceremony, 1939 | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2016876674_Chief_Justice_chats_with_British_Ambassa.jpg` |
+| 6 (B) | 5.4 | Declaration of Independence as it appeared in 1903 | Photograph of the faded parchment document with caption strip; low-contrast, text unreadable | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2010631924_Declaration_of_Independence_as_it_appear.jpg` |
+
+### legal/founding-documents-and-constitutions/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 4.6 | John Dickinson, Pennsylvania (silhouette) | Black profile silhouette in a laurel roundel on cream paper; very simple, elegant | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2026166985_John_Dickinson_Pensylvania_i_e_Pennsylva.jpg` |
+
+### legal/founding-documents-and-constitutions/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Declaration of Independence (Trumbull engraving, c.1820) | Large engraving of the Continental Congress presenting the draft; very detailed interior | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2003666772_Declaration_of_Independence.jpg` |
+| 8 (A) | 5.9 | Magna Carta (1894 facsimile, colour) | Colour facsimile with red wax seals and heraldic shields around the text; decorative, vertical | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018756858_Magna_Carta.jpg` |
+| 8 (A) | 5.9 | Declaration of Independence: July 4th 1776 (1835 lithograph) | Hand-coloured lithograph of the full Congress in a pillared hall with flags; clear, colourful | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_91795009_Declaration_of_Independence_July_4th_177.jpg` |
+| 7.5 (B) | 7.5 | Committee of Congress Drafting the Declaration of Independence | Engraved scene of the five-man committee at a table with maps; clear and grey | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2003680612_Committee_of_Congress_Drafting_the_Decla.jpg` |
+| 7.5 (B) | 5.8 | Congress Voting the Declaration of Independence | Engraved interior of delegates standing and seated in debate; clear grey wash | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2008678323_Congress_voting_the_Declaration_of_Indep.jpg` |
+| 7.5 (B) | 3.2 | The Declaration of Independence (1876 print) | Engraving of the committee scene within a large cream mount with title; low-key | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018645792_The_Declaration_of_Independence.jpg` |
+| 7.5 (B) | 5.9 | Official Facsimile of the Declaration of Independence (c.1903) | Colour print of the text ringed with signer medallions and eagle seal; decorative | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018757141_Official_facsimile_of_the_Declaration_of.jpg` |
+| 7.5 (B) | 6.6 | Signing the Declaration of Independence (1912) | Sepia print of delegates gathered around the signing table; dramatic gesture | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018757150_Signing_the_Declaration_of_Independence.jpg` |
+| 7 (B) | 5.9 | Declaration of Independence in Congress (signers wreath) | Broadside of the text ringed with signer portraits; text dense, decorative | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2004672436_Declaration_of_Independence_in_Congress_.jpg` |
+| 7 (B) | 5.9 | Magna Carta, Regis Johannis, AD 1215 (1894 facsimile, monochrome) | Full-text facsimile within a border of baronial shields and seals; text dense, vertical | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018696344_Magna_Carta_regis_johannis_AD_1215.jpg` |
+| 6.5 (B) | 6.0 | Declaration of Independence (c.1890 broadside) | Text and signatures under three small portrait vignettes; vertical, small | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018757136_Declaration_of_Independence.jpg` |
+| 6.5 (B) | 5.8 | Declaration of Independence and Its Signers (c.1906) | Grey facsimile with signer portrait border and small scene; dense | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018757145_Declaration_of_Independence_and_its_sign.jpg` |
+| 6 (B) | 6.9 | Signing the Declaration of Independence (1903, damaged edge) | Sepia mezzotint of the Trumbull composition on a frayed sheet; torn edges | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/founding-documents-and-constitutions/loc_2018757153_Signing_the_Declaration_of_Independence.jpg` |
+
+## legal / law-givers-and-codes
+
+
+### legal/law-givers-and-codes/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | Moses and the Tablets of the Law (maiolica plaque, c.1720) | Painted tile of the people receiving the law under trees, Italian maiolica; bright colour | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_202694_Moses_and_the_Tablets_of_the_Law.jpg` |
+
+### legal/law-givers-and-codes/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.7 | Earth Receiving the Code of Roman Law from Emperors Hadrian and Justinian | Brown-wash drawing of emperors and winged figures descending on clouds toward kneeling Earth; luminous, dramatic | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/allegory-of-justice/met_337768_Earth_Receiving_the_Code_of_Roman_Law_fr.jpg` |
+
+### legal/law-givers-and-codes/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.8 | Moses (c.1408-10, gold-ground panel) | Haloed Moses holding the tablets on a gold ground in a pink robe; richly coloured, sharp | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_436913_Moses.jpg` |
+| 7 (B) | 5.0 | The Moral and Divine Law: Moses Receives the Law on Mount Sinai | Mural lunette study in blue and purple with Moses and figures below a cloud; soft and atmospheric | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_11378_The_Moral_and_Divine_Law_Moses_Receives_.jpg` |
+
+### legal/law-givers-and-codes/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 8.1 | Moses Receiving the Tablets of the Law from God (engraving) | Moses and angels amid swirling clouds on a grey sheet with long caption | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_697953_Moses_receiving_the_Tablets_of_the_Law_f.jpg` |
+| 7 (B) | 8.0 | Moses with the Tables of the Law (blank-table engraving) | Engraved architectural frame with Moses and empty twin tablets for custom text; unusual and useful as template | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_434046_Moses_with_the_Tables_of_the_Law.jpg` |
+| 6.5 (B) | 7.5 | Moses Receiving the Tablets of the Law on Mount Sinai (Raphael, engraving) | Narrow frieze engraving of Moses among flames and rays with kneeling Israelites; caption below | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_650125_Moses_receiving_the_tablets_of_the_law_o.jpg` |
+
+### legal/law-givers-and-codes/stained-glass
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.0 | Moses Presenting the Tablets of Law (1532) | Arched stained-glass window of Moses holding tablets before the people; saturated jewel colours | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/law-givers-and-codes/met_193343_Moses_presenting_the_tablets_of_law.jpg` |
+
+## legal / legal-architecture
+
+
+### legal/legal-architecture/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.5 | The New United States Supreme Court (1931 rendering) | Sketch of the white marble temple-front building with trees; black mount border | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/loc_2002722643_The_new_United_States_Supreme_Court.jpg` |
+
+### legal/legal-architecture/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.2 | A Window in the Hall of Justice (Alhambra) | Sunlit carved lattice window with ornate arabesque stucco and tiled floor; warm and well-lit | integrity-and-ethics, trust-and-stability | `legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381045416_0_A_Window_in_the_Hall_of_Justice.jpg` |
+
+### legal/legal-architecture/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 7.9 | Palais-de-Justice (facade), Paris | Albumen print of the grand courthouse facade with fountain on an album page; margin and mount visible | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/treaties-and-legal-architecture/met_262457_Palais_de_Justice_fa_ade.jpg` |
+| 7 (B) | 8.4 | Hall of Justice, Alhambra, Granada | Sepia photograph of a carved arch corridor with tiled floor; strong perspective and ornament | integrity-and-ethics, trust-and-stability | `legal/treaties-and-legal-architecture/met_263839_Hall_of_Justice_Alhambra_Granada.jpg` |
+
+### legal/legal-architecture/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.7 | Grande Salle du Palais de Justice (Great Hall, Paris) | Perspective engraving of a double-vaulted great hall with crowds; clear structure, pale | integrity-and-ethics, trust-and-stability, craftsmanship-and-quality | `legal/courts-and-judges/met_755031_Grande_Salle_du_Palais_de_Justice_The_Gr.jpg` |
+| 7 (B) | 6.5 | The Tombs, Halls of Justice, New York (1850) | Engraved view of a Egyptian-style courthouse and street with carriages; clear perspective | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/courts-and-judges/si_saam_ld1_1643381040022_1643381052974_1_The_Tombs_Halls_of_Justice.jpg` |
+
+## legal / treaties-and-legal-architecture
+
+
+### legal/treaties-and-legal-architecture/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 7.5 | William Penn's Treaty (transferware platter) | Black-and-white photo of an oval patterned platter with a treaty scene at centre; small central image | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/treaties-and-legal-architecture/met_6521_W_PENNS_TREATY_TG.jpg` |
+
+### legal/treaties-and-legal-architecture/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.2 | Penn's Treaty with the Indians (c.1788 toile print) | Red-brown printed textile scene of Penn and Lenape leaders in a town setting; clear, warm single-colour print | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/treaties-and-legal-architecture/met_221529_Penn_s_Treaty_with_the_Indians.jpg` |
+| 7.5 (B) | 8.3 | Gillray, Pillars of the Constitution: Three O'Clock and a Cloudy Night | Colour caricature of two drunken men staggering by lamplight; bright yellow border, comic | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/treaties-and-legal-architecture/met_391832_Pillars_of_the_Constitution_Three_O_Cloc.jpg` |
+| 7 (B) | 8.2 | Proclamation of the Treaty of Munster (1648) | Engraved Dutch/German square before a town hall with massed crowd and long caption; fine detail | integrity-and-ethics, trust-and-stability, heritage-and-tradition | `legal/treaties-and-legal-architecture/met_361519_Proclamation_of_the_Treaty_of_Munster.jpg` |
+| 6.5 (B) | 7.0 | The Conclusion of the Treaty of Troyes (1788) | Engraving of royal court scene with seated old king and a betrothed couple; sepia, darker corners | integrity-and-ethics, trust-and-stability, dialogue-and-collaboration | `legal/treaties-and-legal-architecture/met_369745_The_Conclusion_of_the_Treaty_of_Troyes.jpg` |
+
+## mathematics / astronomy-instruments
+
+
+### mathematics/astronomy-instruments/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.4 | Astrolabe (1462) | Gilded astrolabe with rule and scales, crisp and bright on neutral ground; excellent object shot | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/met_923639_Astrolabe.jpg` |
+| 7.5 (B) | 8.8 | Planispheric Astrolabe (1654-55) | Engraved brass astrolabe with decorated rete and Arabic inscription on grey; clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/met_451699_Planispheric_Astrolabe.jpg` |
+| 7 (B) | 8.6 | Astrolabe of Umar ibn Yusuf (Islamic brass) | Brass planispheric astrolabe with pierced rete, on grey ground; sharp | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/met_444408_Astrolabe_of_Umar_ibn_Yusuf_ibn_Umar_ibn.jpg` |
+| 7 (B) | 6.7 | Planispheric Astrolabe in European Style | Bright astrolabe with alidade on light-blue backdrop; clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890601_0_Planispheric_Astrolabe_Similar_in_Style_.jpg` |
+| 6.5 (B) | 7.5 | Planispheric Astrolabe from Muslim Spain | Brass astrolabe on saturated blue backdrop; flat colour cast, museum documentation | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890597_0_Planispheric_Astrolabe_from_Muslim_Spain.jpg` |
+| 6.5 (B) | 3.7 | Indo-Persian Planispheric Astrolabe | Dark brass astrolabe on blue; decorated rete, slightly dull | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890599_0_Indo_Persian_Planispheric_Astrolabe.jpg` |
+| 6.5 (B) | 3.6 | Persian Planispheric Astrolabe (pale green) | Astrolabe on a pale green ground with ornate throne; documentation photo | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890983_0_Persian_Planispheric_Astrolabe.jpg` |
+| 6.5 (B) | 4.3 | Persian Planispheric Astrolabe (pale green, 2) | Similar documentation view of a brass astrolabe; near-duplicate pattern | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891177_0_Persian_Planispheric_Astrolabe.jpg` |
+| 6.5 (B) | 4.4 | Indo-Persian Planispheric Astrolabe (pale green) | Brass astrolabe with decorative throne on pale green ground | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891180_0_Indo_Persian_Planispheric_Astrolabe.jpg` |
+| 6 (B) | 3.9 | Planispheric Astrolabe from Muslim Spain (parts) | Disassembled astrolabe with plates laid out on blue; informative layout, small parts | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890598_1_Planispheric_Astrolabe_from_Muslim_Spain.jpg` |
+| 6 (B) | 7.0 | Persian Planispheric Astrolabe (dark) | Astrolabe on navy blue ground; dark and low in contrast | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890608_0_Persian_Planispheric_Astrolabe.jpg` |
+| 6 (B) | 2.7 | Persian Planispheric Astrolabe (dark blue) | Brass astrolabe on near-black ground; small and dark | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891181_0_Persian_Planispheric_Astrolabe.jpg` |
+
+## mathematics / calculating-machines
+
+
+### mathematics/calculating-machines/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.9 | Hatfield Machine for Adding Numbers | Round brass adding dial with a wooden handle and index; sharp, good object shot | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889540_0_Hatfield_Machine_for_Adding_Numbers.jpg` |
+| 7.5 (B) | 5.5 | Patent Model for an Adder with Carry (inscribed) | Engraved dial with maker inscription and pointer; crisp lettering | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889549_0_Patent_Model_for_an_Adder_with_Carry_by_.jpg` |
+| 7.5 (B) | 1.7 | Burns Addometer (1858) | Wheel-register adder on a lead base with maker name; isolated on white | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890333_0_Burns_Addometer.jpg` |
+| 7.5 (B) | 3.4 | Jeffers Adding Machine (1864) | Stack of numbered brass wheels on a drum, white background; crisp and graphic | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890344_1_Jeffers_Adding_Machine.jpg` |
+| 7.5 (B) | 6.1 | Taylor Adding Machine (1874) | Circular numbered rings with a crank on a wooden board; richly detailed | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890346_0_Taylor_Adding_Machine.jpg` |
+| 7.5 (B) | 3.4 | Barbour Calculating Machine (1875) | Complex brass-cylinder calculating mechanism, white background; intricate | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890701_0_Barbour_Calculating_Machine.jpg` |
+| 7 (B) | 7.8 | Patent Model for an Adder with Carry (Invention) | Large engraved brass disc with pointer and scale; clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889547_0_Patent_Model_for_an_Adder_with_Carry_Inv.jpg` |
+| 7 (B) | 3.1 | Ballou Adding Machine (1860) | Small wooden-based wheel adder, worn, on white | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890345_0_Ballou_Adding_Machine.jpg` |
+| 7 (B) | 4.2 | Atkinson Counting Register (patent model) | Wooden frame with number rollers showing digits, on blue; bright and clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890355_0_Atkinson_Counting_Register_U_S_Patent_Of.jpg` |
+| 6.5 (B) | 4.8 | Haines Calculating Machine (patent model) | Brass dial mechanism on a wooden board, soft grey ground; plain but clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889537_1_Haines_Calculating_Machine_Patent_Model.jpg` |
+| 6.5 (B) | 1.9 | J. T. Campbell Adding Machine (1859) | Wooden box of five brass dials with a paper tag; worn | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643399055209_1643399091273_0_J_T_Campbell_Adding_Machine.jpg` |
+| 6 (B) | 3.8 | Barbour Calculating Machine Model | Two long dark metal bars on light grey, simple and low interest | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890342_0_Barbour_Calculating_Machine_Model.jpg` |
+| 6 (B) | 5.5 | Holman Adding Machine (1874) | Round plate with spokes seen from the back; dull brass | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890349_0_Holman_Adding_Machine.jpg` |
+| 6 (B) | 3.9 | Thomas Arithmometer (c.1820, open case) | Open red case on dark ground with brass sliders; dark and cluttered | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643399055209_1643399094704_0_Thomas_Arithmometer.jpg` |
+
+## mathematics / geometric-models
+
+
+### mathematics/geometric-models/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.8 | Model of a Riemann Surface (Richard P.) | Coloured stacked plates forming a Riemann surface model, blue backdrop; vivid and graphic | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg` |
+| 8 (A) | 1.9 | Model of a Riemann Surface (second view) | Layered green, red and cream plates on black; strong colour | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889458_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg` |
+| 8 (A) | 3.1 | Geometric Model by A. Harry Wheeler: Snub Cube | Two paper polyhedra on navy blue, one tan and one white; simple and elegant | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889696_0_Geometric_Model_by_A_Harry_Wheeler_Snub_.jpg` |
+| 8 (A) | 3.0 | Geometric Model by A. Harry Wheeler: Fifteen-Pointed Star Polyhedron | Cream spiky star polyhedron on navy blue; striking silhouette | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889798_0_Geometric_Model_by_A_Harry_Wheeler_Fifte.jpg` |
+| 8 (A) | 4.0 | Polyhedron Model by Michael Berman: Truncated Dodecahedron | Cream truncated dodecahedron on royal blue; clean, large subject | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437387_0_Polyhedron_Model_by_Michael_Berman_Trunc.jpg` |
+| 8 (A) | 4.3 | Polyhedron Model by Martin Berman: Elongated Gyrobicupola | Barrel-like polyhedron with banded faces on blue; clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437486_0_Polyhedron_Model_by_Martin_Berman_Elonga.jpg` |
+| 7.5 (B) | 3.5 | Geometric Model by Dick Holl: Polyhedron (student model) | Cream paper star-faceted polyhedron on grey; neat symmetrical object | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889790_0_Geometric_Model_by_Dick_Holl_a_Student_o.jpg` |
+| 7.5 (B) | 5.1 | Model for Descriptive Geometry, Relief 7 (Jullien) | Folded card with threads showing perpendicular line to a plane; French labelled, bright blue | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087925_1_Model_for_Descriptive_Geometry_by_A_Jull.jpg` |
+| 7.5 (B) | 5.2 | Model for Descriptive Geometry, Relief 20 (Jullien) | Folding card with lines through a point parallel to two lines; informative, blue | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087937_0_Model_for_Descriptive_Geometry_by_A_Jull.jpg` |
+| 7.5 (B) | 3.8 | Polyhedron Model by Martin Berman: Quadrangular Form | Cube-like polyhedron with a label on blue; clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437401_0_Polyhedron_Model_by_Martin_Berman_Quadra.jpg` |
+| 7.5 (B) | 4.5 | Polyhedron Model by Martin Berman: Parabidiminished Form | Low wide polyhedron with hexagon faces on blue; good light | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437509_0_Polyhedron_Model_by_Martin_Berman_Parabi.jpg` |
+| 7 (B) | 2.6 | Geometric Model by A. Harry Wheeler: Sphere Sections | Cream disc with crossed planes on royal blue; simple | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890183_1_Geometric_Model_by_A_Harry_Wheeler_Spher.jpg` |
+| 7 (B) | 3.4 | Geometrical Model by A. Harry Wheeler: Isosceles Cone | Tall white cone on bright blue, clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890216_0_Geometrical_Model_by_A_Harry_Wheeler_Iso.jpg` |
+| 7 (B) | 5.0 | Model for Descriptive Geometry, Distance to a Line (Jullien) | Card model with drawn construction lines and threads on blue | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087940_0_Model_for_Descriptive_Geometry_by_A_Jull.jpg` |
+| 7 (B) | 3.1 | Polyhedron Model by Martin Berman: Square Pyramid | Cream square pyramid on royal blue; simple clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437402_0_Polyhedron_Model_by_Martin_Berman_Square.jpg` |
+| 7 (B) | 3.6 | Polyhedron Model by Martin Berman: Augmented Form | Angular polyhedron on blue, matte paper surface | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437499_0_Polyhedron_Model_by_Martin_Berman_Augmen.jpg` |
+| 6.5 (B) | 3.3 | Geometric Model by A. Harry Wheeler: Collapsing Discs | Interlocking cream discs with a numbered tag on bright blue; odd but cluttered | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890124_1_Geometric_Model_by_A_Harry_Wheeler_Colla.jpg` |
+| 6.5 (B) | 3.6 | Geometrical Model by A. Harry Wheeler: Oblique Cone | Small white cone on bright blue; very simple, plain | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890215_0_Geometrical_Model_by_A_Harry_Wheeler_Obl.jpg` |
+| 6 (B) | 2.8 | Geometric Model, L. Brill No. 148 (wire frames) | Row of black wire figures on blue, tiny and spidery | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399072335_0_Geometric_Model_L_Brill_No_148_g_Ser_10_.jpg` |
+
+## mathematics / geometry-allegory
+
+
+### mathematics/geometry-allegory/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.6 | Allegory of Geometry (late 16th century drawing) | Reclining woman with compass and a putto above an ornate cabinet; fine pen drawing | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometry-allegory/met_368744_Allegory_of_Geometry.jpg` |
+| 5.5 (C) | 4.3 | Puvis de Chavannes, Study for Geometry in The Sorbonne | Faint pencil nude figure on gridded paper; study, damaged edge | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/geometry-allegory/met_339662_Study_for_Geometry_in_The_Sorbonne.jpg` |
+
+### mathematics/geometry-allegory/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.1 | Geometria, from The Seven Liberal Arts | Engraved standing allegorical figure with compass and column; fine line | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/geometry-allegory/met_416156_Geometria_from_The_Seven_Liberal_Arts.jpg` |
+| 7 (B) | 4.9 | Geometry (Geometria XXIIII, Tarocchi of Mantegna) | Tall engraving of robed Geometry on cloud with geometric symbols; delicate, frame border | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/geometry-allegory/met_739495_Geometry_Geometria_XXIIII.jpg` |
+| 6.5 (B) | 6.2 | Geometry, from The Seven Liberal Arts, plate 5 (1544) | Four small engraved allegorical figures on one sheet, some nude; fine but small | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/geometry-allegory/met_632398_Geometry_from_The_Seven_Liberal_Arts_pla.jpg` |
+| 6 (B) | 4.9 | Allegorical Figure Representing Geometry (1760) | Tall narrow statue-in-niche engraving, small and faint | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/geometry-allegory/met_437797_Allegorical_Figure_Representing_Geometry.jpg` |
+
+## mathematics / history-of-mathematics
+
+
+### mathematics/history-of-mathematics/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 2.4 | Cuneiform Tablet: Fragment of a Mathematical Problem Text | Clay tablet fragment densely covered in wedge writing, photographed on light paper; ancient origin | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/met_322022_Cuneiform_tablet_fragment_of_a_mathemati.jpg` |
+
+### mathematics/history-of-mathematics/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 3.8 | Geometry Students Watching a Class, Washington D.C. | Students lounging in a classroom with chalkboard; candid, grainy negative | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `mathematics/history-of-mathematics/loc_2017863504_Washington_D_C_Geometry_students_watchin.jpg` |
+| 7 (B) | 5.0 | A Geometry Class at Woodrow Wilson High, Washington D.C. | Teacher reading before blackboard of formulae with seated students; clear, grainy | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `mathematics/history-of-mathematics/loc_2017863510_Washington_D_C_A_geometry_class_at_Woodr.jpg` |
+| 6.5 (B) | 5.5 | Chinese Shopkeeper Counting on an Abacus, New York | 1940s shop interior with a man at the counter using an abacus, negative numbers visible; documentary | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `mathematics/history-of-mathematics/loc_2017835808_New_York_New_York_Chinaman_counting_on_a.jpg` |
+| 6 (B) | 5.1 | Allan Roth and His Books, Tables and Calculating Machine | Statistician at a cluttered desk with calculator and books; period press photo, off-topic subject | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/loc_00652866_Allan_Roth_and_his_books_tables_and_calc.jpg` |
+| 6 (B) | 6.5 | Bronze Astronomical Instruments (Beijing, stereograph) | Stereo pair of dragon-based armillary instrument; small halves, antique | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/loc_2019634265_Magnificent_bronze_astronomical_instrume.jpg` |
+| 6 (B) | 7.0 | China's Earliest Acceptance of Foreign Skill: Astronomical Instruments (stereograph) | Stereo pair of a bronze celestial globe on a platform; small halves | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/loc_2019634268_China_s_earliest_acceptance_of_foreign_s.jpg` |
+| 6 (B) | 4.0 | Astronomical Clock, Town Hall, Heilbronn | Tall dark astronomical clock with dials, tintype-like frame; low contrast | wisdom-and-learning, innovation-and-curiosity | `mathematics/history-of-mathematics/loc_2026163566_Astronomical_clock_on_the_town_hall_in_H.jpg` |
+
+### mathematics/history-of-mathematics/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.6 | William Oughtred, frontispiece (portrait) | Portrait engraving of Oughtred with a cap holding a book; clear, strong face | **login-screen** · wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/history-of-mathematics/met_360639_Gulielmus_Oughtred_Anglus_frontispiece_f.jpg` |
+| 7.5 (B) | 3.4 | Mathematician Mary Lee Wheat Gray | Black-and-white portrait of the mathematician in jacket and beads, thoughtful gaze | wisdom-and-learning, innovation-and-curiosity | `mathematics/history-of-mathematics/loc_2024630640_Mathematician_Mary_Lee_Wheat_Gray_presid.jpg` |
+| 7.5 (B) | 8.1 | William Oughtred, frontispiece (second impression) | Near-duplicate Oughtred portrait with lighter plate tone | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/history-of-mathematics/met_361512_William_Oughtred_frontispiece_from_Willi.jpg` |
+| 7.5 (B) | 8.6 | A Mathematician Seated at a Table Working (engraving) | Cloaked bearded scholar writing in a book, strong face and detailed hatching | **login-screen** · wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/history-of-mathematics/met_650974_A_mathematician_seated_at_a_table_workin.jpg` |
+
+### mathematics/history-of-mathematics/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 2.7 | Occupations Related to Mathematics (WPA poster) | Red and white circular graphic with icons around a central MATHEMATICS ring; bold and flat | wisdom-and-learning, innovation-and-curiosity | `mathematics/history-of-mathematics/loc_98518821_Occupations_related_to_mathematics.jpg` |
+
+### mathematics/history-of-mathematics/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 9.1 | Opera Mathematica (Perspective plate) | Perspectival view of a palace court with obelisk and arcades; strong depth lines | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/history-of-mathematics/met_353700_Opera_Mathematica_ou_Oeuvres_Mathematiqu.jpg` |
+| 8 (A) | 8.0 | Galileo and Personifications of Astronomy, Perspective and Geometry | Galileo with allegorical women under a bright sun; dramatic baroque engraving | wisdom-and-learning, innovation-and-curiosity, heritage-and-tradition | `mathematics/history-of-mathematics/met_377877_Galileo_and_personifications_of_Astronom.jpg` |
+| 7.5 (B) | 9.2 | Garden of Mathematical Sciences (17th century) | Very detailed engraved garden filled with instruments and figures; busy, small details | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/met_359981_Garden_of_Mathematical_Sciences.jpg` |
+| 7 (B) | 8.1 | A True and Thorough Instruction in Geometry (Durer-era book page) | Title page with a polyhedron and German text; informative | wisdom-and-learning, innovation-and-curiosity | `mathematics/history-of-mathematics/met_351643_A_True_and_Thorough_Instruction_in_Geome.jpg` |
+| 7 (B) | 8.2 | Frontispiece of Aerarium Philosophiae Mathematicae | Engraved scene of scholars and instruments in a vaulted hall; cream mat and small caption sticker | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/history-of-mathematics/met_813035_Frontispiece_of_Aerarium_Philosophiae_Ma.jpg` |
+
+### mathematics/history-of-mathematics/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.7 | Mathematics (one of a pair, relief medallion) | Round relief with putti and a tablet in a decorated frame; monochrome photo | wisdom-and-learning, innovation-and-curiosity | `mathematics/history-of-mathematics/met_189414_Mathematics_one_of_a_pair.jpg` |
+
+## mathematics / measuring-and-drafting
+
+
+### mathematics/measuring-and-drafting/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.5 | Pickett N600-ES Log Log Duplex Slide Rule | Yellow slide rule next to red leather case on grey; bright and iconic | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643399134763_1643399161656_0_Pickett_N600_ES_Log_Log_Duplex_Slide_Rul.jpg` |
+| 7 (B) | 3.4 | Surveyor's Compass (c.1800, Met) | Wooden compass with star-engraved card and sight vanes, white ground; clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/met_8029_Surveyor_s_Compass.jpg` |
+| 7 (B) | 3.3 | Amsler Type 2 Polar Planimeter | Ivory-coloured planimeter arms on green ground; clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399055209_1643399071151_0_Amsler_Type_2_Polar_Planimeter.jpg` |
+| 7 (B) | 3.0 | Elliptic Trammel (c.1900) | Wooden cross frame with sliding bar on bright blue; clear | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399055209_1643399072445_0_Elliptic_Trammel.jpg` |
+| 7 (B) | 3.1 | Sextant (1856-1866) | Black-and-brass sextant with telescope on light ground, accession label | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666272_1_Sextant.jpg` |
+| 6.5 (B) | 5.0 | Patent Model for Combination Rule, Protractor | Folding brass rule and protractor open on grey; simple | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890348_0_Patent_Model_for_Combination_Rule_Protra.jpg` |
+| 6.5 (B) | 2.5 | Portable Compass Dial (17th-18th c.) | Black-and-white museum documentation photo of a dial with plumb gnomon; label strip at foot | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/met_188834_Portable_compass_dial.jpg` |
+| 6.5 (B) | 3.8 | Portable Compass Dial (1714) | Pierced circular plate dial on octagonal base; documentation photo with label | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/met_188848_Portable_compass_dial.jpg` |
+| 6.5 (B) | 5.0 | Sextant (c.1917, case with navigation plotter) | Open wooden case with sextant and plotting protractor on black; cluttered view | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643398986850_1643398997037_0_Sextant.jpg` |
+| 6.5 (B) | 2.4 | Surveyor's Vernier Compass | Brass compass on white foam with accession label; clean | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666202_1_Surveyor_s_Vernier_Compass.jpg` |
+| 6.5 (B) | 2.4 | Pendulum Quadrant (1857) | Wooden quadrant with brass arc on pale grey; accession label | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666407_0_Pendulum_Quadrant.jpg` |
+| 6.5 (B) | 3.2 | Surveyor's Compass with Chain Accessories (c.1800-1850) | Compass in box beside chain and pins in black and white; documentation photo | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399668341_0_Surveyor_s_Compass.jpg` |
+| 6 (B) | 4.6 | Patent Model for an Ellipsographic Copying Machine | Tall wooden frame machine on white; small details | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643398853934_1643398889167_0_Patent_Model_for_an_Ellipsographic_Copyi.jpg` |
+| 6 (B) | 4.5 | Liquid Compass (1863) | Black cylindrical compass bowl with floating card seen from above; low contrast | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666375_0_Liquid_Compass.jpg` |
+| 5.5 (C) | 1.2 | Beam Compass (1619) | Long narrow beam compass on white, thin and low in detail | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/met_198867_Beam_compass.jpg` |
+| 5 (C) | 4.1 | Patent Model for Triangular Drafting Scale | Brass bar with three holes on white; very plain | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/measuring-and-drafting/si_nmah_ld1_1643398853934_1643398890334_0_Patent_Model_for_Triangular_Drafting_Sca.jpg` |
+
+## mathematics / perspective-and-geometry
+
+
+### mathematics/perspective-and-geometry/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.9 | Draughtsman Making a Perspective Drawing of a Reclining Woman (Durer woodcut) | Draughtsman at a screen drawing a reclining nude woman, window light; classic perspective-instrument woodcut, includes nudity | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/perspective-and-geometry/met_366555_Draughtsman_Making_a_Perspective_Drawing.jpg` |
 
 ## people / mathematicians
 

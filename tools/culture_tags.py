@@ -58,7 +58,31 @@ ART_PHASE={"old-masters":("emergence-and-institutions","company-history: craft t
  "ukiyo-e":("expansion-and-reach","company-history: global exchange and craft in print"),
  "impressionism":("expansion-and-reach","company-history: modern life, light and new markets"),
  "post-impressionism":("legacy-and-continuity","company-history: individual vision that reshaped the field"),
- "symbolism":("legacy-and-continuity","company-history: imagination, myth and inner life")}
+ "symbolism":("legacy-and-continuity","company-history: imagination, myth and inner life"),
+ "chinese-painting":("expansion-and-reach","company-history: long craft traditions and global exchange")}
+TOPIC_PHASE={
+ "conflict":{"ancient-and-mythic-battles":("origins-and-foundations","company-history: founding epics and first contests"),
+   "early-modern-warfare":("emergence-and-institutions","company-history: early rivalry, institutions and logistics"),
+   "thirty-years-war":("emergence-and-institutions","company-history: long disruption and its human cost"),
+   "american-revolution":("peak-and-achievement","company-history: founding struggle and independence"),
+   "peninsular-war-and-napoleon":("peak-and-achievement","company-history: expansion, resistance and upheaval"),
+   "american-civil-war":("expansion-and-reach","company-history: division, logistics and rebuilding"),
+   "franco-prussian-war":("expansion-and-reach","company-history: industrial-era competition"),
+   "world-war-i":("legacy-and-continuity","company-history: modern crisis and endurance"),
+   "world-war-ii":("legacy-and-continuity","company-history: modern crisis and endurance")},
+ "mathematics":{"geometry-allegory":("emergence-and-institutions","company-history: first principles and learning"),
+   "astronomy-instruments":("emergence-and-institutions","company-history: craft instruments and early science"),
+   "perspective-and-geometry":("emergence-and-institutions","company-history: method and design thinking"),
+   "calculating-machines":("expansion-and-reach","company-history: automation and scale"),
+   "geometric-models":("expansion-and-reach","company-history: teaching and modelling"),
+   "measuring-and-drafting":("expansion-and-reach","company-history: precision engineering"),
+   "history-of-mathematics":("legacy-and-continuity","company-history: accumulated knowledge")},
+ "legal":{"law-givers-and-codes":("origins-and-foundations","company-history: founding principles and codes"),
+   "allegory-of-justice":("emergence-and-institutions","company-history: institutions, rules and fairness"),
+   "courts-and-judges":("peak-and-achievement","company-history: mature governance"),
+   "founding-documents-and-constitutions":("peak-and-achievement","company-history: charters and founding documents"),
+   "treaties-and-legal-architecture":("expansion-and-reach","company-history: agreements, partnerships and civic buildings"),
+   "legal-architecture":("expansion-and-reach","company-history: agreements, partnerships and civic buildings")}}
 PEOPLE_FIELD={"mathematicians":["innovation-and-curiosity","trust-and-stability"],
  "scientists":["innovation-and-curiosity","resilience-and-endurance"],
  "writers":["creativity-and-arts","dialogue-and-collaboration"],
@@ -155,6 +179,41 @@ def culture(f):
         if has(gen,r"^(portrait)") and core and a["score"]>=8 and max(w,h)>=1200: login="candidate"
         note.append(f"{r.get('artist','')} ({r.get('artist_years','')}), {r.get('date_text','')}")
         if login=="secondary": note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan); not a portrait")
+    elif dom in("conflict","mathematics","legal"):
+        tg=" ".join(a["tags"]); gen=cls
+        hist=TOPIC_PHASE[dom].get(cat,("legacy-and-continuity","company-history: later influence"))
+        core=has(tg,r"relevance:core") and not has(tg,r"relevance:(tangential|low)")
+        if dom=="conflict":
+            add("risk-awareness-and-resilience"); add("resilience-and-endurance")
+            if has(T,r"general|officer|command|headquarters|washington|napoleon|lincoln|gates|sherman|review|parade"): add("leadership-and-vision")
+            if has(T,r"camp|corps|company|group|regiment|army|soldiers|workers|crew|battalion|logistics|wagons|transports"): add("teamwork-and-community")
+            if has(T,r"treaty|surrender|peace|armistice"): add("trust-and-stability")
+            if has(T,r"medal|monument|victory|poster|liberty-bond"): add("excellence-and-achievement")
+            if has(T,r"troy|iliad|amazons|lapiths|centaurs|myth|epic|ramayana"): add("heritage-and-tradition"); add("wisdom-and-learning")
+            if has(T,r"engraving|etching|lithograph|woodcut|watercolor|charcoal|drawing"): add("craftsmanship-and-quality")
+            if has(T,r"sensitive-content|casualties"): note.append("sensitive content (violence or casualties): review before any external or employee-facing use")
+            note.append("conflict history: suited to resilience, crisis-preparedness and risk narratives; avoid celebratory framing")
+        elif dom=="mathematics":
+            add("wisdom-and-learning"); add("innovation-and-curiosity")
+            if has(gen,r"^(object)") or has(T,r"brass|instrument|patent|model|machine|compass|astrolabe|sextant"): add("craftsmanship-and-quality")
+            if has(T,r"measur|precision|calculat|counting|abacus|survey|scale|planimeter|slide-rule|quadrant"): add("trust-and-stability")
+            if has(T,r"class|students|teacher|school|scholars"): add("dialogue-and-collaboration")
+            if has(T,r"allegory|frontispiece|engraving|woodcut|liberal-arts"): add("heritage-and-tradition")
+            if has(gen,r"^portrait") and core and not has(T,r"museum-label|faint|tiny|small subject|near-duplicate") and a["score"]>=6.5 and max(w,h)>=1200: login="candidate"
+        else:
+            add("integrity-and-ethics"); add("trust-and-stability")
+            if has(T,r"court|judge|jury|counsel|lawyer|advocate|barrister|supreme|justices"): add("dialogue-and-collaboration")
+            if has(T,r"declaration|constitution|charter|magna-carta|treaty|code|tablets|moses|roman-law"): add("heritage-and-tradition"); add("wisdom-and-learning")
+            if has(T,r"suffrage|vote|liberty|independence|freedom|petition"): add("freedom-and-ambition")
+            if has(T,r"cartoon|satire|caricature"): add("creativity-and-arts")
+            if has(T,r"engraving|stained-glass|sculpture|statuette|woodcut|mosaic|carving|maiolica"): add("craftsmanship-and-quality")
+            if has(T,r"chief-justice|john-marshall|portrait") and has(gen,r"^portrait") and core and a["score"]>=7.5 and max(w,h)>=1200: login="candidate"
+        if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
+        if has(tg,r"scan-target|color-chart"): note.append("scan includes a colour or grey scale bar: crop before use")
+        if has(tg,r"museum-label"): note.append("museum label, mount or frame is part of the image: crop before use")
+        if has(tg,r"near-duplicate"): note.append("another impression or view of the same subject is in the library")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
+        note.append(f"{r.get('artist','')} ({r.get('artist_years','')}), {r.get('date_text','')}".strip(" (),"))
     else: hist=None
     # nature
     if dom in("plants","animals"):

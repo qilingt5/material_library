@@ -50,6 +50,9 @@ out.append(f"\n`login_screen_fit = primary` people portraits: **{len(pp)}** (cle
 out+=["| Score | Person | Class | Orientation | File |","|---|---|---|---|---|"]
 for r in pp[:30]: out.append(f"| {r['quality_score']:g} | {r['person']} | {r['class']} | {r['orientation']} | {L(r)} |")
 out.append("\nFull list per person: `PEOPLE_GALLERY.md`.\n")
+tc=[r for r in rows if r["domain"] in("conflict","mathematics","legal")]
+out.append("\n## Conflict, mathematics and legal sets\n")
+out.append(f"`assets/conflict/`, `assets/mathematics/` and `assets/legal/` hold **{len(tc)}** images (see `TOPICS_GALLERY.md`). Defaults: **conflict** maps to `risk-awareness-and-resilience` and `resilience-and-endurance` (crisis-simulation training, scenario-planning slides, change-management sequences; also `leadership-and-vision` for command and review scenes and `teamwork-and-community` for camps and logistics), **mathematics** to `wisdom-and-learning`, `innovation-and-curiosity` and `craftsmanship-and-quality` (precision instruments, models, calculators), and **legal** to `integrity-and-ethics` and `trust-and-stability` (code-of-conduct and governance pages, with `heritage-and-tradition` for founding documents and law-givers). Each theme maps to a company-history phase (`TOPIC_PHASE` in `tools/culture_tags.py`). These sets are not designated hazardous-terrain scenarios. Graphic casualty or execution subjects are tagged `sensitive-content` and noted in `culture_note`; Library of Congress items carry a no-known-restrictions rights statement rather than a CC0 dedication.\n")
 out.append("\n## Company-history narrative (Greek chronology)\n\nThe Greek set follows a founding-to-legacy arc that maps to a corporate-history sequence (`history_phase`):\n")
 out+=["| Greek period | `history_phase` | Use as |","|---|---|---|"]
 for k,(ph,note) in PHASE.items(): out.append(f"| {k} | `{ph}` | {note.replace('company-history: ','')} |")

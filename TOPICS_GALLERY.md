@@ -1,0 +1,488 @@
+# Conflict, mathematics and legal image sets
+
+**321 images**, all from keyless open sources: The Met Open Access (CC0), Smithsonian Open Access (CC0) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
+
+Use notes:
+- **Conflict** images map to risk-awareness and resilience (crisis-simulation training, scenario planning, change-management sequences), not to celebration. Graphic casualty subjects are tagged `sensitive-content`; review them before any employee-facing use.
+- **Mathematics** images suit learning, innovation and precision themes; **legal** images suit ethics, governance, trust and compliance pages.
+- Items with a museum frame, mount, label, stereograph pair or colour bar say so in `culture_note`; crop before use. Near-duplicate impressions are tagged `near-duplicate`.
+
+
+## Historical conflict (136)
+
+Tiers A/B/C = 23/97/16; mean score 6.9.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Ancient and mythic battles | 6 | 7.8 | [`met_336829_Battle_Before_Troy.jpg`](assets/conflict/ancient-and-mythic-battles/met_336829_Battle_Before_Troy.jpg) (9) |
+| Early modern warfare | 13 | 7.2 | [`met_436890_Battle_Scene.jpg`](assets/conflict/early-modern-warfare/met_436890_Battle_Scene.jpg) (8) |
+| Thirty Years' War (Callot) | 10 | 7.2 | [`met_397614_Plate_7_A_town_being_sacked_w`](assets/conflict/thirty-years-war/met_397614_Plate_7_A_town_being_sacked_with_church_.jpg) (7.5) |
+| American Revolution | 12 | 7.6 | [`si_nmah_ld1_1643398986850_1643398996684_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398996684_0_Libertas_Americana_France_1782_3_Origina.jpg) (8) |
+| Peninsular War and Napoleonic era | 15 | 6.9 | [`loc_2013646791_Napoleon_defeating_the_Ma`](assets/conflict/peninsular-war-and-napoleon/loc_2013646791_Napoleon_defeating_the_Mamelukes_at_the_.jpg) (8) |
+| American Civil War | 52 | 6.6 | [`met_259609_Military_Telegraphic_Corps_Ar`](assets/conflict/american-civil-war/met_259609_Military_Telegraphic_Corps_Army_of_the_P.jpg) (8) |
+| Franco-Prussian War | 3 | 7.8 | [`met_351271_Dismayed_with_her_legacy_publ`](assets/conflict/franco-prussian-war/met_351271_Dismayed_with_her_legacy_published_in_L_.jpg) (8) |
+| World War I | 24 | 6.7 | [`si_nmah_ld1_1643398912743_1643398965545_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965545_0_Billeting_Village_Near_Neufchateau.jpg) (8) |
+| World War II | 1 | 6.5 | [`loc_2005680330_United_we_are_strong_unit`](assets/conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg) (6.5) |
+
+### Ancient and mythic battles
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_336829_Battle_Before_Troy.jpg`](assets/conflict/ancient-and-mythic-battles/met_336829_Battle_Before_Troy.jpg) | Battle Before Troy (engraving) | 1535–55 | 9 | print |
+| [`met_337633_Battle_of_Amazons.jpg`](assets/conflict/ancient-and-mythic-battles/met_337633_Battle_of_Amazons.jpg) | Battle of Amazons (1547 engraving) | 1547 | 8 | print |
+| [`met_362044_Battle_of_Lapiths_and_Centaur`](assets/conflict/ancient-and-mythic-battles/met_362044_Battle_of_Lapiths_and_Centaurs.jpg) | Battle of Lapiths and Centaurs (1623 engraving) | 1623 | 8.5 | print |
+| [`met_37948_The_Monkey_Leader_Angada_Steal`](assets/conflict/ancient-and-mythic-battles/met_37948_The_Monkey_Leader_Angada_Steals_Ravana_s.jpg) | Siege of Lanka: Angada Steals Ravana's Crown | ca. 1725 | 8.5 | painting |
+| [`met_37947_Rama_Releases_the_Demon_Spies_`](assets/conflict/ancient-and-mythic-battles/met_37947_Rama_Releases_the_Demon_Spies_Shuka_and_.jpg) | Siege of Lanka: Rama Releases the Demon Spies | ca. 1725 | 8 | painting |
+| [`met_37950_Rama_and_Lakshmana_Overwhelmed`](assets/conflict/ancient-and-mythic-battles/met_37950_Rama_and_Lakshmana_Overwhelmed_by_Arrows.jpg) | Siege of Lanka: Rama and Lakshmana Overwhelmed by Arrows (underdrawing) | ca. 1725 | 4.5 | drawing |
+
+### Early modern warfare
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_381716_Siege_of_Saint_Omer.jpg`](assets/conflict/early-modern-warfare/met_381716_Siege_of_Saint_Omer.jpg) | Siege of Saint-Omer (1638 map-view) | 1638 | 7 | print |
+| [`met_436890_Battle_Scene.jpg`](assets/conflict/early-modern-warfare/met_436890_Battle_Scene.jpg) | Battle Scene (1671) | 1671 | 8 | painting |
+| [`met_819342_The_Battle_of_Antioch.jpg`](assets/conflict/early-modern-warfare/met_819342_The_Battle_of_Antioch.jpg) | The Battle of Antioch | 1672–78 | 7 | print |
+| [`met_692122_Battle_in_a_Burning_City.jpg`](assets/conflict/early-modern-warfare/met_692122_Battle_in_a_Burning_City.jpg) | Battle in a Burning City | 1680–1756 | 7.5 | print |
+| [`met_437794_The_Battle_of_Vercellae.jpg`](assets/conflict/early-modern-warfare/met_437794_The_Battle_of_Vercellae.jpg) | The Battle of Vercellae | 1725–29 | 7 | painting |
+| [`met_10547_Study_for_The_Siege_of_Gibralt`](assets/conflict/early-modern-warfare/met_10547_Study_for_The_Siege_of_Gibraltar_The_Wre.jpg) | Copley, Study for The Siege of Gibraltar: The Wrecked Longboat | 1785–86 | 6 | drawing |
+| [`met_13362_Study_for_The_Siege_of_Gibralt`](assets/conflict/early-modern-warfare/met_13362_Study_for_The_Siege_of_Gibraltar_Three_F.jpg) | Copley, Study for The Siege of Gibraltar: Three Figures | 1785–86 | 5.5 | drawing |
+| [`met_395419_Grand_Garde_Souvenir_of_the_S`](assets/conflict/early-modern-warfare/met_395419_Grand_Garde_Souvenir_of_the_Siege_of_Par.jpg) | Grand'Garde (Souvenir of the Siege of Paris) | 1878 | 7.5 | print |
+| [`met_381311_Naval_Battle.jpg`](assets/conflict/early-modern-warfare/met_381311_Naval_Battle.jpg) | Naval Battle (17th century) | 17th century | 8 | print |
+| [`met_437074_A_Cavalry_Engagement.jpg`](assets/conflict/early-modern-warfare/met_437074_A_Cavalry_Engagement.jpg) | A Cavalry Engagement |  | 8 | painting |
+| [`met_437697_Soldiers_Bivouacking.jpg`](assets/conflict/early-modern-warfare/met_437697_Soldiers_Bivouacking.jpg) | Soldiers Bivouacking |  | 8 | painting |
+| [`met_387590_The_Siege_of_a_Fortress.jpg`](assets/conflict/early-modern-warfare/met_387590_The_Siege_of_a_Fortress.jpg) | The Siege of a Fortress | n.d. | 7.5 | print |
+| [`met_347501_Louis_XIV_at_the_Siege_of_Dou`](assets/conflict/early-modern-warfare/met_347501_Louis_XIV_at_the_Siege_of_Douai_Seen_fro.jpg) | Louis XIV at the Siege of Douai | 17th century | 7 | drawing |
+
+### Thirty Years' War (Callot)
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_397614_Plate_7_A_town_being_sacked_w`](assets/conflict/thirty-years-war/met_397614_Plate_7_A_town_being_sacked_with_church_.jpg) | Callot, Great Miseries of War, Plate 7: A Town Being Sacked | ca. 1633 | 7.5 | print |
+| [`met_420786_L_Estrapade_The_Strappado_pla`](assets/conflict/thirty-years-war/met_420786_L_Estrapade_The_Strappado_plate_10_from_.jpg) | Callot, Little Miseries of War: The Strappado | 1633 | 7.5 | print |
+| [`met_420753_Frontispiece_plate_1_from_Les`](assets/conflict/thirty-years-war/met_420753_Frontispiece_plate_1_from_Les_Mis_res_et.jpg) | Callot, Great Miseries of War, Frontispiece | 1633 | 7 | print |
+| [`met_420790_La_Maraude_Pilfering_from_Les`](assets/conflict/thirty-years-war/met_420790_La_Maraude_Pilfering_from_Les_Mis_res_et.jpg) | Callot, Little Miseries of War: Pilfering | 1633 | 7 | print |
+| [`met_420764_Le_Campement_The_Camp_plate_1`](assets/conflict/thirty-years-war/met_420764_Le_Campement_The_Camp_plate_1_from_Les_P.jpg) | Callot, Little Miseries of War: Le Campement | 1636 | 7.5 | print |
+| [`met_420765_L_Attaque_sur_la_Route_estamp`](assets/conflict/thirty-years-war/met_420765_L_Attaque_sur_la_Route_estampe_appel_e_a.jpg) | Callot, Little Miseries of War: L'Attaque sur la Route | 1636 | 7 | print |
+| [`met_420766_Pillage_et_Incendie_d_un_Vill`](assets/conflict/thirty-years-war/met_420766_Pillage_et_Incendie_d_un_Village_Looting.jpg) | Callot, Little Miseries of War: Pillage et Incendie d'un Village | 1636 | 7 | print |
+| [`met_420767_D_vastation_d_un_Monast_re_De`](assets/conflict/thirty-years-war/met_420767_D_vastation_d_un_Monast_re_Devastation_o.jpg) | Callot, Little Miseries of War: Devastation of a Monastery | 1636 | 7 | print |
+| [`met_420768_Le_Revanche_des_Paysans_The_R`](assets/conflict/thirty-years-war/met_420768_Le_Revanche_des_Paysans_The_Revenge_of_t.jpg) | Callot, Little Miseries of War: The Revenge of the Peasants | 1636 | 7 | print |
+| [`met_420769_L_Hopital_The_Hospital_plate_`](assets/conflict/thirty-years-war/met_420769_L_Hopital_The_Hospital_plate_6_from_Les_.jpg) | Callot, Little Miseries of War: The Hospital | 1636 | 7 | print |
+
+### American Revolution
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_ld1_1643399414441_1643399455952_`](assets/conflict/american-revolution/si_nmah_ld1_1643399414441_1643399455952_0_Horatio_Gates_at_Saratoga_United_States_.jpg) | Horatio Gates at Saratoga (medal) | 1777 | 8 | medal |
+| [`si_nmah_ld1_1643399207586_1643399220849_`](assets/conflict/american-revolution/si_nmah_ld1_1643399207586_1643399220849_0_William_Washington_at_the_Cowpens_France.jpg) | William Washington at the Cowpens (medal) | 1781 | 8 | medal |
+| [`si_nmah_ld1_1643399207586_1643399258469_`](assets/conflict/american-revolution/si_nmah_ld1_1643399207586_1643399258469_0_William_Washington_at_the_Cowpens_France.jpg) | William Washington at the Cowpens (medal, variant) | 1781 | 7.5 | medal |
+| [`si_nmah_ld1_1643398986850_1643398996684_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398996684_0_Libertas_Americana_France_1782_3_Origina.jpg) | Libertas Americana (Franklin medal, 1782) | 1782 - 1783 | 8 | medal |
+| [`si_nmah_ld1_1643398986850_1643398998800_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398998800_0_John_Stewart_at_Stony_Point_United_State.jpg) | John Stewart at Stony Point (medal) | 1789 | 7.5 | medal |
+| [`si_nmah_ld1_1643399055209_1643399094326_`](assets/conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094326_1_George_Washington_Before_Boston_United_S.jpg) | George Washington Before Boston (medal, obverse) | 1790 | 8 | medal |
+| [`si_nmah_ld1_1643399055209_1643399094327_`](assets/conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094327_0_George_Washington_Before_Boston_United_S.jpg) | George Washington Before Boston (medal, obverse variant) | 1790 | 7.5 | medal |
+| [`si_saam_ld1_1643381040022_1643381062974_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062974_1_The_Battle_of_Bunker_Hill_Watching_the_F.jpg) | Homer, The Battle of Bunker Hill: Watching the Fight from Copp's Hill | 1875 | 7.5 | print |
+| [`loc_2006691566_The_Battle_at_Bunker_s_Hi`](assets/conflict/american-revolution/loc_2006691566_The_Battle_at_Bunker_s_Hill.jpg) | The Battle at Bunker's Hill (c.1875 lithograph) | c1875. | 7.5 | print |
+| [`si_nmah_ld1_1643398986850_1643399003640_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643399003640_0_Francois_Louis_Teissedre_de_Fleury_at_St.jpg) | Fleury at Stony Point (medal) | 1880 | 8 | medal |
+| [`loc_90713897_Battle_of_the_Brandywine.jp`](assets/conflict/american-revolution/loc_90713897_Battle_of_the_Brandywine.jpg) | Battle of the Brandywine (1898 illustration) | [published 1898] | 6.5 | print |
+| [`loc_2016819272_Battle_of_Bunker_Hill.jpg`](assets/conflict/american-revolution/loc_2016819272_Battle_of_Bunker_Hill.jpg) | Battle of Bunker Hill (painting reproduction) | c1912, [1912] | 7 | print |
+
+### Peninsular War and Napoleonic era
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_333964_Plate_44_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_333964_Plate_44_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 44 | 1810 | 7 | print |
+| [`met_333967_Plate_30_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_333967_Plate_30_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 30 | 1810 | 7 | print |
+| [`met_333977_Plate_15_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_333977_Plate_15_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 15 | 1810 | 7 | print |
+| [`met_334470_Not_in_this_case_either_Tampo`](assets/conflict/peninsular-war-and-napoleon/met_334470_Not_in_this_case_either_Tampoco_plate_36.jpg) | Goya, Disasters of War, Plate 36: Not in this case either | 1810 | 7 | print |
+| [`met_371421_Plate_3_from_The_Disasters_of`](assets/conflict/peninsular-war-and-napoleon/met_371421_Plate_3_from_The_Disasters_of_War_Los_De.jpg) | Goya, Disasters of War, Plate 3 | 1810 (published 1863) | 7 | print |
+| [`met_380642_Plate_7_from_The_Disasters_of`](assets/conflict/peninsular-war-and-napoleon/met_380642_Plate_7_from_The_Disasters_of_War_Los_De.jpg) | Goya, Disasters of War, Plate 7 | 1810 (published 1863) | 7 | print |
+| [`met_381365_Plate_39_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_381365_Plate_39_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 39 | 1810 (published 1863) | 7 | print |
+| [`met_333975_Plate_13_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_333975_Plate_13_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 13 | 1810 | 6.5 | print |
+| [`met_334161_Plate_56_To_the_cemetery_Al_c`](assets/conflict/peninsular-war-and-napoleon/met_334161_Plate_56_To_the_cemetery_Al_cementerio_f.jpg) | Goya, Disasters of War, Plate 56: To the Cemetery | 1810–11 | 6.5 | print |
+| [`met_361851_Plate_26_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_361851_Plate_26_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 26 | 1810 (published 1863) | 6.5 | print |
+| [`met_381405_Plate_48_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_381405_Plate_48_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 48 | 1811–12 (published 1863) | 6.5 | print |
+| [`met_381420_Plate_80_from_The_Disasters_o`](assets/conflict/peninsular-war-and-napoleon/met_381420_Plate_80_from_The_Disasters_of_War_Los_D.jpg) | Goya, Disasters of War, Plate 80 | 1814–15 (published 1863) | 7 | print |
+| [`loc_2013646791_Napoleon_defeating_the_Ma`](assets/conflict/peninsular-war-and-napoleon/loc_2013646791_Napoleon_defeating_the_Mamelukes_at_the_.jpg) | Napoleon Defeating the Mamelukes at the Battle of the Pyramids | [1823?] | 8 | print |
+| [`loc_2014645167_Napoleon_at_the_battle_of`](assets/conflict/peninsular-war-and-napoleon/loc_2014645167_Napoleon_at_the_battle_of_the_pyramids_J.jpg) | Napoleon at the Battle of the Pyramids | [1838] | 7 | print |
+| [`loc_2006680103_Surrender_of_Napoleon_III`](assets/conflict/peninsular-war-and-napoleon/loc_2006680103_Surrender_of_Napoleon_III_on_Sepr_2d_187.jpg) | Surrender of Napoleon III, Sedan, 1870 | c1871 | 7 | print |
+
+### American Civil War
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_711640_Civil_War_View.jpg`](assets/conflict/american-civil-war/met_711640_Civil_War_View.jpg) | Civil War View: Camp Buildings | 1860s | 7.5 | photograph |
+| [`met_711644_Civil_War_View.jpg`](assets/conflict/american-civil-war/met_711644_Civil_War_View.jpg) | Civil War View: Pine Camp | 1860s | 7.5 | photograph |
+| [`met_711642_Civil_War_View.jpg`](assets/conflict/american-civil-war/met_711642_Civil_War_View.jpg) | Civil War View: Brick Building | 1860s | 7 | photograph |
+| [`si_saam_ld1_1643381040022_1643381062904_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062904_0_The_Seceding_South_Carolina_Delegation_f.jpg) | The Seceding South Carolina Delegation (Harper's Weekly) | 1860 | 6.5 | print |
+| [`loc_2018666113_Bull_Run_Va_View_of_the_b`](assets/conflict/american-civil-war/loc_2018666113_Bull_Run_Va_View_of_the_battlefield.jpg) | Bull Run, Va.: View of the Battlefield | 1860. | 6 | photograph |
+| [`met_831006_Union_Civil_War_General_Stand`](assets/conflict/american-civil-war/met_831006_Union_Civil_War_General_Standing_in_Stud.jpg) | Union Civil War General (tintype) | 1860s | 6 | portrait |
+| [`met_831007_Six_Union_Civil_War_Soldiers_`](assets/conflict/american-civil-war/met_831007_Six_Union_Civil_War_Soldiers_in_Studio.jpg) | Six Union Soldiers in Studio (tintype) | 1860s | 6 | portrait |
+| [`met_268291_Army_Wagons_and_Transports_Ci`](assets/conflict/american-civil-war/met_268291_Army_Wagons_and_Transports_City_Point_Vi.jpg) | Army Wagons and Transports, City Point, Virginia | 1861–65 | 8 | photograph |
+| [`met_857550_Civil_War_Zouave_Soldier_in_C`](assets/conflict/american-civil-war/met_857550_Civil_War_Zouave_Soldier_in_Charging_Pos.jpg) | Civil War Zouave Soldier in Charging Pose | 1861–1865 | 8 | portrait |
+| [`met_268240_Military_Railroad_Camp_City_P`](assets/conflict/american-civil-war/met_268240_Military_Railroad_Camp_City_Point_Virgin.jpg) | Military Railroad Camp, City Point, Virginia | 1861–65 | 7.5 | photograph |
+| [`met_301943_Union_Cavalry_Officer_Display`](assets/conflict/american-civil-war/met_301943_Union_Cavalry_Officer_Displaying_Sword_H.jpg) | Union Cavalry Officer Displaying Sword (tintype) | 1861–65 | 7.5 | portrait |
+| [`met_268066_Army_Wagons_and_Forge_City_Po`](assets/conflict/american-civil-war/met_268066_Army_Wagons_and_Forge_City_Point_Virgini.jpg) | Army Wagons and Forge, City Point, Virginia | 1861–65 | 7 | photograph |
+| [`met_268145_Headquarters_10th_Army_Corps_`](assets/conflict/american-civil-war/met_268145_Headquarters_10th_Army_Corps_Hatcher_s_F.jpg) | Headquarters, 10th Army Corps, Hatcher's Farm | 1861–65 | 7 | photograph |
+| [`met_299308_Civil_War_Union_Soldier_with_`](assets/conflict/american-civil-war/met_299308_Civil_War_Union_Soldier_with_Rifle_and_C.jpg) | Union Soldier with Rifle and Canteen (tintype) | 1861–65 | 7 | portrait |
+| [`si_saam_ld1_1643381040022_1643381062910_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062910_0_Filling_Cartridges_at_the_United_States_.jpg) | Filling Cartridges at the U.S. Arsenal (Harper's Weekly) | 1861 | 7 | print |
+| [`loc_2011647354_Brady_s_incidents_of_the_`](assets/conflict/american-civil-war/loc_2011647354_Brady_s_incidents_of_the_war_Fort_Richar.jpg) | Brady's Incidents of the War: Fort Richardson | 1861. | 6.5 | photograph |
+| [`loc_2011647355_Brady_s_incidents_of_the_`](assets/conflict/american-civil-war/loc_2011647355_Brady_s_incidents_of_the_war_Fort_Richar.jpg) | Brady's Incidents of the War: Camp, Fort Richardson | 1861. | 6.5 | photograph |
+| [`met_301937_Union_Soldiers_Sitting_on_Ben`](assets/conflict/american-civil-war/met_301937_Union_Soldiers_Sitting_on_Bench_Playing_.jpg) | Union Soldiers Sitting on Bench, Playing Cards (tintype) | 1861–65 | 6.5 | portrait |
+| [`si_saam_ld1_1643381040022_1643381062906_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062906_0_The_Seceding_Mississippi_Delegation_in_C.jpg) | The Seceding Mississippi Delegation (Harper's Weekly) | 1861 | 6.5 | print |
+| [`met_301953_Pennsylvania_Zouave_Soldiers_`](assets/conflict/american-civil-war/met_301953_Pennsylvania_Zouave_Soldiers_in_Field.jpg) | Pennsylvania Zouave Soldiers in Field (tintype) | 1861–65 | 6 | portrait |
+| [`loc_2025167166_Bodies_of_soldiers_on_a_b`](assets/conflict/american-civil-war/loc_2025167166_Bodies_of_soldiers_on_a_battlefield_duri.jpg) | Bodies of Soldiers on a Battlefield (stereograph) | [between 1861 and 1865] | 5 | photograph |
+| [`met_259609_Military_Telegraphic_Corps_Ar`](assets/conflict/american-civil-war/met_259609_Military_Telegraphic_Corps_Army_of_the_P.jpg) | Military Telegraphic Corps, Army of the Potomac | 1862 | 8 | photograph |
+| [`si_saam_ld1_1643381040022_1643381062935_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062935_0_The_Army_of_the_Potomac_A_Sharpshooter_o.jpg) | Homer, The Army of the Potomac: A Sharpshooter on Picket Duty | 1862 | 8 | print |
+| [`si_saam_ld1_1643381040022_1643381062932_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062932_0_The_Union_Cavalry_and_Artillery_Starting.jpg) | The Union Cavalry and Artillery Starting in Pursuit (Homer print) | 1862 | 7.5 | print |
+| [`loc_2018666236_Antietam_Md_Antietam_Brid`](assets/conflict/american-civil-war/loc_2018666236_Antietam_Md_Antietam_Bridge_on_the_Sharp.jpg) | Antietam, Md.: Antietam Bridge on the Sharpsburg-Boonsboro Road | 1862 September. | 7 | photograph |
+| [`loc_2018666237_Antietam_Md_Another_view_`](assets/conflict/american-civil-war/loc_2018666237_Antietam_Md_Another_view_of_Antietam_bri.jpg) | Antietam, Md.: Another View of Antietam Bridge | 1862 September. | 7 | photograph |
+| [`si_saam_ld1_1643381040022_1643381062984_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062984_1_Our_Army_before_Yorktown_Virginia_from_H.jpg) | Our Army before Yorktown, Virginia (Harper's Weekly) | 1862 | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381062985_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062985_0_News_from_the_War_from_Harper_s_Weekly_J.jpg) | Homer, News from the War | 1862 | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381062987_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062987_1_Our_Women_and_the_War_from_Harper_s_Week.jpg) | Homer, Our Women and the War | 1862 | 7 | print |
+| [`met_286099_Fortifications_Manassas.jpg`](assets/conflict/american-civil-war/met_286099_Fortifications_Manassas.jpg) | Fortifications, Manassas (Incidents of the War) | March 1862 | 6.5 | photograph |
+| [`loc_2002713092_Antietam_bridge_Maryland.`](assets/conflict/american-civil-war/loc_2002713092_Antietam_bridge_Maryland.jpg) | Antietam Bridge, Maryland (albumen print) | 1862 September [printed later] | 6 | photograph |
+| [`loc_2011660498_The_original_Monitor_afte`](assets/conflict/american-civil-war/loc_2011660498_The_original_Monitor_after_her_fight_wit.jpg) | The Original Monitor after Her Fight (stereograph) | [1862, July 9] | 5.5 | photograph |
+| [`si_chndm_ld1_1643399887910_1643399892888`](assets/conflict/american-civil-war/si_chndm_ld1_1643399887910_1643399892888_0_Soldier_with_Sword_and_Pipe.jpg) | Soldier with Sword and Pipe (1862 sketch) | 1862 | 5.5 | drawing |
+| [`si_saam_ld1_1643381040022_1643381062937_`](assets/conflict/american-civil-war/si_saam_ld1_1643381040022_1643381062937_1_Winter_quarters_in_Camp_The_inside_of_a_.jpg) | Homer, Winter Quarters in Camp | 1863 | 7.5 | print |
+| [`met_830957_Trestle_Work_No_1_on_City_Poi`](assets/conflict/american-civil-war/met_830957_Trestle_Work_No_1_on_City_Point_Army_Rai.jpg) | Trestle Work (No. 1) on City Point and Army Rail Road | 1863–64 | 7 | photograph |
+| [`loc_2012648250_Lincoln_s_Gettysburg_Addr`](assets/conflict/american-civil-war/loc_2012648250_Lincoln_s_Gettysburg_Address_Gettysburg.jpg) | Lincoln's Gettysburg Address, Gettysburg | [1863, printed later] | 6.5 | photograph |
+| [`met_286441_Cannon_Fortress_Monroe.jpg`](assets/conflict/american-civil-war/met_286441_Cannon_Fortress_Monroe.jpg) | Cannon, Fortress Monroe | ca. 1864 | 7.5 | photograph |
+| [`loc_2012649042_Civil_War_camp_scene_show`](assets/conflict/american-civil-war/loc_2012649042_Civil_War_camp_scene_showing_company_kit.jpg) | Civil War Camp Scene: Company Kitchen | photographed 1864, [printed la | 7 | photograph |
+| [`met_285846_Grand_Army_Review_Washington_`](assets/conflict/american-civil-war/met_285846_Grand_Army_Review_Washington_D_C.jpg) | Grand Army Review, Washington, D.C. | May 1865 | 7 | photograph |
+| [`met_283204_Grand_Army_Review_Pennsylvani`](assets/conflict/american-civil-war/met_283204_Grand_Army_Review_Pennsylvania_Avenue_Wa.jpg) | Grand Army Review, Pennsylvania Avenue, Washington | May 23 or 24, 1865 | 6.5 | photograph |
+| [`loc_2009631337_Fort_Sumter_celebration.j`](assets/conflict/american-civil-war/loc_2009631337_Fort_Sumter_celebration.jpg) | Fort Sumter Celebration | 1865] | 5 | photograph |
+| [`loc_2003679761_Sherman_s_march_to_the_se`](assets/conflict/american-civil-war/loc_2003679761_Sherman_s_march_to_the_sea.jpg) | Sherman's March to the Sea (engraving) | c1868. | 7 | print |
+| [`loc_2019633430_Catalogue_of_relics_from_`](assets/conflict/american-civil-war/loc_2019633430_Catalogue_of_relics_from_Gettysburg_batt.jpg) | Catalogue of Relics from Gettysburg Battlefield | [between 1870 and 1900] | 6 | photograph |
+| [`loc_96512373_Sherman_s_march_to_the_sea.`](assets/conflict/american-civil-war/loc_96512373_Sherman_s_march_to_the_sea.jpg) | Sherman's March to the Sea (engraving, 1883 print) | c1883. | 6.5 | print |
+| [`loc_2016817261_Merrimac_Monitor.jpg`](assets/conflict/american-civil-war/loc_2016817261_Merrimac_Monitor.jpg) | Merrimac and Monitor (painting reproduction) | c1904. | 6 | print |
+| [`loc_2011649125_The_monitors_and_the_Merr`](assets/conflict/american-civil-war/loc_2011649125_The_monitors_and_the_Merrimac.jpg) | The Monitors and the Merrimac (colour illustration) | 1912 February 28. | 7 | print |
+| [`loc_2014693853_Camp_Gettysburg.jpg`](assets/conflict/american-civil-war/loc_2014693853_Camp_Gettysburg.jpg) | Camp at Gettysburg (1913 reunion) | [1913 July] (date created or p | 6 | photograph |
+| [`loc_2014693854_Camp_Gettysburg.jpg`](assets/conflict/american-civil-war/loc_2014693854_Camp_Gettysburg.jpg) | Camp at Gettysburg (1913 reunion, 2) | [1913 July] (date created or p | 5.5 | photograph |
+| [`loc_2017659668_Unidentified_Civil_War_ve`](assets/conflict/american-civil-war/loc_2017659668_Unidentified_Civil_War_veteran_and_unide.jpg) | Civil War Veteran and WWI Soldier | [between 1914 and 1918] | 5 | portrait |
+| [`loc_2018652935_Unidentified_Civil_War_ve`](assets/conflict/american-civil-war/loc_2018652935_Unidentified_Civil_War_veteran_and_unide.jpg) | Civil War Veteran and WWI Soldier (2) | [between 1914 and 1918] | 5 | portrait |
+| [`loc_2005677486_Parapet_Fort_Sumter.jpg`](assets/conflict/american-civil-war/loc_2005677486_Parapet_Fort_Sumter.jpg) | Parapet, Fort Sumter (stereograph) |  | 5.5 | photograph |
+| [`loc_2005677489_Parapet_Fort_Sumter.jpg`](assets/conflict/american-civil-war/loc_2005677489_Parapet_Fort_Sumter.jpg) | Parapet, Fort Sumter (stereograph, 2) |  | 5 | photograph |
+
+### Franco-Prussian War
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_757189_The_Empire_means_Peace_from_N`](assets/conflict/franco-prussian-war/met_757189_The_Empire_means_Peace_from_News_of_the_.jpg) | Daumier, The Empire Means Peace | 1870 | 7.5 | print |
+| [`met_351271_Dismayed_with_her_legacy_publ`](assets/conflict/franco-prussian-war/met_351271_Dismayed_with_her_legacy_published_in_L_.jpg) | Daumier, Dismayed with Her Legacy (L'Album du Siège, 1871) | 1871 | 8 | print |
+| [`met_383994_Poor_France_The_trunk_is_blas`](assets/conflict/franco-prussian-war/met_383994_Poor_France_The_trunk_is_blasted_but_the.jpg) | Daumier, Poor France! The Trunk Is Blasted but the Roots Hold | 1871 | 8 | print |
+
+### World War I
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_2004666118_An_das_deutsche_Volk_Hell`](assets/conflict/world-war-ii/loc_2004666118_An_das_deutsche_Volk_Hellflammende_Entr_.jpg) | An das deutsche Volk! (German WWI broadside) | between 1914 and 1918] | 6 | poster |
+| [`loc_93511146_A_French_departure_trench_j`](assets/conflict/world-war-i/loc_93511146_A_French_departure_trench_just_before_ze.jpg) | A French Departure Trench Just Before Zero Hour (stereograph) | 1914 | 5.5 | photograph |
+| [`loc_2014698625_Russian_trenches.jpg`](assets/conflict/world-war-i/loc_2014698625_Russian_trenches.jpg) | Russian Trenches (1915) | 1915 March 26 (date created or | 7.5 | photograph |
+| [`loc_2023637089_In_the_French_trenches_Eu`](assets/conflict/world-war-i/loc_2023637089_In_the_French_trenches_European_War.jpg) | In the French Trenches (stereograph) | 1915. | 5.5 | photograph |
+| [`loc_2023637092_French_infantry_excavatin`](assets/conflict/world-war-i/loc_2023637092_French_infantry_excavating_for_trenches_.jpg) | French Infantry Excavating for Trenches (stereograph) | 1915. | 5.5 | photograph |
+| [`loc_96505409_Three_British_soldiers_in_t`](assets/conflict/world-war-i/loc_96505409_Three_British_soldiers_in_trench_under_f.jpg) | Three British Soldiers in Trench Under Fire (stereograph) | c1916 Aug. 15. | 5.5 | photograph |
+| [`loc_2016645643_Naval_recruiting_office_d`](assets/conflict/world-war-i/loc_2016645643_Naval_recruiting_office_decorated_with_W.jpg) | Naval Recruiting Office Decorated with WWI Posters | [1917?] | 7 | photograph |
+| [`loc_00652362_Strike_two_Help_strike_out_`](assets/conflict/world-war-ii/loc_00652362_Strike_two_Help_strike_out_military_auto.jpg) | Strike Two! Help Strike Out Military Autocracy (Liberty Bond poster, 1917) | [1917] | 7 | poster |
+| [`si_nmah_ld1_1643398912743_1643398965545_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965545_0_Billeting_Village_Near_Neufchateau.jpg) | Billeting Village Near Neufchateau | 1918 | 8 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965591_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965591_0_The_River_at_Neufch_teau.jpg) | The River at Neufchateau | 1918 | 8 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965563_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965563_0_German_Prisoner_Type.jpg) | German Prisoner Type | 1918 | 7.5 | portrait |
+| [`si_nmah_ld1_1643398912743_1643398965577_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965577_0_Street_in_Neufch_teau.jpg) | Street in Neufchateau | 1918 | 7.5 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965819_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965819_0_In_the_Argonne_Forest.jpg) | In the Argonne Forest | ca 1918 | 7.5 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398966345_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398966345_0_On_the_Gas_Alert.jpg) | On the Gas Alert | 1918 | 7.5 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965550_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965550_0_Billeting_Village_Near_Neufchateau_Farm_.jpg) | Billeting Village Near Neufchateau: Farm | 1918 | 7 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965768_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965768_0_Boche_Plane_Falling_in_No_Man_s_Land_of_.jpg) | Boche Plane Falling in No Man's Land | 1918-10 | 7 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965877_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965877_0_Barracks_at_Battalion_Headquarters_on_th.jpg) | Barracks at Battalion Headquarters | ca 1918 | 7 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398965909_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965909_0_German_Dugouts_Cheppy.jpg) | German Dugouts, Cheppy | ca 1918 | 7 | drawing |
+| [`si_nmah_ld1_1643398912743_1643398966098_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398966098_0_A_Square_in_Neufmaisons.jpg) | A Square in Neufmaisons | 1918-04 | 7 | drawing |
+| [`loc_2003652822_Can_vegetables_fruit_and_`](assets/conflict/world-war-ii/loc_2003652822_Can_vegetables_fruit_and_the_kaiser_too_.jpg) | Can Vegetables, Fruit, and the Kaiser Too (WWI poster) | c1918, [reprinted later] | 6.5 | poster |
+| [`loc_2017818268_San_Diego_California_Worl`](assets/conflict/world-war-i/loc_2017818268_San_Diego_California_World_War_I_posters.jpg) | San Diego: World War I Posters (1942 window display) | 1942 May. | 6 | photograph |
+| [`loc_2017818269_San_Diego_California_Worl`](assets/conflict/world-war-i/loc_2017818269_San_Diego_California_World_War_I_posters.jpg) | San Diego: World War I Posters (1942, Liberty Loan) | 1942 May. | 6 | photograph |
+| [`loc_2017818270_San_Diego_California_Worl`](assets/conflict/world-war-i/loc_2017818270_San_Diego_California_World_War_I_posters.jpg) | San Diego: World War I Posters (1942, third) | 1942 May. | 5 | photograph |
+| [`si_nmah_ld1_1643399134763_1643399190597_`](assets/conflict/world-war-i/si_nmah_ld1_1643399134763_1643399190597_0_Helmet_Frontpiece_Veteran_Philadelphia.jpg) | Helmet Frontpiece, Veteran Philadelphia (fire helmet) | unknown | 6.5 | object |
+
+### World War II
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_2005680330_United_we_are_strong_unit`](assets/conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg) | United We Are Strong, United We Will Win (1943) | 1943 (#e Washington, D.C. : | 6.5 | poster |
+
+## Mathematics (87)
+
+Tiers A/B/C = 10/74/3; mean score 6.9.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Geometry in allegory | 6 | 6.7 | [`met_368744_Allegory_of_Geometry.jpg`](assets/mathematics/geometry-allegory/met_368744_Allegory_of_Geometry.jpg) (7.5) |
+| Astrolabes and astronomical instruments | 12 | 6.7 | [`met_923639_Astrolabe.jpg`](assets/mathematics/astronomy-instruments/met_923639_Astrolabe.jpg) (8.5) |
+| Perspective and geometry | 1 | 7.0 | [`met_366555_Draughtsman_Making_a_Perspect`](assets/mathematics/perspective-and-geometry/met_366555_Draughtsman_Making_a_Perspective_Drawing.jpg) (7) |
+| Calculating machines | 14 | 6.9 | [`si_nmah_ld1_1643398853934_1643398889540_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889540_0_Hatfield_Machine_for_Adding_Numbers.jpg) (7.5) |
+| Geometric models | 19 | 7.3 | [`si_nmah_ld1_1643398853934_1643398889449_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) (8) |
+| Measuring and drafting | 16 | 6.5 | [`si_nmah_ld1_1643399134763_1643399161656_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643399134763_1643399161656_0_Pickett_N600_ES_Log_Log_Duplex_Slide_Rul.jpg) (7.5) |
+| History of mathematics | 19 | 7.1 | [`met_360639_Gulielmus_Oughtred_Anglus_fro`](assets/mathematics/history-of-mathematics/met_360639_Gulielmus_Oughtred_Anglus_frontispiece_f.jpg) (8) |
+
+### Geometry in allegory
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_739495_Geometry_Geometria_XXIIII.jpg`](assets/mathematics/geometry-allegory/met_739495_Geometry_Geometria_XXIIII.jpg) | Geometry (Geometria XXIIII, Tarocchi of Mantegna) | 1460–70 | 7 | print |
+| [`met_632398_Geometry_from_The_Seven_Liber`](assets/mathematics/geometry-allegory/met_632398_Geometry_from_The_Seven_Liberal_Arts_pla.jpg) | Geometry, from The Seven Liberal Arts, plate 5 (1544) | 1544 | 6.5 | print |
+| [`met_437797_Allegorical_Figure_Representi`](assets/mathematics/geometry-allegory/met_437797_Allegorical_Figure_Representing_Geometry.jpg) | Allegorical Figure Representing Geometry (1760) | 1760 | 6 | print |
+| [`met_339662_Study_for_Geometry_in_The_Sor`](assets/mathematics/geometry-allegory/met_339662_Study_for_Geometry_in_The_Sorbonne.jpg) | Puvis de Chavannes, Study for Geometry in The Sorbonne | 1886–87 | 5.5 | drawing |
+| [`met_368744_Allegory_of_Geometry.jpg`](assets/mathematics/geometry-allegory/met_368744_Allegory_of_Geometry.jpg) | Allegory of Geometry (late 16th century drawing) | late 16th– early 17th century | 7.5 | drawing |
+| [`met_416156_Geometria_from_The_Seven_Libe`](assets/mathematics/geometry-allegory/met_416156_Geometria_from_The_Seven_Liberal_Arts.jpg) | Geometria, from The Seven Liberal Arts |  | 7.5 | print |
+
+### Astrolabes and astronomical instruments
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_451699_Planispheric_Astrolabe.jpg`](assets/mathematics/astronomy-instruments/met_451699_Planispheric_Astrolabe.jpg) | Planispheric Astrolabe (1654-55) | dated 1065 AH/1654–55 CE | 7.5 | object |
+| [`met_444408_Astrolabe_of_Umar_ibn_Yusuf_i`](assets/mathematics/astronomy-instruments/met_444408_Astrolabe_of_Umar_ibn_Yusuf_ibn_Umar_ibn.jpg) | Astrolabe of Umar ibn Yusuf (Islamic brass) | dated 690 AH/1291 CE | 7 | object |
+| [`met_923639_Astrolabe.jpg`](assets/mathematics/astronomy-instruments/met_923639_Astrolabe.jpg) | Astrolabe (1462) | 1462 | 8.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890601_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890601_0_Planispheric_Astrolabe_Similar_in_Style_.jpg) | Planispheric Astrolabe in European Style | ca 1580 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398890599_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890599_0_Indo_Persian_Planispheric_Astrolabe.jpg) | Indo-Persian Planispheric Astrolabe | 1643 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398891180_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891180_0_Indo_Persian_Planispheric_Astrolabe.jpg) | Indo-Persian Planispheric Astrolabe (pale green) | 1659 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398891177_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891177_0_Persian_Planispheric_Astrolabe.jpg) | Persian Planispheric Astrolabe (pale green, 2) | 1667 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890597_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890597_0_Planispheric_Astrolabe_from_Muslim_Spain.jpg) | Planispheric Astrolabe from Muslim Spain | 1691 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890608_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890608_0_Persian_Planispheric_Astrolabe.jpg) | Persian Planispheric Astrolabe (dark) | 1775 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398890983_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890983_0_Persian_Planispheric_Astrolabe.jpg) | Persian Planispheric Astrolabe (pale green) | 1781 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398891181_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398891181_0_Persian_Planispheric_Astrolabe.jpg) | Persian Planispheric Astrolabe (dark blue) | ca 1850 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398890598_`](assets/mathematics/astronomy-instruments/si_nmah_ld1_1643398853934_1643398890598_1_Planispheric_Astrolabe_from_Muslim_Spain.jpg) | Planispheric Astrolabe from Muslim Spain (parts) | before 1890 | 6 | object |
+
+### Perspective and geometry
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_366555_Draughtsman_Making_a_Perspect`](assets/mathematics/perspective-and-geometry/met_366555_Draughtsman_Making_a_Perspective_Drawing.jpg) | Draughtsman Making a Perspective Drawing of a Reclining Woman (Durer woodcut) | ca. 1600 | 7 | print |
+
+### Calculating machines
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_ld1_1643399055209_1643399094704_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643399055209_1643399094704_0_Thomas_Arithmometer.jpg) | Thomas Arithmometer (c.1820, open case) | ca 1820 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398889537_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889537_1_Haines_Calculating_Machine_Patent_Model.jpg) | Haines Calculating Machine (patent model) | 1849 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398889540_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889540_0_Hatfield_Machine_for_Adding_Numbers.jpg) | Hatfield Machine for Adding Numbers | 1854 | 7.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890333_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890333_0_Burns_Addometer.jpg) | Burns Addometer (1858) | 1858 | 7.5 | object |
+| [`si_nmah_ld1_1643399055209_1643399091273_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643399055209_1643399091273_0_J_T_Campbell_Adding_Machine.jpg) | J. T. Campbell Adding Machine (1859) | 1859 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890345_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890345_0_Ballou_Adding_Machine.jpg) | Ballou Adding Machine (1860) | 1860 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398890344_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890344_1_Jeffers_Adding_Machine.jpg) | Jeffers Adding Machine (1864) | 1864 | 7.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398889547_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889547_0_Patent_Model_for_an_Adder_with_Carry_Inv.jpg) | Patent Model for an Adder with Carry (Invention) | 1867 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398889549_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398889549_0_Patent_Model_for_an_Adder_with_Carry_by_.jpg) | Patent Model for an Adder with Carry (inscribed) | 1868 | 7.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890342_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890342_0_Barbour_Calculating_Machine_Model.jpg) | Barbour Calculating Machine Model | 1872 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398890346_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890346_0_Taylor_Adding_Machine.jpg) | Taylor Adding Machine (1874) | 1874 | 7.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890355_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890355_0_Atkinson_Counting_Register_U_S_Patent_Of.jpg) | Atkinson Counting Register (patent model) | 1874 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398890349_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890349_0_Holman_Adding_Machine.jpg) | Holman Adding Machine (1874) | 1874 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398890701_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890701_0_Barbour_Calculating_Machine.jpg) | Barbour Calculating Machine (1875) | 1875 | 7.5 | object |
+
+### Geometric models
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_ld1_1643399055209_1643399087925_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087925_1_Model_for_Descriptive_Geometry_by_A_Jull.jpg) | Model for Descriptive Geometry, Relief 7 (Jullien) | ca 1880 | 7.5 | object |
+| [`si_nmah_ld1_1643399055209_1643399087937_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087937_0_Model_for_Descriptive_Geometry_by_A_Jull.jpg) | Model for Descriptive Geometry, Relief 20 (Jullien) | ca 1880 | 7.5 | object |
+| [`si_nmah_ld1_1643399055209_1643399087940_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399087940_0_Model_for_Descriptive_Geometry_by_A_Jull.jpg) | Model for Descriptive Geometry, Distance to a Line (Jullien) | ca 1880 | 7 | object |
+| [`si_nmah_ld1_1643399055209_1643399072335_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399055209_1643399072335_0_Geometric_Model_L_Brill_No_148_g_Ser_10_.jpg) | Geometric Model, L. Brill No. 148 (wire frames) | 1892 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398889449_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (Richard P.) | ca 1915-1935 | 8 | object |
+| [`si_nmah_ld1_1643398853934_1643398889696_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889696_0_Geometric_Model_by_A_Harry_Wheeler_Snub_.jpg) | Geometric Model by A. Harry Wheeler: Snub Cube | 1921 11 02 | 8 | object |
+| [`si_nmah_ld1_1643398853934_1643398889798_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889798_0_Geometric_Model_by_A_Harry_Wheeler_Fifte.jpg) | Geometric Model by A. Harry Wheeler: Fifteen-Pointed Star Polyhedron | 1927-05-12 | 8 | object |
+| [`si_nmah_ld1_1643398853934_1643398889790_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889790_0_Geometric_Model_by_Dick_Holl_a_Student_o.jpg) | Geometric Model by Dick Holl: Polyhedron (student model) | 1934 | 7.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890183_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890183_1_Geometric_Model_by_A_Harry_Wheeler_Spher.jpg) | Geometric Model by A. Harry Wheeler: Sphere Sections | ca 1945 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398890216_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890216_0_Geometrical_Model_by_A_Harry_Wheeler_Iso.jpg) | Geometrical Model by A. Harry Wheeler: Isosceles Cone | ca 1945 | 7 | object |
+| [`si_nmah_ld1_1643399414441_1643399437387_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437387_0_Polyhedron_Model_by_Michael_Berman_Trunc.jpg) | Polyhedron Model by Michael Berman: Truncated Dodecahedron | 1970 | 8 | object |
+| [`si_nmah_ld1_1643399414441_1643399437486_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437486_0_Polyhedron_Model_by_Martin_Berman_Elonga.jpg) | Polyhedron Model by Martin Berman: Elongated Gyrobicupola | 1970 | 8 | object |
+| [`si_nmah_ld1_1643399414441_1643399437401_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437401_0_Polyhedron_Model_by_Martin_Berman_Quadra.jpg) | Polyhedron Model by Martin Berman: Quadrangular Form | 1970 | 7.5 | object |
+| [`si_nmah_ld1_1643399414441_1643399437509_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437509_0_Polyhedron_Model_by_Martin_Berman_Parabi.jpg) | Polyhedron Model by Martin Berman: Parabidiminished Form | 1970 | 7.5 | object |
+| [`si_nmah_ld1_1643399414441_1643399437402_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437402_0_Polyhedron_Model_by_Martin_Berman_Square.jpg) | Polyhedron Model by Martin Berman: Square Pyramid | 1970 | 7 | object |
+| [`si_nmah_ld1_1643399414441_1643399437499_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437499_0_Polyhedron_Model_by_Martin_Berman_Augmen.jpg) | Polyhedron Model by Martin Berman: Augmented Form | 1970 | 7 | object |
+| [`si_nmah_ld1_1643398853934_1643398889458_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889458_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (second view) |  | 8 | object |
+| [`si_nmah_ld1_1643398853934_1643398890124_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890124_1_Geometric_Model_by_A_Harry_Wheeler_Colla.jpg) | Geometric Model by A. Harry Wheeler: Collapsing Discs |  | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890215_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398890215_0_Geometrical_Model_by_A_Harry_Wheeler_Obl.jpg) | Geometrical Model by A. Harry Wheeler: Oblique Cone |  | 6.5 | object |
+
+### Measuring and drafting
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_198867_Beam_compass.jpg`](assets/mathematics/measuring-and-drafting/met_198867_Beam_compass.jpg) | Beam Compass (1619) | 1619 | 5.5 | object |
+| [`met_188848_Portable_compass_dial.jpg`](assets/mathematics/measuring-and-drafting/met_188848_Portable_compass_dial.jpg) | Portable Compass Dial (1714) | 1714 | 6.5 | object |
+| [`met_8029_Surveyor_s_Compass.jpg`](assets/mathematics/measuring-and-drafting/met_8029_Surveyor_s_Compass.jpg) | Surveyor's Compass (c.1800, Met) | ca. 1800 | 7 | object |
+| [`si_nmah_ld1_1643399625297_1643399668341_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399668341_0_Surveyor_s_Compass.jpg) | Surveyor's Compass with Chain Accessories (c.1800-1850) | ca 1800-1850 | 6.5 | object |
+| [`si_nmah_ld1_1643398853934_1643398889167_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643398853934_1643398889167_0_Patent_Model_for_an_Ellipsographic_Copyi.jpg) | Patent Model for an Ellipsographic Copying Machine | ca 1842 | 6 | object |
+| [`si_nmah_ld1_1643399625297_1643399666272_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666272_1_Sextant.jpg) | Sextant (1856-1866) | 1856-1866 | 7 | object |
+| [`si_nmah_ld1_1643399625297_1643399666407_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666407_0_Pendulum_Quadrant.jpg) | Pendulum Quadrant (1857) | 1857 | 6.5 | object |
+| [`si_nmah_ld1_1643399625297_1643399666375_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666375_0_Liquid_Compass.jpg) | Liquid Compass (1863) | 1863 | 6 | object |
+| [`si_nmah_ld1_1643398853934_1643398890334_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643398853934_1643398890334_0_Patent_Model_for_Triangular_Drafting_Sca.jpg) | Patent Model for Triangular Drafting Scale | 1863 | 5 | object |
+| [`si_nmah_ld1_1643398853934_1643398890348_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643398853934_1643398890348_0_Patent_Model_for_Combination_Rule_Protra.jpg) | Patent Model for Combination Rule, Protractor | 1870 | 6.5 | object |
+| [`si_nmah_ld1_1643399055209_1643399072445_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399055209_1643399072445_0_Elliptic_Trammel.jpg) | Elliptic Trammel (c.1900) | ca 1900 | 7 | object |
+| [`si_nmah_ld1_1643398986850_1643398997037_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643398986850_1643398997037_0_Sextant.jpg) | Sextant (c.1917, case with navigation plotter) | ca 1917 | 6.5 | object |
+| [`si_nmah_ld1_1643399055209_1643399071151_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399055209_1643399071151_0_Amsler_Type_2_Polar_Planimeter.jpg) | Amsler Type 2 Polar Planimeter | ca 1925 | 7 | object |
+| [`si_nmah_ld1_1643399134763_1643399161656_`](assets/mathematics/calculating-machines/si_nmah_ld1_1643399134763_1643399161656_0_Pickett_N600_ES_Log_Log_Duplex_Slide_Rul.jpg) | Pickett N600-ES Log Log Duplex Slide Rule | ca 1962 | 7.5 | object |
+| [`met_188834_Portable_compass_dial.jpg`](assets/mathematics/measuring-and-drafting/met_188834_Portable_compass_dial.jpg) | Portable Compass Dial (17th-18th c.) | late 17th–early 18th century | 6.5 | object |
+| [`si_nmah_ld1_1643399625297_1643399666202_`](assets/mathematics/measuring-and-drafting/si_nmah_ld1_1643399625297_1643399666202_1_Surveyor_s_Vernier_Compass.jpg) | Surveyor's Vernier Compass |  | 6.5 | object |
+
+### History of mathematics
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_351643_A_True_and_Thorough_Instructi`](assets/mathematics/history-of-mathematics/met_351643_A_True_and_Thorough_Instruction_in_Geome.jpg) | A True and Thorough Instruction in Geometry (Durer-era book page) | 1543 | 7 | print |
+| [`met_353700_Opera_Mathematica_ou_Oeuvres_`](assets/mathematics/history-of-mathematics/met_353700_Opera_Mathematica_ou_Oeuvres_Mathematiqu.jpg) | Opera Mathematica (Perspective plate) | 1617 | 8 | print |
+| [`met_361512_William_Oughtred_frontispiece`](assets/mathematics/history-of-mathematics/met_361512_William_Oughtred_frontispiece_from_Willi.jpg) | William Oughtred, frontispiece (second impression) | 1644 | 7.5 | portrait |
+| [`met_360639_Gulielmus_Oughtred_Anglus_fro`](assets/mathematics/history-of-mathematics/met_360639_Gulielmus_Oughtred_Anglus_frontispiece_f.jpg) | William Oughtred, frontispiece (portrait) | 1646 | 8 | portrait |
+| [`met_813035_Frontispiece_of_Aerarium_Phil`](assets/mathematics/history-of-mathematics/met_813035_Frontispiece_of_Aerarium_Philosophiae_Ma.jpg) | Frontispiece of Aerarium Philosophiae Mathematicae | 1648 | 7 | print |
+| [`met_377877_Galileo_and_personifications_`](assets/mathematics/history-of-mathematics/met_377877_Galileo_and_personifications_of_Astronom.jpg) | Galileo and Personifications of Astronomy, Perspective and Geometry | 1656 | 8 | print |
+| [`met_650974_A_mathematician_seated_at_a_t`](assets/mathematics/history-of-mathematics/met_650974_A_mathematician_seated_at_a_table_workin.jpg) | A Mathematician Seated at a Table Working (engraving) | 1728 | 7.5 | portrait |
+| [`met_189414_Mathematics_one_of_a_pair.jpg`](assets/mathematics/history-of-mathematics/met_189414_Mathematics_one_of_a_pair.jpg) | Mathematics (one of a pair, relief medallion) | 1770–90 | 7.5 | sculpture |
+| [`loc_2026163566_Astronomical_clock_on_the`](assets/mathematics/history-of-mathematics/loc_2026163566_Astronomical_clock_on_the_town_hall_in_H.jpg) | Astronomical Clock, Town Hall, Heilbronn | 1860 | 6 | photograph |
+| [`loc_2019634265_Magnificent_bronze_astron`](assets/mathematics/history-of-mathematics/loc_2019634265_Magnificent_bronze_astronomical_instrume.jpg) | Bronze Astronomical Instruments (Beijing, stereograph) | 1901. | 6 | photograph |
+| [`loc_2019634268_China_s_earliest_acceptan`](assets/mathematics/history-of-mathematics/loc_2019634268_China_s_earliest_acceptance_of_foreign_s.jpg) | China's Earliest Acceptance of Foreign Skill: Astronomical Instruments (stereograph) | [1901] | 6 | photograph |
+| [`loc_98518821_Occupations_related_to_math`](assets/mathematics/history-of-mathematics/loc_98518821_Occupations_related_to_mathematics.jpg) | Occupations Related to Mathematics (WPA poster) | [between 1936 and 1941] | 7.5 | poster |
+| [`loc_2017835808_New_York_New_York_Chinama`](assets/mathematics/history-of-mathematics/loc_2017835808_New_York_New_York_Chinaman_counting_on_a.jpg) | Chinese Shopkeeper Counting on an Abacus, New York | 1942 Aug.? | 6.5 | photograph |
+| [`loc_2017863504_Washington_D_C_Geometry_s`](assets/mathematics/history-of-mathematics/loc_2017863504_Washington_D_C_Geometry_students_watchin.jpg) | Geometry Students Watching a Class, Washington D.C. | 1943 Oct. | 7 | photograph |
+| [`loc_2017863510_Washington_D_C_A_geometry`](assets/mathematics/history-of-mathematics/loc_2017863510_Washington_D_C_A_geometry_class_at_Woodr.jpg) | A Geometry Class at Woodrow Wilson High, Washington D.C. | 1943 Oct. | 7 | photograph |
+| [`loc_00652866_Allan_Roth_and_his_books_ta`](assets/mathematics/history-of-mathematics/loc_00652866_Allan_Roth_and_his_books_tables_and_calc.jpg) | Allan Roth and His Books, Tables and Calculating Machine | 1954. | 6 | photograph |
+| [`loc_2024630640_Mathematician_Mary_Lee_Wh`](assets/mathematics/history-of-mathematics/loc_2024630640_Mathematician_Mary_Lee_Wheat_Gray_presid.jpg) | Mathematician Mary Lee Wheat Gray | 06/29/1983 [29 June 1983] | 7.5 | portrait |
+| [`met_359981_Garden_of_Mathematical_Scienc`](assets/mathematics/history-of-mathematics/met_359981_Garden_of_Mathematical_Sciences.jpg) | Garden of Mathematical Sciences (17th century) | 17th century | 7.5 | print |
+| [`met_322022_Cuneiform_tablet_fragment_of_`](assets/mathematics/history-of-mathematics/met_322022_Cuneiform_tablet_fragment_of_a_mathemati.jpg) | Cuneiform Tablet: Fragment of a Mathematical Problem Text | ca. late 1st millennium BCE | 7 | object |
+
+## Legal topics (98)
+
+Tiers A/B/C = 21/72/5; mean score 7.1.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Law-givers and codes | 8 | 7.5 | [`met_436913_Moses.jpg`](assets/legal/law-givers-and-codes/met_436913_Moses.jpg) (8.5) |
+| Allegories of Justice | 33 | 7.1 | [`si_saam_ld1_1643381040022_1643381044109_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044109_1_Sketch_for_Mosaic_Wisconsin_State_Capita.jpg) (8.5) |
+| Courts and judges | 27 | 7.2 | [`met_410925_Justice_Justicia_from_The_Vir`](assets/legal/allegory-of-justice/met_410925_Justice_Justicia_from_The_Virtues.jpg) (8.5) |
+| Founding documents and constitutions | 19 | 7.1 | [`loc_2003666772_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2003666772_Declaration_of_Independence.jpg) (8) |
+| Treaties | 5 | 6.9 | [`met_221529_Penn_s_Treaty_with_the_Indian`](assets/legal/treaties-and-legal-architecture/met_221529_Penn_s_Treaty_with_the_Indians.jpg) (7.5) |
+| Courthouses and legal architecture | 6 | 7.1 | [`met_755031_Grande_Salle_du_Palais_de_Jus`](assets/legal/courts-and-judges/met_755031_Grande_Salle_du_Palais_de_Justice_The_Gr.jpg) (7.5) |
+
+### Law-givers and codes
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_436913_Moses.jpg`](assets/legal/law-givers-and-codes/met_436913_Moses.jpg) | Moses (c.1408-10, gold-ground panel) | ca. 1408–10 | 8.5 | painting |
+| [`met_193343_Moses_presenting_the_tablets_`](assets/legal/law-givers-and-codes/met_193343_Moses_presenting_the_tablets_of_law.jpg) | Moses Presenting the Tablets of Law (1532) | 1532 | 8 | stained-glass |
+| [`met_650125_Moses_receiving_the_tablets_o`](assets/legal/law-givers-and-codes/met_650125_Moses_receiving_the_tablets_of_the_law_o.jpg) | Moses Receiving the Tablets of the Law on Mount Sinai (Raphael, engraving) | 1650–70 | 6.5 | print |
+| [`met_202694_Moses_and_the_Tablets_of_the_`](assets/legal/law-givers-and-codes/met_202694_Moses_and_the_Tablets_of_the_Law.jpg) | Moses and the Tablets of the Law (maiolica plaque, c.1720) | ca. 1720 | 7.5 | ceramic |
+| [`met_697953_Moses_receiving_the_Tablets_o`](assets/legal/law-givers-and-codes/met_697953_Moses_receiving_the_Tablets_of_the_Law_f.jpg) | Moses Receiving the Tablets of the Law from God (engraving) | ca. 1730–39 | 7.5 | print |
+| [`met_337768_Earth_Receiving_the_Code_of_R`](assets/legal/allegory-of-justice/met_337768_Earth_Receiving_the_Code_of_Roman_Law_fr.jpg) | Earth Receiving the Code of Roman Law from Emperors Hadrian and Justinian | 1802–03 | 8 | drawing |
+| [`met_11378_The_Moral_and_Divine_Law_Moses`](assets/legal/law-givers-and-codes/met_11378_The_Moral_and_Divine_Law_Moses_Receives_.jpg) | The Moral and Divine Law: Moses Receives the Law on Mount Sinai | 1903 | 7 | painting |
+| [`met_434046_Moses_with_the_Tables_of_the_`](assets/legal/law-givers-and-codes/met_434046_Moses_with_the_Tables_of_the_Law.jpg) | Moses with the Tables of the Law (blank-table engraving) |  | 7 | print |
+
+### Allegories of Justice
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_459466_Justice.jpg`](assets/legal/allegory-of-justice/met_459466_Justice.jpg) | Fra Angelico-circle, Justice (c. 1440 drawing) | ca. 1440 | 7.5 | drawing |
+| [`met_391087_Justice.jpg`](assets/legal/allegory-of-justice/met_391087_Justice.jpg) | Durer, Justice (c. 1499) | ca. 1499 | 8.5 | print |
+| [`met_340439_Justice_Holding_Scales.jpg`](assets/legal/allegory-of-justice/met_340439_Justice_Holding_Scales.jpg) | Parmigianino, Justice Holding Scales | 1503–40 | 6.5 | drawing |
+| [`met_411246_Fortitude_and_Justice.jpg`](assets/legal/allegory-of-justice/met_411246_Fortitude_and_Justice.jpg) | Fortitude and Justice (Roundel) | ca. 1530–61 | 8 | print |
+| [`met_364651_Justice_from_the_series_The_V`](assets/legal/allegory-of-justice/met_364651_Justice_from_the_series_The_Virtues.jpg) | Lucas van Leyden, Justice (The Virtues) | 1530 | 6.5 | print |
+| [`met_703195_Allegory_of_Fortuna_and_Justi`](assets/legal/allegory-of-justice/met_703195_Allegory_of_Fortuna_and_Justice.jpg) | Allegory of Fortuna and Justice (1534) | 1534 | 8 | print |
+| [`met_197057_Justice.jpg`](assets/legal/allegory-of-justice/met_197057_Justice.jpg) | Justice (bronze statuette) | possibly modeled ca. 1565, possibly cast late 16th century | 8 | sculpture |
+| [`met_337937_Fortitude_and_Justice.jpg`](assets/legal/allegory-of-justice/met_337937_Fortitude_and_Justice.jpg) | Fortitude and Justice (drawing) | before 1577 | 6 | drawing |
+| [`met_398787_Justice_from_The_Seven_Virtue`](assets/legal/allegory-of-justice/met_398787_Justice_from_The_Seven_Virtues_and_Knowl.jpg) | Justice, from The Seven Virtues and Knowledge (1579) | 1579 | 7.5 | print |
+| [`met_207791_Model_for_a_pendant_with_a_fi`](assets/legal/allegory-of-justice/met_207791_Model_for_a_pendant_with_a_figure_of_Jus.jpg) | Model for a Pendant with a Figure of Justice | ca. 1580–1600 | 7.5 | object |
+| [`met_837725_Allegory_on_Justice_and_the_P`](assets/legal/allegory-of-justice/met_837725_Allegory_on_Justice_and_the_Pitfalls_of_.jpg) | Allegory on Justice and the Pitfalls of Corruption | 1590–1630 | 7.5 | print |
+| [`met_386161_Justice_from_The_Virtues_Les_`](assets/legal/allegory-of-justice/met_386161_Justice_from_The_Virtues_Les_Vertus.jpg) | Justice, from Les Vertus (1636) | 1636 | 8 | print |
+| [`met_399873_Study_for_a_pendentive_depict`](assets/legal/allegory-of-justice/met_399873_Study_for_a_pendentive_depicting_Justice.jpg) | Study for a Pendentive: Justice and Charity | 1637–38 | 7 | drawing |
+| [`met_423841_Justice_from_the_Cardinal_Vir`](assets/legal/allegory-of-justice/met_423841_Justice_from_the_Cardinal_Virtues.jpg) | Justice, from the Cardinal Virtues | 1648–56 | 7.5 | print |
+| [`si_chndm_ld1_1643399887910_1643399909135`](assets/legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399909135_0_Vaulted_Panel_Design_Allegory_of_Justice.jpg) | Vaulted Panel Design, Allegory of Justice (Quirinale) | 1812 | 5 | drawing |
+| [`si_chndm_ld1_1643399887910_1643399889279`](assets/legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399889279_2_Justice_and_Strength_Project_for_Two_Oct.jpg) | Justice and Strength: Project for Two Octagonal Wall Paintings | ca. 1813 | 6.5 | drawing |
+| [`loc_2008680979_Southern_justice_and_the_`](assets/legal/allegory-of-justice/loc_2008680979_Southern_justice_and_the_president_s_vet.jpg) | Southern Justice and the President's Veto (Harper's spread) | 1867. | 5.5 | print |
+| [`loc_2012645487_Justice_out_of_a_job.jpg`](assets/legal/allegory-of-justice/loc_2012645487_Justice_out_of_a_job.jpg) | Justice Out of a Job (Puck, 1883) | 1883 July 4. | 7 | print |
+| [`loc_2011661381_The_one_man_power_in_our_`](assets/legal/allegory-of-justice/loc_2011661381_The_one_man_power_in_our_jury_system.jpg) | The One-Man Power in Our Jury System (Puck, 1886) | 1886 February 10. | 7 | print |
+| [`loc_2003668349_Roma_la_giustizia_Penni_s`](assets/legal/allegory-of-justice/loc_2003668349_Roma_la_giustizia_Penni_stanze_di_Raffae.jpg) | Roma, la giustizia (Raphael Stanze fresco, photo) | [between 1890 and 1910] | 6 | painting |
+| [`si_chndm_ld1_1643399887910_1643399930869`](assets/legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399930869_1_The_Common_Law_Study_for_Left_Panel_of_T.jpg) | The Common Law, Study for Left Panel of The Reign of Law | 1898 | 5 | drawing |
+| [`loc_2010651290_The_law_mills_again_at_wo`](assets/legal/allegory-of-justice/loc_2010651290_The_law_mills_again_at_work.jpg) | The Law-Mills Again at Work (Puck cover, 1900) | 1900 January 10. | 7 | print |
+| [`loc_2013651731_Strenuous_justice.jpg`](assets/legal/allegory-of-justice/loc_2013651731_Strenuous_justice.jpg) | Strenuous Justice (1902 cartoon) | [1902]. | 7.5 | print |
+| [`loc_2010652330_Due_process_of_law.jpg`](assets/legal/allegory-of-justice/loc_2010652330_Due_process_of_law.jpg) | "Due Process of Law" (Puck cover, 1903) | 1903 December 23. | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381044090_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044090_1_Cartoon_for_mural_of_Minnesota_State_Cap.jpg) | Cartoon for Mural of Minnesota State Capitol: Institute of Justice | ca. 1904 | 8 | drawing |
+| [`loc_2001695227_Justice_demands_the_vote.`](assets/legal/allegory-of-justice/loc_2001695227_Justice_demands_the_vote.jpg) | Justice Demands the Vote (1909 suffrage image) | [1909] | 7 | poster |
+| [`si_chndm_ld1_1643399887910_1643399932973`](assets/legal/allegory-of-justice/si_chndm_ld1_1643399887910_1643399932973_1_Study_for_Justice_Lunette_in_Hudson_Coun.jpg) | Study for Justice, Lunette in Hudson County Courthouse | 1910 | 7.5 | drawing |
+| [`si_saam_ld1_1643381040022_1643381044109_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044109_1_Sketch_for_Mosaic_Wisconsin_State_Capita.jpg) | Sketch for Mosaic, Wisconsin State Capitol: Justice | ca. 1912 | 8.5 | painting |
+| [`si_saam_ld1_1643381040022_1643381044115_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381044115_0_Study_for_Mosaic_Wisconsin_State_Capital.jpg) | Study for Mosaic, Wisconsin State Capitol: Justice | ca. 1913 | 8 | painting |
+| [`met_430804_Justice_Die_Gerechtikait_from`](assets/legal/allegory-of-justice/met_430804_Justice_Die_Gerechtikait_from_The_Seven_.jpg) | Hans Burgkmair, Justice (Die Gerechtikait) |  | 7.5 | print |
+| [`met_189440_Overdoor_panel_with_allegory_`](assets/legal/allegory-of-justice/met_189440_Overdoor_panel_with_allegory_of_Justice_.jpg) | Overdoor Panel with Allegory of Justice | 18th century | 7 | object |
+| [`met_207639_The_Triumph_of_Virtues_Justic`](assets/legal/allegory-of-justice/met_207639_The_Triumph_of_Virtues_Justice_Peace_and.jpg) | The Triumph of Virtues: Justice, Peace and Abundance | last quarter 16th century | 6.5 | medal |
+| [`met_392894_Der_Welt_Lauf_Sleeping_Justic`](assets/legal/allegory-of-justice/met_392894_Der_Welt_Lauf_Sleeping_Justice_copy.jpg) | Der Welt Lauf (Sleeping Justice) | early 16th century | 6.5 | print |
+
+### Courts and judges
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_469878_Roundel_with_Justice.jpg`](assets/legal/allegory-of-justice/met_469878_Roundel_with_Justice.jpg) | Roundel with Justice (c. 1510) | ca. 1510 | 8.5 | stained-glass |
+| [`met_410925_Justice_Justicia_from_The_Vir`](assets/legal/allegory-of-justice/met_410925_Justice_Justicia_from_The_Virtues.jpg) | Justice (Justicia) from The Virtues (Bruegel) | ca. 1559–60 | 8.5 | print |
+| [`met_625612_The_Corrupt_Judge.jpg`](assets/legal/courts-and-judges/met_625612_The_Corrupt_Judge.jpg) | The Corrupt Judge (Bruegel-school engraving) | 1565–73 | 7.5 | print |
+| [`met_399858_Allegory_of_Justice_Sanctity_`](assets/legal/allegory-of-justice/met_399858_Allegory_of_Justice_Sanctity_of_the_Law_.jpg) | Allegory of Justice (Sanctity of the Law): Court Scene | 1605 | 8 | print |
+| [`met_650768_Allegory_of_Justice_Sanctity_`](assets/legal/allegory-of-justice/met_650768_Allegory_of_Justice_Sanctity_of_the_Law_.jpg) | Allegory of Justice (Sanctity of the Law): Court Scene (second impression) | 1605–6 | 7.5 | print |
+| [`met_371357_A_Justice_of_the_Peace.jpg`](assets/legal/courts-and-judges/met_371357_A_Justice_of_the_Peace.jpg) | A Justice of the Peace (costume print, c.1798) | ca. 1798–99 | 6.5 | print |
+| [`met_729239_Divine_Justice.jpg`](assets/legal/courts-and-judges/met_729239_Divine_Justice.jpg) | Divine Justice (1808 engraving) | 1808 | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381046183_`](assets/legal/courts-and-judges/si_saam_ld1_1643381040022_1643381046183_0_Chief_Justice_Theophilus_Parsons.jpg) | Chief Justice Theophilus Parsons (portrait miniature) | ca. 1820 | 7.5 | portrait |
+| [`met_460378_Woman_Pleading_For_Justice.jp`](assets/legal/courts-and-judges/met_460378_Woman_Pleading_For_Justice.jpg) | Daumier, Woman Pleading for Justice | 1828–79 | 6.5 | print |
+| [`met_394421_Chief_Justice_John_Marshall.j`](assets/legal/courts-and-judges/met_394421_Chief_Justice_John_Marshall.jpg) | Chief Justice John Marshall (1833 engraving) | 1833 | 8 | portrait |
+| [`met_354624_The_Justice_of_Trajan_plate_f`](assets/legal/allegory-of-justice/met_354624_The_Justice_of_Trajan_plate_for_l_Album_.jpg) | The Justice of Trajan (Delacroix-school lithograph, 1840) | 1840 | 7 | print |
+| [`met_625296_Le_Gens_de_Justice_Plate_21_V`](assets/legal/courts-and-judges/met_625296_Le_Gens_de_Justice_Plate_21_Voila_le_min.jpg) | Daumier, Les Gens de Justice, Plate 21 | August 24, 1846 | 7.5 | print |
+| [`met_625297_Une_p_roraison_la_D_mosth_ne_`](assets/legal/courts-and-judges/met_625297_Une_p_roraison_la_D_mosth_ne_plate_33_fr.jpg) | Daumier, Une peroraison a la Demosthene (Les Gens de Justice, 33) | November 1, 1847 | 8 | print |
+| [`met_755081_The_defendant_whispering_to_h`](assets/legal/courts-and-judges/met_755081_The_defendant_whispering_to_his_lawyer_A.jpg) | Daumier, The Defendant Whispering to His Lawyer | February 17, 1866 | 7 | print |
+| [`met_755148_Your_client_is_a_scoundrel_fr`](assets/legal/courts-and-judges/met_755148_Your_client_is_a_scoundrel_from_Sketches.jpg) | Daumier, Your Client Is a Scoundrel | June 6, 1866 | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381062952_`](assets/legal/courts-and-judges/si_saam_ld1_1643381040022_1643381062952_0_Jurors_Listening_to_Counsel_Supreme_Cour.jpg) | Homer, Jurors Listening to Counsel, Supreme Court, New York | 1869 | 7.5 | print |
+| [`loc_2016712640_Supreme_Court_Justice.jpg`](assets/legal/courts-and-judges/loc_2016712640_Supreme_Court_Justice.jpg) | Supreme Court Justice (profile silhouettes, damaged plate) | [between 1873 and ca. 1916] | 5 | portrait |
+| [`loc_2016861486_SUPREME_COURT_U_S_TAFT_CO`](assets/legal/courts-and-judges/loc_2016861486_SUPREME_COURT_U_S_TAFT_COURT.jpg) | Supreme Court, U.S. Taft Court | [between 1905 and 1945] | 8 | photograph |
+| [`loc_2016861498_SUPREME_COURT_U_S_HUGHES_`](assets/legal/courts-and-judges/loc_2016861498_SUPREME_COURT_U_S_HUGHES_COURT.jpg) | Supreme Court, U.S. Hughes Court | [between 1905 and 1945] | 8 | photograph |
+| [`loc_2016862734_SUPREME_COURT_U_S_STONE_C`](assets/legal/courts-and-judges/loc_2016862734_SUPREME_COURT_U_S_STONE_COURT.jpg) | Supreme Court, U.S. Stone Court | [between 1905 and 1945] | 7.5 | photograph |
+| [`loc_2019633533_Group_shot_of_Supreme_Cou`](assets/legal/courts-and-judges/loc_2019633533_Group_shot_of_Supreme_Court.jpg) | Group Shot of Supreme Court (1957) | 5/20/57 [20 May 1957] | 7 | photograph |
+| [`loc_2019646712_Overhead_view_of_courtroo`](assets/legal/courts-and-judges/loc_2019646712_Overhead_view_of_courtroom_at_New_York_S.jpg) | Overhead View of Courtroom at New York State Supreme Court, Brooklyn | [between 1970 and 1992] | 6 | drawing |
+| [`loc_2019646714_Overhead_view_of_courtroo`](assets/legal/courts-and-judges/loc_2019646714_Overhead_view_of_courtroom.jpg) | Overhead View of Courtroom | [1988?] | 7 | drawing |
+| [`met_437539_Cambyses_Appointing_Otanes_Ju`](assets/legal/courts-and-judges/met_437539_Cambyses_Appointing_Otanes_Judge.jpg) | Cambyses Appointing Otanes Judge |  | 7 | print |
+| [`si_saam_ld1_1643381040022_1643381048508_`](assets/legal/courts-and-judges/si_saam_ld1_1643381040022_1643381048508_0_Marshall_Chief_Justice_19th.jpg) | Chief Justice Marshall (engraving with caption) |  | 7 | portrait |
+| [`si_saam_ld1_1643381040022_1643381054301_`](assets/legal/courts-and-judges/si_saam_ld1_1643381040022_1643381054301_0_Chief_Justice_Edward_D_White.jpg) | Chief Justice Edward D. White |  | 7 | portrait |
+| [`loc_2003665017_Scene_in_a_courtroom.jpg`](assets/legal/courts-and-judges/loc_2003665017_Scene_in_a_courtroom.jpg) | Scene in a Courtroom | [no date recorded on shelflist | 5.5 | print |
+
+### Founding documents and constitutions
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_2008678323_Congress_voting_the_Decla`](assets/legal/founding-documents-and-constitutions/loc_2008678323_Congress_voting_the_Declaration_of_Indep.jpg) | Congress Voting the Declaration of Independence | between 1800? and 1900?] | 7.5 | print |
+| [`loc_2026166985_John_Dickinson_Pensylvani`](assets/legal/founding-documents-and-constitutions/loc_2026166985_John_Dickinson_Pensylvania_i_e_Pennsylva.jpg) | John Dickinson, Pennsylvania (silhouette) | [1808?] | 6.5 | portrait |
+| [`loc_2003666772_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2003666772_Declaration_of_Independence.jpg) | Declaration of Independence (Trumbull engraving, c.1820) | c1820 [printed 1823]. | 8 | print |
+| [`loc_91795009_Declaration_of_Independence`](assets/legal/founding-documents-and-constitutions/loc_91795009_Declaration_of_Independence_July_4th_177.jpg) | Declaration of Independence: July 4th 1776 (1835 lithograph) | 1835 | 8 | print |
+| [`loc_2004672436_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2004672436_Declaration_of_Independence_in_Congress_.jpg) | Declaration of Independence in Congress (signers wreath) | [1850?] | 7 | print |
+| [`loc_2003680612_Committee_of_Congress_Dra`](assets/legal/founding-documents-and-constitutions/loc_2003680612_Committee_of_Congress_Drafting_the_Decla.jpg) | Committee of Congress Drafting the Declaration of Independence | 1865 | 7.5 | print |
+| [`loc_2018645792_The_Declaration_of_Indepe`](assets/legal/founding-documents-and-constitutions/loc_2018645792_The_Declaration_of_Independence.jpg) | The Declaration of Independence (1876 print) | [1876] | 7.5 | print |
+| [`loc_2018757136_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2018757136_Declaration_of_Independence.jpg) | Declaration of Independence (c.1890 broadside) | [about 1890?] | 6.5 | print |
+| [`loc_2018756858_Magna_Carta.jpg`](assets/legal/founding-documents-and-constitutions/loc_2018756858_Magna_Carta.jpg) | Magna Carta (1894 facsimile, colour) | 1894. | 8 | print |
+| [`loc_2018696344_Magna_Carta_regis_johanni`](assets/legal/founding-documents-and-constitutions/loc_2018696344_Magna_Carta_regis_johannis_AD_1215.jpg) | Magna Carta, Regis Johannis, AD 1215 (1894 facsimile, monochrome) | 1894. | 7 | print |
+| [`loc_2018757141_Official_facsimile_of_the`](assets/legal/founding-documents-and-constitutions/loc_2018757141_Official_facsimile_of_the_Declaration_of.jpg) | Official Facsimile of the Declaration of Independence (c.1903) | c1903. | 7.5 | print |
+| [`loc_2010631924_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2010631924_Declaration_of_Independence_as_it_appear.jpg) | Declaration of Independence as it appeared in 1903 | 1903 | 6 | photograph |
+| [`loc_2018757153_Signing_the_Declaration_o`](assets/legal/founding-documents-and-constitutions/loc_2018757153_Signing_the_Declaration_of_Independence.jpg) | Signing the Declaration of Independence (1903, damaged edge) | 1903. | 6 | print |
+| [`loc_2018757145_Declaration_of_Independen`](assets/legal/founding-documents-and-constitutions/loc_2018757145_Declaration_of_Independence_and_its_sign.jpg) | Declaration of Independence and Its Signers (c.1906) | c1906. | 6.5 | print |
+| [`loc_2018757150_Signing_the_Declaration_o`](assets/legal/founding-documents-and-constitutions/loc_2018757150_Signing_the_Declaration_of_Independence.jpg) | Signing the Declaration of Independence (1912) | 1912. | 7.5 | print |
+| [`loc_93504023_The_foundation_of_American_`](assets/legal/founding-documents-and-constitutions/loc_93504023_The_foundation_of_American_government.jpg) | The Foundation of American Government | c1925. | 6.5 | painting |
+| [`loc_2002719535_Writing_the_Declaration_o`](assets/legal/founding-documents-and-constitutions/loc_2002719535_Writing_the_Declaration_of_Independence_.jpg) | Writing the Declaration of Independence, 1776 (Ferris) | c1932 July 28. | 7.5 | painting |
+| [`loc_2016876673_Public_views_Magna_Carta_`](assets/legal/founding-documents-and-constitutions/loc_2016876673_Public_views_Magna_Carta_after_deposited.jpg) | Public Views Magna Carta (Library of Congress, 1939) | [19]39 November 28. | 6.5 | photograph |
+| [`loc_2016876674_Chief_Justice_chats_with_`](assets/legal/founding-documents-and-constitutions/loc_2016876674_Chief_Justice_chats_with_British_Ambassa.jpg) | Chief Justice with British Ambassador at Magna Carta Display | [19]39 November 28. | 6.5 | photograph |
+
+### Treaties
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_361519_Proclamation_of_the_Treaty_of`](assets/legal/treaties-and-legal-architecture/met_361519_Proclamation_of_the_Treaty_of_Munster.jpg) | Proclamation of the Treaty of Munster (1648) | 1648 | 7 | print |
+| [`met_221529_Penn_s_Treaty_with_the_Indian`](assets/legal/treaties-and-legal-architecture/met_221529_Penn_s_Treaty_with_the_Indians.jpg) | Penn's Treaty with the Indians (c.1788 toile print) | ca. 1788 | 7.5 | print |
+| [`met_369745_The_Conclusion_of_the_Treaty_`](assets/legal/treaties-and-legal-architecture/met_369745_The_Conclusion_of_the_Treaty_of_Troyes.jpg) | The Conclusion of the Treaty of Troyes (1788) | 1788 | 6.5 | print |
+| [`met_391832_Pillars_of_the_Constitution_T`](assets/legal/treaties-and-legal-architecture/met_391832_Pillars_of_the_Constitution_Three_O_Cloc.jpg) | Gillray, Pillars of the Constitution: Three O'Clock and a Cloudy Night | February 1, 1809 | 7.5 | print |
+| [`met_6521_W_PENNS_TREATY_TG.jpg`](assets/legal/treaties-and-legal-architecture/met_6521_W_PENNS_TREATY_TG.jpg) | William Penn's Treaty (transferware platter) | ca. 1847–ca. 1859 | 6 | object |
+
+### Courthouses and legal architecture
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_755031_Grande_Salle_du_Palais_de_Jus`](assets/legal/courts-and-judges/met_755031_Grande_Salle_du_Palais_de_Justice_The_Gr.jpg) | Grande Salle du Palais de Justice (Great Hall, Paris) | ca. 1576–80 | 7.5 | print |
+| [`si_saam_ld1_1643381040022_1643381052974_`](assets/legal/courts-and-judges/si_saam_ld1_1643381040022_1643381052974_1_The_Tombs_Halls_of_Justice.jpg) | The Tombs, Halls of Justice, New York (1850) | 1850 | 7 | print |
+| [`met_262457_Palais_de_Justice_fa_ade.jpg`](assets/legal/treaties-and-legal-architecture/met_262457_Palais_de_Justice_fa_ade.jpg) | Palais-de-Justice (facade), Paris | 1860s | 7 | photograph |
+| [`met_263839_Hall_of_Justice_Alhambra_Gran`](assets/legal/treaties-and-legal-architecture/met_263839_Hall_of_Justice_Alhambra_Granada.jpg) | Hall of Justice, Alhambra, Granada | 1880s–90s | 7 | photograph |
+| [`si_saam_ld1_1643381040022_1643381045416_`](assets/legal/allegory-of-justice/si_saam_ld1_1643381040022_1643381045416_0_A_Window_in_the_Hall_of_Justice.jpg) | A Window in the Hall of Justice (Alhambra) | 1906 | 7 | painting |
+| [`loc_2002722643_The_new_United_States_Sup`](assets/legal/courts-and-judges/loc_2002722643_The_new_United_States_Supreme_Court.jpg) | The New United States Supreme Court (1931 rendering) | 1931. | 7 | drawing |
+
+## Review before use
+
+13 conflict images are tagged `sensitive-content` (violence, executions or casualties), mostly Goya's *Disasters of War* and Callot's *Miseries of War*. They are historically significant prints; keep them out of login screens and celebratory sequences.
+

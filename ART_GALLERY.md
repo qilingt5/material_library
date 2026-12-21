@@ -1,6 +1,6 @@
 # Art gallery: paintings, prints and drawings
 
-**371 artworks**, tiers A/B/C = 207/140/24. Public-domain paintings, prints and drawings, grouped by movement, for corporate-culture visuals (login backgrounds, section openers, animated sequences). Most come from **The Metropolitan Museum of Art Open Access** (CC0 1.0). **The Starry Night** and **Starry Night Over the Rhône** are public-domain Wikimedia Commons files (the artist died in 1890).
+**494 artworks**, tiers A/B/C = 249/216/29. Public-domain paintings, prints and drawings, grouped by movement, for corporate-culture visuals (login backgrounds, section openers, animated sequences). Most come from **The Metropolitan Museum of Art Open Access** (CC0 1.0). **The Starry Night** and **Starry Night Over the Rhône** are public-domain Wikimedia Commons files (the artist died in 1890).
 
 Each artwork has a 1–10 visual score, a feature description, a genre class (`art/<movement>/<genre>`, for example `art/post-impressionism/nocturne`) and the usual culture-use fields. `login_screen_fit = secondary` marks a wide, sharp, clean painting (score 8.5 or more) that works as a **login-screen or sequence backdrop**; these are not portraits. Works with nudity, scan colour bars or near-duplicate impressions are flagged in `culture_note` and excluded from that list.
 
@@ -12,11 +12,12 @@ Each artwork has a 1–10 visual score, a feature description, a genre class (`a
 | Neoclassicism | 2 | 7.0 | 0 |
 | Romanticism | 32 | 7.2 | 6 |
 | Realism | 17 | 7.7 | 3 |
-| American landscape and realism | 48 | 7.6 | 16 |
-| Ukiyo-e and Japanese painting | 50 | 7.8 | 20 |
-| Impressionism | 69 | 7.7 | 9 |
-| Post-impressionism | 78 | 8.0 | 11 |
-| Symbolism and fin de siècle | 23 | 7.3 | 2 |
+| American landscape and realism | 108 | 7.4 | 21 |
+| Ukiyo-e and Japanese painting | 61 | 7.6 | 20 |
+| Impressionism | 106 | 7.6 | 10 |
+| Post-impressionism | 83 | 8.0 | 12 |
+| Symbolism and fin de siècle | 29 | 7.4 | 3 |
+| Chinese painting | 4 | 7.2 | 0 |
 
 ## Night skies and nocturnes
 
@@ -29,18 +30,18 @@ Stars, moonlight, dusk and lamp-lit scenes: useful for innovation, contemplation
 | [`commons_Van_Gogh_Starry_Night_Over_the_Rhone`](assets/art/post-impressionism/commons_Van_Gogh_Starry_Night_Over_the_Rhone.jpg) | Van Gogh, Starry Night Over the Rhône | Vincent van Gogh | 1888 | 9.5 | nocturne |
 | [`met_438417_Two_Men_Contemplating_the_Moon.jp`](assets/art/romanticism/met_438417_Two_Men_Contemplating_the_Moon.jpg) | Friedrich, Two Men Contemplating the Moon | Caspar David Friedrich | ca. 1825–30 | 9.5 | nocturne |
 | [`met_11127_Moonlight_Wood_Island_Light.jpg`](assets/art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg) | Homer, Moonlight, Wood Island Light | Winslow Homer | 1894 | 9 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381043563_0_Au`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_0_Aurora_Borealis.jpg) | Church, Aurora Borealis | Frederic Edwin Church | 1865 | 9 | nocturne |
 | [`met_436839_The_Penitent_Magdalen.jpg`](assets/art/old-masters/met_436839_The_Penitent_Magdalen.jpg) | La Tour, The Penitent Magdalen | Georges de La Tour | ca. 1640 | 9 | nocturne |
 | [`met_439343_Copenhagen_Harbor_by_Moonlight.jp`](assets/art/romanticism/met_439343_Copenhagen_Harbor_by_Moonlight.jpg) | Dahl, Copenhagen Harbor by Moonlight | Johan Christian Dahl | 1846 | 9 | nocturne |
 | [`met_441769_Virgil_s_Tomb_by_Moonlight_with_S`](assets/art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg) | Wright of Derby, Virgil's Tomb by Moonlight | Joseph Wright (Wright of Derby) | 1779 | 9 | nocturne |
 | [`met_36517_Yodogawa.jpg`](assets/art/ukiyo-e/met_36517_Yodogawa.jpg) | Hiroshige, Yodogawa (boats under a full moon) | Utagawa Hiroshige | ca. 1834 | 9 | nocturne |
 | [`met_36527_The_Autumn_Moon_at_Ishiyama_on_Lak`](assets/art/ukiyo-e/met_36527_The_Autumn_Moon_at_Ishiyama_on_Lake_Biwa.jpg) | Hiroshige, The Autumn Moon at Ishiyama on Lake Biwa | Utagawa Hiroshige | ca. 1835 | 9 | nocturne |
 | [`met_752047_A_Reconnaissance.jpg`](assets/art/american-landscape-and-realism/met_752047_A_Reconnaissance.jpg) | Remington, A Reconnaissance (moonlit snow) | Frederic Remington | 1902 | 8.5 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381055060_0_Ab`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055060_0_Abraham_s_Oak.jpg) | Tanner, Abraham's Oak | Henry Ossawa Tanner | 1905 | 8.5 | nocturne |
 | [`met_437190_The_Farrier.jpg`](assets/art/old-masters/met_437190_The_Farrier.jpg) | van der Neer, The Farrier (moonlit scene) | Aert van der Neer | early or mid-1650s | 8.5 | nocturne |
 | [`met_11974_Under_a_Cloud.jpg`](assets/art/symbolism/met_11974_Under_a_Cloud.jpg) | Ryder, Under a Cloud | Albert Pinkham Ryder | ca. 1900 | 8.5 | nocturne |
 | [`met_11979_Moonlight_Marine.jpg`](assets/art/symbolism/met_11979_Moonlight_Marine.jpg) | Ryder, Moonlight Marine | Albert Pinkham Ryder | 1870–90 | 8.5 | nocturne |
-| [`met_37319_Viewing_the_Sunset_over_Ry_goku_Br`](assets/art/ukiyo-e/met_37319_Viewing_the_Sunset_over_Ry_goku_Bridge_from_the_Onmaya_Embankment_Onma.jpg) | Hokusai, Viewing the Sunset over Ryōgoku Bridge | Katsushika Hokusai | ca. 1830–32 | 8.5 | nocturne |
-| [`met_11230_Evening_at_Medfield_Massachusetts.`](assets/art/american-landscape-and-realism/met_11230_Evening_at_Medfield_Massachusetts.jpg) | Inness, Evening at Medfield | George Inness | 1875 | 8 | nocturne |
-| [`met_337702_Nocturne_Nocturne_The_Thames_at_B`](assets/art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg) | Whistler, Nocturne: The Thames at Battersea | James McNeill Whistler | 1878 | 8 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381054056_1_Mo`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054056_1_Moonlight.jpg) | Ryder, Moonlight (The Lonely Ship) | Albert Pinkham Ryder | 1887 | 8.5 | nocturne |
 
 ## Storm, sea and risk scenes
 
@@ -61,12 +62,12 @@ Waves, rain, wind, eruptions and shipwrecks. Following the hazard rule for terra
 | [`met_36521_Sudden_Shower_at_Sh_no_from_the_se`](assets/art/ukiyo-e/met_36521_Sudden_Shower_at_Sh_no_from_the_series_Fifty_three_Stations_of_the_T_k.jpg) | Hiroshige, Sudden Shower at Shōno | Utagawa Hiroshige | 1834–35 | 9 | rain-scene |
 | [`met_36531_Night_Rain_at_Karasaki_from_the_se`](assets/art/ukiyo-e/met_36531_Night_Rain_at_Karasaki_from_the_series_Eight_Views_of_mi_mi_hakkei_no_.jpg) | Hiroshige, Night Rain at Karasaki | Utagawa Hiroshige | ca. 1835 | 9 | rain-scene |
 | [`met_45434_Under_the_Wave_off_Kanagawa_Kanaga`](assets/art/ukiyo-e/met_45434_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_also_known_as_The_Gr.jpg) | Hokusai, The Great Wave (second impression) | Katsushika Hokusai | ca. 1830–32 | 9 | seascape |
+| [`si_saam_ld1_1643381040022_1643381043563_1_Co`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_1_Cotopaxi.jpg) | Church, Cotopaxi | Frederic Edwin Church | 1855 | 8.5 | mountain-landscape |
 | [`met_438159_An_Eruption_of_Vesuvius.jpg`](assets/art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg) | Dahl, An Eruption of Vesuvius | Johan Christian Dahl | 1824 | 8.5 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381054050_0_Fl`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054050_0_Flying_Dutchman.jpg) | Ryder, Flying Dutchman | Albert Pinkham Ryder | completed by 1887 | 8.5 | stormscape |
 | [`met_10480_The_Aegean_Sea.jpg`](assets/art/american-landscape-and-realism/met_10480_The_Aegean_Sea.jpg) | Church, The Aegean Sea with rainbow | Frederic Edwin Church | ca. 1877 | 8 | stormscape |
-| [`met_438616_Retreat_from_the_Storm.jpg`](assets/art/realism/met_438616_Retreat_from_the_Storm.jpg) | Millet, Retreat from the Storm | Jean-François Millet | ca. 1846 | 8 | stormscape |
-| [`met_393392_Shipwreck_on_a_Rocky_Shore.jpg`](assets/art/romanticism/met_393392_Shipwreck_on_a_Rocky_Shore.jpg) | Shipwreck on a Rocky Shore (etching) | Johan Christian Dahl | 1819 | 7 | print |
 
-## Login-screen and sequence backdrops (80)
+## Login-screen and sequence backdrops (88)
 
 Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catalog.csv` for the full list.
 
@@ -109,6 +110,7 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_437381_Etruscan_Vase_with_Flowers.jpg`](assets/art/symbolism/met_437381_Etruscan_Vase_with_Flowers.jpg) | Redon, Etruscan Vase with Flowers | Odilon Redon | 1900–1910 | 8.5 | flower-painting |
 | [`met_437380_The_Chariot_of_Apollo.jpg`](assets/art/symbolism/met_437380_The_Chariot_of_Apollo.jpg) | Redon, The Chariot of Apollo | Odilon Redon | 1905–16 | 8.5 | mythology |
 | [`met_10480_The_Aegean_Sea.jpg`](assets/art/american-landscape-and-realism/met_10480_The_Aegean_Sea.jpg) | Church, The Aegean Sea with rainbow | Frederic Edwin Church | ca. 1877 | 8 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381054061_1_Pe`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054061_1_Pegasus_Departing.jpg) | Ryder, Pegasus Departing | Albert Pinkham Ryder | by 1901 | 8 | figure-scene |
 | [`met_437383_Pandora.jpg`](assets/art/symbolism/met_437383_Pandora.jpg) | Redon, Pandora | Odilon Redon | ca. 1914 | 8 | mythology |
 | [`met_336616_Theseus_Conqueror_of_the_Centaur_`](assets/art/romanticism/met_336616_Theseus_Conqueror_of_the_Centaur_Eurytus.jpg) | Delacroix, Theseus Conqueror of the Centaur Eurytus | Eugène Delacroix | 1825 | 7 | print |
 
@@ -356,11 +358,12 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 ## American landscape and realism
 
 
-### Thomas Cole (American, Lancashire 1801–1848 Catskill, New York) — 8 images
+### Thomas Cole — 9 images
 
 
 | File | Work | Artist | Date | Score | Genre |
 |---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381043700_1_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043700_1_The_Subsiding_of_the_Waters_of_the_Delug.jpg) | Cole, Subsiding of the Waters of the Deluge | Thomas Cole | 1829 | 8 | landscape |
 | [`met_10500_A_View_near_Tivoli_Morning.jpg`](assets/art/american-landscape-and-realism/met_10500_A_View_near_Tivoli_Morning.jpg) | Cole, A View near Tivoli (Morning) | Thomas Cole | 1832 | 8.5 | landscape |
 | [`met_10499_The_Titan_s_Goblet.jpg`](assets/art/american-landscape-and-realism/met_10499_The_Titan_s_Goblet.jpg) | Cole, The Titan's Goblet | Thomas Cole | 1833 | 8.5 | allegory |
 | [`met_10497_View_from_Mount_Holyoke_Northampto`](assets/art/american-landscape-and-realism/met_10497_View_from_Mount_Holyoke_Northampton_Massachusetts_after_a_Thunderstorm.jpg) | Cole, The Oxbow (View from Mount Holyoke after a Thunderstorm) | Thomas Cole | 1836 | 9 | stormscape |
@@ -370,13 +373,55 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_10495_Landscape_with_Tower_from_McGuire_`](assets/art/american-landscape-and-realism/met_10495_Landscape_with_Tower_from_McGuire_Scrapbook.jpg) | Cole, landscape with tower | Thomas Cole |  | 5.5 | drawing |
 | [`met_10498_Shipwreck.jpg`](assets/art/american-landscape-and-realism/met_10498_Shipwreck.jpg) | Cole, shipwreck sketch | Thomas Cole |  | 5.5 | drawing |
 
-### Frederic Edwin Church (American, Hartford, Connecticut 1826–1900 New York) — 2 images
+### Robert S. Duncanson — 9 images
 
 
 | File | Work | Artist | Date | Score | Genre |
 |---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381045037_1_Ro`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045037_1_Roses_Still_Life.jpg) | Duncanson, Roses Still Life | Robert S. Duncanson | ca. 1842-1848 | 6.5 | still-life |
+| [`si_saam_ld1_1643381040022_1643381045038_0_Sc`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045038_0_Scotch_Highlands.jpg) | Duncanson, Scotch Highlands | Robert S. Duncanson | ca. 1848-1852 | 7.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045035_0_Po`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045035_0_Pompeii.jpg) | Duncanson, Pompeii | Robert S. Duncanson | 1855 | 8 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045031_0_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045031_0_The_Rainbow.jpg) | Duncanson, The Rainbow | Robert S. Duncanson | 1859 | 8 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045041_0_Wa`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045041_0_Waterfall_on_Mont_Morency.jpg) | Duncanson, Waterfall on Mont-Morency | Robert S. Duncanson | 1864 | 8 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045032_1_Lo`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045032_1_Loch_Long.jpg) | Duncanson, Loch Long | Robert S. Duncanson | 1867 | 8 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381045040_0_Ve`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045040_0_Vesuvius_and_Pompeii.jpg) | Duncanson, Vesuvius and Pompeii | Robert S. Duncanson | 1870 | 8 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045033_1_Mo`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045033_1_Mountain_Pool.jpg) | Duncanson, Mountain Pool | Robert S. Duncanson | 1870 | 7.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381045036_1_Ro`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381045036_1_Romantic_Landscape.jpg) | Duncanson, Romantic Landscape | Robert S. Duncanson | 1871 | 6.5 | nocturne |
+
+### Frederic Edwin Church — 4 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381043563_1_Co`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_1_Cotopaxi.jpg) | Church, Cotopaxi | Frederic Edwin Church | 1855 | 8.5 | mountain-landscape |
 | [`met_10481_Heart_of_the_Andes.jpg`](assets/art/american-landscape-and-realism/met_10481_Heart_of_the_Andes.jpg) | Church, Heart of the Andes | Frederic Edwin Church | 1859 | 9 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381043563_0_Au`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043563_0_Aurora_Borealis.jpg) | Church, Aurora Borealis | Frederic Edwin Church | 1865 | 9 | nocturne |
 | [`met_10480_The_Aegean_Sea.jpg`](assets/art/american-landscape-and-realism/met_10480_The_Aegean_Sea.jpg) | Church, The Aegean Sea with rainbow | Frederic Edwin Church | ca. 1877 | 8 | stormscape |
+
+### Albert Bierstadt — 19 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399858554_0_Ga`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858554_0_Gathering_Storm.jpg) | Bierstadt, Gathering Storm | Albert Bierstadt | (c. 1857-1858) | 7 | stormscape |
+| [`si_hmsg_ld1_1643399857816_1643399858553_0_Ic`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858553_0_Iceberg.jpg) | Bradford, Iceberg | Albert Bierstadt | (1857-1862) | 6.5 | seascape |
+| [`met_10154_The_Rocky_Mountains_Lander_s_Peak.`](assets/art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg) | Bierstadt, Rocky Mountains, Lander's Peak | Albert Bierstadt | 1863 | 9 | mountain-landscape |
+| [`met_10156_Study_of_a_Tree.jpg`](assets/art/american-landscape-and-realism/met_10156_Study_of_a_Tree.jpg) | Bierstadt, study of a tree trunk | Albert Bierstadt | ca. 1864 | 6.5 | drawing |
+| [`met_10150_Merced_River_Yosemite_Valley.jpg`](assets/art/american-landscape-and-realism/met_10150_Merced_River_Yosemite_Valley.jpg) | Bierstadt, Merced River in Yosemite Valley | Albert Bierstadt | 1866 | 9 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381041565_0_Am`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041565_0_Among_the_Sierra_Nevada_California.jpg) | Bierstadt, Among the Sierra Nevada, California | Albert Bierstadt | 1868 | 9 | mountain-landscape |
+| [`met_12849_After_the_Storm.jpg`](assets/art/american-landscape-and-realism/met_12849_After_the_Storm.jpg) | Bierstadt-style misty conifer gorge (After the Storm) | Albert Bierstadt | ca. 1870–80 (?) | 6 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381041565_1_Sa`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041565_1_San_Francisco_Bay.jpg) | Bierstadt, San Francisco Bay | Albert Bierstadt | 1871-1873 | 7 | landscape |
+| [`si_saam_ld1_1643381040022_1643381066695_1_Ca`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066695_1_Cathedral_Rocks_Yosemite_Valley.jpg) | Bierstadt, Cathedral Rocks, Yosemite Valley | Albert Bierstadt | ca. 1872 | 8 | mountain-landscape |
+| [`met_10152_Nevada_Falls_Yosemite.jpg`](assets/art/american-landscape-and-realism/met_10152_Nevada_Falls_Yosemite.jpg) | Bierstadt, Nevada Falls | Albert Bierstadt | 1872 or 1873 | 8 | waterfall |
+| [`si_saam_ld1_1643381040022_1643381041566_0_Su`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041566_0_Sunrise_in_the_Sierras.jpg) | Bierstadt, Sunrise in the Sierras | Albert Bierstadt | ca. 1872 | 7.5 | mountain-landscape |
+| [`si_hmsg_ld1_1643399857816_1643399858555_0_Fa`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858555_0_Farralones_Islands_Pacific_Ocean.jpg) | Bierstadt, Farralones Islands | Albert Bierstadt | (1872) | 6.5 | seascape |
+| [`met_10158_Sunrise_on_the_Matterhorn.jpg`](assets/art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg) | Bierstadt, Sunrise on the Matterhorn | Albert Bierstadt | after 1875 | 8.5 | mountain-landscape |
+| [`met_10151_Mountain_Scene.jpg`](assets/art/american-landscape-and-realism/met_10151_Mountain_Scene.jpg) | Bierstadt, misty mountain lake | Albert Bierstadt | 1880–90 | 8.5 | mountain-landscape |
+| [`met_10155_Sea_Cove.jpg`](assets/art/american-landscape-and-realism/met_10155_Sea_Cove.jpg) | Bierstadt, sea cove with cypress trees | Albert Bierstadt | ca. 1880–90 | 7.5 | seascape |
+| [`si_saam_ld1_1643381040022_1643381066695_0_Ga`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066695_0_Gates_of_the_Yosemite.jpg) | Bierstadt, Gates of the Yosemite | Albert Bierstadt | ca. 1882 | 8.5 | mountain-landscape |
+| [`met_10149_Canadian_Rockies_Lake_Louise.jpg`](assets/art/american-landscape-and-realism/met_10149_Canadian_Rockies_Lake_Louise.jpg) | Bierstadt, alpine lake with snow peaks | Albert Bierstadt | ca. 1889 | 8.5 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381041563_1_Al`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381041563_1_Alaskan_Coast_Range.jpg) | Bierstadt, Alaskan Coast Range | Albert Bierstadt | ca. 1889 | 7.5 | mountain-landscape |
+| [`met_10157_Study_of_Rocks_and_Trees_by_a_Lake`](assets/art/american-landscape-and-realism/met_10157_Study_of_Rocks_and_Trees_by_a_Lake.jpg) | Bierstadt, graphite study of rocks and trees | Albert Bierstadt |  | 6 | drawing |
 
 ### George Inness (American, Newburgh, New York 1825–1894 Bridge of Allan, Scotland) — 7 images
 
@@ -391,43 +436,65 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_11227_Autumn_Oaks.jpg`](assets/art/american-landscape-and-realism/met_11227_Autumn_Oaks.jpg) | Inness, Autumn Oaks | George Inness | ca. 1878 | 8.5 | landscape |
 | [`met_11231_Landscape.jpg`](assets/art/american-landscape-and-realism/met_11231_Landscape.jpg) | Inness, Landscape (rolling hills) | George Inness | 1884 or 1889 | 7 | landscape |
 
-### Albert Bierstadt (American, Solingen 1830–1902 New York) — 10 images
-
-
-| File | Work | Artist | Date | Score | Genre |
-|---|---|---|---|---|---|
-| [`met_10154_The_Rocky_Mountains_Lander_s_Peak.`](assets/art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg) | Bierstadt, Rocky Mountains, Lander's Peak | Albert Bierstadt | 1863 | 9 | mountain-landscape |
-| [`met_10156_Study_of_a_Tree.jpg`](assets/art/american-landscape-and-realism/met_10156_Study_of_a_Tree.jpg) | Bierstadt, study of a tree trunk | Albert Bierstadt | ca. 1864 | 6.5 | drawing |
-| [`met_10150_Merced_River_Yosemite_Valley.jpg`](assets/art/american-landscape-and-realism/met_10150_Merced_River_Yosemite_Valley.jpg) | Bierstadt, Merced River in Yosemite Valley | Albert Bierstadt | 1866 | 9 | mountain-landscape |
-| [`met_12849_After_the_Storm.jpg`](assets/art/american-landscape-and-realism/met_12849_After_the_Storm.jpg) | Bierstadt-style misty conifer gorge (After the Storm) | Albert Bierstadt | ca. 1870–80 (?) | 6 | mountain-landscape |
-| [`met_10152_Nevada_Falls_Yosemite.jpg`](assets/art/american-landscape-and-realism/met_10152_Nevada_Falls_Yosemite.jpg) | Bierstadt, Nevada Falls | Albert Bierstadt | 1872 or 1873 | 8 | waterfall |
-| [`met_10158_Sunrise_on_the_Matterhorn.jpg`](assets/art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg) | Bierstadt, Sunrise on the Matterhorn | Albert Bierstadt | after 1875 | 8.5 | mountain-landscape |
-| [`met_10151_Mountain_Scene.jpg`](assets/art/american-landscape-and-realism/met_10151_Mountain_Scene.jpg) | Bierstadt, misty mountain lake | Albert Bierstadt | 1880–90 | 8.5 | mountain-landscape |
-| [`met_10155_Sea_Cove.jpg`](assets/art/american-landscape-and-realism/met_10155_Sea_Cove.jpg) | Bierstadt, sea cove with cypress trees | Albert Bierstadt | ca. 1880–90 | 7.5 | seascape |
-| [`met_10149_Canadian_Rockies_Lake_Louise.jpg`](assets/art/american-landscape-and-realism/met_10149_Canadian_Rockies_Lake_Louise.jpg) | Bierstadt, alpine lake with snow peaks | Albert Bierstadt | ca. 1889 | 8.5 | mountain-landscape |
-| [`met_10157_Study_of_Rocks_and_Trees_by_a_Lake`](assets/art/american-landscape-and-realism/met_10157_Study_of_Rocks_and_Trees_by_a_Lake.jpg) | Bierstadt, graphite study of rocks and trees | Albert Bierstadt |  | 6 | drawing |
-
-### Winslow Homer (American, Boston, Massachusetts 1836–1910 Prouts Neck, Maine) — 16 images
+### Winslow Homer (American, Boston, Massachusetts 1836–1910 Prouts Neck, Maine) — 20 images
 
 
 | File | Work | Artist | Date | Score | Genre |
 |---|---|---|---|---|---|
 | [`met_11145_The_Veteran_in_a_New_Field.jpg`](assets/art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg) | Homer, The Veteran in a New Field | Winslow Homer | 1865 | 9 | pastoral |
+| [`si_hmsg_ld1_1643399857816_1643399860608_0_Ar`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399860608_0_Army_Boots.jpg) | Homer, Army Boots | Winslow Homer | 1865 | 7 | figure-scene |
 | [`met_11115_The_Croquet_Players.jpg`](assets/art/american-landscape-and-realism/met_11115_The_Croquet_Players.jpg) | Homer, The Croquet Players (sketch) | Winslow Homer | 1866 | 5 | drawing |
 | [`met_11111_The_Beach_Late_Afternoon.jpg`](assets/art/american-landscape-and-realism/met_11111_The_Beach_Late_Afternoon.jpg) | Homer, The Beach, Late Afternoon | Winslow Homer | 1869 | 6.5 | seascape |
 | [`met_11117_Eagle_Head_Manchester_Massachusett`](assets/art/american-landscape-and-realism/met_11117_Eagle_Head_Manchester_Massachusetts_High_Tide.jpg) | Homer, Eagle Head, High Tide | Winslow Homer | 1870 | 8 | seascape |
 | [`met_11118_A_Fisher_Girl_on_Beach_Sketch_for_`](assets/art/american-landscape-and-realism/met_11118_A_Fisher_Girl_on_Beach_Sketch_for_Illustration_of_The_Incoming_Tide.jpg) | Homer, A Fisher Girl on the Beach | Winslow Homer | 1876 | 5.5 | drawing |
 | [`met_11116_Dressing_for_the_Carnival.jpg`](assets/art/american-landscape-and-realism/met_11116_Dressing_for_the_Carnival.jpg) | Homer, Dressing for the Carnival | Winslow Homer | 1877 | 7.5 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381066135_0_Bo`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381066135_0_Boys_in_a_Dory.jpg) | Homer, Boys in a Dory | Winslow Homer | 1880 | 8 | seascape |
 | [`met_11112_Camp_Fire.jpg`](assets/art/american-landscape-and-realism/met_11112_Camp_Fire.jpg) | Homer, Camp Fire | Winslow Homer | 1880 | 7.5 | nocturne |
+| [`si_nmaa_ld1_1643390182193_1643390188699_0_Su`](assets/art/american-landscape-and-realism/si_nmaa_ld1_1643390182193_1643390188699_0_Sun_and_Clouds.jpg) | Homer, Sun and Clouds (Watercolour) | Winslow Homer | 1882 | 8 | seascape |
 | [`met_11119_Fisherwomen.jpg`](assets/art/american-landscape-and-realism/met_11119_Fisherwomen.jpg) | Homer, Fisherwomen | Winslow Homer | 1882 | 6.5 | drawing |
 | [`met_11110_The_Bathers.jpg`](assets/art/american-landscape-and-realism/met_11110_The_Bathers.jpg) | Homer, The Bathers (chalk study) | Winslow Homer | 1882 | 6 | drawing |
 | [`met_11125_Inside_the_Bar.jpg`](assets/art/american-landscape-and-realism/met_11125_Inside_the_Bar.jpg) | Homer, Inside the Bar | Winslow Homer | 1883 | 8 | seascape |
 | [`met_11127_Moonlight_Wood_Island_Light.jpg`](assets/art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg) | Homer, Moonlight, Wood Island Light | Winslow Homer | 1894 | 9 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381047023_1_Hi`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381047023_1_High_Cliff_Coast_of_Maine.jpg) | Homer, High Cliff, Coast of Maine | Winslow Homer | 1894 | 8 | seascape |
 | [`met_11130_Northeaster.jpg`](assets/art/american-landscape-and-realism/met_11130_Northeaster.jpg) | Homer, Northeaster | Winslow Homer | 1895; reworked by 1901 | 9.5 | stormscape |
 | [`met_11113_Cannon_Rock.jpg`](assets/art/american-landscape-and-realism/met_11113_Cannon_Rock.jpg) | Homer, Cannon Rock | Winslow Homer | 1895 | 8.5 | seascape |
 | [`met_11122_The_Gulf_Stream.jpg`](assets/art/american-landscape-and-realism/met_11122_The_Gulf_Stream.jpg) | Homer, The Gulf Stream | Winslow Homer | 1899; reworked by 1906 | 9 | seascape |
 | [`met_11109_The_Bather.jpg`](assets/art/american-landscape-and-realism/met_11109_The_Bather.jpg) | Homer, The Bather | Winslow Homer | 1899 | 8 | figure-scene |
 | [`met_11114_Channel_Bass.jpg`](assets/art/american-landscape-and-realism/met_11114_Channel_Bass.jpg) | Homer, Channel Bass (fish watercolour) | Winslow Homer | 1904 | 7.5 | animal-study |
+
+### Homer Dodge Martin — 3 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381050689_0_A_`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050689_0_A_North_Woods_Lake.jpg) | Homer, A North Woods Lake | Homer Dodge Martin | 1867 | 7 | landscape |
+| [`si_saam_ld1_1643381040022_1643381050690_0_Up`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050690_0_Upper_Ausable_Lake.jpg) | Homer, Upper Ausable Lake | Homer Dodge Martin | 1868 | 7.5 | mountain-landscape |
+| [`si_saam_ld1_1643381040022_1643381050687_0_Ev`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381050687_0_Evening_on_the_Thames.jpg) | Evening on the Thames | Homer Dodge Martin | ca. 1876 | 6.5 | seascape |
+
+### Edward Mitchell Bannister — 8 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381040819_0_Su`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040819_0_Sunset.jpg) | Bannister, Sunset | Edward Mitchell Bannister | ca. 1875-1880 | 7 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381040789_0_Fi`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040789_0_Fishing_Shacks.jpg) | Bannister, Fishing Shacks | Edward Mitchell Bannister | ca. 1877-1885 | 6.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381040778_0_Af`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040778_0_After_the_Shower.jpg) | Bannister, After the Shower | Edward Mitchell Bannister | ca. 1883-1887 | 6.5 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381040801_0_Mo`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040801_0_Morning_on_the_Shore.jpg) | Bannister, Morning on the Shore | Edward Mitchell Bannister | 1892 | 7.5 | seascape |
+| [`si_saam_ld1_1643381040022_1643381040785_0_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040785_0_The_Drinking_Pool_three_women_at_water.jpg) | Bannister, The Drinking Pool | Edward Mitchell Bannister | 1894 | 5.5 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381040813_0_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040813_0_The_Salute.jpg) | Bannister, The Salute | Edward Mitchell Bannister | 1895 | 7 | landscape |
+| [`si_saam_ld1_1643381040022_1643381040791_1_La`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040791_1_Landscape.jpg) | Bannister, Landscape (1899) | Edward Mitchell Bannister | 1899 | 7 | landscape |
+| [`si_saam_ld1_1643381040022_1643381040817_1_Su`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381040817_1_Sunrise.jpg) | Bannister, Sunrise | Edward Mitchell Bannister | n.d. | 7 | nocturne |
+
+### Thomas Eakins — 5 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399859674_0_Wo`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859674_0_Woman_Knitting.jpg) | Eakins, Woman Knitting | Thomas Eakins | (c. 1882) | 7 | figure-scene |
+| [`si_hmsg_ld1_1643399857816_1643399859647_1_St`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859647_1_Study_for_the_Referee_in_Taking_the_Coun.jpg) | Eakins, Study for the Referee | Thomas Eakins | (c. 1898) | 6.5 | portrait |
+| [`si_hmsg_ld1_1643399857816_1643399859653_1_St`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859653_1_Study_for_Between_Rounds.jpg) | Eakins, Study for Between Rounds | Thomas Eakins | (c. 1898) | 5 | study |
+| [`si_hmsg_ld1_1643399857816_1643399859646_1_Po`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859646_1_Portrait_of_William_Merritt_Chase.jpg) | Eakins, Portrait of William Merritt Chase | Thomas Eakins | (c. 1899) | 7 | portrait |
+| [`si_hmsg_ld1_1643399857816_1643399859649_0_Se`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399859649_0_Self_Portrait.jpg) | Eakins, Self-Portrait | Thomas Eakins | (c. 1902) | 7.5 | portrait |
 
 ### Frederic Remington (American, Canton, New York 1861–1909 Ridgefield, Connecticut) — 5 images
 
@@ -440,8 +507,80 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_680855_The_Century_New_Year_s_Number_Jan`](assets/art/american-landscape-and-realism/met_680855_The_Century_New_Year_s_Number_January.jpg) | The Century magazine cover, January 1902 | Frederic Remington | 1902 | 4.5 | print |
 | [`met_11867_On_the_Southern_Plains.jpg`](assets/art/american-landscape-and-realism/met_11867_On_the_Southern_Plains.jpg) | Remington, cavalry charge on the Southern Plains | Frederic Remington | 1907 | 7.5 | figure-scene |
 
+### Abbott Handerson Thayer — 5 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381055238_0_Ro`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055238_0_Roses.jpg) | Thayer, Roses | Abbott Handerson Thayer | 1890 | 7.5 | still-life |
+| [`si_saam_ld1_1643381040022_1643381055228_0_Co`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055228_0_Cornish_Headlands.jpg) | Thayer, Cornish Headlands | Abbott Handerson Thayer | 1898 | 8 | seascape |
+| [`si_saam_ld1_1643381040022_1643381055237_1_Ro`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055237_1_Roseate_Spoonbills_study_for_book_Concea.jpg) | Thayer, Roseate Spoonbills | Abbott Handerson Thayer | ca. 1905-1909 | 7 | study |
+| [`si_saam_ld1_1643381040022_1643381055236_0_Re`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055236_0_Red_Flamingoes_study_for_book_Concealing.jpg) | Thayer, Red Flamingoes | Abbott Handerson Thayer | ca. 1905-1909 | 6.5 | study |
+| [`si_saam_ld1_1643381040022_1643381055235_1_Co`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055235_1_Copperhead_Snake_on_Dead_Leaves_study_fo.jpg) | Thayer, Copperhead Snake on Dead Leaves | Abbott Handerson Thayer | ca. 1910-1915 | 6 | study |
+
+### Henry Ossawa Tanner — 9 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381055065_1_Cr`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055065_1_Crossing_the_Atlantic_Return_Home.jpg) | Tanner, Crossing the Atlantic | Henry Ossawa Tanner | 1894 | 7.5 | seascape |
+| [`si_saam_ld1_1643381040022_1643381055060_0_Ab`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055060_0_Abraham_s_Oak.jpg) | Tanner, Abraham's Oak | Henry Ossawa Tanner | 1905 | 8.5 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381055089_1_St`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055089_1_Street_in_Tangier.jpg) | Tanner, Street in Tangier | Henry Ossawa Tanner | ca. 1910 | 7.5 | cityscape |
+| [`si_saam_ld1_1643381040022_1643381055061_0_An`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055061_0_Angels_Appearing_before_the_Shepherds.jpg) | Tanner, Angels Appearing before the Shepherds | Henry Ossawa Tanner | ca. 1910 | 7.5 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381055071_0_Ga`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055071_0_Gateway_Tangier.jpg) | Tanner, Gateway, Tangier | Henry Ossawa Tanner | ca. 1910 | 7 | cityscape |
+| [`si_saam_ld1_1643381040022_1643381055085_1_Pa`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055085_1_Palace_of_Justice_Tangier.jpg) | Tanner, Palace of Justice, Tangier | Henry Ossawa Tanner | ca. 1912-1913 | 8 | cityscape |
+| [`si_saam_ld1_1643381040022_1643381055068_0_Fi`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055068_0_Fishermen_at_Sea.jpg) | Tanner, Fishermen at Sea | Henry Ossawa Tanner | ca. 1913 | 8 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381055069_0_Fl`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055069_0_Flight_into_Egypt.jpg) | Tanner, Flight into Egypt | Henry Ossawa Tanner | ca. 1916-1922 | 7 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381055099_0_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381055099_0_The_Wreck.jpg) | Tanner, The Wreck | Henry Ossawa Tanner | n.d. | 7 | seascape |
+
+### Frederick Stuart Church — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381043564_0_Th`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381043564_0_The_Black_Orchid.jpg) | The Black Orchid | Frederick Stuart Church | 1907 | 6 | portrait |
+
+### George Wesley Bellows — 2 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399858503_0_A_`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858503_0_A_Cloudy_Day_Hudson_River_Coming_Squall.jpg) | Bellows, A Cloudy Day (Coming Squall) | George Wesley Bellows | (1908) | 8 | stormscape |
+| [`si_hmsg_ld1_1643399857816_1643399858507_0_Th`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399858507_0_The_Warships.jpg) | Bellows, The Warships | George Wesley Bellows | (September 1909/repainted 1918) | 7.5 | nocturne |
+
+### Edward Hopper — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399860624_0_Tr`](assets/art/american-landscape-and-realism/si_hmsg_ld1_1643399857816_1643399860624_0_Tramp_Steamer.jpg) | Hopper, Tramp Steamer | Edward Hopper | (1908) | 8 | seascape |
+
+### George Bellows — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381062100_0_Vi`](assets/art/american-landscape-and-realism/si_saam_ld1_1643381040022_1643381062100_0_Vine_Clad_Shore_Monhegan_Island.jpg) | Bellows, Vine Clad Shore, Monhegan Island | George Bellows | 1913 | 8 | seascape |
+
 ## Ukiyo-e and Japanese painting
 
+
+### Katsushika Hokusai 葛飾北斎 — 11 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_nmaa_ld1_1643390182193_1643390184901_0_Sw`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184901_0_Swimming_carp.jpg) | Hokusai, Swimming Carp | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 7.5 | drawing |
+| [`si_nmaa_ld1_1643390182193_1643390184747_0_Go`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184747_0_Goose.jpg) | Hokusai, Goose | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 7.5 | painting |
+| [`si_nmaa_ld1_1643390182193_1643390184752_0_Th`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184752_0_The_Lion_Dance.jpg) | Hokusai, The Lion Dance | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 7 | drawing |
+| [`si_nmaa_ld1_1643390182193_1643390184779_0_Tr`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184779_0_Travelers.jpg) | Hokusai, Travelers | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 7 | drawing |
+| [`si_nmaa_ld1_1643390182193_1643390183153_0_Yo`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390183153_0_Young_crow_and_maple_leaves.jpg) | Hokusai, Young Crow and Maple Leaves | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 7 | painting |
+| [`si_nmaa_ld1_1643390182193_1643390184720_0_De`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184720_0_Descending_dragon.jpg) | Hokusai, Descending Dragon (mounted scroll) | Katsushika Hokusai 葛飾北斎 | 1760-1849 | 5.5 | painting |
+| [`si_nmaa_ld1_1643390182193_1643390184718_0_Fl`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184718_0_Flying_Cuckoo.jpg) | Hokusai, Flying Cuckoo (mounted scroll) | Katsushika Hokusai 葛飾北斎 | ca. 1809 | 5.5 | painting |
+| [`si_nmaa_ld1_1643390182193_1643390184767_0_La`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184767_0_Lady_Holding_a_Cat.jpg) | Hokusai, Lady Holding a Cat | Katsushika Hokusai 葛飾北斎 | ca. 1810s | 7.5 | drawing |
+| [`si_nmaa_ld1_1643390182193_1643390184015_0_Co`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184015_0_Country_scenes_and_Mount_Fuji_one_of_a_p.jpg) | Hokusai, Country Scenes and Mount Fuji | Katsushika Hokusai 葛飾北斎 | ca. 1830-1832 | 7.5 | landscape |
+| [`si_nmaa_ld1_1643390182193_1643390184179_0_Bo`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390184179_0_Boy_fishing_from_the_limb_of_a_tree.jpg) | Hokusai, Boy Fishing from the Limb of a Tree | Katsushika Hokusai 葛飾北斎 | 1839 | 7 | painting |
+| [`si_nmaa_ld1_1643390182193_1643390183699_0_Th`](assets/art/ukiyo-e/si_nmaa_ld1_1643390182193_1643390183699_0_Thunder_god.jpg) | Hokusai, Thunder God | Katsushika Hokusai 葛飾北斎 | 1847 | 7 | painting |
 
 ### Katsushika Hokusai (Japanese, Tokyo (Edo) 1760–1849 Tokyo (Edo)) — 30 images
 
@@ -508,19 +647,35 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 ## Impressionism
 
 
-### James McNeill Whistler (American, Lowell, Massachusetts 1834–1903 London) — 9 images
+### James McNeill Whistler (American, Lowell, Massachusetts 1834–1903 London) — 25 images
 
 
 | File | Work | Artist | Date | Score | Genre |
 |---|---|---|---|---|---|
 | [`met_13220_Cavalier_from_Sketchbook.jpg`](assets/art/impressionism/met_13220_Cavalier_from_Sketchbook.jpg) | Whistler, Cavalier (ink on blue paper) | James McNeill Whistler | 1854–55 | 6 | drawing |
+| [`si_nmaa_ld1_1643390182193_1643390190056_0_Ha`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390190056_0_Harmony_in_Green_and_Rose_The_Music_Room.jpg) | Whistler, Harmony in Green and Rose: The Music Room | James McNeill Whistler | 1860-1861 | 6 | interior |
+| [`si_nmaa_ld1_1643390182193_1643390182330_0_Va`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390182330_0_Variations_in_Flesh_Colour_and_Green_The.jpg) | Whistler, Variations in Flesh Colour and Green: The Balcony | James McNeill Whistler | 1864-1870; additions 1870-1879 | 8 | figure-scene |
+| [`si_nmaa_ld1_1643390182193_1643390185289_0_No`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185289_0_Nocturne_Blue_and_Silver_Bognor.jpg) | Whistler, Nocturne: Blue and Silver-Bognor | James McNeill Whistler | 1871-1876 | 6 | nocturne |
 | [`met_13008_Henry_Irving_as_Philip_II_of_Spain`](assets/art/impressionism/met_13008_Henry_Irving_as_Philip_II_of_Spain.jpg) | Whistler, Henry Irving as Philip II (study) | James McNeill Whistler | after 1872 | 4.5 | portrait |
 | [`met_13209_Arrangement_in_Black_No_3_Sir_Henr`](assets/art/impressionism/met_13209_Arrangement_in_Black_No_3_Sir_Henry_Irving_as_Philip_II_of_Spain.jpg) | Whistler, Arrangement in Black No. 3 (Irving as Philip II) | James McNeill Whistler | 1876, reworked 1885 | 7 | portrait |
 | [`met_337702_Nocturne_Nocturne_The_Thames_at_B`](assets/art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg) | Whistler, Nocturne: The Thames at Battersea | James McNeill Whistler | 1878 | 8 | nocturne |
 | [`met_337065_Nocturne.jpg`](assets/art/impressionism/met_337065_Nocturne.jpg) | Whistler, Nocturne (Venice etching) | James McNeill Whistler | 1879–80 | 7.5 | nocturne |
 | [`met_13215_Note_in_Pink_and_Brown.jpg`](assets/art/impressionism/met_13215_Note_in_Pink_and_Brown.jpg) | Whistler, Note in Pink and Brown | James McNeill Whistler | ca. 1880 | 7 | nocturne |
 | [`met_13210_Arrangement_in_Black_Girl_Reading.`](assets/art/impressionism/met_13210_Arrangement_in_Black_Girl_Reading.jpg) | Whistler, Arrangement in Black, Girl Reading | James McNeill Whistler | ca. 1880–90 | 6 | portrait |
+| [`si_nmaa_ld1_1643390182193_1643390184642_0_No`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184642_0_Note_in_Blue_and_Opal_Jersey.jpg) | Whistler, Note in Blue and Opal: Jersey | James McNeill Whistler | 1881 | 7.5 | seascape |
+| [`si_nmaa_ld1_1643390182193_1643390184124_0_Er`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184124_0_Erith_Evening.jpg) | Whistler, Erith - Evening | James McNeill Whistler | 1881-1883 | 7 | nocturne |
+| [`si_nmaa_ld1_1643390182193_1643390185030_0_Lo`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185030_0_London_Bridge.jpg) | Whistler, London Bridge | James McNeill Whistler | 1881 | 6.5 | cityscape |
+| [`si_nmaa_ld1_1643390182193_1643390184116_0_No`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184116_0_Nocturne_Black_and_Red_Back_Canal_Hollan.jpg) | Whistler, Nocturne: Black and Red - Back Canal, Holland | James McNeill Whistler | 1882 | 8 | nocturne |
+| [`si_nmaa_ld1_1643390182193_1643390184122_0_Pi`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184122_0_Pink_Note_Shelling_Peas.jpg) | Whistler, Pink Note: Shelling Peas | James McNeill Whistler | 1882-1884 | 7.5 | figure-scene |
 | [`met_13211_Arrangement_in_Flesh_Colour_and_Bl`](assets/art/impressionism/met_13211_Arrangement_in_Flesh_Colour_and_Black_Portrait_of_Theodore_Duret.jpg) | Whistler, Portrait of Theodore Duret | James McNeill Whistler | 1883 | 8 | portrait |
+| [`si_nmaa_ld1_1643390182193_1643390184806_0_An`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184806_0_An_Orange_Note_Sweet_Shop.jpg) | Whistler, An Orange Note: Sweet Shop | James McNeill Whistler | 1883 or 1884 | 7 | cityscape |
+| [`si_nmaa_ld1_1643390182193_1643390184120_0_No`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184120_0_Note_in_Pink_and_Purple_The_Studio.jpg) | Whistler, Note in Pink and Purple: The Studio | James McNeill Whistler | 1883-1884 | 7 | figure-scene |
+| [`si_nmaa_ld1_1643390182193_1643390184113_1_Lo`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390184113_1_Low_Tide.jpg) | Whistler, Low Tide | James McNeill Whistler | 1883-1884 | 6.5 | seascape |
+| [`si_nmaa_ld1_1643390182193_1643390185032_0_St`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185032_0_St_Ives_Cornwall.jpg) | Whistler, St. Ives: Cornwall | James McNeill Whistler | 1883-1884 | 6.5 | seascape |
+| [`si_nmaa_ld1_1643390182193_1643390185581_0_Re`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185581_0_Resting_in_Bed.jpg) | Whistler, Resting in Bed | James McNeill Whistler | 1883-1884 | 6 | study |
+| [`si_nmaa_ld1_1643390182193_1643390185369_0_Gr`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185369_0_Green_and_Silver_The_Devonshire_Cottages.jpg) | Whistler, Green and Silver: The Devonshire Cottages | James McNeill Whistler | 1883 or 1884 | 5.5 | landscape |
+| [`si_nmaa_ld1_1643390182193_1643390186074_0_A_`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390186074_0_A_Little_Red_Note_Dordrecht.jpg) | Whistler, A Little Red Note: Dordrecht | James McNeill Whistler | 1884 | 6 | seascape |
+| [`si_nmaa_ld1_1643390182193_1643390185036_0_Br`](assets/art/impressionism/si_nmaa_ld1_1643390182193_1643390185036_0_Breakfast_in_the_Garden.jpg) | Whistler, Breakfast in the Garden | James McNeill Whistler | 1885-1886 | 7 | figure-scene |
 | [`met_13214_Butterfly_Monogram.jpg`](assets/art/impressionism/met_13214_Butterfly_Monogram.jpg) | Whistler, butterfly monogram signature | James McNeill Whistler |  | 4.5 | drawing |
 
 ### Edouard Manet (French, Paris 1832–1883 Paris) — 8 images
@@ -606,7 +761,16 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_437686_Rue_Eug_ne_Moussoir_at_Moret_Wint`](assets/art/impressionism/met_437686_Rue_Eug_ne_Moussoir_at_Moret_Winter.jpg) | Sisley, Rue Eugène Moussoir at Moret, Winter | Alfred Sisley | 1891 | 8 | landscape |
 | [`met_437683_Sahurs_Meadows_in_Morning_Sun.jpg`](assets/art/impressionism/met_437683_Sahurs_Meadows_in_Morning_Sun.jpg) | Sisley, Sahurs Meadows in Morning Sun | Alfred Sisley | 1894 | 8 | landscape |
 
-### John Singer Sargent (American, Florence 1856–1925 London) — 12 images
+### Mary Cassatt — 3 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381042713_0_Sp`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381042713_0_Spanish_Dancer_Wearing_a_Lace_Mantilla.jpg) | Cassatt, Spanish Dancer Wearing a Lace Mantilla | Mary Cassatt | 1873 | 8 | portrait |
+| [`si_saam_ld1_1643381040022_1643381042712_0_Sa`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381042712_0_Sara_in_a_Green_Bonnet.jpg) | Cassatt, Sara in a Green Bonnet | Mary Cassatt | ca. 1901 | 8.5 | portrait |
+| [`si_saam_ld1_1643381040022_1643381042711_0_Th`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381042711_0_The_Caress.jpg) | Cassatt, The Caress | Mary Cassatt | 1902 | 8 | portrait |
+
+### John Singer Sargent (American, Florence 1856–1925 London) — 15 images
 
 
 | File | Work | Artist | Date | Score | Genre |
@@ -614,8 +778,11 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_12033_Patio_de_los_Leones_Alhambra.jpg`](assets/art/impressionism/met_12033_Patio_de_los_Leones_Alhambra.jpg) | Sargent, Patio de los Leones, Alhambra | John Singer Sargent | 1879 | 7.5 | watercolor |
 | [`met_12038_The_Balcony_Spain_and_Two_Nude_Bat`](assets/art/impressionism/met_12038_The_Balcony_Spain_and_Two_Nude_Bathers_Standing_on_a_Wharf.jpg) | Sargent, Balcony Spain and bathers sketch | John Singer Sargent | 1879–80 | 5.5 | study |
 | [`met_12037_Astarte.jpg`](assets/art/impressionism/met_12037_Astarte.jpg) | Sargent, Astarte (narrow mural study) | John Singer Sargent | ca. 1890–95 | 6 | study |
+| [`si_saam_ld1_1643381040022_1643381054148_0_El`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381054148_0_Elizabeth_Winthrop_Chanler_Mrs_John_Jay_.jpg) | Sargent, Elizabeth Winthrop Chanler | John Singer Sargent | 1893 | 8 | portrait |
+| [`si_saam_ld1_1643381040022_1643381068698_1_St`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381068698_1_Stable_at_Cuenca.jpg) | Sargent, Stable at Cuenca | John Singer Sargent | 1903 | 7.5 | figure-scene |
 | [`met_12031_Arab_Woman.jpg`](assets/art/impressionism/met_12031_Arab_Woman.jpg) | Sargent, Arab Woman in white drapery | John Singer Sargent | 1905–6 | 7.5 | watercolor |
 | [`met_12028_Alpine_Pool.jpg`](assets/art/impressionism/met_12028_Alpine_Pool.jpg) | Sargent, Alpine Pool | John Singer Sargent | 1907 | 8.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381054149_0_Ma`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381054149_0_Marble_Fountain_in_Italy.jpg) | Sargent, Marble Fountain in Italy | John Singer Sargent | ca. 1907 | 7.5 | landscape |
 | [`met_12116_In_the_Generalife.jpg`](assets/art/impressionism/met_12116_In_the_Generalife.jpg) | Sargent, In the Generalife | John Singer Sargent | 1912 | 8.5 | figure-scene |
 | [`met_12025_Abri_s.jpg`](assets/art/impressionism/met_12025_Abri_s.jpg) | Sargent, Abriès timber barn interior | John Singer Sargent | ca. 1912 | 7 | watercolor |
 | [`met_12027_Alhambra_Granada.jpg`](assets/art/impressionism/met_12027_Alhambra_Granada.jpg) | Sargent, Alhambra cypresses | John Singer Sargent | 1912 | 6.5 | watercolor |
@@ -624,12 +791,45 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_12036_Mules.jpg`](assets/art/impressionism/met_12036_Mules.jpg) | Sargent, Mules under willows | John Singer Sargent | 1918 | 8 | watercolor |
 | [`met_12030_Study_for_Death_and_Victory.jpg`](assets/art/impressionism/met_12030_Study_for_Death_and_Victory.jpg) | Sargent, study for Death and Victory | John Singer Sargent | 1921–22 | 6 | study |
 
+### Childe Hassam — 9 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381046621_0_Th`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046621_0_Thaxter_s_Garden.jpg) | Hassam, Thaxter's Garden | Childe Hassam | 1892 | 8.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381046625_0_In`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046625_0_In_the_Garden_Celia_Thaxter_in_Her_Garde.jpg) | Hassam, In the Garden (Celia Thaxter in Her Garden) | Childe Hassam | 1892 | 8.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381046626_1_Th`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046626_1_The_Garden_in_Its_Glory.jpg) | Hassam, The Garden in Its Glory | Childe Hassam | 1892 | 8 | landscape |
+| [`si_saam_ld1_1643381040022_1643381046632_0_Po`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046632_0_Ponte_Santa_Trinit.jpg) | Hassam, Ponte Santa Trinita | Childe Hassam | 1897 | 8 | cityscape |
+| [`si_hmsg_ld1_1643399857816_1643399860506_0_In`](assets/art/impressionism/si_hmsg_ld1_1643399857816_1643399860506_0_In_the_Sunlight.jpg) | Henri, In the Sunlight | Childe Hassam | 1897 | 7.5 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381046636_0_Sp`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046636_0_Spring_Navesink_Highlands.jpg) | Hassam, Spring, Navesink Highlands | Childe Hassam | 1908 | 8.5 | landscape |
+| [`si_saam_ld1_1643381040022_1643381046634_0_Th`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046634_0_The_South_Ledges_Appledore.jpg) | Hassam, The South Ledges, Appledore | Childe Hassam | 1913 | 9 | seascape |
+| [`si_saam_ld1_1643381040022_1643381046630_0_No`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046630_0_Noon_above_Newburgh.jpg) | Hassam, Noon above Newburgh | Childe Hassam | 1916 | 8 | seascape |
+| [`si_saam_ld1_1643381040022_1643381046637_0_Ta`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381046637_0_Tanagra_The_Builders_New_York.jpg) | Hassam, Tanagra (The Builders, New York) | Childe Hassam | 1918 | 7.5 | figure-scene |
+
 ### Gustave Caillebotte (French, Paris 1848–1894 Gennevilliers) — 1 images
 
 
 | File | Work | Artist | Date | Score | Genre |
 |---|---|---|---|---|---|
 | [`met_671456_Chrysanthemums_in_the_Garden_at_P`](assets/art/impressionism/met_671456_Chrysanthemums_in_the_Garden_at_Petit_Gennevilliers.jpg) | Caillebotte, Chrysanthemums in the Garden | Gustave Caillebotte | 1893 | 8 | flower-painting |
+
+### William Merritt Chase — 3 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_saam_ld1_1643381040022_1643381043495_1_Sh`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381043495_1_Shinnecock_Hills.jpg) | Chase, Shinnecock Hills | William Merritt Chase | ca. 1895 | 7.5 | landscape |
+| [`si_hmsg_ld1_1643399857816_1643399858947_0_Ha`](assets/art/impressionism/si_hmsg_ld1_1643399857816_1643399858947_0_Harbor_Scene.jpg) | Chase, Harbor Scene | William Merritt Chase | (c. 1895) | 7.5 | seascape |
+| [`si_hmsg_ld1_1643399857816_1643399858946_0_Go`](assets/art/impressionism/si_hmsg_ld1_1643399857816_1643399858946_0_Good_Friends.jpg) | Chase, Good Friends | William Merritt Chase | (c. 1909) | 7.5 | landscape |
+
+### Robert Henri — 3 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399860529_0_No`](assets/art/impressionism/si_hmsg_ld1_1643399857816_1643399860529_0_Normandy_Interior.jpg) | Henri, Normandy Interior | Robert Henri | 1899 | 6 | interior |
+| [`si_hmsg_ld1_1643399857816_1643399860537_0_Ea`](assets/art/impressionism/si_hmsg_ld1_1643399857816_1643399860537_0_East_River_Embankment_Winter.jpg) | Hassam, East River Embankment, Winter | Robert Henri | (1900) | 7.5 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381060606_1_Cu`](assets/art/impressionism/si_saam_ld1_1643381040022_1643381060606_1_Cumulus_Clouds_East_River.jpg) | Bellows-era, Cumulus Clouds, East River | Robert Henri | 1901-1902 | 8 | cityscape |
 
 ## Post-impressionism
 
@@ -740,6 +940,17 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_333800_Frontispiece_Yvette_Guilbert_befo`](assets/art/post-impressionism/met_333800_Frontispiece_Yvette_Guilbert_before_the_Prompter_s_Box.jpg) | Toulouse-Lautrec, frontispiece Yvette Guilbert | Henri de Toulouse-Lautrec | 1898 | 4.5 | print |
 | [`met_333853_A_Scene_from_Offenbach_s_La_Belle`](assets/art/post-impressionism/met_333853_A_Scene_from_Offenbach_s_La_Belle_H_l_ne.jpg) | Toulouse-Lautrec, scene from La Belle Hélène | Henri de Toulouse-Lautrec | 1900 | 5 | print |
 
+### Maurice Prendergast — 5 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_hmsg_ld1_1643399857816_1643399862206_0_Be`](assets/art/post-impressionism/si_hmsg_ld1_1643399857816_1643399862206_0_Beach_at_Saint_Malo.jpg) | Prendergast, Beach at Saint-Malo | Maurice Prendergast | (1907) | 7 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381053224_1_Ho`](assets/art/post-impressionism/si_saam_ld1_1643381040022_1643381053224_1_Holiday_in_New_England.jpg) | Prendergast, Holiday in New England | Maurice Prendergast | ca. 1910-1911 | 7.5 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381053228_0_Su`](assets/art/post-impressionism/si_saam_ld1_1643381040022_1643381053228_0_Summer_New_England.jpg) | Prendergast, Summer, New England | Maurice Prendergast | 1912 | 8 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381053225_0_In`](assets/art/post-impressionism/si_saam_ld1_1643381040022_1643381053225_0_Inlet_with_Sailboat_Maine.jpg) | Prendergast, Inlet with Sailboat, Maine | Maurice Prendergast | ca. 1913-1915 | 8 | seascape |
+| [`si_saam_ld1_1643381040022_1643381053226_0_Ne`](assets/art/post-impressionism/si_saam_ld1_1643381040022_1643381053226_0_New_England_Coastal_Village.jpg) | Prendergast, New England Coastal Village | Maurice Prendergast | ca. 1915-1918 | 8.5 | landscape |
+
 ### Henri Rousseau (le Douanier) (French, Laval 1844–1910 Paris) — 2 images
 
 
@@ -751,7 +962,7 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 ## Symbolism and fin de siècle
 
 
-### Albert Pinkham Ryder (American, New Bedford, Massachusetts 1847–1917 Elmhurst, New York) — 8 images
+### Albert Pinkham Ryder (American, New Bedford, Massachusetts 1847–1917 Elmhurst, New York) — 14 images
 
 
 | File | Work | Artist | Date | Score | Genre |
@@ -760,9 +971,15 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_11975_The_Bridge.jpg`](assets/art/symbolism/met_11975_The_Bridge.jpg) | Ryder, The Bridge | Albert Pinkham Ryder | ca. 1880 | 6 | landscape |
 | [`met_11980_The_Smugglers_Cove.jpg`](assets/art/symbolism/met_11980_The_Smugglers_Cove.jpg) | Ryder, The Smugglers' Cove | Albert Pinkham Ryder | ca. 1880 | 6 | seascape |
 | [`met_11976_Curfew_Hour.jpg`](assets/art/symbolism/met_11976_Curfew_Hour.jpg) | Ryder, Curfew Hour | Albert Pinkham Ryder | by 1882 | 5.5 | study |
+| [`si_saam_ld1_1643381040022_1643381054053_0_Jo`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054053_0_Jonah.jpg) | Ryder, Jonah | Albert Pinkham Ryder | ca. 1885-1895 | 8 | stormscape |
+| [`si_saam_ld1_1643381040022_1643381054056_1_Mo`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054056_1_Moonlight.jpg) | Ryder, Moonlight (The Lonely Ship) | Albert Pinkham Ryder | 1887 | 8.5 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381054050_0_Fl`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054050_0_Flying_Dutchman.jpg) | Ryder, Flying Dutchman | Albert Pinkham Ryder | completed by 1887 | 8.5 | stormscape |
 | [`met_11977_The_Forest_of_Arden.jpg`](assets/art/symbolism/met_11977_The_Forest_of_Arden.jpg) | Ryder, The Forest of Arden | Albert Pinkham Ryder | 1888–97 (?), reworked 1908 (?) | 7 | landscape |
+| [`si_saam_ld1_1643381040022_1643381067947_0_Th`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381067947_0_The_Lorelei.jpg) | Ryder, The Lorelei | Albert Pinkham Ryder | ca. 1896 - 1917 | 7 | nocturne |
 | [`met_11978_Landscape.jpg`](assets/art/symbolism/met_11978_Landscape.jpg) | Ryder, Landscape (evening pasture) | Albert Pinkham Ryder | 1897–98 (?) | 8 | landscape |
 | [`met_11974_Under_a_Cloud.jpg`](assets/art/symbolism/met_11974_Under_a_Cloud.jpg) | Ryder, Under a Cloud | Albert Pinkham Ryder | ca. 1900 | 8.5 | nocturne |
+| [`si_saam_ld1_1643381040022_1643381054061_1_Pe`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054061_1_Pegasus_Departing.jpg) | Ryder, Pegasus Departing | Albert Pinkham Ryder | by 1901 | 8 | figure-scene |
+| [`si_saam_ld1_1643381040022_1643381054054_0_Ki`](assets/art/symbolism/si_saam_ld1_1643381040022_1643381054054_0_King_Cophetua_and_the_Beggar_Maid.jpg) | Ryder, King Cophetua and the Beggar Maid | Albert Pinkham Ryder | by 1906 or 1907 | 7 | nocturne |
 | [`met_10035_Pasture_at_Evening.jpg`](assets/art/symbolism/met_10035_Pasture_at_Evening.jpg) | Ryder, Pasture at Evening (monochrome record) | Albert Pinkham Ryder | 1912–32 | 5.5 | landscape |
 
 ### Odilon Redon (French, Bordeaux 1840–1916 Paris) — 8 images
@@ -803,3 +1020,34 @@ Top picks; filter `login_screen_fit=secondary` and `domain=art` in `assets/catal
 | [`met_436820_Serena_Pulitzer_Lederer_1867_1943`](assets/art/symbolism/met_436820_Serena_Pulitzer_Lederer_1867_1943.jpg) | Klimt, Serena Pulitzer Lederer | Gustav Klimt | 1899 | 7.5 | portrait |
 | [`met_436819_M_da_Primavesi_1903_2000.jpg`](assets/art/symbolism/met_436819_M_da_Primavesi_1903_2000.jpg) | Klimt, Mäda Primavesi | Gustav Klimt | 1912–13 | 8.5 | portrait |
 | [`met_334895_Half_figure_of_a_Young_Woman.jpg`](assets/art/symbolism/met_334895_Half_figure_of_a_Young_Woman.jpg) | Klimt, Half-figure of a Young Woman | Gustav Klimt | 1918 | 6.5 | drawing |
+
+## Chinese painting
+
+
+### Formerly attributed to Zhao Boju — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_nmaa_ld1_1643390182193_1643390186541_0_Im`](assets/art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186541_0_Imperial_palaces.jpg) | Imperial Palaces (handscroll) | Formerly attributed to Zhao Boju | 17th century | 7.5 | cityscape |
+
+### Traditionally attributed to Qiu Ying 仇英 — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_nmaa_ld1_1643390182193_1643390188960_0_Sp`](assets/art/chinese-painting/si_nmaa_ld1_1643390182193_1643390188960_0_Spring_festival_on_the_river.jpg) | Spring Festival on the River (handscroll) | Traditionally attributed to Qiu Ying 仇英 | 18th century | 7.5 | landscape |
+
+### Formerly attributed to Zhao Bosu — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_nmaa_ld1_1643390182193_1643390186515_0_Mo`](assets/art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186515_0_Mountain_mist_spring_morning.jpg) | Mountain Mist, Spring Morning (handscroll) | Formerly attributed to Zhao Bosu | 17th century | 7 | landscape |
+
+### Ma Yuan 馬遠 — 1 images
+
+
+| File | Work | Artist | Date | Score | Genre |
+|---|---|---|---|---|---|
+| [`si_nmaa_ld1_1643390182193_1643390186578_0_La`](assets/art/chinese-painting/si_nmaa_ld1_1643390182193_1643390186578_0_Landscape_pavilions_on_a_mountain_side_a.jpg) | Landscape: pavilions on a mountainside | Ma Yuan 馬遠 | 16th century | 7 | landscape |

@@ -4,7 +4,7 @@ ROOT="/home/user/material_library"; A=ROOT+"/assets"
 rows=[r for r in json.load(open(A+"/catalog.json")) if r["domain"]=="art"]
 ORDER=[("old-masters","Old masters (c. 1600–1790)"),("neoclassicism","Neoclassicism"),("romanticism","Romanticism"),
  ("realism","Realism"),("american-landscape-and-realism","American landscape and realism"),("ukiyo-e","Ukiyo-e and Japanese painting"),
- ("impressionism","Impressionism"),("post-impressionism","Post-impressionism"),("symbolism","Symbolism and fin de siècle")]
+ ("impressionism","Impressionism"),("post-impressionism","Post-impressionism"),("symbolism","Symbolism and fin de siècle"),("chinese-painting","Chinese painting")]
 def L(r): return f"[`{os.path.basename(r['file'])[:44]}`](assets/{r['file']})"
 def title(r): return r["subject"]
 def yr(r):
