@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**1971 images, 746 MB.**
+**2024 images, 784 MB.**
 
 ## Contents
 
@@ -52,10 +52,10 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | mathematics | history-of-mathematics | 19 |
 | mathematics | measuring-and-drafting | 14 |
 | mathematics | perspective-and-geometry | 1 |
-| people | mathematicians | 11 |
-| people | musicians | 45 |
-| people | scientists | 81 |
-| people | writers | 123 |
+| people | mathematicians | 32 |
+| people | musicians | 48 |
+| people | scientists | 104 |
+| people | writers | 129 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -71,13 +71,14 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
 
-**People set:** 260 portraits of 85 historical mathematicians, scientists, writers and musicians (Met and Smithsonian CC0, Library of Congress no-known-restrictions prints and photographs, and a few public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
+**People set:** 313 portraits of 107 historical mathematicians, scientists, writers and musicians (Met, Smithsonian and Cleveland CC0, Wellcome Collection public-domain-mark, Library of Congress no-known-restrictions prints and photographs, and a few public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
 
 ## Licences
 
-- CC0 1.0: 1600
+- CC0 1.0: 1603
 - No known restrictions (Library of Congress): 149
 - CC BY-SA 4.0: 123
+- Public Domain Mark: 50
 - CC BY-SA 3.0: 50
 - Public domain: 19
 - CC BY 3.0: 6
