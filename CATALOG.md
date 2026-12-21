@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**1041 annotated images** · mean score 7.08 · tiers A/B/C = 455/448/138
+**1093 annotated images** · mean score 7.10 · tiers A/B/C = 477/477/139
 
 ## Classification summary
 
@@ -168,32 +168,36 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | off-topic | — | 1 | 3.0 |
 | people | mathematicians | portrait-bust | 2 | 7.5 |
 | people | mathematicians | portrait-painting | 2 | 8.5 |
-| people | mathematicians | portrait-print | 2 | 7.0 |
+| people | mathematicians | portrait-print | 3 | 7.3 |
 | people | mathematicians | stained-glass | 1 | 6.0 |
 | people | musicians | medal | 2 | 6.5 |
 | people | musicians | portrait-bust | 2 | 8.5 |
 | people | musicians | portrait-drawing | 3 | 4.0 |
-| people | musicians | portrait-photograph | 1 | 8.0 |
-| people | musicians | portrait-print | 3 | 6.0 |
+| people | musicians | portrait-painting | 1 | 8.0 |
+| people | musicians | portrait-photograph | 2 | 8.5 |
+| people | musicians | portrait-print | 4 | 6.2 |
+| people | scientists | event-photograph | 1 | 6.0 |
 | people | scientists | figurine | 1 | 5.0 |
-| people | scientists | medal | 4 | 6.0 |
-| people | scientists | portrait-bust | 8 | 6.6 |
-| people | scientists | portrait-drawing | 2 | 6.5 |
+| people | scientists | medal | 5 | 5.8 |
+| people | scientists | object | 3 | 6.3 |
+| people | scientists | portrait-bust | 9 | 6.8 |
+| people | scientists | portrait-drawing | 3 | 6.7 |
 | people | scientists | portrait-gem | 1 | 5.0 |
-| people | scientists | portrait-painting | 6 | 8.5 |
-| people | scientists | portrait-photograph | 7 | 7.7 |
-| people | scientists | portrait-print | 17 | 7.2 |
+| people | scientists | portrait-painting | 9 | 8.4 |
+| people | scientists | portrait-photograph | 12 | 7.6 |
+| people | scientists | portrait-print | 21 | 7.3 |
+| people | scientists | poster-print | 1 | 7.0 |
 | people | writers | figurine | 1 | 5.0 |
 | people | writers | illustration-print | 1 | 3.0 |
 | people | writers | landscape-print | 1 | 3.0 |
-| people | writers | medal | 7 | 6.9 |
+| people | writers | medal | 8 | 6.9 |
 | people | writers | monument-print | 1 | 4.0 |
-| people | writers | portrait-bust | 16 | 7.3 |
+| people | writers | portrait-bust | 19 | 7.4 |
 | people | writers | portrait-drawing | 2 | 7.0 |
 | people | writers | portrait-gem | 6 | 4.8 |
-| people | writers | portrait-painting | 6 | 7.2 |
-| people | writers | portrait-photograph | 6 | 7.3 |
-| people | writers | portrait-print | 34 | 6.8 |
+| people | writers | portrait-painting | 8 | 7.1 |
+| people | writers | portrait-photograph | 18 | 7.3 |
+| people | writers | portrait-print | 44 | 6.9 |
 | plants | flowers | acanthus | 1 | 7.0 |
 | plants | flowers | agapanthus | 1 | 7.0 |
 | plants | flowers | allium | 2 | 9.0 |
@@ -1844,6 +1848,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 8 (A) | 6.1 | Blaise Pascal, oval engraving with caption | Fine engraved portrait in an oval frame with a coat-of-arms vignette below; sharp and classic | **login-screen** · wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `people/mathematicians/blaise_pascal/si_chndm_009_portrait_of_blaise_pascal_1623_1662.jpg` |
 | 7 (B) | 4.5 | Archimedes, tobacco-card chromolithograph | Bearded ancient scholar, vivid colour and bold face, name caption at foot; narrow card format | **login-screen** · wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `people/mathematicians/archimedes/met_420639_archimedes_printer_s_sample_for_the_world_s_invent.jpg` |
 | 7 (B) | 6.3 | Blaise Pascal, oval engraving | Profile-turned portrait in an oval frame with name plate; sharp engraving on aged sheet | **login-screen** · wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `people/mathematicians/blaise_pascal/met_423143_portrait_of_blaise_pascal.jpg` |
 
@@ -1878,22 +1883,36 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 4 (C) | 7.7 | Paganini playing, ink studies of heads | Gestural brown ink scribbles with head studies; energetic but messy | wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/niccol_paganini/met_339652_paganini_playing_and_studies_of_heads.jpg` |
 | 3 (C) | 4.8 | Rossini theatre sketch by Delacroix | Faint pencil sketch of puppet-like figures on pink paper; not a portrait | wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/gioachino_rossini/met_365125_th_tre_italien_gioacchino_rossini_1792_1868.jpg` |
 
+### people/musicians/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.0 | Ludwig van Beethoven, oil portrait 1875 | Brooding head with tousled hair and white cravat in an oval; warm dark tones, strong likeness and mood | **login-screen** · wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/ludwig_van_beethoven/si_saam_088_ludwig_van_beethoven.jpg` |
+
 ### people/musicians/portrait-photograph
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 4.4 | Louis Armstrong playing the trumpet, 1947 colour photograph | Vivid hand-coloured photograph of the trumpeter in a blue jacket on golden yellow; joyful, saturated and superb for music themes | **login-screen** · wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/louis_armstrong/si_npg_064_louis_armstrong.jpg` |
 | 8 (A) | 5.9 | Gioacchino Rossini by Nadar, 1856 | Elderly composer seated in a dark overcoat, calm gaze, sepia salted-paper tone; authentic photographic likeness | **login-screen** · wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/gioachino_rossini/met_266902_gioacchino_rossini.jpg` |
 
 ### people/musicians/portrait-print
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 7 (B) | 6.0 | Louis Armstrong with cornet, c. 1928 print | Black-and-white studio portrait in tuxedo holding a cornet, signature at the corner; clear and posed | **login-screen** · wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/louis_armstrong/si_npg_087_louis_armstrong.jpg` |
 | 7 (B) | 7.5 | Leopold Mozart with Wolfgang and Nannerl, engraving | Family performing at the keyboard and violin, caption below; musical genre scene in fine line | **login-screen** · wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/wolfgang_amadeus_mozart/met_679333_leopold_mozart_and_his_children_maria_anna_and_wol.jpg` |
 | 6 (B) | 5.0 | Niccolò Paganini, stipple engraving after Ingres | Pale line portrait of the violinist holding a violin; soft and faint | wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/niccol_paganini/met_364883_portrait_of_niccol_paganini.jpg` |
 | 5 (C) | 6.8 | Franz Liszt, Hungary tobacco card | White-haired pianist beside a flag and coat of arms, vivid colour, cluttered card layout with ad text; small portrait | wisdom-and-learning, creativity-and-arts, teamwork-and-community | `people/musicians/franz_liszt/met_711897_franz_liszt_pianist_hungarian_from_the_rulers_flag.jpg` |
 
 ## people / scientists
 
+
+### people/scientists/event-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6 (B) | 6.3 | Bell opens the New York to Chicago line, 1892 | Bell at the telephone surrounded by onlookers, caption strip at foot; dense crowd, historic event | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_npg_074_alexander_graham_bell.jpg` |
 
 ### people/scientists/figurine
 
@@ -1909,12 +1928,22 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 2.3 | Franklin silver medal, profile | Profile bust in silver relief with ruler scale and museum label; shows archive scale bar | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_191303_benjamin_franklin.jpg` |
 | 6 (B) | 4.6 | Sir Edmond Halley, bronze portrait medal | Wigged bust profile in brown bronze on pale grey; sharp, centred | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/edmond_halley/met_230967_sir_edmund_halley_1656_1742.jpg` |
 | 6 (B) | 2.3 | Louis Pasteur, bas-relief plaquette 1892 | Profile in a plaque with motto 'Pour la science, la patrie, l'humanité'; grey-white relief, readable text | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/louis_pasteur/met_188343_in_honor_of_louis_pasteur_the_great_pathologist_18.jpg` |
+| 5 (C) | 2.6 | Benjamin Franklin, bronze medallion 1777 | Round brown relief of Franklin in a fur cap with a grey ground; low contrast, plain | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/si_chndm_017_medallion.jpg` |
+
+### people/scientists/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 2.2 | Bell experimental telephone, 1876 | Brass-and-wood transmitter on a wooden base, shot on a pure white ground; crisp museum photo, an invention object not a portrait | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_nmah_043_alexander_graham_bell_experimental_telephone.jpg` |
+| 6 (B) | 4.2 | Edison incandescent demonstration lamp, 1879 | Glass bulb with carbon filament on a red-brown stand, small tall subject on white; sharp museum photo of the invention | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_nmah_045_demonstration_incandescent_lamp.jpg` |
+| 6 (B) | 2.9 | Edison New Year's Eve lamp 1879 | Isolated early light bulb with filament on white; crisp, very clean object photo | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_nmah_048_edison_new_year_s_eve_lamp.jpg` |
 
 ### people/scientists/portrait-bust
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 3.5 | Benjamin Franklin, Houdon marble bust | Lifelike marble head with deep character lines, grey backdrop, soft lighting; a prime login-screen portrait | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_208578_benjamin_franklin_1706_1790.jpg` |
+| 8 (A) | 3.8 | Alexander Graham Bell, marble bust 1922 | Cool white marble bust with open jacket against dark grey; sharp and elegant | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_npg_085_alexander_graham_bell.jpg` |
 | 8 (A) | 3.4 | Charles Darwin, painted-plaster bust | Bushy-bearded, furrowed head on a turned base against a white ground; strong likeness and texture, monochrome | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/charles_darwin/met_187137_charles_darwin.jpg` |
 | 7 (B) | 2.7 | Louis Pasteur, plaster bust | Black-and-white photo of a bearded bust in jacket on a plinth; high-contrast dark ground, strong likeness | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/louis_pasteur/met_189224_louis_pasteur.jpg` |
 | 7 (B) | 5.8 | Louis Pasteur, small bronze head on socle | Dark bronze head on a red marble base against white; compact image, sharp | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/louis_pasteur/met_207767_louis_pasteur.jpg` |
@@ -1927,6 +1956,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 7 (B) | 6.1 | Albert Einstein, Liebermann sketch | Quick lithographic portrait of the young physicist with dark hair and moustache on buff paper; clear and expressive but light | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/albert_einstein/si_npg_062_albert_einstein.jpg` |
 | 7 (B) | 2.9 | Benjamin Franklin, oval portrait after Greuze | Soft greyscale oval head and shoulders with spectacles; clean white ground, gentle likeness | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_12858_benjamin_franklin.jpg` |
 | 6 (B) | 3.9 | Antonie van Leeuwenhoek, microscopist, pen drawing | Sepia oval portrait with laurel garland and cupid; tall narrow crop, aged paper tone | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/antonie_van_leeuwenhoek/met_338827_the_dutch_microscopist_anton_van_leeuwenhoek.jpg` |
 
@@ -1941,11 +1971,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 4.7 | Alexander von Humboldt seated before a Andean volcano | Elderly naturalist seated on a rock before a snow-capped peak at golden light; rich painterly tones, strong narrative and explorer symbolism | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg` |
+| 9 (A) | 2.3 | Alexander von Humboldt, oil portrait 1855 | White-haired naturalist in black coat and decoration against dark red; rich, formal and sharp | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_von_humboldt/si_npg_083_alexander_von_humboldt.jpg` |
 | 9 (A) | 4.5 | Antoine and Marie-Anne Lavoisier, David double portrait | Chemist at a desk with his wife among glass apparatus, red tablecloth; sharp, rich colour and a strong science-partnership image | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg` |
 | 9 (A) | 1.5 | Benjamin Franklin by Duplessis, red fur-collared coat | Warm, near-frontal oil portrait with calm gaze, rich red coat on black ground; excellent humanist portrait | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_436238_benjamin_franklin_1706_1790.jpg` |
+| 8 (A) | 2.4 | Alexander Graham Bell, profile oil portrait 1919 | White-haired profile on a warm brown ground, strong light and character | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_npg_069_alexander_graham_bell.jpg` |
 | 8 (A) | 9.5 | Benjamin Franklin, framed gold miniature | Watercolour miniature in an octagonal gold frame, blue coat, smiling; good detail and warm tone | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_15056_benjamin_franklin.jpg` |
 | 8 (A) | 5.6 | Benjamin Franklin ivory miniature in ebony frame | Small oval ivory miniature, green coat, black frame; fine detail | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_436109_benjamin_franklin_1706_1790_after_a_painting_by_gr.jpg` |
 | 8 (A) | 5.3 | Benjamin Franklin by Duplessis in ornate gilt frame | Dark oval portrait in sculpted gilded wreath frame on black; very dark but elegant | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_436236_benjamin_franklin_1706_1790.jpg` |
+| 8 (A) | 2.2 | Thomas Edison among his phonograph apparatus, 1890 oil portrait | Inventor leaning over a green baize table with the phonograph and glassware; rich warm browns, strong story | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_npg_055_thomas_alva_edison.jpg` |
 
 ### people/scientists/portrait-photograph
 
@@ -1955,6 +1988,11 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9 (A) | 4.9 | Sir John Herschel, Cameron carbon print, grey tone | Frontal close-up with wild hair and calm gaze; superb detail in cooler tones | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/john_herschel/met_268827_sir_john_herschel.jpg` |
 | 9 (A) | 5.7 | Sir John Herschel, warm-toned albumen print | Rich brown close-up with halo of hair, dark background; very expressive | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/john_herschel/met_282064_sir_john_herschel.jpg` |
 | 9 (A) | 5.0 | Sir John Herschel, three-quarter study | Head turned and downcast with a dark skullcap; soft light, deep chiaroscuro; striking | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/john_herschel/met_283097_sir_john_herschel.jpg` |
+| 8 (A) | 4.2 | Alexander Graham Bell, white-bearded portrait c. 1900 | Vignetted, matted portrait with a signature; soft, dignified grey tones | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_npg_058_alexander_graham_bell.jpg` |
+| 8 (A) | 4.1 | Alexander Graham Bell, c. 1895 studio portrait | Clear, sharp head-and-shoulders with bearded face and soft backdrop; very good likeness | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_graham_bell/si_npg_079_alexander_graham_bell.jpg` |
+| 7 (B) | 2.7 | Albert Einstein, 1921 studio photograph | Mounted photogravure-style print of Einstein in a suit with name caption; soft grey tone, small face on large mount | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/albert_einstein/si_npg_070_albert_einstein.jpg` |
+| 7 (B) | 2.5 | Alexander von Humboldt, 1858 oval portrait with inscription | Oval vignette on pale buff mount with a handwritten dedication; soft and faint | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_von_humboldt/si_npg_075_alexander_von_humboldt.jpg` |
+| 7 (B) | 4.9 | Thomas Edison reading a newspaper, 1929 | Elderly inventor seated at a desk in a sepia study; candid, soft, warm | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_npg_068_thomas_alva_edison.jpg` |
 | 6 (B) | 4.9 | Sir John Herschel, mounted albumen print with handwritten note | Smaller print on a wide cream mount with inscription; subject fills only a third of the frame | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/john_herschel/met_268302_sir_john_herschel.jpg` |
 | 6 (B) | 4.6 | Sir John Herschel, small print on mount | Smaller frontal close-up with wide pale mount; softer and less dramatic | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/john_herschel/met_282065_sir_john_herschel.jpg` |
 | 6 (B) | 3.2 | William Harvey, carte-de-visite albumen print | Vignetted head-and-shoulders with a printed studio line at foot; soft and pale, sharp enough | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/william_harvey/met_685728_william_harvey.jpg` |
@@ -1963,23 +2001,33 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 6.5 | Albert Einstein, bold chalk-style portrait | Large dramatic head with wild hair and intense eyes, fine hatching; superb likeness and very high detail | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/albert_einstein/si_npg_065_albert_einstein.jpg` |
 | 8 (A) | 8.1 | Andreas Vesalius, anatomist, woodcut half-length | Bearded anatomist dissecting an arm, fine woodcut hatching with anatomy detail; very sharp and iconic Fabrica frontispiece-style image | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/andreas_vesalius/met_692287_portrait_of_andreas_vesalius_half_length_in_profil.jpg` |
 | 8 (A) | 8.9 | Benjamin Franklin, oval mezzotint with inscription | Spectacled portrait in an oval frame with lettered rim, deep mezzotint blacks, strong tonal depth | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_371976_benjamin_franklin.jpg` |
 | 8 (A) | 8.8 | Benjamin Franklin seated, engraving with Latin motto | Three-quarter seated figure with inscription panel at foot (the lightning-and-sceptre line); fine line work, warm paper | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_720447_portrait_of_benjamin_franklin.jpg` |
 | 8 (A) | 4.8 | Benjamin Franklin, hand-coloured aquatint | Oval portrait in red fur-collared coat, delicate hand colour, caption below; warm paper tone | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_722451_benjamin_franklin.jpg` |
 | 8 (A) | 7.4 | Galileo Galilei in an ornamental cartouche | Engraved bearded portrait inside a shell-topped architectural frame with Latin legend; crisp line work | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/galileo_galilei/met_358902_portrait_of_galileo_galilei_set_within_an_elaborat.jpg` |
 | 8 (A) | 4.8 | Galileo, cigarette-card chromolithograph | Strong colour face with a beard and red coat on turquoise, minimal caption; vivid and readable | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/galileo_galilei/met_420663_galileo_galilei_printer_s_sample_for_the_world_s_i.jpg` |
+| 8 (A) | 6.3 | Galileo Galilei, engraved portrait with caption | Bearded scholar in ruff and black coat, sharp engraving with a long Italian dedication below; crisp tones | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/galileo_galilei/si_chndm_018_portrait_of_galileo_galilei_1562_1642.jpg` |
 | 8 (A) | 4.3 | Sir Isaac Newton, cigarette-card chromolithograph | Curly-haired Newton in teal coat with name caption; vivid and legible | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/isaac_newton/met_420685_sir_isaac_newton_printer_s_sample_for_the_world_s_.jpg` |
 | 7 (B) | 6.7 | Alexander von Humboldt, lithograph bust portrait | Clean lithographic bust with lettered caption, bright paper, fine line; period caption text | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_von_humboldt/met_356927_portrait_of_le_baron_de_humboldt.jpg` |
 | 7 (B) | 4.9 | Franklin cigarette card with lightning bolts | Colour lithograph of Franklin with lightning, hard sell caption at bottom; bold kitsch style | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_423484_benjamin_franklin_from_the_series_great_americans_.jpg` |
 | 7 (B) | 6.6 | Benjamin Franklin, small oval engraving on a plinth | Small oval portrait above a script signature; lots of empty margin, tidy detail | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_722439_benjamin_franklin.jpg` |
+| 7 (B) | 6.7 | Joseph Priestley, c. 1794 engraving | Seated chemist with papers and a candle, caption below; soft and a little pale | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/joseph_priestley/si_npg_082_joseph_priestley.jpg` |
 | 7 (B) | 6.1 | Leonardo da Vinci, caricature-series portrait | Bearded man in beret, soft etching, name in script below; neat and readable | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/leonardo_da_vinci/met_411913_portrait_of_leonardo_da_vinci_from_characaturas_by.jpg` |
 | 7 (B) | 2.7 | Michael Faraday, stipple engraving | Light stipple head-and-shoulders on cream paper, soft likeness; low contrast | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/michael_faraday/met_420541_portrait_of_michael_faraday.jpg` |
 | 7 (B) | 5.0 | Thomas A. Edison, cigarette-card portrait | Young Edison, bright colour, name caption on green ground; simple and readable | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/met_420657_thomas_a_edison_printer_s_sample_for_the_world_s_i.jpg` |
 | 7 (B) | 5.5 | Thomas Alva Edison with lightning and bulb | Blue lithograph of the inventor with lightning and light bulb motif; bright, ad text | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/met_423480_thomas_alva_edison_from_the_series_great_americans.jpg` |
+| 7 (B) | 5.2 | Thomas Edison with apparatus, 1891 wood engraving | Standing figure beside his instruments in a framed engraving; fine line, pale tone | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_npg_077_thomas_alva_edison.jpg` |
 | 6 (B) | 6.4 | Benjamin Franklin seated, engraving | Full-length seated profile in a room, pale tones, margin notes at top corner | **login-screen** · wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_366819_benjamin_franklin.jpg` |
 | 6 (B) | 6.7 | Benjamin Franklin, tiny oval engraving | Very small oval vignette on a large pale sheet; fine but faint, mostly margin | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/benjamin_franklin/met_722445_benjamin_franklin.jpg` |
 | 5 (C) | 7.9 | Alexander von Humboldt, oval vignette portrait | Grey silk-woven oval portrait within a ring of continent names and instruments; low contrast, muddy texture, archive label at bottom | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/alexander_von_humboldt/met_228745_alexander_von_humboldt_1769_1859.jpg` |
+
+### people/scientists/poster-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 6.7 | Edison's Phonograph, c. 1878 advertising poster | Tall colour lithograph of the inventor with the phonograph and bold red lettering 'Or talking machine'; vivid period design, text-heavy | wisdom-and-learning, innovation-and-curiosity, resilience-and-endurance | `people/scientists/thomas_edison/si_npg_057_edison_s_phonograph.jpg` |
 
 ## people / writers
 
@@ -2010,6 +2058,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8 (A) | 3.9 | Victor Hugo, large bronze medal 1885 | Big profile relief with lettered rim in dark grey; sharp and dramatic | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_187545_in_honor_of_victor_hugo_novelist.jpg` |
 | 8 (A) | 6.3 | Victor Hugo, large bronze plaque medal | Heroic bearded profile with Art Nouveau lettering and scrolls; rich brown patina | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_239523_victor_hugo_1802_1885.jpg` |
 | 7 (B) | 2.4 | Dante Alighieri, large cast bronze profile medallion | Large circular relief with the poet's profile in laurel and a lettered rim; crisp edge, grey tone | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/dante_alighieri/met_202438_dante_alighieri_1265_1321.jpg` |
+| 7 (B) | 5.8 | Walt Whitman, glazed relief tile | Olive-gold glazed square tile with the bearded poet in an oval medallion and foliate corners; crisp relief and warm colour | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_chndm_012_tile.jpg` |
 | 6 (B) | 1.8 | Petrarch, bronze portrait medal | Hooded laureate profile with lettered rim, grey on white; crisp | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/petrarch/met_202439_petrarch_1304_1374.jpg` |
 | 6 (B) | 2.6 | Voltaire, tondo profile medallion | Large round relief in grey plaster with laughing profile and lettered rim; low-contrast | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_201432_voltaire_fran_ois_marie_arouet_1694_1778.jpg` |
 | 5 (C) | 2.8 | Youthful Victor Hugo, profile medal | Silver-grey profile relief with name; museum label strip visible at the bottom | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_210291_youthful_portrait_of_victor_hugo_1802_1885_french_.jpg` |
@@ -2026,14 +2075,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9 (A) | 5.8 | Victor Hugo by Rodin, bronze bust | Furrowed, bearded head with powerful texture on grey gradient; superb sculptural portrait | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_204668_victor_hugo.jpg` |
 | 9 (A) | 3.4 | Voltaire, marble head against blue | Bald, smiling marble head with cutting light and cobalt-blue drape; striking colour contrast | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg` |
+| 8 (A) | 3.3 | Charles Dickens as a young man, marble bust 1842 | Gleaming white marble with curled hair on a plum-red ground; strong light and very smooth | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/charles_dickens/si_saam_103_charles_dickens.jpg` |
 | 8 (A) | 5.6 | Head of Balzac, Rodin bronze | Dark bronze head with deeply carved features; dramatic sculptural lighting | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/honor_de_balzac/met_207515_head_of_balzac.jpg` |
 | 8 (A) | 2.7 | Jean-Jacques Rousseau, bust | Monochrome archive photo of a dignified bust with curled hair, buttoned jacket, white ground; strong sculpture | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/jean_jacques_rousseau/met_190711_jean_jacques_rousseau_1712_1778.jpg` |
+| 8 (A) | 3.2 | Lord Byron, marble bust 1823 | Young poet with curled hair in white marble on a grey-to-white backdrop; clean light, elegant | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/lord_byron/si_saam_104_lord_byron.jpg` |
 | 8 (A) | 5.6 | Mary Shelley, marble bust | Smooth white marble bust with a hairband and soft light on a graded grey ground; elegant and clean | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mary_shelley/met_830891_mary_shelley_1797_1851.jpg` |
 | 8 (A) | 2.8 | Voltaire, Houdon bronze bust | Smiling, wigged head, clean silhouette and strong likeness; monochrome archive photo | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_190710_voltaire_marie_fran_ois_arouet_1694_1778.jpg` |
 | 8 (A) | 3.6 | Voltaire, marble bust with open collar | Monochrome archive photo, lively face and deep drapery; strong likeness on grey ground | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_195532_voltaire.jpg` |
 | 7 (B) | 2.0 | Dante Alighieri, plaster bust with laurel | Stern bust in a laurel wreath, grey-white tones, soft light; strong character | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/dante_alighieri/met_191126_dante_alighieri_1265_1321.jpg` |
 | 7 (B) | 6.5 | Balzac, Rodin terracotta head | Rough clay head with thick features, grey gradient background; raw and expressive | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/honor_de_balzac/met_191843_honor_de_balzac.jpg` |
 | 7 (B) | 5.8 | Sappho, marble relief tondo | Veiled head in a circular white marble relief in a wooden ring on grey; neoclassical idealised image | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sappho/met_11678_sappho.jpg` |
+| 7 (B) | 4.7 | Sappho, Vinnie Ream marble statue | Full-length marble figure with a lyre on a polished stone base against grey; elegant, idealised | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sappho/si_saam_094_sappho.jpg` |
 | 7 (B) | 3.3 | Victor Hugo, bronze bust with name plate | Glossy brown bronze bust with a swept hair and plinth text; centred, warm backdrop | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_231163_victor_hugo.jpg` |
 | 7 (B) | 3.8 | Seated Voltaire, tinted plaster statuette | Seated figure in robe on a plinth, terracotta tone; clean and compact, small detail | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_201455_seated_voltaire.jpg` |
 | 6 (B) | 3.3 | Lord Byron, parian bust | White porcelain bust with open collar; soft grey backdrop, clean but flat | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/lord_byron/met_4892_bust_of_lord_byron.jpg` |
@@ -2068,6 +2120,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 7 (B) | 6.7 | Confucius, Japanese hanging-scroll portrait | Full-length figure in green and white court robes and a flat cap, ink and colour on silk; tall, narrow, attractive | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/confucius/met_916536_portrait_of_confucius.jpg` |
 | 7 (B) | 3.1 | Li Bai gazing at the Lu waterfall, hanging scroll | Tall misty mountain scene with a tiny figure watching the waterfall; poetic mood but the poet is very small | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/li_bai/met_44703_li_bai_gazing_at_the_waterfall_on_mount_lu.jpg` |
 | 7 (B) | 2.7 | Mark Twain, oil portrait | Moody seated portrait with white hair and moustache, near-black background; very dark overall | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mark_twain/met_10890_mark_twain.jpg` |
+| 7 (B) | 7.2 | Murasaki Shikibu writing the Tale of Genji at Ishiyama-dera | Japanese screen-style scene of the author at her desk on a veranda above a lake, gold-ground borders; colourful and detailed, poet small | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/murasaki_shikibu/si_nmaa_040_murasaki_shikibu_composing_the_tale_of_genji_at_is.jpg` |
+| 7 (B) | 6.1 | Shakespeare Reading, William Page oil painting | Costumed bard holding a book beside a red-draped table; warm tones, narrative but somewhat dark | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/si_saam_096_shakespeare_reading.jpg` |
 | 5 (C) | 2.9 | Murasaki Shikibu at Ishiyamadera Temple, hanging scroll | Very narrow tall scroll with tiny scene on a green mount; small detail, dark surround | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/murasaki_shikibu/met_815478_murasaki_shikibu_at_ishiyamadera_temple_based_on_t.jpg` |
 
 ### people/writers/portrait-photograph
@@ -2075,34 +2129,56 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 5.5 | Oscar Wilde, fur-collared portrait by Sarony | Three-quarter portrait in fur-collared coat, wavy hair, calm gaze; iconic famous image, sepia | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/oscar_wilde/met_285691_oscar_wilde.jpg` |
+| 9 (A) | 3.5 | Walt Whitman in Camden, wide chair study (Eakins school) | Elderly poet seated in a rocking chair with fur wrap, window light and rich greys; intimate, powerful documentary | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_hmsg_033_walt_whitman_in_camden_n_j.jpg` |
+| 9 (A) | 3.5 | Walt Whitman in Camden, close seated portrait | Frontal head with long white beard, hands on chair arms; strong detail and mood | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_hmsg_034_walt_whitman_in_camden_n_j.jpg` |
+| 9 (A) | 4.6 | Walt Whitman, strong profile portrait | Clean high-contrast profile with white hair and beard against a dark ground, sharp and white-bordered; superb humanist portrait | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_hmsg_037_walt_whitman_in_camden_n_j.jpg` |
+| 8 (A) | 3.4 | Walt Whitman in Camden, fur-wrap study | Low-key study of white hair and beard against a fur wrap and bright window; dramatic chiaroscuro | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_hmsg_035_walt_whitman_in_camden_n_j.jpg` |
+| 8 (A) | 3.8 | Walt Whitman in profile, Camden | Side-lit profile of the white-bearded poet in soft focus; quiet and thoughtful | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/walt_whitman/si_hmsg_036_walt_whitman_in_camden_n_j.jpg` |
 | 7 (B) | 4.7 | Charles Dickens, seated albumen portrait | Oval-vignetted seated sepia photograph with printed name; true photographic likeness, soft contrast | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/charles_dickens/met_286063_charles_dickens.jpg` |
+| 7 (B) | 3.8 | Charles Dickens, seated glass-plate negative | Seated three-quarter figure in a cane chair, high-detail grey negative with dark surround | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/charles_dickens/si_npg_067_charles_dickens.jpg` |
+| 7 (B) | 6.4 | Mark Twain walking in white suit, 1906 | Figure in white among trees, high contrast black and white; subject small | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mark_twain/si_npg_060_samuel_clemens.jpg` |
 | 7 (B) | 6.8 | Oscar Wilde seated by Sarony, 1882 | Full-length cabinet card, velvet suit and knee breeches, hand to head, with studio mount; Aesthetic movement icon | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/oscar_wilde/met_283247_oscar_wilde.jpg` |
 | 7 (B) | 5.1 | Sappho, Julia Margaret Cameron profile | Profile portrait of a model in patterned dress as the poet, soft sepia, mount with note; idealised not a likeness | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sappho/met_268696_sappho.jpg` |
 | 7 (B) | 5.9 | Sappho, Cameron profile, second print | Near-twin print of the profile study, wide white mount; slightly clearer contrast | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sappho/met_282044_sappho.jpg` |
 | 7 (B) | 5.9 | Victor Hugo in profile, 1852 salted paper print | Dramatic profile in dark light, grainy sepia; historic likeness | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_286434_victor_hugo.jpg` |
+| 7 (B) | 2.7 | Shakespeare Reading, photograph of a statuette-pose | Soft sepia mounted print of a costumed Shakespeare holding a book; staged, pale | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/si_saam_093_shakespeare_reading.jpg` |
+| 6 (B) | 4.1 | Charles Dickens, second negative from the sitting | Near-twin of the seated pose with slight crop and darker edges | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/charles_dickens/si_npg_081_charles_dickens.jpg` |
+| 6 (B) | 4.6 | Edgar Allan Poe, carte-de-visite | Faded albumen print in an ornate gilt border; soft, pale, small subject | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/si_npg_080_edgar_allan_poe.jpg` |
+| 6 (B) | 3.6 | Mark Twain (Samuel Clemens), c. 1873 cabinet portrait | Sepia standing portrait with bow tie and curled hair, small on a large card; soft | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mark_twain/si_npg_052_samuel_clemens.jpg` |
+| 6 (B) | 3.2 | Mark Twain in white at the billiard table | Candid interior with bookshelves, tall dark room; subject small, moody low light | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mark_twain/si_npg_054_samuel_clemens.jpg` |
 
 ### people/writers/portrait-print
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 6.3 | Edgar Allan Poe, photogravure portrait | Rich sepia head-and-shoulders with a dark coat and loose tie, wonderful tonal depth and detail | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/si_npg_078_edgar_allan_poe.jpg` |
 | 9 (A) | 7.7 | William Shakespeare, Droeshout-type engraving | The familiar high-forehead portrait in a ruff and quilted doublet, bold line on cream; the iconic image | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708317_william_shakespeare.jpg` |
 | 8 (A) | 8.0 | Dante Alighieri, engraved portrait with allegories | Dense engraved frontispiece with Dante in an ornate oval, cosmology diagram and text panel; sharp rich detail | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/dante_alighieri/met_724632_portrait_of_dante_alighieri.jpg` |
 | 8 (A) | 7.8 | Edgar Allan Poe, Manet etching in a circle | Round portrait with a ribbon-tied frame, strong hatching on paper; moody and sharp | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/met_336385_portrait_of_edgar_allan_poe.jpg` |
+| 8 (A) | 3.7 | Edgar Allan Poe, oval lithograph 1857 | Frontal oval with a soft vignette, clean and centred, tidy caption at foot | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/si_npg_076_edgar_allan_poe.jpg` |
 | 8 (A) | 7.9 | John Milton, oval engraving after Faithorne | Long-haired man in cloak in an oval frame; exquisitely sharp line work, grey tones | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/john_milton/met_735051_john_milton.jpg` |
 | 8 (A) | 8.0 | John Milton aged 62, Faithorne engraving | Oval portrait with caption under the figure, sharp wrinkles and soft light; classic frontispiece | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/john_milton/met_826755_john_milton.jpg` |
+| 8 (A) | 7.5 | Lord Byron resting his head on his hand, lithograph | Famous pensive pose with papers, crisp tonal lithograph in black and white; excellent character | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/lord_byron/si_nmah_042_lord_byron.jpg` |
+| 8 (A) | 5.9 | Mark Twain, Nicholson woodcut 1902 | Bold flat colour woodcut with brown ground and black coat; striking graphic look, caption at foot | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/mark_twain/si_npg_053_samuel_clemens.jpg` |
 | 8 (A) | 6.7 | Seneca bust in a niche, Rubens-school engraving | Veined, bearded marble bust with drapery in a niche, dense line work; dramatic, sharp | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/seneca/met_387848_the_bust_of_seneca_in_a_niche.jpg` |
 | 8 (A) | 8.1 | Seneca bust in a stonework niche, engraved | Side-turned head in an architectural niche with caption plate; clean grey engraving | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/seneca/met_771134_the_bust_of_seneca_in_a_stonework_niche.jpg` |
 | 8 (A) | 7.0 | Sophocles, engraved herm portrait | Bearded head with fillet on a bust base with inscription; extremely sharp line, good ancient-poet likeness | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sophocles/met_398619_sophocles.jpg` |
 | 8 (A) | 8.8 | William Shakespeare, oval engraving with crest and verse | Ornate oval frame with a crest and caption lines; crisp and detailed | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708308_william_shakespeare.jpg` |
 | 8 (A) | 7.9 | William Shakespeare, oval engraving with musical trophies | Oval portrait over books, lyre and masks with a caption; elaborate and sharp | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708367_william_shakespeare.jpg` |
 | 7 (B) | 6.0 | Edgar Allan Poe, cigarette card with raven | Vivid colour lithograph of the writer with signature and raven; bright, with a bottom advert banner | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/met_423520_edgar_allan_poe_from_the_series_great_americans_n7.jpg` |
+| 7 (B) | 3.8 | Edgar Allan Poe, 1844 full-length lithograph | Standing figure in a waistcoat with a small caption; pale and small subject on a large sheet | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/edgar_allan_poe/si_npg_071_edgar_allan_poe.jpg` |
 | 7 (B) | 7.7 | Rousseau, oval engraving with label | Frontal oval portrait with plinth and name J.J. Rousseau; crisp, tidy | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/jean_jacques_rousseau/met_423063_portrait_of_jean_jacques_rousseau.jpg` |
 | 7 (B) | 5.0 | Jean-Jacques Rousseau, colour aquatint | Powdered-wig oval portrait with script signature, soft pastel colour on cream; delicate and clean | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/jean_jacques_rousseau/met_639443_jean_jacques_rousseau.jpg` |
 | 7 (B) | 8.5 | John Milton, three-quarter stipple engraving | Hand on chest, sphere and cross in the background; stern look, high detail | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/john_milton/met_735054_john_milton.jpg` |
 | 7 (B) | 7.7 | John Milton aged 21, framed with busts and verse | Young Milton in an ornate architectural frame with a caption plate; elaborate and sharp | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/john_milton/met_735091_john_milton_age_21.jpg` |
 | 7 (B) | 7.3 | John Milton as a youth, laurel wreath frame | Young poet in an oval wreath above a verse block; tidy engraving, text-heavy | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/john_milton/met_735095_john_milton.jpg` |
+| 7 (B) | 3.5 | Lord Byron, engraved portrait c. 1840 | Small head-and-shoulders portrait on a wide pale sheet with a caption; clean, centred | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/lord_byron/si_chndm_000_portrait_of_george_gordon_lord_byron.jpg` |
+| 7 (B) | 5.6 | Lord Byron, second lithograph impression | Same pose on a warmer toned sheet with caption; slightly lower contrast | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/lord_byron/si_nmah_050_lord_byron.jpg` |
+| 7 (B) | 4.0 | Miguel de Cervantes, engraved portrait | Moustached head in a ruffed collar on a tinted card; small image, crisp detail | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/miguel_de_cervantes/si_saam_090_portrait_of_cervantes.jpg` |
+| 7 (B) | 7.1 | Sappho, 1802 stipple engraving | Idealised young woman in classical dress gazing aside, soft dark ground, caption below; atmospheric | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/sappho/si_chndm_024_sappho.jpg` |
 | 7 (B) | 6.2 | Victor Hugo, Daumier caricature lithograph | Big-headed caricature perched on a stack of books with caption text; witty and clear | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_393289_victor_hugo.jpg` |
 | 7 (B) | 4.8 | Victor Hugo in a Gothic frame, etching | Small framed portrait inside an ornate Gothic arch; tall tidy etching | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/met_812494_portrait_of_victor_hugo.jpg` |
+| 7 (B) | 5.2 | Victor Hugo, Rodin etching 1885 | Lightly etched bearded head in uniform collar on cream; fine delicate line, name below | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/victor_hugo/si_chndm_023_portrait_of_victor_hugo.jpg` |
 | 7 (B) | 7.7 | Voltaire, oval profile engraving with name plate | Bald profile in oval above a name block on cream; very sharp, small subject | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/voltaire/met_423248_portrait_of_voltaire.jpg` |
 | 7 (B) | 7.0 | William Shakespeare, steel engraving with signature | Soft vignetted portrait above a printed signature; crisp, centred, warm paper | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708361_william_shakespeare.jpg` |
 | 7 (B) | 4.5 | William Shakespeare, Chandos-type mezzotint | Dark mezzotint portrait of the poet with earring and open collar; tonal depth, text border | **login-screen** · wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708365_william_shakespeare.jpg` |

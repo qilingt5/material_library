@@ -12,7 +12,7 @@ n=len(rows); persons=sum(len(v) for v in by.values())
 tier=collections.Counter(r["quality_tier"] for r in rows)
 out=["# People: mathematicians, scientists, writers and musicians\n",
 f"**{n} images of {persons} people**, tiers A/B/C = {tier['A']}/{tier['B']}/{tier['C']}. Portraits, busts, medals, prints and photographs of historical figures, intended as humanistic hero visuals for corporate-culture material (for example a login screen). Within each field people are listed in the order of their lifetimes, earliest first, so the lists read as a timeline from antiquity to the twentieth century.\n",
-"Sources and licences: portraits from **The Metropolitan Museum of Art Open Access** (CC0) and lead portraits from **Wikimedia Commons** that are marked public domain (see `assets/ATTRIBUTION.md`). Only files whose own licence is public domain or CC0 were kept; images under CC BY or CC BY-SA were skipped.\n",
+"Sources and licences: portraits from **The Metropolitan Museum of Art Open Access** (CC0), **Smithsonian Open Access** (CC0, harvested from its keyless bulk metadata) and lead portraits from **Wikimedia Commons** that are marked public domain (see `assets/ATTRIBUTION.md`). Only files whose own licence is public domain or CC0 were kept; images under CC BY or CC BY-SA were skipped.\n",
 "Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`, plus the usual score, culture and login-screen fields. `login_screen_fit=primary` marks a clear portrait scoring 7.5 or more.\n",
 "## Overview\n","| Field | People | Images | Mean score | Login-screen primary |","|---|---|---|---|---|"]
 for fld in ("mathematicians","scientists","writers","musicians"):
@@ -36,6 +36,6 @@ for fld in ("mathematicians","scientists","writers","musicians"):
             out.append(f"| {p} | {R.P[p][1]} | {r['quality_score']:g} | {r['class']} | {r['subject'].replace('|','/')} | {r['login_screen_fit']} | {L(r)} |")
 have={p for v in by.values() for p in v}
 missing=[p for p in R.P if p not in have]
-out.append("\n## Gaps\n\nNo public-domain or CC0 portrait was found for: "+", ".join(sorted(missing,key=lambda p:R.P[p][2]))+". Most of these exist only as CC BY or CC BY-SA photographs of busts or statues, or as in-copyright images, so they were left out to keep the library permissively licensed. The Met holds almost no portraits of mathematicians or composers, which is why those two fields are thinner.\n")
+out.append("\n## Gaps\n\nNo public-domain or CC0 portrait was found for: "+", ".join(sorted(missing,key=lambda p:R.P[p][2]))+". Most of these exist only as CC BY or CC BY-SA photographs of busts or statues, or as in-copyright images, so they were left out to keep the library permissively licensed. The Met and the Smithsonian open-access sets hold almost no portraits of mathematicians or composers, which is why those two fields are thinner. The Smithsonian Libraries scientist portraits are not CC0 image records in the bulk data, so they were not usable.\n")
 open(ROOT+"/PEOPLE_GALLERY.md","w",encoding="utf-8").write("\n".join(out)+"\n")
 print("people doc",n,persons,len(missing))

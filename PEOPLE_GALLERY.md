@@ -1,8 +1,8 @@
 # People: mathematicians, scientists, writers and musicians
 
-**145 images of 52 people**, tiers A/B/C = 49/70/26. Portraits, busts, medals, prints and photographs of historical figures, intended as humanistic hero visuals for corporate-culture material (for example a login screen). Within each field people are listed in the order of their lifetimes, earliest first, so the lists read as a timeline from antiquity to the twentieth century.
+**197 images of 58 people**, tiers A/B/C = 71/99/27. Portraits, busts, medals, prints and photographs of historical figures, intended as humanistic hero visuals for corporate-culture material (for example a login screen). Within each field people are listed in the order of their lifetimes, earliest first, so the lists read as a timeline from antiquity to the twentieth century.
 
-Sources and licences: portraits from **The Metropolitan Museum of Art Open Access** (CC0) and lead portraits from **Wikimedia Commons** that are marked public domain (see `assets/ATTRIBUTION.md`). Only files whose own licence is public domain or CC0 were kept; images under CC BY or CC BY-SA were skipped.
+Sources and licences: portraits from **The Metropolitan Museum of Art Open Access** (CC0), **Smithsonian Open Access** (CC0, harvested from its keyless bulk metadata) and lead portraits from **Wikimedia Commons** that are marked public domain (see `assets/ATTRIBUTION.md`). Only files whose own licence is public domain or CC0 were kept; images under CC BY or CC BY-SA were skipped.
 
 Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`, plus the usual score, culture and login-screen fields. `login_screen_fit=primary` marks a clear portrait scoring 7.5 or more.
 
@@ -10,10 +10,10 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 | Field | People | Images | Mean score | Login-screen primary |
 |---|---|---|---|---|
-| mathematicians | 5 | 7 | 7.4 | 3 |
-| scientists | 15 | 46 | 7.1 | 19 |
-| writers | 27 | 81 | 6.7 | 21 |
-| musicians | 5 | 11 | 6.2 | 3 |
+| mathematicians | 5 | 8 | 7.5 | 4 |
+| scientists | 18 | 66 | 7.2 | 27 |
+| writers | 28 | 109 | 6.9 | 29 |
+| musicians | 7 | 14 | 6.6 | 5 |
 
 ## Mathematicians
 
@@ -34,7 +34,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 ### Renaissance and early modern (1500–1700)
 
-**Blaise Pascal** (1623–1662), mathematician and physicist — 1 image, best 7: [`met_423143_portrait_of_blaise_pascal.jpg`](assets/people/mathematicians/blaise_pascal/met_423143_portrait_of_blaise_pascal.jpg)
+**Blaise Pascal** (1623–1662), mathematician and physicist — 2 images, best 8: [`si_chndm_009_portrait_of_blaise_pascal_1`](assets/people/mathematicians/blaise_pascal/si_chndm_009_portrait_of_blaise_pascal_1623_1662.jpg)
 
 
 | Person | Years | Score | Class | Subject | Login | File |
@@ -45,6 +45,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Archimedes | c. 287–212 BCE | 9 | portrait-painting | Archimedes thoughtful, Domenico Fetti painting | primary | [`commons_Domenico_Fetti_Archimedes_1620.j`](assets/people/mathematicians/archimedes/commons_Domenico_Fetti_Archimedes_1620.jpg) |
 | Archimedes | c. 287–212 BCE | 7 | portrait-print | Archimedes, tobacco-card chromolithograph | candidate | [`met_420639_archimedes_printer_s_sample_f`](assets/people/mathematicians/archimedes/met_420639_archimedes_printer_s_sample_for_the_world_s_invent.jpg) |
 | Al-Khwarizmi | c. 780–850 | 7 | portrait-bust | Al-Khwarizmi, monument bust in Madrid | candidate | [`commons_Madrid_Ciudad_Universitaria_Monu`](assets/people/mathematicians/al_khwarizmi/commons_Madrid_Ciudad_Universitaria_Monumento_a_Muhammad_al_Juarismi.jpg) |
+| Blaise Pascal | 1623–1662 | 8 | portrait-print | Blaise Pascal, oval engraving with caption | primary | [`si_chndm_009_portrait_of_blaise_pascal_1`](assets/people/mathematicians/blaise_pascal/si_chndm_009_portrait_of_blaise_pascal_1623_1662.jpg) |
 | Blaise Pascal | 1623–1662 | 7 | portrait-print | Blaise Pascal, oval engraving | candidate | [`met_423143_portrait_of_blaise_pascal.jpg`](assets/people/mathematicians/blaise_pascal/met_423143_portrait_of_blaise_pascal.jpg) |
 
 ## Scientists
@@ -56,7 +57,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 **Andreas Vesalius** (1514–1564), anatomist — 1 image, best 8: [`met_692287_portrait_of_andreas_vesalius_`](assets/people/scientists/andreas_vesalius/met_692287_portrait_of_andreas_vesalius_half_length_in_profil.jpg)
 
-**Galileo Galilei** (1564–1642), astronomer and physicist — 2 images, best 8: [`met_358902_portrait_of_galileo_galilei_s`](assets/people/scientists/galileo_galilei/met_358902_portrait_of_galileo_galilei_set_within_an_elaborat.jpg)
+**Galileo Galilei** (1564–1642), astronomer and physicist — 3 images, best 8: [`met_358902_portrait_of_galileo_galilei_s`](assets/people/scientists/galileo_galilei/met_358902_portrait_of_galileo_galilei_set_within_an_elaborat.jpg)
 
 **William Harvey** (1578–1657), physician — 1 image, best 6: [`met_685728_william_harvey.jpg`](assets/people/scientists/william_harvey/met_685728_william_harvey.jpg)
 
@@ -69,14 +70,16 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 **Edmond Halley** (1656–1742), astronomer — 1 image, best 6: [`met_230967_sir_edmund_halley_1656_1742.j`](assets/people/scientists/edmond_halley/met_230967_sir_edmund_halley_1656_1742.jpg)
 
-**Benjamin Franklin** (1706–1790), scientist, inventor and statesman — 18 images, best 9: [`met_208578_benjamin_franklin_1706_1790.j`](assets/people/scientists/benjamin_franklin/met_208578_benjamin_franklin_1706_1790.jpg)
+**Benjamin Franklin** (1706–1790), scientist, inventor and statesman — 19 images, best 9: [`met_208578_benjamin_franklin_1706_1790.j`](assets/people/scientists/benjamin_franklin/met_208578_benjamin_franklin_1706_1790.jpg)
 
 **Antoine Lavoisier** (1743–1794), chemist — 1 image, best 9: [`met_436106_antoine_laurent_lavoisier_174`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg)
+
+**Joseph Priestley** (1733–1804), chemist — 1 image, best 7: [`si_npg_082_joseph_priestley.jpg`](assets/people/scientists/joseph_priestley/si_npg_082_joseph_priestley.jpg)
 
 
 ### Industrial and modern (1850–1920)
 
-**Alexander von Humboldt** (1769–1859), naturalist and explorer — 3 images, best 9: [`met_437640_baron_alexander_von_humboldt_`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg)
+**Alexander von Humboldt** (1769–1859), naturalist and explorer — 5 images, best 9: [`met_437640_baron_alexander_von_humboldt_`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg)
 
 **Michael Faraday** (1791–1867), physicist and chemist — 1 image, best 7: [`met_420541_portrait_of_michael_faraday.j`](assets/people/scientists/michael_faraday/met_420541_portrait_of_michael_faraday.jpg)
 
@@ -89,7 +92,11 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 ### Twentieth century
 
-**Thomas Edison** (1847–1931), inventor — 2 images, best 7: [`met_420657_thomas_a_edison_printer_s_sam`](assets/people/scientists/thomas_edison/met_420657_thomas_a_edison_printer_s_sample_for_the_world_s_i.jpg)
+**Alexander Graham Bell** (1847–1922), inventor — 6 images, best 8: [`si_npg_085_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_085_alexander_graham_bell.jpg)
+
+**Thomas Edison** (1847–1931), inventor — 8 images, best 8: [`si_npg_055_thomas_alva_edison.jpg`](assets/people/scientists/thomas_edison/si_npg_055_thomas_alva_edison.jpg)
+
+**Albert Einstein** (1879–1955), physicist — 3 images, best 9: [`si_npg_065_albert_einstein.jpg`](assets/people/scientists/albert_einstein/si_npg_065_albert_einstein.jpg)
 
 
 | Person | Years | Score | Class | Subject | Login | File |
@@ -99,6 +106,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Andreas Vesalius | 1514–1564 | 8 | portrait-print | Andreas Vesalius, anatomist, woodcut half-length | primary | [`met_692287_portrait_of_andreas_vesalius_`](assets/people/scientists/andreas_vesalius/met_692287_portrait_of_andreas_vesalius_half_length_in_profil.jpg) |
 | Galileo Galilei | 1564–1642 | 8 | portrait-print | Galileo Galilei in an ornamental cartouche | primary | [`met_358902_portrait_of_galileo_galilei_s`](assets/people/scientists/galileo_galilei/met_358902_portrait_of_galileo_galilei_set_within_an_elaborat.jpg) |
 | Galileo Galilei | 1564–1642 | 8 | portrait-print | Galileo, cigarette-card chromolithograph | primary | [`met_420663_galileo_galilei_printer_s_sam`](assets/people/scientists/galileo_galilei/met_420663_galileo_galilei_printer_s_sample_for_the_world_s_i.jpg) |
+| Galileo Galilei | 1564–1642 | 8 | portrait-print | Galileo Galilei, engraved portrait with caption | primary | [`si_chndm_018_portrait_of_galileo_galilei`](assets/people/scientists/galileo_galilei/si_chndm_018_portrait_of_galileo_galilei_1562_1642.jpg) |
 | William Harvey | 1578–1657 | 6 | portrait-photograph | William Harvey, carte-de-visite albumen print | candidate | [`met_685728_william_harvey.jpg`](assets/people/scientists/william_harvey/met_685728_william_harvey.jpg) |
 | Antonie van Leeuwenhoek | 1632–1723 | 6 | portrait-drawing | Antonie van Leeuwenhoek, microscopist, pen drawing | candidate | [`met_338827_the_dutch_microscopist_anton_`](assets/people/scientists/antonie_van_leeuwenhoek/met_338827_the_dutch_microscopist_anton_van_leeuwenhoek.jpg) |
 | Isaac Newton | 1642–1727 | 8 | portrait-print | Sir Isaac Newton, cigarette-card chromolithograph | primary | [`met_420685_sir_isaac_newton_printer_s_sa`](assets/people/scientists/isaac_newton/met_420685_sir_isaac_newton_printer_s_sample_for_the_world_s_.jpg) |
@@ -122,9 +130,13 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Benjamin Franklin | 1706–1790 | 6 | portrait-bust | Benjamin Franklin, wax profile relief in a black frame | candidate | [`met_501_profile_bust_of_benjamin_frankli`](assets/people/scientists/benjamin_franklin/met_501_profile_bust_of_benjamin_franklin.jpg) |
 | Benjamin Franklin | 1706–1790 | 6 | portrait-print | Benjamin Franklin seated, engraving | candidate | [`met_366819_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_366819_benjamin_franklin.jpg) |
 | Benjamin Franklin | 1706–1790 | 6 | portrait-print | Benjamin Franklin, tiny oval engraving | none | [`met_722445_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_722445_benjamin_franklin.jpg) |
+| Benjamin Franklin | 1706–1790 | 5 | medal | Benjamin Franklin, bronze medallion 1777 | none | [`si_chndm_017_medallion.jpg`](assets/people/scientists/benjamin_franklin/si_chndm_017_medallion.jpg) |
 | Benjamin Franklin | 1706–1790 | 5 | portrait-bust | Franklin standing terracotta statuette | none | [`met_195531_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_195531_benjamin_franklin.jpg) |
 | Antoine Lavoisier | 1743–1794 | 9 | portrait-painting | Antoine and Marie-Anne Lavoisier, David double portrait | primary | [`met_436106_antoine_laurent_lavoisier_174`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg) |
+| Joseph Priestley | 1733–1804 | 7 | portrait-print | Joseph Priestley, c. 1794 engraving | candidate | [`si_npg_082_joseph_priestley.jpg`](assets/people/scientists/joseph_priestley/si_npg_082_joseph_priestley.jpg) |
 | Alexander von Humboldt | 1769–1859 | 9 | portrait-painting | Alexander von Humboldt seated before a Andean volcano | primary | [`met_437640_baron_alexander_von_humboldt_`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg) |
+| Alexander von Humboldt | 1769–1859 | 9 | portrait-painting | Alexander von Humboldt, oil portrait 1855 | primary | [`si_npg_083_alexander_von_humboldt.jpg`](assets/people/scientists/alexander_von_humboldt/si_npg_083_alexander_von_humboldt.jpg) |
+| Alexander von Humboldt | 1769–1859 | 7 | portrait-photograph | Alexander von Humboldt, 1858 oval portrait with inscription | none | [`si_npg_075_alexander_von_humboldt.jpg`](assets/people/scientists/alexander_von_humboldt/si_npg_075_alexander_von_humboldt.jpg) |
 | Alexander von Humboldt | 1769–1859 | 7 | portrait-print | Alexander von Humboldt, lithograph bust portrait | candidate | [`met_356927_portrait_of_le_baron_de_humbo`](assets/people/scientists/alexander_von_humboldt/met_356927_portrait_of_le_baron_de_humboldt.jpg) |
 | Alexander von Humboldt | 1769–1859 | 5 | portrait-print | Alexander von Humboldt, oval vignette portrait | none | [`met_228745_alexander_von_humboldt_1769_1`](assets/people/scientists/alexander_von_humboldt/met_228745_alexander_von_humboldt_1769_1859.jpg) |
 | Michael Faraday | 1791–1867 | 7 | portrait-print | Michael Faraday, stipple engraving | candidate | [`met_420541_portrait_of_michael_faraday.j`](assets/people/scientists/michael_faraday/met_420541_portrait_of_michael_faraday.jpg) |
@@ -138,15 +150,30 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Louis Pasteur | 1822–1895 | 7 | portrait-bust | Louis Pasteur, plaster bust | candidate | [`met_189224_louis_pasteur.jpg`](assets/people/scientists/louis_pasteur/met_189224_louis_pasteur.jpg) |
 | Louis Pasteur | 1822–1895 | 7 | portrait-bust | Louis Pasteur, small bronze head on socle | candidate | [`met_207767_louis_pasteur.jpg`](assets/people/scientists/louis_pasteur/met_207767_louis_pasteur.jpg) |
 | Louis Pasteur | 1822–1895 | 6 | medal | Louis Pasteur, bas-relief plaquette 1892 | none | [`met_188343_in_honor_of_louis_pasteur_the`](assets/people/scientists/louis_pasteur/met_188343_in_honor_of_louis_pasteur_the_great_pathologist_18.jpg) |
+| Alexander Graham Bell | 1847–1922 | 8 | portrait-bust | Alexander Graham Bell, marble bust 1922 | primary | [`si_npg_085_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_085_alexander_graham_bell.jpg) |
+| Alexander Graham Bell | 1847–1922 | 8 | portrait-painting | Alexander Graham Bell, profile oil portrait 1919 | primary | [`si_npg_069_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_069_alexander_graham_bell.jpg) |
+| Alexander Graham Bell | 1847–1922 | 8 | portrait-photograph | Alexander Graham Bell, white-bearded portrait c. 1900 | primary | [`si_npg_058_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_058_alexander_graham_bell.jpg) |
+| Alexander Graham Bell | 1847–1922 | 8 | portrait-photograph | Alexander Graham Bell, c. 1895 studio portrait | primary | [`si_npg_079_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_079_alexander_graham_bell.jpg) |
+| Alexander Graham Bell | 1847–1922 | 7 | object | Bell experimental telephone, 1876 | none | [`si_nmah_043_alexander_graham_bell_experi`](assets/people/scientists/alexander_graham_bell/si_nmah_043_alexander_graham_bell_experimental_telephone.jpg) |
+| Alexander Graham Bell | 1847–1922 | 6 | event-photograph | Bell opens the New York to Chicago line, 1892 | none | [`si_npg_074_alexander_graham_bell.jpg`](assets/people/scientists/alexander_graham_bell/si_npg_074_alexander_graham_bell.jpg) |
+| Thomas Edison | 1847–1931 | 8 | portrait-painting | Thomas Edison among his phonograph apparatus, 1890 oil portrait | primary | [`si_npg_055_thomas_alva_edison.jpg`](assets/people/scientists/thomas_edison/si_npg_055_thomas_alva_edison.jpg) |
+| Thomas Edison | 1847–1931 | 7 | portrait-photograph | Thomas Edison reading a newspaper, 1929 | candidate | [`si_npg_068_thomas_alva_edison.jpg`](assets/people/scientists/thomas_edison/si_npg_068_thomas_alva_edison.jpg) |
 | Thomas Edison | 1847–1931 | 7 | portrait-print | Thomas A. Edison, cigarette-card portrait | candidate | [`met_420657_thomas_a_edison_printer_s_sam`](assets/people/scientists/thomas_edison/met_420657_thomas_a_edison_printer_s_sample_for_the_world_s_i.jpg) |
 | Thomas Edison | 1847–1931 | 7 | portrait-print | Thomas Alva Edison with lightning and bulb | candidate | [`met_423480_thomas_alva_edison_from_the_s`](assets/people/scientists/thomas_edison/met_423480_thomas_alva_edison_from_the_series_great_americans.jpg) |
+| Thomas Edison | 1847–1931 | 7 | portrait-print | Thomas Edison with apparatus, 1891 wood engraving | candidate | [`si_npg_077_thomas_alva_edison.jpg`](assets/people/scientists/thomas_edison/si_npg_077_thomas_alva_edison.jpg) |
+| Thomas Edison | 1847–1931 | 7 | poster-print | Edison's Phonograph, c. 1878 advertising poster | none | [`si_npg_057_edison_s_phonograph.jpg`](assets/people/scientists/thomas_edison/si_npg_057_edison_s_phonograph.jpg) |
+| Thomas Edison | 1847–1931 | 6 | object | Edison incandescent demonstration lamp, 1879 | none | [`si_nmah_045_demonstration_incandescent_l`](assets/people/scientists/thomas_edison/si_nmah_045_demonstration_incandescent_lamp.jpg) |
+| Thomas Edison | 1847–1931 | 6 | object | Edison New Year's Eve lamp 1879 | none | [`si_nmah_048_edison_new_year_s_eve_lamp.j`](assets/people/scientists/thomas_edison/si_nmah_048_edison_new_year_s_eve_lamp.jpg) |
+| Albert Einstein | 1879–1955 | 9 | portrait-print | Albert Einstein, bold chalk-style portrait | primary | [`si_npg_065_albert_einstein.jpg`](assets/people/scientists/albert_einstein/si_npg_065_albert_einstein.jpg) |
+| Albert Einstein | 1879–1955 | 7 | portrait-drawing | Albert Einstein, Liebermann sketch | candidate | [`si_npg_062_albert_einstein.jpg`](assets/people/scientists/albert_einstein/si_npg_062_albert_einstein.jpg) |
+| Albert Einstein | 1879–1955 | 7 | portrait-photograph | Albert Einstein, 1921 studio photograph | candidate | [`si_npg_070_albert_einstein.jpg`](assets/people/scientists/albert_einstein/si_npg_070_albert_einstein.jpg) |
 
 ## Writers
 
 
 ### Antiquity (to c. 400 CE)
 
-**Sappho** (c. 630–570 BCE), lyric poet — 4 images, best 7: [`met_11678_sappho.jpg`](assets/people/writers/sappho/met_11678_sappho.jpg)
+**Sappho** (c. 630–570 BCE), lyric poet — 6 images, best 7: [`met_11678_sappho.jpg`](assets/people/writers/sappho/met_11678_sappho.jpg)
 
 **Confucius** (551–479 BCE), philosopher and teacher — 1 image, best 7: [`met_916536_portrait_of_confucius.jpg`](assets/people/writers/confucius/met_916536_portrait_of_confucius.jpg)
 
@@ -167,7 +194,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 **Li Bai** (701–762), poet — 1 image, best 7: [`met_44703_li_bai_gazing_at_the_waterfall`](assets/people/writers/li_bai/met_44703_li_bai_gazing_at_the_waterfall_on_mount_lu.jpg)
 
-**Murasaki Shikibu** (c. 973–1014), novelist — 2 images, best 6: [`met_37129_parody_of_murasaki_shikibu_at_`](assets/people/writers/murasaki_shikibu/met_37129_parody_of_murasaki_shikibu_at_her_desk.jpg)
+**Murasaki Shikibu** (c. 973–1014), novelist — 3 images, best 7: [`si_nmaa_040_murasaki_shikibu_composing_t`](assets/people/writers/murasaki_shikibu/si_nmaa_040_murasaki_shikibu_composing_the_tale_of_genji_at_is.jpg)
 
 **Dante Alighieri** (1265–1321), poet — 4 images, best 8: [`met_855149_dante_alighieri_1265_1321_flo`](assets/people/writers/dante_alighieri/met_855149_dante_alighieri_1265_1321_florentine_poet.jpg)
 
@@ -178,7 +205,9 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 ### Renaissance and early modern (1500–1700)
 
-**William Shakespeare** (1564–1616), playwright and poet — 12 images, best 9: [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg)
+**William Shakespeare** (1564–1616), playwright and poet — 14 images, best 9: [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg)
+
+**Miguel de Cervantes** (1547–1616), novelist — 1 image, best 7: [`si_saam_090_portrait_of_cervantes.jpg`](assets/people/writers/miguel_de_cervantes/si_saam_090_portrait_of_cervantes.jpg)
 
 **John Milton** (1608–1674), poet — 7 images, best 8: [`met_735051_john_milton.jpg`](assets/people/writers/john_milton/met_735051_john_milton.jpg)
 
@@ -191,9 +220,9 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 **Friedrich Schiller** (1759–1805), poet and dramatist — 1 image, best 4: [`met_683216_bust_of_schiller_from_the_ser`](assets/people/writers/friedrich_schiller/met_683216_bust_of_schiller_from_the_series_views_in_central_.jpg)
 
-**Lord Byron** (1788–1824), poet — 3 images, best 6: [`met_4892_bust_of_lord_byron.jpg`](assets/people/writers/lord_byron/met_4892_bust_of_lord_byron.jpg)
+**Lord Byron** (1788–1824), poet — 7 images, best 8: [`si_saam_104_lord_byron.jpg`](assets/people/writers/lord_byron/si_saam_104_lord_byron.jpg)
 
-**Edgar Allan Poe** (1809–1849), poet and author — 3 images, best 8: [`met_336385_portrait_of_edgar_allan_poe.j`](assets/people/writers/edgar_allan_poe/met_336385_portrait_of_edgar_allan_poe.jpg)
+**Edgar Allan Poe** (1809–1849), poet and author — 7 images, best 9: [`si_npg_078_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/si_npg_078_edgar_allan_poe.jpg)
 
 **Honoré de Balzac** (1799–1850), novelist — 2 images, best 8: [`met_207515_head_of_balzac.jpg`](assets/people/writers/honor_de_balzac/met_207515_head_of_balzac.jpg)
 
@@ -202,22 +231,24 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 
 **Mary Shelley** (1797–1851), novelist — 1 image, best 8: [`met_830891_mary_shelley_1797_1851.jpg`](assets/people/writers/mary_shelley/met_830891_mary_shelley_1797_1851.jpg)
 
-**Charles Dickens** (1812–1870), novelist — 1 image, best 7: [`met_286063_charles_dickens.jpg`](assets/people/writers/charles_dickens/met_286063_charles_dickens.jpg)
+**Charles Dickens** (1812–1870), novelist — 4 images, best 8: [`si_saam_103_charles_dickens.jpg`](assets/people/writers/charles_dickens/si_saam_103_charles_dickens.jpg)
 
-**Victor Hugo** (1802–1885), novelist and poet — 10 images, best 9: [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg)
+**Victor Hugo** (1802–1885), novelist and poet — 11 images, best 9: [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg)
 
-**Walt Whitman** (1819–1892), poet — 1 image, best 9: [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg)
+**Walt Whitman** (1819–1892), poet — 7 images, best 9: [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg)
 
 **Oscar Wilde** (1854–1900), playwright — 2 images, best 9: [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg)
 
-**Mark Twain** (1835–1910), novelist — 2 images, best 7: [`met_10890_mark_twain.jpg`](assets/people/writers/mark_twain/met_10890_mark_twain.jpg)
+**Mark Twain** (1835–1910), novelist — 6 images, best 8: [`si_npg_053_samuel_clemens.jpg`](assets/people/writers/mark_twain/si_npg_053_samuel_clemens.jpg)
 
 
 | Person | Years | Score | Class | Subject | Login | File |
 |---|---|---|---|---|---|---|
 | Sappho | c. 630–570 BCE | 7 | portrait-bust | Sappho, marble relief tondo | candidate | [`met_11678_sappho.jpg`](assets/people/writers/sappho/met_11678_sappho.jpg) |
+| Sappho | c. 630–570 BCE | 7 | portrait-bust | Sappho, Vinnie Ream marble statue | candidate | [`si_saam_094_sappho.jpg`](assets/people/writers/sappho/si_saam_094_sappho.jpg) |
 | Sappho | c. 630–570 BCE | 7 | portrait-photograph | Sappho, Julia Margaret Cameron profile | candidate | [`met_268696_sappho.jpg`](assets/people/writers/sappho/met_268696_sappho.jpg) |
 | Sappho | c. 630–570 BCE | 7 | portrait-photograph | Sappho, Cameron profile, second print | none | [`met_282044_sappho.jpg`](assets/people/writers/sappho/met_282044_sappho.jpg) |
+| Sappho | c. 630–570 BCE | 7 | portrait-print | Sappho, 1802 stipple engraving | candidate | [`si_chndm_024_sappho.jpg`](assets/people/writers/sappho/si_chndm_024_sappho.jpg) |
 | Sappho | c. 630–570 BCE | 3 | landscape-print | Sappho, Corot lithograph in orange | none | [`met_387930_sappho.jpg`](assets/people/writers/sappho/met_387930_sappho.jpg) |
 | Confucius | 551–479 BCE | 7 | portrait-painting | Confucius, Japanese hanging-scroll portrait | candidate | [`met_916536_portrait_of_confucius.jpg`](assets/people/writers/confucius/met_916536_portrait_of_confucius.jpg) |
 | Sophocles | c. 496–406 BCE | 8 | portrait-print | Sophocles, engraved herm portrait | primary | [`met_398619_sophocles.jpg`](assets/people/writers/sophocles/met_398619_sophocles.jpg) |
@@ -231,6 +262,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Seneca | c. 4 BCE–65 CE | 8 | portrait-print | Seneca bust in a niche, Rubens-school engraving | primary | [`met_387848_the_bust_of_seneca_in_a_niche`](assets/people/writers/seneca/met_387848_the_bust_of_seneca_in_a_niche.jpg) |
 | Seneca | c. 4 BCE–65 CE | 8 | portrait-print | Seneca bust in a stonework niche, engraved | primary | [`met_771134_the_bust_of_seneca_in_a_stone`](assets/people/writers/seneca/met_771134_the_bust_of_seneca_in_a_stonework_niche.jpg) |
 | Li Bai | 701–762 | 7 | portrait-painting | Li Bai gazing at the Lu waterfall, hanging scroll | none | [`met_44703_li_bai_gazing_at_the_waterfall`](assets/people/writers/li_bai/met_44703_li_bai_gazing_at_the_waterfall_on_mount_lu.jpg) |
+| Murasaki Shikibu | c. 973–1014 | 7 | portrait-painting | Murasaki Shikibu writing the Tale of Genji at Ishiyama-dera | candidate | [`si_nmaa_040_murasaki_shikibu_composing_t`](assets/people/writers/murasaki_shikibu/si_nmaa_040_murasaki_shikibu_composing_the_tale_of_genji_at_is.jpg) |
 | Murasaki Shikibu | c. 973–1014 | 6 | portrait-print | Murasaki Shikibu at her desk, woodblock parody | candidate | [`met_37129_parody_of_murasaki_shikibu_at_`](assets/people/writers/murasaki_shikibu/met_37129_parody_of_murasaki_shikibu_at_her_desk.jpg) |
 | Murasaki Shikibu | c. 973–1014 | 5 | portrait-painting | Murasaki Shikibu at Ishiyamadera Temple, hanging scroll | none | [`met_815478_murasaki_shikibu_at_ishiyamad`](assets/people/writers/murasaki_shikibu/met_815478_murasaki_shikibu_at_ishiyamadera_temple_based_on_t.jpg) |
 | Dante Alighieri | 1265–1321 | 8 | medal | Dante, Florentine bronze portrait medal | secondary | [`met_855149_dante_alighieri_1265_1321_flo`](assets/people/writers/dante_alighieri/met_855149_dante_alighieri_1265_1321_florentine_poet.jpg) |
@@ -242,6 +274,8 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | William Shakespeare | 1564–1616 | 9 | portrait-print | William Shakespeare, Droeshout-type engraving | primary | [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 8 | portrait-print | William Shakespeare, oval engraving with crest and verse | primary | [`met_708308_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708308_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 8 | portrait-print | William Shakespeare, oval engraving with musical trophies | primary | [`met_708367_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708367_william_shakespeare.jpg) |
+| William Shakespeare | 1564–1616 | 7 | portrait-painting | Shakespeare Reading, William Page oil painting | candidate | [`si_saam_096_shakespeare_reading.jpg`](assets/people/writers/william_shakespeare/si_saam_096_shakespeare_reading.jpg) |
+| William Shakespeare | 1564–1616 | 7 | portrait-photograph | Shakespeare Reading, photograph of a statuette-pose | candidate | [`si_saam_093_shakespeare_reading.jpg`](assets/people/writers/william_shakespeare/si_saam_093_shakespeare_reading.jpg) |
 | William Shakespeare | 1564–1616 | 7 | portrait-print | William Shakespeare, steel engraving with signature | candidate | [`met_708361_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708361_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 7 | portrait-print | William Shakespeare, Chandos-type mezzotint | candidate | [`met_708365_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708365_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 6 | portrait-bust | William Shakespeare, bronze standing statuette | candidate | [`met_13140_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_13140_william_shakespeare.jpg) |
@@ -251,6 +285,7 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | William Shakespeare | 1564–1616 | 5 | portrait-print | William Shakespeare, small stipple vignette | none | [`met_708343_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708343_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 5 | portrait-print | William Shakespeare, small engraving on mount | none | [`met_708350_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708350_william_shakespeare.jpg) |
 | William Shakespeare | 1564–1616 | 5 | portrait-print | William Shakespeare, framed small engraving | none | [`met_708351_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708351_william_shakespeare.jpg) |
+| Miguel de Cervantes | 1547–1616 | 7 | portrait-print | Miguel de Cervantes, engraved portrait | candidate | [`si_saam_090_portrait_of_cervantes.jpg`](assets/people/writers/miguel_de_cervantes/si_saam_090_portrait_of_cervantes.jpg) |
 | John Milton | 1608–1674 | 8 | portrait-print | John Milton, oval engraving after Faithorne | primary | [`met_735051_john_milton.jpg`](assets/people/writers/john_milton/met_735051_john_milton.jpg) |
 | John Milton | 1608–1674 | 8 | portrait-print | John Milton aged 62, Faithorne engraving | primary | [`met_826755_john_milton.jpg`](assets/people/writers/john_milton/met_826755_john_milton.jpg) |
 | John Milton | 1608–1674 | 7 | portrait-print | John Milton, three-quarter stipple engraving | candidate | [`met_735054_john_milton.jpg`](assets/people/writers/john_milton/met_735054_john_milton.jpg) |
@@ -271,16 +306,27 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Jean-Jacques Rousseau | 1712–1778 | 6 | portrait-print | Rousseau, small oval etching in profile | none | [`met_422905_portrait_of_jean_jacques_rous`](assets/people/writers/jean_jacques_rousseau/met_422905_portrait_of_jean_jacques_rousseau.jpg) |
 | Jean-Jacques Rousseau | 1712–1778 | 6 | portrait-print | Rousseau, oval profile engraving, second state | none | [`met_423228_portrait_of_jean_jacques_rous`](assets/people/writers/jean_jacques_rousseau/met_423228_portrait_of_jean_jacques_rousseau.jpg) |
 | Friedrich Schiller | 1759–1805 | 4 | monument-print | Bust of Schiller in a park, souvenir print | none | [`met_683216_bust_of_schiller_from_the_ser`](assets/people/writers/friedrich_schiller/met_683216_bust_of_schiller_from_the_series_views_in_central_.jpg) |
+| Lord Byron | 1788–1824 | 8 | portrait-bust | Lord Byron, marble bust 1823 | primary | [`si_saam_104_lord_byron.jpg`](assets/people/writers/lord_byron/si_saam_104_lord_byron.jpg) |
+| Lord Byron | 1788–1824 | 8 | portrait-print | Lord Byron resting his head on his hand, lithograph | primary | [`si_nmah_042_lord_byron.jpg`](assets/people/writers/lord_byron/si_nmah_042_lord_byron.jpg) |
+| Lord Byron | 1788–1824 | 7 | portrait-print | Lord Byron, engraved portrait c. 1840 | candidate | [`si_chndm_000_portrait_of_george_gordon_l`](assets/people/writers/lord_byron/si_chndm_000_portrait_of_george_gordon_lord_byron.jpg) |
+| Lord Byron | 1788–1824 | 7 | portrait-print | Lord Byron, second lithograph impression | none | [`si_nmah_050_lord_byron.jpg`](assets/people/writers/lord_byron/si_nmah_050_lord_byron.jpg) |
 | Lord Byron | 1788–1824 | 6 | portrait-bust | Lord Byron, parian bust | candidate | [`met_4892_bust_of_lord_byron.jpg`](assets/people/writers/lord_byron/met_4892_bust_of_lord_byron.jpg) |
 | Lord Byron | 1788–1824 | 5 | portrait-gem | Lord Byron, black basalt medallion | none | [`met_198242_lord_byron.jpg`](assets/people/writers/lord_byron/met_198242_lord_byron.jpg) |
 | Lord Byron | 1788–1824 | 5 | portrait-gem | George Gordon Lord Byron, sardonyx cameo | none | [`met_198604_george_gordon_lord_byron.jpg`](assets/people/writers/lord_byron/met_198604_george_gordon_lord_byron.jpg) |
+| Edgar Allan Poe | 1809–1849 | 9 | portrait-print | Edgar Allan Poe, photogravure portrait | primary | [`si_npg_078_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/si_npg_078_edgar_allan_poe.jpg) |
 | Edgar Allan Poe | 1809–1849 | 8 | portrait-print | Edgar Allan Poe, Manet etching in a circle | primary | [`met_336385_portrait_of_edgar_allan_poe.j`](assets/people/writers/edgar_allan_poe/met_336385_portrait_of_edgar_allan_poe.jpg) |
+| Edgar Allan Poe | 1809–1849 | 8 | portrait-print | Edgar Allan Poe, oval lithograph 1857 | primary | [`si_npg_076_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/si_npg_076_edgar_allan_poe.jpg) |
 | Edgar Allan Poe | 1809–1849 | 7 | portrait-print | Edgar Allan Poe, cigarette card with raven | candidate | [`met_423520_edgar_allan_poe_from_the_seri`](assets/people/writers/edgar_allan_poe/met_423520_edgar_allan_poe_from_the_series_great_americans_n7.jpg) |
+| Edgar Allan Poe | 1809–1849 | 7 | portrait-print | Edgar Allan Poe, 1844 full-length lithograph | none | [`si_npg_071_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/si_npg_071_edgar_allan_poe.jpg) |
 | Edgar Allan Poe | 1809–1849 | 6 | portrait-drawing | Edgar Allan Poe, silhouette cut-paper | candidate | [`met_370825_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/met_370825_edgar_allan_poe.jpg) |
+| Edgar Allan Poe | 1809–1849 | 6 | portrait-photograph | Edgar Allan Poe, carte-de-visite | none | [`si_npg_080_edgar_allan_poe.jpg`](assets/people/writers/edgar_allan_poe/si_npg_080_edgar_allan_poe.jpg) |
 | Honoré de Balzac | 1799–1850 | 8 | portrait-bust | Head of Balzac, Rodin bronze | primary | [`met_207515_head_of_balzac.jpg`](assets/people/writers/honor_de_balzac/met_207515_head_of_balzac.jpg) |
 | Honoré de Balzac | 1799–1850 | 7 | portrait-bust | Balzac, Rodin terracotta head | candidate | [`met_191843_honor_de_balzac.jpg`](assets/people/writers/honor_de_balzac/met_191843_honor_de_balzac.jpg) |
 | Mary Shelley | 1797–1851 | 8 | portrait-bust | Mary Shelley, marble bust | primary | [`met_830891_mary_shelley_1797_1851.jpg`](assets/people/writers/mary_shelley/met_830891_mary_shelley_1797_1851.jpg) |
+| Charles Dickens | 1812–1870 | 8 | portrait-bust | Charles Dickens as a young man, marble bust 1842 | primary | [`si_saam_103_charles_dickens.jpg`](assets/people/writers/charles_dickens/si_saam_103_charles_dickens.jpg) |
 | Charles Dickens | 1812–1870 | 7 | portrait-photograph | Charles Dickens, seated albumen portrait | candidate | [`met_286063_charles_dickens.jpg`](assets/people/writers/charles_dickens/met_286063_charles_dickens.jpg) |
+| Charles Dickens | 1812–1870 | 7 | portrait-photograph | Charles Dickens, seated glass-plate negative | candidate | [`si_npg_067_charles_dickens.jpg`](assets/people/writers/charles_dickens/si_npg_067_charles_dickens.jpg) |
+| Charles Dickens | 1812–1870 | 6 | portrait-photograph | Charles Dickens, second negative from the sitting | none | [`si_npg_081_charles_dickens.jpg`](assets/people/writers/charles_dickens/si_npg_081_charles_dickens.jpg) |
 | Victor Hugo | 1802–1885 | 9 | portrait-bust | Victor Hugo by Rodin, bronze bust | primary | [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) |
 | Victor Hugo | 1802–1885 | 8 | medal | Victor Hugo, large bronze medal 1885 | secondary | [`met_187545_in_honor_of_victor_hugo_novel`](assets/people/writers/victor_hugo/met_187545_in_honor_of_victor_hugo_novelist.jpg) |
 | Victor Hugo | 1802–1885 | 8 | medal | Victor Hugo, large bronze plaque medal | secondary | [`met_239523_victor_hugo_1802_1885.jpg`](assets/people/writers/victor_hugo/met_239523_victor_hugo_1802_1885.jpg) |
@@ -288,13 +334,24 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Victor Hugo | 1802–1885 | 7 | portrait-photograph | Victor Hugo in profile, 1852 salted paper print | candidate | [`met_286434_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_286434_victor_hugo.jpg) |
 | Victor Hugo | 1802–1885 | 7 | portrait-print | Victor Hugo, Daumier caricature lithograph | candidate | [`met_393289_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_393289_victor_hugo.jpg) |
 | Victor Hugo | 1802–1885 | 7 | portrait-print | Victor Hugo in a Gothic frame, etching | candidate | [`met_812494_portrait_of_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_812494_portrait_of_victor_hugo.jpg) |
+| Victor Hugo | 1802–1885 | 7 | portrait-print | Victor Hugo, Rodin etching 1885 | candidate | [`si_chndm_023_portrait_of_victor_hugo.jpg`](assets/people/writers/victor_hugo/si_chndm_023_portrait_of_victor_hugo.jpg) |
 | Victor Hugo | 1802–1885 | 6 | portrait-print | Victor Hugo, Rodin drypoint, three-quarter view | none | [`met_363371_victor_hugo_three_quarter_vie`](assets/people/writers/victor_hugo/met_363371_victor_hugo_three_quarter_view.jpg) |
 | Victor Hugo | 1802–1885 | 6 | portrait-print | Victor Hugo, Rodin drypoint, full face | none | [`met_364886_victor_hugo_full_face.jpg`](assets/people/writers/victor_hugo/met_364886_victor_hugo_full_face.jpg) |
 | Victor Hugo | 1802–1885 | 5 | medal | Youthful Victor Hugo, profile medal | none | [`met_210291_youthful_portrait_of_victor_h`](assets/people/writers/victor_hugo/met_210291_youthful_portrait_of_victor_hugo_1802_1885_french_.jpg) |
 | Walt Whitman | 1819–1892 | 9 | portrait-painting | Walt Whitman, oil portrait with white beard | primary | [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) |
+| Walt Whitman | 1819–1892 | 9 | portrait-photograph | Walt Whitman in Camden, wide chair study (Eakins school) | primary | [`si_hmsg_033_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_033_walt_whitman_in_camden_n_j.jpg) |
+| Walt Whitman | 1819–1892 | 9 | portrait-photograph | Walt Whitman in Camden, close seated portrait | candidate | [`si_hmsg_034_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_034_walt_whitman_in_camden_n_j.jpg) |
+| Walt Whitman | 1819–1892 | 9 | portrait-photograph | Walt Whitman, strong profile portrait | primary | [`si_hmsg_037_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_037_walt_whitman_in_camden_n_j.jpg) |
+| Walt Whitman | 1819–1892 | 8 | portrait-photograph | Walt Whitman in Camden, fur-wrap study | candidate | [`si_hmsg_035_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_035_walt_whitman_in_camden_n_j.jpg) |
+| Walt Whitman | 1819–1892 | 8 | portrait-photograph | Walt Whitman in profile, Camden | candidate | [`si_hmsg_036_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_036_walt_whitman_in_camden_n_j.jpg) |
+| Walt Whitman | 1819–1892 | 7 | medal | Walt Whitman, glazed relief tile | secondary | [`si_chndm_012_tile.jpg`](assets/people/writers/walt_whitman/si_chndm_012_tile.jpg) |
 | Oscar Wilde | 1854–1900 | 9 | portrait-photograph | Oscar Wilde, fur-collared portrait by Sarony | primary | [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) |
 | Oscar Wilde | 1854–1900 | 7 | portrait-photograph | Oscar Wilde seated by Sarony, 1882 | candidate | [`met_283247_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_283247_oscar_wilde.jpg) |
+| Mark Twain | 1835–1910 | 8 | portrait-print | Mark Twain, Nicholson woodcut 1902 | primary | [`si_npg_053_samuel_clemens.jpg`](assets/people/writers/mark_twain/si_npg_053_samuel_clemens.jpg) |
 | Mark Twain | 1835–1910 | 7 | portrait-painting | Mark Twain, oil portrait | candidate | [`met_10890_mark_twain.jpg`](assets/people/writers/mark_twain/met_10890_mark_twain.jpg) |
+| Mark Twain | 1835–1910 | 7 | portrait-photograph | Mark Twain walking in white suit, 1906 | candidate | [`si_npg_060_samuel_clemens.jpg`](assets/people/writers/mark_twain/si_npg_060_samuel_clemens.jpg) |
+| Mark Twain | 1835–1910 | 6 | portrait-photograph | Mark Twain (Samuel Clemens), c. 1873 cabinet portrait | candidate | [`si_npg_052_samuel_clemens.jpg`](assets/people/writers/mark_twain/si_npg_052_samuel_clemens.jpg) |
+| Mark Twain | 1835–1910 | 6 | portrait-photograph | Mark Twain in white at the billiard table | candidate | [`si_npg_054_samuel_clemens.jpg`](assets/people/writers/mark_twain/si_npg_054_samuel_clemens.jpg) |
 | Mark Twain | 1835–1910 | 6 | portrait-print | Mark Twain, cigarette card | candidate | [`met_423428_mark_twain_samuel_l_clemens_f`](assets/people/writers/mark_twain/met_423428_mark_twain_samuel_l_clemens_from_the_series_great_.jpg) |
 
 ## Musicians
@@ -303,6 +360,8 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 ### Enlightenment and Romantic (1700–1850)
 
 **Wolfgang Amadeus Mozart** (1756–1791), composer — 1 image, best 7: [`met_679333_leopold_mozart_and_his_childr`](assets/people/musicians/wolfgang_amadeus_mozart/met_679333_leopold_mozart_and_his_children_maria_anna_and_wol.jpg)
+
+**Ludwig van Beethoven** (1770–1827), composer — 1 image, best 8: [`si_saam_088_ludwig_van_beethoven.jpg`](assets/people/musicians/ludwig_van_beethoven/si_saam_088_ludwig_van_beethoven.jpg)
 
 **Niccolò Paganini** (1782–1840), violinist and composer — 3 images, best 6: [`met_364883_portrait_of_niccol_paganini.j`](assets/people/musicians/niccol_paganini/met_364883_portrait_of_niccol_paganini.jpg)
 
@@ -316,9 +375,15 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 **Gustav Mahler** (1860–1911), composer and conductor — 1 image, best 9: [`met_490027_gustav_mahler.jpg`](assets/people/musicians/gustav_mahler/met_490027_gustav_mahler.jpg)
 
 
+### Twentieth century
+
+**Louis Armstrong** (1901–1971), jazz trumpeter — 2 images, best 9: [`si_npg_064_louis_armstrong.jpg`](assets/people/musicians/louis_armstrong/si_npg_064_louis_armstrong.jpg)
+
+
 | Person | Years | Score | Class | Subject | Login | File |
 |---|---|---|---|---|---|---|
 | Wolfgang Amadeus Mozart | 1756–1791 | 7 | portrait-print | Leopold Mozart with Wolfgang and Nannerl, engraving | candidate | [`met_679333_leopold_mozart_and_his_childr`](assets/people/musicians/wolfgang_amadeus_mozart/met_679333_leopold_mozart_and_his_children_maria_anna_and_wol.jpg) |
+| Ludwig van Beethoven | 1770–1827 | 8 | portrait-painting | Ludwig van Beethoven, oil portrait 1875 | primary | [`si_saam_088_ludwig_van_beethoven.jpg`](assets/people/musicians/ludwig_van_beethoven/si_saam_088_ludwig_van_beethoven.jpg) |
 | Niccolò Paganini | 1782–1840 | 6 | portrait-print | Niccolò Paganini, stipple engraving after Ingres | none | [`met_364883_portrait_of_niccol_paganini.j`](assets/people/musicians/niccol_paganini/met_364883_portrait_of_niccol_paganini.jpg) |
 | Niccolò Paganini | 1782–1840 | 5 | portrait-drawing | Niccolò Paganini, pencil counterproof by Ingres | none | [`met_337364_niccol_paganini_1782_1840.jpg`](assets/people/musicians/niccol_paganini/met_337364_niccol_paganini_1782_1840.jpg) |
 | Niccolò Paganini | 1782–1840 | 4 | portrait-drawing | Paganini playing, ink studies of heads | none | [`met_339652_paganini_playing_and_studies_`](assets/people/musicians/niccol_paganini/met_339652_paganini_playing_and_studies_of_heads.jpg) |
@@ -329,8 +394,10 @@ Catalog columns: `person`, `person_field`, `person_years`, `person_role`, `era`,
 | Franz Liszt | 1811–1886 | 6 | medal | Franz Liszt, dark bronze profile medal | none | [`met_207778_frantz_liszt_1811_1866.jpg`](assets/people/musicians/franz_liszt/met_207778_frantz_liszt_1811_1866.jpg) |
 | Franz Liszt | 1811–1886 | 5 | portrait-print | Franz Liszt, Hungary tobacco card | none | [`met_711897_franz_liszt_pianist_hungarian`](assets/people/musicians/franz_liszt/met_711897_franz_liszt_pianist_hungarian_from_the_rulers_flag.jpg) |
 | Gustav Mahler | 1860–1911 | 9 | portrait-bust | Gustav Mahler by Rodin, bronze head | primary | [`met_490027_gustav_mahler.jpg`](assets/people/musicians/gustav_mahler/met_490027_gustav_mahler.jpg) |
+| Louis Armstrong | 1901–1971 | 9 | portrait-photograph | Louis Armstrong playing the trumpet, 1947 colour photograph | primary | [`si_npg_064_louis_armstrong.jpg`](assets/people/musicians/louis_armstrong/si_npg_064_louis_armstrong.jpg) |
+| Louis Armstrong | 1901–1971 | 7 | portrait-print | Louis Armstrong with cornet, c. 1928 print | candidate | [`si_npg_087_louis_armstrong.jpg`](assets/people/musicians/louis_armstrong/si_npg_087_louis_armstrong.jpg) |
 
 ## Gaps
 
-No public-domain or CC0 portrait was found for: Homer, Aeschylus, Euripides, Aristophanes, Hippocrates, Aristotle, Ptolemy (astronomer), Hypatia, Du Fu, Avicenna, Omar Khayyam, Fibonacci, Rumi, Giovanni Boccaccio, Nicolaus Copernicus, Gerolamo Cardano, Giovanni Pierluigi da Palestrina, Tycho Brahe, Miguel de Cervantes, John Napier, Johannes Kepler, Claudio Monteverdi, René Descartes, Pierre de Fermat, Molière, Robert Boyle, Matsuo Basho, Robert Hooke, Gottfried Leibniz, Antonio Vivaldi, Johann Sebastian Bach, George Frideric Handel, Carl Linnaeus, Leonhard Euler, Joseph Priestley, Joseph Haydn, Joseph-Louis Lagrange, Jane Austen, John Keats, William Herschel, Percy Bysshe Shelley, Pierre-Simon Laplace, Alessandro Volta, Ludwig van Beethoven, Franz Schubert, Humphry Davy, Johann Wolfgang von Goethe, Alexander Pushkin, Felix Mendelssohn, Frédéric Chopin, William Wordsworth, Ada Lovelace, Carl Friedrich Gauss, Charlotte Brontë, Robert Schumann, Bernhard Riemann, Charles Babbage, James Clerk Maxwell, Fyodor Dostoevsky, Richard Wagner, Gregor Mendel, Emily Dickinson, Sofia Kovalevskaya, Pyotr Tchaikovsky, Clara Schumann, Johannes Brahms, Giuseppe Verdi, Antonín Dvořák, Dmitri Mendeleev, Lord Kelvin, Edvard Grieg, Leo Tolstoy, Henri Poincaré, Joseph Lister, Georg Cantor, Claude Debussy, Srinivasa Ramanujan, Alexander Graham Bell, Giacomo Puccini, Thomas Hardy, Marie Curie, Emmy Noether, Lu Xun, Ernest Rutherford, Maurice Ravel, Rabindranath Tagore, David Hilbert, Nikola Tesla, Max Planck, Alan Turing, Albert Einstein, Niels Bohr, Igor Stravinsky, Louis Armstrong. Most of these exist only as CC BY or CC BY-SA photographs of busts or statues, or as in-copyright images, so they were left out to keep the library permissively licensed. The Met holds almost no portraits of mathematicians or composers, which is why those two fields are thinner.
+No public-domain or CC0 portrait was found for: Homer, Aeschylus, Euripides, Aristophanes, Hippocrates, Aristotle, Ptolemy (astronomer), Hypatia, Du Fu, Avicenna, Omar Khayyam, Fibonacci, Rumi, Giovanni Boccaccio, Nicolaus Copernicus, Gerolamo Cardano, Giovanni Pierluigi da Palestrina, Tycho Brahe, John Napier, Johannes Kepler, Claudio Monteverdi, René Descartes, Pierre de Fermat, Molière, Robert Boyle, Matsuo Basho, Robert Hooke, Gottfried Leibniz, Antonio Vivaldi, Johann Sebastian Bach, George Frideric Handel, Carl Linnaeus, Leonhard Euler, Joseph Haydn, Joseph-Louis Lagrange, Jane Austen, John Keats, William Herschel, Percy Bysshe Shelley, Pierre-Simon Laplace, Alessandro Volta, Franz Schubert, Humphry Davy, Johann Wolfgang von Goethe, Alexander Pushkin, Felix Mendelssohn, Frédéric Chopin, William Wordsworth, Ada Lovelace, Carl Friedrich Gauss, Charlotte Brontë, Robert Schumann, Bernhard Riemann, Charles Babbage, James Clerk Maxwell, Fyodor Dostoevsky, Richard Wagner, Gregor Mendel, Emily Dickinson, Sofia Kovalevskaya, Pyotr Tchaikovsky, Clara Schumann, Johannes Brahms, Giuseppe Verdi, Antonín Dvořák, Dmitri Mendeleev, Lord Kelvin, Edvard Grieg, Leo Tolstoy, Henri Poincaré, Joseph Lister, Georg Cantor, Claude Debussy, Srinivasa Ramanujan, Giacomo Puccini, Thomas Hardy, Marie Curie, Emmy Noether, Lu Xun, Ernest Rutherford, Maurice Ravel, Rabindranath Tagore, David Hilbert, Nikola Tesla, Max Planck, Alan Turing, Niels Bohr, Igor Stravinsky. Most of these exist only as CC BY or CC BY-SA photographs of busts or statues, or as in-copyright images, so they were left out to keep the library permissively licensed. The Met and the Smithsonian open-access sets hold almost no portraits of mathematicians or composers, which is why those two fields are thinner. The Smithsonian Libraries scientist portraits are not CC0 image records in the bulk data, so they were not usable.
 
