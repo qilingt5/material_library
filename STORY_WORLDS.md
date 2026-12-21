@@ -18,7 +18,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 |---|---|---|---|---|---|---|
 | Greek academy (`greek-academy`) | 56 | 0 | 59 | 411 | 0 | 526 |
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
-| Battlefield (`battlefield`) | 12 | 0 | 109 | 15 | 0 | 136 |
+| Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 16 | 66 | 0 | 109 |
 | Laboratory (`laboratory`) | 89 | 0 | 1 | 10 | 0 | 100 |
 | Library (`library`) | 110 | 0 | 2 | 9 | 0 | 121 |
@@ -107,7 +107,7 @@ Justice figures, law-givers, courts, founding documents.
 Battle prints, war photographs, camps, medals and posters.
 
 
-**character** (top 6 of 12)
+**character** (top 6 of 11)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -115,10 +115,10 @@ Battle prints, war photographs, camps, medals and posters.
 | [`met_301943_Union_Cavalry_Officer_Display`](assets/conflict/american-civil-war/met_301943_Union_Cavalry_Officer_Displaying_Sword_H.jpg) | Union Cavalry Officer Displaying Sword (tintype) | 7.5 |  |
 | [`si_nmah_ld1_1643398912743_1643398965563_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965563_0_German_Prisoner_Type.jpg) | German Prisoner Type | 7.5 |  |
 | [`met_299308_Civil_War_Union_Soldier_with_`](assets/conflict/american-civil-war/met_299308_Civil_War_Union_Soldier_with_Rifle_and_C.jpg) | Union Soldier with Rifle and Canteen (tintype) | 7 |  |
-| [`si_nmah_ld1_1643398912743_1643398965768_`](assets/conflict/world-war-i/si_nmah_ld1_1643398912743_1643398965768_0_Boche_Plane_Falling_in_No_Man_s_Land_of_.jpg) | Boche Plane Falling in No Man's Land | 7 |  |
 | [`met_301937_Union_Soldiers_Sitting_on_Ben`](assets/conflict/american-civil-war/met_301937_Union_Soldiers_Sitting_on_Bench_Playing_.jpg) | Union Soldiers Sitting on Bench, Playing Cards (tintype) | 6.5 |  |
+| [`met_831006_Union_Civil_War_General_Stand`](assets/conflict/american-civil-war/met_831006_Union_Civil_War_General_Standing_in_Stud.jpg) | Union Civil War General (tintype) | 6 |  |
 
-**backdrop** (top 6 of 109)
+**backdrop** (top 6 of 110)
 
 | File | Subject | Score | Note |
 |---|---|---|---|

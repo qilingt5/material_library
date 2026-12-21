@@ -12,7 +12,7 @@ TEXT=re.compile(r"facsimile|broadside|document|title-page|title page|frontispiec
 PERSON=re.compile(r"\b(portrait|woman|man|girl|boy|child|lady|justice|moses|philosopher|warrior|soldier|officer|figure)\b")
 def tags(f):
     a=ann[f]; parts=a["class"].split("/"); dom=parts[0]; cat=parts[1] if len(parts)>1 else ""; form=parts[-1]
-    c=cul.get(f,{}); r=man[f]; T=" ".join([a["subject"]," ".join(a["tags"])]).lower()
+    c=cul.get(f,{}); r=man[f]; T=" ".join([a["subject"]," ".join(a["tags"])]).lower().replace("no man's land","").replace("no man's-land","").replace("no-man's-land","")
     orient=c.get("orientation",""); login=c.get("login_screen_fit","none")
     if dom=="people":
         world="greek-academy" if r.get("person") in GREEK_PEOPLE else FIELD_WORLD.get(r.get("person_field",cat),"library")
