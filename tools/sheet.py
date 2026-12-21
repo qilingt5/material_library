@@ -25,4 +25,4 @@ M=json.load(open(A+"/.metrics.json"))
 print(f"remaining incl. this batch: {len(recs)}")
 for i,r in enumerate(batch):
     mt=M.get(r["file"],{})
-    print(f'{i+1}. {r["file"]} | {(r["title"][5:] if r["title"].startswith("File:") else r["title"])[:70]} | {r.get("date_text","")[:22]} {r.get("culture","")[:16]} {r.get("medium","")[:24]} | cat:{r["category"][:28]} | {r["orig_width"]}x{r["orig_height"]} sharp={mt.get("sharp_p90")} br={mt.get("brightness")} ')
+    print(f'{i+1}. {r["file"]} | {(r["title"][5:] if r["title"].startswith("File:") else r["title"])[:70]} | {r.get("date_text","")[:22]} {r.get("culture","")[:16]} {r.get("medium","")[:24]} | {r.get('description','')[:70] if r.get('gbif_key') else ''} | {r["orig_width"]}x{r["orig_height"]} sharp={mt.get("sharp_p90")} br={mt.get("brightness")} ')

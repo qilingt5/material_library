@@ -32,7 +32,7 @@ for period,items in sel.items():
              "license_url":"https://creativecommons.org/publicdomain/zero/1.0/","author":who,
              "credit":o.get("creditLine",""),"description":", ".join(x for x in [o["title"],o.get("objectDate"),o.get("medium")] if x)[:300],
              "orig_width":ow,"orig_height":oh,"width":w,"height":h,"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest(),
-             "category":"The Met, Greek and Roman Art","source":"The Metropolitan Museum of Art Open Access",
+             "category":"The Met, "+o.get("department",""),"source":"The Metropolitan Museum of Art Open Access",
              "object_id":o["objectID"],"period":period,"object_type":it["bucket"],"met_period":o.get("period",""),
              "culture":o.get("culture",""),"date_text":o.get("objectDate",""),"begin_year":o.get("objectBeginDate"),
              "end_year":o.get("objectEndDate"),"classification":o.get("classification",""),"medium":o.get("medium","")}

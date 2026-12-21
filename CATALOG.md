@@ -2,12 +2,27 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**654 annotated images** · mean score 7.13 · tiers A/B/C = 295/276/83
+**864 annotated images** · mean score 7.02 · tiers A/B/C = 363/363/138
 
 ## Classification summary
 
 | Domain | Category | Class | Images | Mean score |
 |---|---|---|---|---|
+| animals | amphibians | frog | 7 | 6.7 |
+| animals | amphibians | salamander | 4 | 5.5 |
+| animals | amphibians | toad | 2 | 6.0 |
+| animals | amphibians | treefrog | 2 | 7.5 |
+| animals | birds | dove-pigeon | 2 | 6.5 |
+| animals | birds | gamebird | 2 | 7.5 |
+| animals | birds | ground-bird | 1 | 5.0 |
+| animals | birds | raptor | 1 | 7.0 |
+| animals | birds | seabird | 4 | 6.5 |
+| animals | birds | shorebird | 5 | 6.8 |
+| animals | birds | songbird | 23 | 6.6 |
+| animals | birds | wading-bird | 4 | 6.5 |
+| animals | birds | waterbird | 2 | 5.5 |
+| animals | birds | waterfowl | 4 | 8.0 |
+| animals | birds | woodpecker | 3 | 6.3 |
 | animals | insects | bee | 5 | 7.4 |
 | animals | insects | beetle | 1 | 8.0 |
 | animals | insects | bumblebee | 4 | 8.0 |
@@ -16,6 +31,27 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | animals | insects | hoverfly | 1 | 7.0 |
 | animals | insects | locust | 1 | 6.0 |
 | animals | insects | spider | 1 | 8.0 |
+| animals | mammals | anteater | 1 | 8.0 |
+| animals | mammals | antelope | 4 | 7.0 |
+| animals | mammals | bat | 1 | 7.0 |
+| animals | mammals | canid | 1 | 7.0 |
+| animals | mammals | carnivore | 2 | 7.5 |
+| animals | mammals | cetacean | 1 | 5.0 |
+| animals | mammals | deer | 1 | 5.0 |
+| animals | mammals | elephant | 1 | 7.0 |
+| animals | mammals | felid | 3 | 7.7 |
+| animals | mammals | giraffe | 1 | 7.0 |
+| animals | mammals | goat-antelope | 1 | 7.0 |
+| animals | mammals | insectivore | 1 | 7.0 |
+| animals | mammals | marsupial | 1 | 7.0 |
+| animals | mammals | primate | 5 | 7.0 |
+| animals | mammals | rodent | 7 | 6.3 |
+| animals | mammals | seal | 2 | 7.5 |
+| animals | reptiles | crocodilian | 3 | 6.3 |
+| animals | reptiles | gecko | 1 | 6.0 |
+| animals | reptiles | lizard | 7 | 5.9 |
+| animals | reptiles | snake | 5 | 5.8 |
+| animals | reptiles | turtle | 4 | 6.2 |
 | art | painting | — | 2 | 6.5 |
 | greek | 01_neolithic_early_bronze | cycladic-figurine | 13 | 7.8 |
 | greek | 01_neolithic_early_bronze | cycladic-pottery | 6 | 7.3 |
@@ -23,8 +59,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 01_neolithic_early_bronze | metalwork | 2 | 7.0 |
 | greek | 01_neolithic_early_bronze | neolithic-figurine | 1 | 8.0 |
 | greek | 01_neolithic_early_bronze | other | 1 | 5.0 |
-| greek | 01_neolithic_early_bronze | stone-tool | 6 | 5.5 |
-| greek | 01_neolithic_early_bronze | stone-tools | 1 | 6.0 |
+| greek | 01_neolithic_early_bronze | stone-tool | 7 | 5.6 |
 | greek | 01_neolithic_early_bronze | stone-vessel | 3 | 6.3 |
 | greek | 01_neolithic_early_bronze | vessel | 2 | 5.5 |
 | greek | 02_minoan | bronze-figurine | 1 | 4.0 |
@@ -72,6 +107,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 05_archaic | terracotta-sculpture | 1 | 6.0 |
 | greek | 05_archaic | vases | 1 | 9.0 |
 | greek | 05_archaic | votive-lead | 5 | 6.2 |
+| greek | 06_classical | architectural-fragment | 3 | 7.3 |
 | greek | 06_classical | architectural-terracotta | 1 | 9.0 |
 | greek | 06_classical | arms-armor | 2 | 4.0 |
 | greek | 06_classical | attic-red-figure | 12 | 8.8 |
@@ -81,11 +117,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 06_classical | bronze-vessel | 3 | 8.0 |
 | greek | 06_classical | coins | 5 | 7.8 |
 | greek | 06_classical | gems-and-rings | 11 | 5.9 |
+| greek | 06_classical | inscription | 1 | 7.0 |
 | greek | 06_classical | jewellery | 5 | 8.0 |
 | greek | 06_classical | portrait-philosopher | 1 | 7.0 |
 | greek | 06_classical | portrait-thinker | 3 | 8.7 |
 | greek | 06_classical | sculpture | 13 | 8.3 |
 | greek | 06_classical | silverware | 1 | 8.0 |
+| greek | 06_classical | site-drawing | 7 | 7.0 |
+| greek | 06_classical | site-photograph | 27 | 7.3 |
 | greek | 06_classical | south-italian-pottery | 1 | 8.0 |
 | greek | 06_classical | stone-vessel | 2 | 6.5 |
 | greek | 06_classical | terracotta | 2 | 6.0 |
@@ -115,12 +154,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 08_roman_greece | portrait | 4 | 8.5 |
 | greek | 08_roman_greece | portrait-epicurus | 1 | 10.0 |
 | greek | 08_roman_greece | sculpture | 23 | 7.5 |
+| greek | 08_roman_greece | site-photograph | 4 | 7.2 |
 | greek | 08_roman_greece | terracotta | 1 | 7.0 |
 | greek | 08_roman_greece | writing | 1 | 7.0 |
 | greek | 09_reception | engraving-sheet | 2 | 6.0 |
 | greek | 09_reception | lithograph | 1 | 5.0 |
-| greek | 09_reception | painting | 1 | 5.0 |
+| greek | 09_reception | painting | 5 | 8.4 |
 | greek | 09_reception | photograph | 1 | 6.0 |
+| greek | 09_reception | print | 11 | 7.5 |
 | greek | 09_reception | print-page | 1 | 3.0 |
 | greek | 09_reception | quotation | 1 | 3.0 |
 | greek | off-topic | — | 1 | 3.0 |
@@ -190,8 +231,22 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | plants | gardens | panorama | 1 | 5.0 |
 | plants | gardens | park | 1 | 7.0 |
 | plants | gardens | topiary | 1 | 7.0 |
+| plants | grasses | awned-grass | 5 | 5.6 |
+| plants | grasses | blade-grass | 1 | 5.0 |
+| plants | grasses | bristle-grass | 1 | 8.0 |
+| plants | grasses | bunch-grass | 6 | 5.0 |
+| plants | grasses | cereal | 2 | 6.0 |
+| plants | grasses | crested-dogstail | 1 | 8.0 |
 | plants | grasses | dew | 1 | 8.0 |
+| plants | grasses | finger-grass | 1 | 7.0 |
+| plants | grasses | foxtail-grass | 1 | 5.0 |
+| plants | grasses | meadow-grass | 10 | 5.7 |
+| plants | grasses | millet-like-grass | 1 | 6.0 |
+| plants | grasses | reed-grass | 1 | 5.0 |
+| plants | grasses | sedge-like-grass | 1 | 6.0 |
 | plants | grasses | silhouette | 1 | 8.0 |
+| plants | grasses | tropical-grass | 1 | 5.0 |
+| plants | grasses | tussock-grass | 2 | 7.5 |
 | plants | landscapes | frost | 1 | 7.0 |
 | plants | landscapes | lone-tree | 2 | 6.0 |
 | plants | landscapes | reeds | 1 | 8.0 |
@@ -231,6 +286,153 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | plants | trees | winter-forest | 2 | 8.5 |
 | plants | trees | winter-trees | 2 | 8.0 |
 | plants | trees | winter-twig | 1 | 8.0 |
+
+## animals / amphibians
+
+
+### animals/amphibians/frog
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 4.2 | Dorsal sugar-cane frog (Afrixalus dorsalis), Congo | Frog sharp on a green leaf, large eye and toe pads detailed, good colour contrast, subject fills frame | `animals/amphibians/gbif_2813985517_Afrixalus_dorsalis.jpg` |
+| 7 (B) | 2.8 | Larut torrent frog (Amolops larutensis), Malaysia | Mottled frog on rock at night, flash lit with black background; subject clear, slightly harsh | `animals/amphibians/gbif_3784938416_Amolops_larutensis.jpg` |
+| 7 (B) | 3.8 | Indian marbled balloon frog (Uperodon variegatus), India | Plump mottled frog on granite, sharp flash exposure, good pattern detail | `animals/amphibians/gbif_5168313240_Uperodon_variegatus.jpg` |
+| 7 (B) | 7.2 | Kottigehar dancing frog (Micrixalus kottigeharensis), India | Small reddish frog on a serrated leaf, decent detail, slightly dark | `animals/amphibians/gbif_6869022020_Micrixalus_kottigeharensis.jpg` |
+| 7 (B) | 4.7 | Argus reed frog (Hyperolius argus), South Africa | Pale frog with yellow spots on a wooden surface, vivid pattern, crop tight | `animals/amphibians/gbif_6919171645_Hyperolius_argus.jpg` |
+| 6 (B) | 6.4 | Black-spotted pond frog (Pelophylax nigromaculatus), Japan | Spotted frog among vine leaves, subject clear but photo cluttered | `animals/amphibians/gbif_6334976333_Pelophylax_nigromaculatus.jpg` |
+| 5 (C) | 7.0 | Pig frog (Lithobates grylio), USA | Close head view held against fabric, sharp but unusual angle | `animals/amphibians/gbif_6147373301_Lithobates_grylio.jpg` |
+
+### animals/amphibians/salamander
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 4.4 | Black-bellied slender salamander (Batrachoseps nigriventris), USA | Pale thread-like salamander on bark, sharp and clear body line but low colour interest | `animals/amphibians/gbif_6130943152_Batrachoseps_nigriventris.jpg` |
+| 6 (B) | 4.9 | Small-mouthed salamander (Ambystoma texanum), USA | Dark salamander held in hand against green background, sharp and clear | `animals/amphibians/gbif_6188620541_Ambystoma_texanum.jpg` |
+| 5 (C) | 7.6 | Dusky salamander (Desmognathus orestes), USA | Small salamander among moss and soil, cluttered scene, subject small | `animals/amphibians/gbif_4102746080_Desmognathus_orestes.jpg` |
+| 5 (C) | 5.0 | Southern red-backed salamander (Plethodon serratus), USA | Salamander in palm, small and soft | `animals/amphibians/gbif_6918594658_Plethodon_serratus.jpg` |
+
+### animals/amphibians/toad
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 3.6 | Arizona toad / Western toad group (Anaxyrus speciosus), USA | Pale greenish toad held between fingers, sharp, clear warts and eye | `animals/amphibians/gbif_6251845761_Anaxyrus_speciosus.jpg` |
+| 5 (C) | 6.3 | Common square-marked toad (Schismaderma carens), Zimbabwe | Dark toad held in an open hand, clear shape, dull tones | `animals/amphibians/gbif_6159436029_Schismaderma_carens.jpg` |
+
+### animals/amphibians/treefrog
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 2.3 | Smilisca sordida (Hylidae), Costa Rica | Orange frog resting on a glossy green leaf, strong colour, clean flash, sharp eye | `animals/amphibians/gbif_6519767062_Smilisca_sordida.jpg` |
+| 7 (B) | 2.6 | Malabar gliding frog (Rhacophorus malabaricus), India | Bright green tree frog with red eye on wet leaf, night flash, good colour | `animals/amphibians/gbif_6178663785_Rhacophorus_malabaricus.jpg` |
+
+## animals / birds
+
+
+### animals/birds/dove-pigeon
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.8 | Crested pigeon (Ocyphaps lophotes) | Grey pigeon with crest on dry ground in dappled light, reasonably sharp | `animals/birds/gbif_6130657084_Ocyphaps_lophotes.jpg` |
+| 6 (B) | 3.6 | Eurasian collared dove (Streptopelia decaocto) | Dove perched in a tree against blue sky, backlit, soft detail | `animals/birds/gbif_5938117439_Streptopelia_decaocto.jpg` |
+
+### animals/birds/gamebird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 7.1 | Red junglefowl rooster and hen (Gallus gallus) | Rooster with iridescent tail and red comb beside hen on shore; vivid colour, sharp | `animals/birds/gbif_5938437334_Gallus_gallus.jpg` |
+| 7 (B) | 4.0 | Hen pheasant (Phasianus colchicus) in snow | Brown barred bird on snow, good pattern, side view | `animals/birds/gbif_5938387639_Phasianus_colchicus.jpg` |
+
+### animals/birds/ground-bird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 6.8 | Greater roadrunner (Geococcyx californianus) | Bird walking on a paved path, distant, strong shape | `animals/birds/gbif_5938382631_Geococcyx_californianus.jpg` |
+
+### animals/birds/raptor
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 3.3 | Bald eagle (Haliaeetus leucocephalus) in flight | Eagle with spread wings against saturated blue sky; subject small but clear, slightly soft | `animals/birds/gbif_5938134824_Haliaeetus_leucocephalus.jpg` |
+
+### animals/birds/seabird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.4 | Brown pelican (Pelecanus occidentalis), Mexico | Pelican on a rock before breaking waves, bill silhouette clear, slightly backlit | `animals/birds/gbif_5938061438_Pelecanus_occidentalis.jpg` |
+| 7 (B) | 4.5 | Murrelet (Synthliboramphus/Brachyramphus) on the sea | Black-and-white auk swimming in deep-blue swell, clear subject | `animals/birds/gbif_6129823619_Uria_aalge.jpg` |
+| 6 (B) | 3.8 | Magnificent frigatebird (Fregata magnificens) | Dark silhouette of gliding bird against blue sky; shape clear, no detail | `animals/birds/gbif_5938194920_Fregata_magnificens.jpg` |
+| 6 (B) | 3.4 | American white pelicans (Pelecanus erythrorhynchos) | Group at lakeshore, upright pelican sharp, date stamp present | `animals/birds/gbif_5938319896_Pelecanus_erythrorhynchos.jpg` |
+
+### animals/birds/shorebird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 3.3 | Long-billed curlew (Numenius americanus), USA | Curlew with long decurved bill walking on sand, sharp and well exposed | `animals/birds/gbif_5938036848_Numenius_americanus.jpg` |
+| 8 (A) | 2.5 | Masked lapwing (Vanellus miles) | Bird with yellow wattles standing on sand, side view, sharp and clean | `animals/birds/gbif_6129831676_Vanellus_miles.jpg` |
+| 8 (A) | 3.7 | Lesser yellowlegs (Tringa flavipes) | Wader feeding in shallow brown water before reeds, yellow legs, sharp | `animals/birds/gbif_6133545886_Tringa_flavipes.jpg` |
+| 5 (C) | 2.1 | Wilson's snipe in snowy reeds | Camouflaged bird half hidden, vignette corner | `animals/birds/gbif_5938507220_Gallinago_gallinago.jpg` |
+| 5 (C) | 4.8 | Solitary sandpiper at the water's edge | Bird small among rocks and weeds | `animals/birds/gbif_6130240540_Tringa_glareola.jpg` |
+
+### animals/birds/songbird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 6.6 | Red-crested cardinal (Paroaria coronata) | Bright red head against green leaves, sharp plumage and strong colour; well framed | `animals/birds/gbif_5938093123_Paroaria_coronata.jpg` |
+| 8 (A) | 4.9 | Great kiskadee (Pitangus sulphuratus), Belize | Yellow-breasted flycatcher on a branch, vivid colour and sharp detail | `animals/birds/gbif_5938070339_Pitangus_sulphuratus.jpg` |
+| 8 (A) | 3.7 | Hawfinch (Coccothraustes coccothraustes) | Stout-billed finch in snowy branches, good colour and detail | `animals/birds/gbif_5938226310_Coccothraustes_coccothraustes.jpg` |
+| 8 (A) | 3.4 | Red crossbill (Loxia curvirostra) | Orange-yellow finch perched on a stem against clean blue sky, crossed bill visible, good colour | `animals/birds/gbif_5938279111_Loxia_curvirostra.jpg` |
+| 8 (A) | 3.8 | Painted bunting (Passerina ciris), female | Close-up of green bird on a feeder, sharp eye and bill, rich colour | `animals/birds/gbif_5938605884_Passerina_ciris.jpg` |
+| 8 (A) | 3.5 | Tropical kingbird (Tyrannus melancholicus) | Yellow-bellied flycatcher on a twig against saturated blue sky, sharp, balanced composition | `animals/birds/gbif_6129825261_Tyrannus_melancholicus.jpg` |
+| 8 (A) | 4.1 | House wren (Troglodytes aedon) | Wren perched on stone, side view, green creamy bokeh, sharp | `animals/birds/gbif_6130367923_Troglodytes_musculus.jpg` |
+| 8 (A) | 3.8 | Red tanager (Piranga) among green leaves | Vivid red bird against leaves and blue sky, sharp | `animals/birds/gbif_6195272339_Piranga_olivacea.jpg` |
+| 7 (B) | 5.2 | Common myna (Acridotheres tristis) | Myna walking on grass, sharp yellow eye patch, orange legs, slightly cluttered | `animals/birds/gbif_5938078996_Acridotheres_tristis.jpg` |
+| 7 (B) | 3.9 | Blue-grey tanager (Thraupis episcopus) | Pale blue bird on a branch with large green leaves, pleasant colour, small | `animals/birds/gbif_5938233978_Thraupis_episcopus.jpg` |
+| 7 (B) | 6.3 | Chestnut-backed chickadee in flight | Bird caught mid-flight among green conifer branches, dynamic, slight blur | `animals/birds/gbif_6130624545_Poecile_rufescens.jpg` |
+| 6 (B) | 1.3 | Tufted titmouse (Baeolophus bicolor), USA | Titmouse perched on a hand with sunflower seeds, centred, snowy background | `animals/birds/gbif_5938062283_Baeolophus_bicolor.jpg` |
+| 6 (B) | 3.7 | Red-winged blackbird (Agelaius phoeniceus) | Male perched on dry twigs showing shoulder patch, brown background | `animals/birds/gbif_5938195857_Agelaius_phoeniceus.jpg` |
+| 6 (B) | 4.7 | Mountain chickadee (Poecile gambeli) | Bird on bare twigs, clear head pattern, soft grey background | `animals/birds/gbif_5938270883_Poecile_gambeli.jpg` |
+| 6 (B) | 2.9 | Warbler clinging to reeds | Olive-yellow warbler among reed stems, soft | `animals/birds/gbif_5938464202_Phylloscopus_collybita.jpg` |
+| 6 (B) | 3.6 | Sparrow among thin branches (Peucaea/Ammospiza group) | Streaked sparrow with olive face, green background, moderately sharp | `animals/birds/gbif_6130182829_Melospiza_georgiana.jpg` |
+| 5 (C) | 3.3 | American crow (Corvus brachyrhynchos), USA | Black crow on a chain-link fence, cluttered urban background | `animals/birds/gbif_5938038543_Corvus_brachyrhynchos.jpg` |
+| 5 (C) | 3.5 | Northern mockingbird (Mimus polyglottos), USA | Bird on a bare branch, soft focus, grey scene | `animals/birds/gbif_5938058541_Mimus_polyglottos.jpg` |
+| 5 (C) | 3.1 | Common redpoll (Acanthis flammea) | Streaky finch on a thin twig, pale background, soft | `animals/birds/gbif_5938142776_Acanthis_flammea.jpg` |
+| 5 (C) | 4.4 | European stonechat (Saxicola rubicola) | Small bird on barbed wire, distant and grey | `animals/birds/gbif_5938263999_Saxicola_rubicola.jpg` |
+| 5 (C) | 5.6 | Great-tailed grackle (Quiscalus mexicanus) | Black bird on grey ice, dark and flat | `animals/birds/gbif_5938444823_Quiscalus_mexicanus.jpg` |
+| 5 (C) | 3.9 | Field sparrow (Spizella pusilla) | Sparrow among tangled twigs, soft | `animals/birds/gbif_5938499719_Spizella_pusilla.jpg` |
+| 5 (C) | 3.7 | Bird on a bare twig against blue sky | Small streaked bird, clean sky, tall crop | `animals/birds/gbif_6179154334_Emberiza_calandra.jpg` |
+
+### animals/birds/wading-bird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 7.9 | Great blue heron (Ardea herodias), Canada | Grey heron standing in dry reeds, sharp body and bill, well framed | `animals/birds/gbif_5938029860_Ardea_herodias.jpg` |
+| 7 (B) | 3.7 | Greater flamingo (Phoenicopterus roseus) | Single pink flamingo feeding in grey water, clean minimalist composition, soft | `animals/birds/gbif_5938233653_Phoenicopterus_roseus.jpg` |
+| 6 (B) | 2.4 | Green heron (Butorides virescens) | Heron crouched in branches, bill sharp, date stamp visible | `animals/birds/gbif_5938132409_Butorides_virescens.jpg` |
+| 5 (C) | 7.8 | American white ibis (Eudocimus albus) | Ibises on lawn, bright and clear but small | `animals/birds/gbif_5938485226_Eudocimus_albus.jpg` |
+
+### animals/birds/waterbird
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 3.8 | Little grebe (Tachybaptus ruficollis) | Grebe swimming in rippled blue water, interesting reflections, moderately sharp | `animals/birds/gbif_5938101768_Tachybaptus_ruficollis.jpg` |
+| 5 (C) | 7.6 | Cormorant drying wings | Bird on bank among reeds, wings spread, small | `animals/birds/gbif_6130447930_Microcarbo_melanoleucos.jpg` |
+
+### animals/birds/waterfowl
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 3.7 | Common eider (Somateria mollissima), drake | Black-and-white duck with green nape on deep-blue water, close, sharp, strong colour contrast | `animals/birds/gbif_6129989007_Somateria_mollissima.jpg` |
+| 8 (A) | 6.1 | Mandarin duck pair (Aix galericulata) | Colourful drake beside female in dark water with icy edge, vivid colour | `animals/birds/gbif_5938384315_Aix_galericulata.jpg` |
+| 8 (A) | 7.8 | Cinnamon teal pair (Spatula cyanoptera) | Reddish drake and brown duck on rippled water, good colour, sharp heads | `animals/birds/gbif_6133162156_Spatula_cyanoptera.jpg` |
+| 7 (B) | 6.8 | Mallard (Anas platyrhynchos), female, USA | Brown mottled duck on snowy plank, sharp plumage pattern, good colour contrast | `animals/birds/gbif_5938027743_Anas_platyrhynchos.jpg` |
+
+### animals/birds/woodpecker
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 3.3 | Great spotted woodpecker (Dendrocopos major) | Woodpecker on trunk with red vent, crisp and well coloured, soft background | `animals/birds/gbif_5938208533_Dendrocopos_major.jpg` |
+| 6 (B) | 3.8 | Hairy woodpecker (Leuconotopicus villosus) | Woodpecker on bare tree, tall crop, moderate sharpness | `animals/birds/gbif_5938222108_Leuconotopicus_villosus.jpg` |
+| 5 (C) | 3.7 | Ladder-backed woodpecker (Dryobates scalaris) | Woodpecker at a suet feeder on a post, small | `animals/birds/gbif_5938175244_Dryobates_scalaris.jpg` |
 
 ## animals / insects
 
@@ -296,6 +498,170 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
 | 8 (A) | 9.4 | Crab spider (Misumena vatia) eating hoverfly (Episyrphus balteatus) on rose | Dramatic predation macro on bright magenta petals, sharp pale spider and hoverfly; saturated colour | `plants/flowers/Misumena_vatia_Vs_Episyrphus_balteatus.jpg` |
+
+## animals / mammals
+
+
+### animals/mammals/anteater
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 7.0 | Southern tamandua (Tamandua tetradactyla) | Long-snouted head in profile among green leaves, sharp, rich colour | `animals/mammals/gbif_6481378696_Tamandua_mexicana.jpg` |
+
+### animals/mammals/antelope
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 3.2 | Gemsbok with calves (Oryx gazella) | Adult with long straight horns and calves on golden grass, good light and depth | `animals/mammals/gbif_6130722770_Oryx_gazella.jpg` |
+| 8 (A) | 7.0 | Klipspringer (Oreotragus oreotragus) | Small antelope standing on granite boulders, alert and sharp, warm tones | `animals/mammals/gbif_6159169715_Oreotragus_oreotragus.jpg` |
+| 7 (B) | 2.8 | Common eland pair (Taurotragus oryx) | Two large antelopes on green grass, clear and framed, slightly distant | `animals/mammals/gbif_6130652847_Taurotragus_oryx.jpg` |
+| 5 (C) | 3.4 | Red hartebeest (Alcelaphus buselaphus caama) | Antelope walking in scrub, soft focus | `animals/mammals/gbif_6273354054_Alcelaphus_caama.jpg` |
+
+### animals/mammals/bat
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.7 | Bat roosting on a tree trunk | Dark bat hanging on pale bark, strong contrast, clear body | `animals/mammals/gbif_6934990707_Saccopteryx_bilineata.jpg` |
+
+### animals/mammals/canid
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.3 | Bat-eared foxes (Otocyon megalotis) | Pair standing on red soil with large ears, clear, modest sharpness | `animals/mammals/gbif_6131120267_Otocyon_megalotis.jpg` |
+
+### animals/mammals/carnivore
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 4.0 | Dwarf mongoose (Helogale) emerging from a termite mound | Close portrait with warm eyes and speckled fur, sharp | `animals/mammals/gbif_6441137970_Herpestes_smithii.jpg` |
+| 7 (B) | 4.7 | Mongoose in grass | Small mongoose looking sideways in tall grass, sharp head, soft background | `animals/mammals/gbif_5176549244_Galerella_pulverulenta.jpg` |
+
+### animals/mammals/cetacean
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 3.0 | Whale dorsal fin at sea | Fin and long back visible on a calm sea, distant | `animals/mammals/gbif_6170943367_Balaenoptera_borealis.jpg` |
+
+### animals/mammals/deer
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 7.7 | Spotted deer fawn in undergrowth | Partly screened by bushes | `animals/mammals/gbif_6162856518_Equus_asinus.jpg` |
+
+### animals/mammals/elephant
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 7.7 | African elephant (Loxodonta africana) | Elephant at forest edge with tusk visible, clear but cluttered with branches | `animals/mammals/gbif_6159168476_Loxodonta_africana.jpg` |
+
+### animals/mammals/felid
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 7.9 | Leopard (Panthera pardus) | Spotted leopard walking along a branch in dappled light, striking pattern, very sharp | `animals/mammals/gbif_6400801397_Panthera_pardus.jpg` |
+| 8 (A) | 7.1 | Lioness (Panthera leo) | Close view of a crouching lioness on grass, clear and sharp, warm tone | `animals/mammals/gbif_6413078711_Panthera_leo.jpg` |
+| 6 (B) | 5.0 | Puma (Puma concolor) resting | Big cat lying on leaf litter, looks to camera; circular binocular vignette | `animals/mammals/gbif_6163345663_Puma_concolor.jpg` |
+
+### animals/mammals/giraffe
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 5.2 | Reticulated giraffes (Giraffa reticulata) | Two giraffes among acacia, clear pattern, tall crop | `animals/mammals/gbif_6451651951_Giraffa_camelopardalis.jpg` |
+
+### animals/mammals/goat-antelope
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 5.4 | Mountain goat (Oreamnos americanus) | White goat moving across grey scree, clear but distant | `animals/mammals/gbif_6234901773_Oreamnos_americanus.jpg` |
+
+### animals/mammals/insectivore
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 7.2 | Gibbs' shrew-mole (Neurotrichus gibbsii) | Close view of a velvety dark shrew-mole on gravel, sharp fur detail | `animals/mammals/gbif_6479143373_Neurotrichus_gibbsii.jpg` |
+
+### animals/mammals/marsupial
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.0 | Virginia opossum (Didelphis virginiana) | Opossum on brick patio facing camera, clear and well framed, snapshot lighting | `animals/mammals/gbif_5938082838_Didelphis_virginiana.jpg` |
+
+### animals/mammals/primate
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 7.0 | Toque macaque (Macaca sinica) | Seated monkey on a boulder with hand at mouth, clear expression, good colour and sharpness | `animals/mammals/gbif_6185920673_Macaca_sinica.jpg` |
+| 8 (A) | 3.5 | White-headed capuchin (Cebus capucinus) | Capuchin on banana leaves, clear face, vivid greens | `animals/mammals/gbif_6187975128_Cebus_capucinus.jpg` |
+| 8 (A) | 5.6 | Ring-tailed lemur (Lemur catta) | Seated lemur on a boulder, striped tail, green background, clear | `animals/mammals/gbif_6431623908_Lemur_catta.jpg` |
+| 6 (B) | 7.2 | Capuchin monkey mother carrying baby | Walking across lawn, modest sharpness, good natural scene | `animals/mammals/gbif_6178394131_Sapajus_nigritus.jpg` |
+| 5 (C) | 4.6 | Green monkey (Chlorocebus sabaeus) in a nest of sticks | Dark golden scene, monkey partly in shadow | `animals/mammals/gbif_6178296011_Chlorocebus_sabaeus.jpg` |
+
+### animals/mammals/rodent
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 8.2 | Columbian ground squirrel (Urocitellus columbianus) | Squirrel facing left on short grass, sharp and cleanly framed | `animals/mammals/gbif_6333906124_Urocitellus_columbianus.jpg` |
+| 7 (B) | 5.0 | Tree squirrel on a trunk | Squirrel clinging to a tree with bushy tail, blurred soft background, sharp subject | `animals/mammals/gbif_6147653946_Callosciurus_finlaysonii.jpg` |
+| 7 (B) | 5.2 | Ground squirrel standing upright | Alert squirrel on bare earth, clear shape, soft grass background | `animals/mammals/gbif_6870921062_Xerus_inauris.jpg` |
+| 6 (B) | 5.7 | Yellow-footed rock-wallaby / hyrax in rock shelter | Animal under a ledge on dry leaves, dim but readable | `animals/mammals/gbif_6320094113_Petrogale_mareeba.jpg` |
+| 6 (B) | 5.9 | Capybara/agouti on a dirt road | Rodent sitting on gravel, soft light | `animals/mammals/gbif_6451939935_Dasyprocta_azarae.jpg` |
+| 5 (C) | 4.7 | Vole in snowy undergrowth | Small brown rodent partly hidden | `animals/mammals/gbif_6131030799_Myodes_gapperi.jpg` |
+| 5 (C) | 7.7 | House mouse on a gloved hand | Mouse on cloth, cute but cluttered | `animals/mammals/gbif_6335000340_Reithrodontomys_megalotis.jpg` |
+
+### animals/mammals/seal
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 3.4 | Leopard seal (Hydrurga leptonyx) head above water | Dramatic close view of the head and dark eye above waves, sharp | `animals/mammals/gbif_6943309794_Hydrurga_leptonyx.jpg` |
+| 7 (B) | 4.3 | Weddell seals resting on snow | Two seals on white snow, clear and bright, slightly soft | `animals/mammals/gbif_6943135405_Leptonychotes_weddellii.jpg` |
+
+## animals / reptiles
+
+
+### animals/reptiles/crocodilian
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 3.4 | Crocodile with open jaws at the water's edge | Teeth visible, clear action, pale tones, small crop | `animals/reptiles/gbif_5938086063_Crocodylus_acutus.jpg` |
+| 7 (B) | 8.0 | Caiman on a red dirt track | Dark caiman against red soil and green scrub, clear profile | `animals/reptiles/gbif_5938100003_Caiman_yacare.jpg` |
+| 5 (C) | 7.2 | American alligator in a green pond | Head just above duckweed, cluttered | `animals/reptiles/gbif_6162765747_Melanosuchus_niger.jpg` |
+
+### animals/reptiles/gecko
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 7.7 | Spotted gecko on pink rock | Small gecko with banded tail, clear but with intrusive object | `animals/reptiles/gbif_6130116425_Hemidactylus_turcicus.jpg` |
+
+### animals/reptiles/lizard
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 4.3 | Striped lizard on a timber plank | Slim striped lizard clear on wood, neat composition | `animals/reptiles/gbif_5938658728_Holcosus_quadrilineatus.jpg` |
+| 7 (B) | 3.0 | Chameleon on a flowering stem | Small chameleon with soft creamy bokeh, delicate | `animals/reptiles/gbif_6566537907_Chamaeleo_dilepis.jpg` |
+| 6 (B) | 7.7 | Lizards sunning on a wooden rail | Two overlapping lizards, soft grey-brown | `animals/reptiles/gbif_6147482271_Urosaurus_ornatus.jpg` |
+| 6 (B) | 7.9 | Five-lined skink on grass | Striped skink on lawn from above, clear | `animals/reptiles/gbif_6188530459_Trachylepis_margaritifera.jpg` |
+| 5 (C) | 4.4 | Broad-headed skink (Plestiodon laticeps) held in hand | Skink in fingers over leaf litter, sharp but handheld snapshot | `animals/reptiles/gbif_6178479165_Plestiodon_laticeps.jpg` |
+| 5 (C) | 6.5 | Blue-bellied lizard held in hand | Lizard in fingers against a trunk, soft | `animals/reptiles/gbif_6185874895_Sceloporus_consobrinus.jpg` |
+| 5 (C) | 7.0 | Wall lizard on a tree trunk | Slender lizard on pale bark, sharp but small in frame | `animals/reptiles/gbif_6519152360_Podarcis_vaucheri.jpg` |
+
+### animals/reptiles/snake
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 2.4 | Cat-eyed snake (Leptodeira) close-up | Head of banded snake with large vertical pupil, sharp macro, warm tones | `animals/reptiles/gbif_5292285032_Leptodeira_septentrionalis.jpg` |
+| 6 (B) | 1.3 | Green snake at night | Neon-green body in torch light on dark ground, flash glare | `animals/reptiles/gbif_6320258477_Trimeresurus_insularis.jpg` |
+| 5 (C) | 7.6 | Pale snake in leaf litter | Patterned snake across dry leaves, tall narrow frame | `animals/reptiles/gbif_6133260482_Thamnophis_sirtalis.jpg` |
+| 5 (C) | 7.1 | Snake in dry grass | Dark snake among straw, partly hidden | `animals/reptiles/gbif_6235453703_Carinascincus_metallicus.jpg` |
+| 5 (C) | 7.4 | Brown snake in leaf litter | Coiled snake camouflaged on leaves | `animals/reptiles/gbif_6236195521_Anguis_colchica.jpg` |
+
+### animals/reptiles/turtle
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 4.4 | Turtle on a log with neck stretched | Orange-necked turtle basking among leaves, sharp, vivid | `animals/reptiles/gbif_5938206413_Rhinoclemmys_funerea.jpg` |
+| 6 (B) | 4.2 | Freshwater turtle basking on a boulder | Small turtle on rock in water, moderately distant | `animals/reptiles/gbif_5889665102_Graptemys_versa.jpg` |
+| 6 (B) | 6.9 | Tortoise on white sand | Shell patterns visible from above, bright sand | `animals/reptiles/gbif_6185122648_Malaclemys_terrapin.jpg` |
+| 5 (C) | 4.9 | Turtle in a pond with water plants | Head above water among leaves, reflective | `animals/reptiles/gbif_6130635392_Heosemys_annandalii.jpg` |
 
 ## art / painting
 
@@ -376,15 +742,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 4.9 | Small stone axe, Greek Neolithic | Smooth polished greenstone axe head with rounded cutting edge; clean isolation, accurate colour | `greek/01_neolithic_early_bronze/other/met_248461_Small_stone_axe.jpg` |
 | 6 (B) | 4.3 | Small jadeitite axe, Cretan Neolithic | Polished green stone axe with drilled hole on white ground; clean, vivid green | `greek/01_neolithic_early_bronze/other/met_252421_Small_jadeitite_axe.jpg` |
 | 6 (B) | 5.4 | Obsidian leaf-shaped point, Cycladic Neolithic | Glossy black leaf-shaped tanged point on pale ground; crisp and high contrast, small | `greek/01_neolithic_early_bronze/other/met_632284_Obsidian_leaf_shaped_and_tanged_point.jpg` |
+| 6 (B) | 4.3 | Flint arrowhead (4th millennium BCE or later, Cretan) | Pink-translucent pressure-flaked point on white, sharp and clean; small but clear | `greek/01_neolithic_early_bronze/stone-tools/met_254552_Flint_arrowhead.jpg` |
 | 5 (C) | 4.5 | Fragmentary stone axe, Greek Neolithic | Dark green-grey polished stone fragment on light ground; plain, low interest as a visual asset but historically relevant | `greek/01_neolithic_early_bronze/other/met_248457_Fragmentary_stone_axe.jpg` |
 | 5 (C) | 4.2 | Flint arrowhead, Greek Neolithic | Dark obsidian-like point against light ground, very small in frame | `greek/01_neolithic_early_bronze/sculpture/met_248463_Flint_arrowhead.jpg` |
 | 5 (C) | 8.0 | Stone axehead, Greek Neolithic (c.5000–4000 BCE) | Pale weathered stone blade, large in frame; texture visible but monotone | `greek/01_neolithic_early_bronze/sculpture/met_257673_Stone_axehead.jpg` |
-
-### greek/01_neolithic_early_bronze/stone-tools
-
-| Score | Auto | Subject | Features | File |
-|---|---|---|---|---|
-| 6 (B) | 4.3 | Flint arrowhead (4th millennium BCE or later, Cretan) | Pink-translucent pressure-flaked point on white, sharp and clean; small but clear | `greek/01_neolithic_early_bronze/stone-tools/met_254552_Flint_arrowhead.jpg` |
 
 ### greek/01_neolithic_early_bronze/stone-vessel
 
@@ -834,6 +1195,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 ## greek / 06_classical
 
 
+### greek/06_classical/architectural-fragment
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 5.5 | Marble architectural fragment with palmette and tendrils (ca. 350 BCE) | Crisp relief of palmettes on white marble, dark vignette background, excellent lighting; reference for Greek ornament | `greek/06_classical/architecture_fragments/met_248468_Marble_architectural_fragment.jpg` |
+| 8 (A) | 5.4 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE, Attic; Erechtheion) | Ionic cyma with egg-and-dart and bead-and-reel, warm marble on black gradient; sharp and well lit | `greek/06_classical/architecture_fragments/met_248638_Marble_architectural_fragment.jpg` |
+| 6 (B) | 4.2 | Marble architectural fragment, egg-and-dart moulding (ca. 421–409 BCE; Erechtheion) | Small moulding fragment seen from the side on grey; low-key but clear | `greek/06_classical/architecture_fragments/met_251459_Marble_architectural_fragment.jpg` |
+
 ### greek/06_classical/architectural-terracotta
 
 | Score | Auto | Subject | Features | File |
@@ -922,6 +1291,12 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 5 (C) | 4.6 | Sard seal from a gold ring (c.400 BCE) | Orange sard disc with scale bar; small subject | `greek/06_classical/gems_seals/met_254468_Sard_seal_from_a_gold_ring.jpg` |
 | 5 (C) | 4.3 | Banded agate cylinder seal, Ionian (c.450–400 BCE) | Striped agate cylinder with scale bar; plain, small | `greek/06_classical/gems_seals/met_254619_Banded_agate_cylinder_seal.jpg` |
 
+### greek/06_classical/inscription
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 6.8 | Fragmentary marble inscription (1st half of 4th c. BCE, Attic) | Block with legible Greek letters on grey gradient, good side lighting; useful epigraphy example | `greek/06_classical/architecture_fragments/met_252473_Fragmentary_marble_inscription.jpg` |
+
 ### greek/06_classical/jewellery
 
 | Score | Auto | Subject | Features | File |
@@ -969,6 +1344,50 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
 | 8 (A) | 9.0 | Gilt silver kylix, Greek (late 5th c. BCE) | Top view of shallow silver cup with gilded tondo scene; rare precious tableware, subdued grey tone | `greek/06_classical/gold_silver_ivory/met_646262_Gilt_silver_kylix.jpg` |
+
+### greek/06_classical/site-drawing
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 5.7 | The Acropolis from the West, with the Propylaea and the Temple of Athena Nike (1834) | Vivid watercolour with blue sky, glowing ruins and tower; strong composition, rich colour | `greek/06_classical/sites_drawings/met_341207_The_Acropolis_from_the_West_with_the_Propylaea_and_the_Temple_of_Athen.jpg` |
+| 8 (A) | 7.4 | Ionic capitals compared (Le Roy, 'Les plus beaux monuments de la Grèce', mid-18th c.) | Engraved plate of Roman and Greek Ionic capitals; dense detail, well scanned; reference for orders | `greek/06_classical/sites_drawings/met_362171_Various_Roman_Ionic_capitals_compared_with_Greek_examples_from_Le_Roy_.jpg` |
+| 8 (A) | 4.8 | Front elevation of a Doric temple, catalogued as the Parthenon (19th c., brush and wash) | Symmetrical sepia wash rendering of a hexastyle temple with pediment; clear architecture reference, slight paper toning | `greek/06_classical/sites_drawings/met_363315_View_of_the_Parthenon.jpg` |
+| 7 (B) | 4.4 | The Propylaea, Athens (ca. 1840) | Sepia wash and white heightening of the gateway columns framing a landscape; atmospheric | `greek/06_classical/sites_drawings/met_363324_The_Propylaea_Athens.jpg` |
+| 6 (B) | 4.3 | The Acropolis from the Areopagus, Athens (watercolour, 24 April 1846) | Light pencil and watercolour of the rock with citadel; delicate, low colour | `greek/06_classical/sites_drawings/met_341205_The_Acropolis_from_the_Areopagus_Athens.jpg` |
+| 6 (B) | 3.8 | Doric Order from Athens (1845–70) | Architectural profile drawing of entablature and column with annotation; narrow, pale, tall format | `greek/06_classical/sites_drawings/met_394876_Doric_Order_from_Athens.jpg` |
+| 5 (C) | 4.4 | Pencil sketch view of the ancient city with the Parthenon (after 1800) | Faint graphite panorama with temple on hill, pale paper; low contrast but historic | `greek/06_classical/sites_drawings/met_336929_A_View_of_the_Ancient_City_Parthenon.jpg` |
+
+### greek/06_classical/site-photograph
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 6.8 | The Parthenon from the northwest (albumen/salted print, early 1850s) | Clear, sunlit view of the temple's west front and colonnade with rubble; strong composition and sharpness for the period | `greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 4.9 | Erechtheion Porch of the Maidens (salted paper print, early 1850s) | Sharp frontal view of the Caryatid porch with entablature, excellent tonal range | `greek/06_classical/sites_photographs/met_814615_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 7.3 | Choragic Monument of Lysikrates, Athens (salted paper print, early 1850s) | Tall circular Corinthian monument (335/334 BCE) with finial in a street setting; crisp and centred | `greek/06_classical/sites_photographs/met_814621_Acropolis_Athens_Greece.jpg` |
+| 9 (A) | 6.6 | Erechtheion from the west with the Caryatid porch (salted paper print, early 1850s) | Wide sunlit view of the Ionic temple's columns and porch, exceptional detail and tonal range for the era | `greek/06_classical/sites_photographs/met_814624_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 7.3 | Details of the colonnade of the Parthenon, Athens (albumen print, 1870s) | Sepia photograph of the temple's columns and stylobate with figure for scale; good depth and tone | `greek/06_classical/sites_photographs/met_262990_Details_of_the_Colonnade_of_the_Parthenon_Athens.jpg` |
+| 8 (A) | 7.2 | Le Parthénon à Athènes (daguerreotype engraving from 'Excursions Daguerriennes', 1840s) | Clear view of the temple from the northwest with ruins in foreground and caption; fine engraved detail | `greek/06_classical/sites_photographs/met_269123_Excursions_Daguerriennes_Vues_et_monuments_les_plus_remarquables_du_gl.jpg` |
+| 8 (A) | 6.8 | The Calf-Bearer and the Kritios Boy shortly after exhumation on the Acropolis (ca. 1865) | Archaeological discovery photograph of archaic and early-classical statues in rubble; sepia, sharp detail, important documentary value | `greek/06_classical/sites_photographs/met_283139_The_Calf_Bearer_and_the_Kritios_Boy_Shortly_After_Exhumation_on_the_Ac.jpg` |
+| 8 (A) | 6.7 | The Acropolis from the southwest with the Olympieion columns (salted paper print, early 1850s) | Wide warm-toned view of the rock, Parthenon on top and Corinthian columns right; good depth, slight fading | `greek/06_classical/sites_photographs/met_286249_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 6.2 | Temple of Athena Nike ('Temple of Victory') (salted paper print, ca. 1848) | High-contrast calotype of the small Ionic temple on its bastion with sunlit columns; atmospheric, a little grainy | `greek/06_classical/sites_photographs/met_286359_Temple_of_Victory.jpg` |
+| 8 (A) | 6.1 | Erechtheion, Athens (daguerreotype, 1842) | Daguerreotype showing the Ionic temple with its porches before restoration; legible architecture, moody tone | `greek/06_classical/sites_photographs/met_702992_Erechtheion_Athens_62_Athe_nes_1842_T_de_Minerve_Poliade.jpg` |
+| 8 (A) | 6.0 | Caryatid, Erechtheion, Athens (daguerreotype, 1842) | Tall narrow plate of a single maiden column in good detail; striking and rare early image | `greek/06_classical/sites_photographs/met_702993_Caryatid_Erechtheion_Athens_56_Athe_nes_Caryatides_Erecht.jpg` |
+| 8 (A) | 5.9 | Parthenon colonnade and portico corner with visitors (salted paper print, early 1850s) | Close view of fluted Doric columns and steps with small figures for scale; rich texture | `greek/06_classical/sites_photographs/met_814613_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.9 | Temple of Hephaistos (Theseion) from the west (salted paper print, early 1850s) | Remarkably complete Doric temple on an empty plain, wide frontal composition; sepia, slight foxing | `greek/06_classical/sites_photographs/met_814614_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.9 | The Acropolis and Odeon of Herodes Atticus from a distance (salted paper print, early 1850s) | Panorama over the city to the Parthenon on its rock, soft haze; broad context shot | `greek/06_classical/sites_photographs/met_814618_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 4.8 | Temple of Athena Nike seen from the Propylaea (salted paper print, early 1850s) | Frontal view of the small Ionic temple with open cella and distant hills; strong geometry | `greek/06_classical/sites_photographs/met_814623_Acropolis_Athens_Greece.jpg` |
+| 7 (B) | 5.9 | Temple of Wingless Victory, lately restored (paper negative, 1848) | Dark atmospheric view of the small Ionic temple with a seated figure; grainy but striking | `greek/06_classical/sites_photographs/met_283138_Temple_of_Wingless_Victory_Lately_Restored.jpg` |
+| 7 (B) | 7.5 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Standing grave stele with youth and boy in situ; sepia with good sharpness | `greek/06_classical/sites_photographs/met_285776_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
+| 7 (B) | 8.7 | Stele from the Kerameikos Cemetery, Athens (albumen print, early 1880s) | Gabled grave relief of seated figures with dark background; slightly high-contrast | `greek/06_classical/sites_photographs/met_285941_Stele_from_the_Kerameikos_Cemetery_Athens.jpg` |
+| 7 (B) | 5.2 | Western approach to the Acropolis (daguerreotype, 1842) | Early daguerreotype of the rock with Parthenon silhouette and Frankish tower; historic, grey-blue, some noise | `greek/06_classical/sites_photographs/met_702991_Western_Approach_to_the_Acropolis_Athens_49_Athe_nes_1842_Acropole_Co_.jpg` |
+| 7 (B) | 5.6 | Corner of a ruined Doric temple on the Acropolis (salted paper print, early 1850s) | Tight view of columns and fragmentary entablature, tall format; strong texture but cropped | `greek/06_classical/sites_photographs/met_814619_Acropolis_Athens_Greece.jpg` |
+| 7 (B) | 6.3 | View over Athens toward Mount Lycabettus (salted paper print, early 1850s) | Town panorama with mountain; useful context, hazy | `greek/06_classical/sites_photographs/met_814622_Acropolis_Athens_Greece.jpg` |
+| 6 (B) | 6.8 | Fragment from the balustrade of the Temple of Athena Nike, Acropolis (ca. 1882) | Relief of seated figure in drapery in an enclosed corner; dark and slightly soft | `greek/06_classical/sites_photographs/met_285942_Fragment_from_Balustrade_of_the_Temple_of_Athena_Nike_Acropolis_Athens.jpg` |
+| 6 (B) | 5.3 | Ruins and foreground, Acropolis, Athens (daguerreotype, 1842) | Wide narrow daguerreotype with blue-grey tone showing rubble below the citadel; mirror-like surface, low detail | `greek/06_classical/sites_photographs/met_702990_Ruins_and_Foreground_Acropolis_Athens_55_Athe_nes_1842_Acropole_ruines.jpg` |
+| 5 (C) | 5.8 | Henning with a cast of the Parthenon frieze (salted paper print, 1843–47) | Early portrait of a man beside a frieze cast; soft, fading tones, historic value over visual quality | `greek/06_classical/sites_photographs/met_268797_Henning_with_Parthenon_Frieze.jpg` |
+| 5 (C) | 5.3 | Basso relievo of Wingless Victory, lately found (paper negative, 1848) | Reversed-tone negative of a seated Nike relief; ghostly, low contrast, historic | `greek/06_classical/sites_photographs/met_282009_Basso_Relievo_of_Wingless_Victory_lately_found.jpg` |
+| 5 (C) | 4.2 | Pnyx and Acropolis (salted paper print, ca. 1848, mounted with caption) | Tiny faint print of the Acropolis on a hill inside a large mount; low contrast | `greek/06_classical/sites_photographs/met_286360_Pnyx_and_Acroplis.jpg` |
+| 5 (C) | 7.2 | Rocky outcrop with a figure, Athens (salted paper print, early 1850s) | Bare rock hillside, one tiny figure; little architectural interest, flat tones | `greek/06_classical/sites_photographs/met_814620_Acropolis_Athens_Greece.jpg` |
 
 ### greek/06_classical/south-italian-pottery
 
@@ -1257,6 +1676,15 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 6 (B) | 6.4 | Marble torso of Eros (1st–2nd c. CE, Roman) | Weathered reddish torso on a rod mount; soft, low contrast | `greek/08_roman_greece/sculpture/met_257633_Marble_torso_of_Eros.jpg` |
 | 5 (C) | 2.7 | Marble statuette of Aphrodite Anadyomene (1st c. CE) | Black-and-white archive photo of a torso on a stand, tilted scan with dark borders | `greek/08_roman_greece/sculpture/met_248145_Marble_statuette_of_Aphrodite_Anadyomene_rising.jpg` |
 
+### greek/08_roman_greece/site-photograph
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 8.2 | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | Standing Corinthian columns and a fallen-architrave column on open ground, sharp and dramatic; temple completed under Hadrian | `greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg` |
+| 8 (A) | 6.6 | Arch of Hadrian, Athens (salted paper print, early 1850s) | Frontal view of the gateway with Corinthian columns of the Olympieion behind; good sharpness | `greek/08_roman_greece/site-photograph/met_814617_Acropolis_Athens_Greece.jpg` |
+| 6 (B) | 4.6 | Two tall Corinthian columns, catalogued as 'Temple of Bacchus', Athens (daguerreotype, 1842) | Slender columns with capitals, probably the Olympieion (identification uncertain); narrow plate with silvery tone | `greek/08_roman_greece/site-photograph/met_702994_Temple_of_Bacchus_Athens_53_Athe_nes_1842_Temple_de_Bacchus.jpg` |
+| 6 (B) | 5.2 | Capital, Greco-Roman Theatre, Miletus (daguerreotype-style plate, 1843) | Dark plate showing a carved capital with scrolls and acanthus; low contrast, murky | `greek/08_roman_greece/sites_photographs/met_761566_Capital_Greco_Roman_Theater_Miletus_71_Milet_The_atre_ant_chap.jpg` |
+
 ### greek/08_roman_greece/terracotta
 
 | Score | Auto | Subject | Features | File |
@@ -1289,6 +1717,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
+| 10 (A) | 6.1 | The Parthenon (Frederic Edwin Church, 1871) | Golden-hour oil painting of the temple from the west with a fallen column and sweeping sky; rich colour, sharp, superb composition | `greek/09_reception/paintings/met_10482_The_Parthenon.jpg` |
+| 10 (A) | 4.3 | The Death of Socrates (Jacques-Louis David, 1787) | Neoclassical masterpiece: Socrates raising a finger while reaching for the hemlock, Plato at the foot of the bed; dramatic light, rich colour, very sharp high-resolution scan | `greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg` |
+| 10 (A) | 3.3 | Aristotle with a Bust of Homer (Rembrandt, 1653) | Dark atmospheric portrait of the philosopher with gold chain resting a hand on a bust; superb chiaroscuro and detail | `greek/09_reception/paintings/met_437394_Aristotle_with_a_Bust_of_Homer.jpg` |
+| 7 (B) | 5.4 | The Parthenon (lunette, 1880) | Grisaille lunette showing the temple across a plain; wide format with arch; pale grey tones | `greek/09_reception/paintings/met_12643_The_Parthenon.jpg` |
 | 5 (C) | 7.8 | Trompe-l'oeil quodlibet with portraits and antique heads | Oil painting of pinned prints, miniatures and drawings of antique heads in a gold frame; very high resolution; Socrates only as one small element | `greek/09_reception/painting/Quodlibet_mit_Bildnissen_von_Zeitgenossen_und_antiken_K_pfen.jpg` |
 
 ### greek/09_reception/photograph
@@ -1296,6 +1728,22 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
 | 6 (B) | 5.4 | Old bearded man and youth in Greek-style clothing (Pluschow) | Black-and-white studio photograph, elderly bearded man in himation embracing a boy with a wreath; dramatic contrast, vintage 1900s staging of classical antiquity | `greek/09_reception/photograph/Pl_schow_Wilhelm_von_1852_1930_n_10706_Un_uomo_anziano_e_un_ragazzo_in_abiti_greci.jpg` |
+
+### greek/09_reception/print
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 9 (A) | 6.9 | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | Full composition with Plato and Aristotle at centre under vaulted halls, caption beneath; excellent clarity | `greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg` |
+| 8 (A) | 8.2 | The Group, from Raphael's 'The School of Athens' (engraving, 1523) | Detail engraving of philosophers drawing diagrams on a slate; clean linework, strong composition | `greek/09_reception/prints_drawings/met_342969_The_Group_from_Raphael_s_The_School_of_Athens.jpg` |
+| 8 (A) | 6.1 | Diogenes seated before his barrel (chiaroscuro woodcut, Italian Renaissance) | Muscular bearded cynic reading in warm olive-and-ochre tones; striking, sharp | `greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg` |
+| 8 (A) | 6.9 | The bust of Plato in a niche (etching and engraving, ca. 1620) | Long-haired bearded bust labelled 'Plato Aristonis F.' in an arched niche; sharp, high-contrast, a rare dedicated portrait of Plato | `greek/09_reception/prints_drawings/met_387849_The_bust_of_Plato_in_a_niche.jpg` |
+| 8 (A) | 8.3 | Plato's Symposium: Socrates and his companions seated around a table (engraving, 1648) | Crowded banqueting scene with Alcibiades' entrance at left; dense detail, dark linework | `greek/09_reception/prints_drawings/met_399895_Plato_s_symposium_Socrates_and_his_companions_seated_around_a_table_di.jpg` |
+| 8 (A) | 8.6 | The Death of Socrates (etching, 1790) | Large engraved version of the prison scene with captions; dense, fairly sharp, pale paper | `greek/09_reception/prints_drawings/met_700444_The_Death_of_Socrates.jpg` |
+| 7 (B) | 6.0 | Socrates looking in a mirror (17th-c. mezzotint) | Man seen from behind holding a mirror showing his face; deep blacks, soft mezzotint tone | `greek/09_reception/prints_drawings/met_338979_Socrates_Looking_in_a_Mirror.jpg` |
+| 7 (B) | 6.8 | Aristotle, from 'Speculum Romanae Magnificentiae' (engraving, 1553) | Profile bust portrait of the philosopher with inscription; clean linework, pale paper | `greek/09_reception/prints_drawings/met_370768_Aristotle_from_Speculum_Romanae_Magnificentiae.jpg` |
+| 7 (B) | 4.8 | The Death of Socrates (pen and ink drawing, ca. 1782) | Grey wash study of the prison scene composition; soft and low contrast | `greek/09_reception/prints_drawings/met_426600_The_Death_of_Socrates.jpg` |
+| 7 (B) | 7.1 | 'Alexander Visits the Sage Plato in his Mountain Cave' (Persian manuscript folio, 1597–98) | Colourful miniature painting with calligraphy above; detailed but small scale in frame | `greek/09_reception/prints_drawings/met_446564_Alexander_Visits_the_Sage_Plato_in_his_Mountain_Cave_Folio_from_a_Kham.jpg` |
+| 6 (B) | 6.5 | Death of Socrates (black chalk drawing, ca. 1782–92) | Faint chalk composition on warm paper; low contrast | `greek/09_reception/prints_drawings/met_706004_Death_of_Socrates.jpg` |
 
 ### greek/09_reception/print-page
 
@@ -1779,17 +2227,121 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 ## plants / grasses
 
 
+### plants/grasses/awned-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 6.5 | Radiating awned seed head held in hand | Star-shaped brown head with long awns, sharp, good structure | `plants/grasses/gbif_6130479776_Spinifex_sericeus.jpg` |
+| 6 (B) | 3.1 | Wheatgrass spike pinched in fingers | Golden crested spike, warm light, clear | `plants/grasses/gbif_6133475233_Hilaria_rigida.jpg` |
+| 6 (B) | 8.1 | Awned grass clump in a rock crack | Plume of long awns against pale volcanic rock, clear | `plants/grasses/gbif_6320535095_Elymus_elymoides.jpg` |
+| 5 (C) | 5.7 | Wheatgrass-type spike in a hand | Golden spikelets, soft background | `plants/grasses/gbif_6130713570_Elymus_canadensis.jpg` |
+| 5 (C) | 5.1 | Two awned grass heads held in a hand | Golden heads pinched in fingers, shallow detail | `plants/grasses/gbif_6919403789_Danthonia_intermedia.jpg` |
+
+### plants/grasses/blade-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 6.0 | Grass leaf sheath and ligule detail | Macro of blade and sheath junction, soft | `plants/grasses/gbif_5938061448_Phragmites_australis.jpg` |
+
+### plants/grasses/bristle-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 3.9 | Bristle grass seed spike in golden light | Fuzzy spike on blurred golden field, attractive bokeh, sharp head | `plants/grasses/gbif_6163039294_Polypogon_monspeliensis.jpg` |
+
+### plants/grasses/bunch-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 2.0 | Bunch grass with a seed head | Fine foliage and one pale seed head, soft focus | `plants/grasses/gbif_5153649747_Tribolium_uniolae.jpg` |
+| 5 (C) | 7.9 | Young bunch grass clump | Green tuft with pale stalk, bare ground, soft | `plants/grasses/gbif_6185103475_Dichanthelium_laxiflorum.jpg` |
+| 5 (C) | 7.1 | Small grass tufts among rocks and flowers | Macro of reddish-green tufts and small flowers, busy | `plants/grasses/gbif_6195284883_Aira_praecox.jpg` |
+| 5 (C) | 7.5 | Grass tussocks on volcanic rock | Scattered clumps on dark rock face | `plants/grasses/gbif_6195673457_Arundo_formosana.jpg` |
+| 5 (C) | 7.8 | Fine-leaved bunch grass with seedheads | Dense tuft among shrubs, tall crop | `plants/grasses/gbif_6252923785_Aristida_stricta.jpg` |
+| 5 (C) | 7.9 | Prostrate grass cushion on bare soil | Spiky blue-green tuft, clear texture, top-down | `plants/grasses/gbif_6551285198_Munroa_squarrosa.jpg` |
+
+### plants/grasses/cereal
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 4.2 | Awned wheat-like spike in hand | Golden spike with long awns held on palm, sharp spikelet detail | `plants/grasses/gbif_4535991689_Leymus_racemosus.jpg` |
+| 6 (B) | 7.8 | Tall wheatgrass stand with a spike held up | Blue sky and golden stems, hand grips seed head, clear | `plants/grasses/gbif_6251696317_Secale_cereale.jpg` |
+
+### plants/grasses/crested-dogstail
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 6.3 | Pale-green crested dogstail seed heads | Close-up of seed heads, vivid green-yellow tones, sharp | `plants/grasses/gbif_6184828931_Rostraria_cristata.jpg` |
+
 ### plants/grasses/dew
 
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
 | 8 (A) | 6.6 | Dew drops on grass blade (Luc Viatour) | Diagonal green blade with crisp water droplets, smooth bokeh; classic macro, clean | `plants/other_plants/Dew_on_grass_Luc_Viatour.jpg` |
 
+### plants/grasses/finger-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 7 (B) | 5.3 | Finger grass umbel held in a hand | Radiating spikes spread like fingers, green background, sharp | `plants/grasses/gbif_6179299328_Chloris_gayana.jpg` |
+
+### plants/grasses/foxtail-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 4.5 | Long narrow spike on an open hand | Green-brown spike, scale present, soft background | `plants/grasses/gbif_6178783983_Setaria_sphacelata.jpg` |
+
+### plants/grasses/meadow-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 8.0 | Golden grass panicles in raking sunlight | Large cloud of pale panicles glowing against green, sharp and atmospheric | `plants/grasses/gbif_6498741295_Thysanolaena_latifolia.jpg` |
+| 8 (A) | 4.9 | Grass inflorescence with pink anthers | Macro of a flowering spike on clean green background, sharp, attractive colour | `plants/grasses/gbif_6551701551_Sporobolus_indicus.jpg` |
+| 6 (B) | 3.0 | Red-brown panicle spread on a palm | Fine branching panicle laid flat, sharp with scale ring | `plants/grasses/gbif_6130844079_Melinis_repens.jpg` |
+| 5 (C) | 4.4 | Loose grass panicle held in fingers | Green inflorescence, soft background | `plants/grasses/gbif_4868016390_Festuca_paradoxa.jpg` |
+| 5 (C) | 7.3 | Feathery grass panicle in hand | Pink-brown airy panicle, soft background | `plants/grasses/gbif_5938609316_Bromus_japonicus.jpg` |
+| 5 (C) | 4.6 | Meadow grass panicle held against dry field | Sparse panicle, soft | `plants/grasses/gbif_6252985974_Sporobolus_michauxianus.jpg` |
+| 5 (C) | 8.3 | Brome-type panicle on a knee | Golden panicle spread on grey cloth, clear | `plants/grasses/gbif_6352504066_Bromus_erectus.jpg` |
+| 5 (C) | 6.8 | Dense red-green grass stand | Texture study, tall stems | `plants/grasses/gbif_6413205487_Parapholis_strigosa.jpg` |
+| 5 (C) | 7.9 | Fine panicle spread on a palm | Delicate branching, soft | `plants/grasses/gbif_6481215797_Agrostis_capillaris.jpg` |
+| 5 (C) | 7.6 | Tall green grass stand | Dense stand of blades, flat light | `plants/grasses/gbif_6519762218_Urochloa_mutica.jpg` |
+
+### plants/grasses/millet-like-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 3.8 | Green drooping panicles held in hand | Dense green branches, close and clear | `plants/grasses/gbif_6170811974_Panicum_dichotomiflorum.jpg` |
+
+### plants/grasses/reed-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 7.6 | Purple small-reed (Calamagrostis arundinacea) clump | Leafy clump in woodland, tall crop, cluttered | `plants/grasses/gbif_6519405672_Calamagrostis_arundinacea.jpg` |
+
+### plants/grasses/sedge-like-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 6 (B) | 3.2 | Dense green spike on a palm | Spiked inflorescence on hand with scale ring, sharp | `plants/grasses/gbif_5938276279_Cenchrus_echinatus.jpg` |
+
 ### plants/grasses/silhouette
 
 | Score | Auto | Subject | Features | File |
 |---|---|---|---|---|
 | 8 (A) | 7.3 | Grass blades at sunrise, Dülmen | Silhouetted grass seedheads against peach-orange misty sky; calm, minimal, good for backgrounds | `plants/other_plants/D_lmen_Kirchspiel_B_rnste_Feld_2017_3171.jpg` |
+
+### plants/grasses/tropical-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 5 (C) | 4.6 | Tropical broad-leaved grass in undergrowth | Leaf clump among ferns, no inflorescence | `plants/grasses/gbif_4973921355_Paspalum_paniculatum.jpg` |
+
+### plants/grasses/tussock-grass
+
+| Score | Auto | Subject | Features | File |
+|---|---|---|---|---|
+| 8 (A) | 7.3 | Needle-and-thread tussock on open steppe | Large silvery tussock with plumes, blue sky and mesa behind, sharp and well framed | `plants/grasses/gbif_6252080476_Stipagrostis_ciliata.jpg` |
+| 7 (B) | 7.7 | Dry tussock grasses on a hillside | Pale plumes in sunlight with valley behind; good habitat shot | `plants/grasses/gbif_6147663211_Agropyron_cristatum.jpg` |
 
 ## plants / landscapes
 
