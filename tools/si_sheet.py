@@ -1,6 +1,6 @@
 import json,sys
 from PIL import Image, ImageDraw, ImageFont
-SC="/tmp/claude-0/s/924189800458/scratchpad"; st=SC+"/stage"
+SC="/tmp/claude-0/s/924189800458/scratchpad"; st=SC+"/"+(sys.argv[3] if len(sys.argv)>3 else "stage")
 meta=json.load(open(st+"/meta.json")); a=int(sys.argv[1]); n=int(sys.argv[2]); b=meta[a:a+n]
 cols=5; cw,ch=320,240; rows=(len(b)+cols-1)//cols
 S=Image.new("RGB",(cols*cw,rows*ch),(30,30,30)); font=ImageFont.load_default(size=26); d=ImageDraw.Draw(S)

@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**1093 images, 339 MB.**
+**1156 images, 347 MB.**
 
 ## Contents
 
@@ -21,10 +21,10 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | greek | 07_hellenistic | 74 |
 | greek | 08_roman_greece | 50 |
 | greek | 09_reception | 22 |
-| people | mathematicians | 8 |
-| people | musicians | 14 |
-| people | scientists | 66 |
-| people | writers | 109 |
+| people | mathematicians | 11 |
+| people | musicians | 45 |
+| people | scientists | 81 |
+| people | writers | 123 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -38,12 +38,13 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
 
-**People set:** 197 portraits of 58 historical mathematicians, scientists, writers and musicians (Met and Smithsonian CC0 plus a few public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
+**People set:** 260 portraits of 85 historical mathematicians, scientists, writers and musicians (Met and Smithsonian CC0, Library of Congress no-known-restrictions prints and photographs, and a few public-domain Commons lead images; see `PEOPLE_GALLERY.md` for the list and the gaps).
 
 ## Licences
 
 - CC0 1.0: 873
 - CC BY-SA 4.0: 123
+- No known restrictions (Library of Congress): 63
 - CC BY-SA 3.0: 50
 - Public domain: 17
 - CC BY 3.0: 6
