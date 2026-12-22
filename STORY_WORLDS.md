@@ -16,7 +16,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 
 | World | character | creature | backdrop | prop | hazard | Total |
 |---|---|---|---|---|---|---|
-| Greek academy (`greek-academy`) | 56 | 0 | 59 | 411 | 0 | 526 |
+| Greek academy (`greek-academy`) | 76 | 0 | 63 | 419 | 0 | 558 |
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 16 | 66 | 0 | 109 |
@@ -32,7 +32,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 Ancient Greek objects and sites, later works about its thinkers, and portraits of Greek figures.
 
 
-**character** (top 6 of 56)
+**character** (top 6 of 76)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Ancient Greek objects and sites, later works about its thinkers, and portraits o
 | [`met_251493_Marble_head_of_a_Greek_genera`](assets/greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg) | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | 9 |  |
 | [`met_258540_Marble_portrait_bust_of_Sever`](assets/greek/08_roman_greece/portrait/met_258540_Marble_portrait_bust_of_Severus_Alexander.jpg) | Marble portrait bust of Severus Alexander (ca. 230–235 CE, Roman) | 9 |  |
 
-**backdrop** (top 6 of 59)
+**backdrop** (top 6 of 63)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Ancient Greek objects and sites, later works about its thinkers, and portraits o
 | [`met_814612_Acropolis_Athens_Greece.jpg`](assets/greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg) | The Parthenon from the northwest (albumen/salted print, early 1850s) | 9 |  |
 | [`met_814616_Acropolis_Athens_Greece.jpg`](assets/greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg) | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | 9 |  |
 
-**prop** (top 6 of 411)
+**prop** (top 6 of 419)
 
 | File | Subject | Score | Note |
 |---|---|---|---|

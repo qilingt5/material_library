@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2252 annotated images** · mean score 7.25 · tiers A/B/C = 905/1154/193
+**2284 annotated images** · mean score 7.27 · tiers A/B/C = 930/1161/193
 
 ## Classification summary
 
@@ -212,7 +212,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 05_archaic | glass | 2 | 7.0 |
 | greek | 05_archaic | inscription | 1 | 7.0 |
 | greek | 05_archaic | jewellery | 6 | 6.8 |
-| greek | 05_archaic | sculpture | 6 | 8.5 |
+| greek | 05_archaic | sculpture | 7 | 8.5 |
 | greek | 05_archaic | terracotta-figurine | 7 | 6.1 |
 | greek | 05_archaic | terracotta-sculpture | 1 | 6.0 |
 | greek | 05_archaic | vases | 1 | 9.0 |
@@ -225,13 +225,13 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 06_classical | bronze-figurine | 5 | 7.2 |
 | greek | 06_classical | bronze-object | 2 | 7.0 |
 | greek | 06_classical | bronze-vessel | 3 | 8.0 |
-| greek | 06_classical | coins | 5 | 7.8 |
+| greek | 06_classical | coins | 7 | 8.1 |
 | greek | 06_classical | gems-and-rings | 11 | 5.9 |
 | greek | 06_classical | inscription | 1 | 7.0 |
 | greek | 06_classical | jewellery | 5 | 8.0 |
 | greek | 06_classical | portrait-philosopher | 1 | 7.0 |
 | greek | 06_classical | portrait-thinker | 3 | 8.7 |
-| greek | 06_classical | sculpture | 13 | 8.3 |
+| greek | 06_classical | sculpture | 15 | 8.3 |
 | greek | 06_classical | silverware | 1 | 8.0 |
 | greek | 06_classical | site-drawing | 7 | 7.0 |
 | greek | 06_classical | site-photograph | 27 | 7.3 |
@@ -242,6 +242,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 06_classical | terracotta-relief | 2 | 7.0 |
 | greek | 06_classical | vases | 1 | 9.0 |
 | greek | 07_hellenistic | architecture | 1 | 8.0 |
+| greek | 07_hellenistic | bronze | 2 | 8.2 |
 | greek | 07_hellenistic | bronze-figurine | 6 | 7.7 |
 | greek | 07_hellenistic | bronze-object | 1 | 5.0 |
 | greek | 07_hellenistic | bronze-sculpture | 1 | 10.0 |
@@ -252,7 +253,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 07_hellenistic | jewellery | 12 | 6.4 |
 | greek | 07_hellenistic | lamps | 1 | 6.0 |
 | greek | 07_hellenistic | pottery | 2 | 6.0 |
-| greek | 07_hellenistic | sculpture | 10 | 6.9 |
+| greek | 07_hellenistic | sculpture | 13 | 7.4 |
 | greek | 07_hellenistic | terracotta | 10 | 7.7 |
 | greek | 07_hellenistic | vases | 10 | 6.9 |
 | greek | 08_roman_greece | bronze | 6 | 7.3 |
@@ -264,16 +265,18 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 08_roman_greece | mosaic | 1 | 8.0 |
 | greek | 08_roman_greece | portrait | 4 | 8.5 |
 | greek | 08_roman_greece | portrait-epicurus | 1 | 10.0 |
-| greek | 08_roman_greece | sculpture | 23 | 7.5 |
+| greek | 08_roman_greece | sculpture | 25 | 7.6 |
 | greek | 08_roman_greece | site-photograph | 4 | 7.2 |
 | greek | 08_roman_greece | terracotta | 1 | 7.0 |
 | greek | 08_roman_greece | writing | 1 | 7.0 |
 | greek | 09_reception | engraving-sheet | 2 | 6.0 |
 | greek | 09_reception | lithograph | 1 | 5.0 |
 | greek | 09_reception | painting | 5 | 8.4 |
-| greek | 09_reception | photograph | 1 | 6.0 |
+| greek | 09_reception | photograph | 5 | 7.3 |
+| greek | 09_reception | portrait | 13 | 8.3 |
 | greek | 09_reception | print | 11 | 7.5 |
 | greek | 09_reception | print-page | 1 | 3.0 |
+| greek | 09_reception | prints_drawings | 3 | 7.7 |
 | greek | 09_reception | quotation | 1 | 3.0 |
 | greek | off-topic | — | 1 | 3.0 |
 | hiphop | fashion | artifact-photograph | 8 | 7.9 |
@@ -2615,6 +2618,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 10 (A) | 5.0 | Marble statue of a kouros (youth), Attic/Naxian (c.590–580 BCE) | Full-length standing nude youth, left foot forward, arms at sides; the Met's famous early kouros on grey; complete and sharp, canonical Archaic type | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/05_archaic/sculpture/met_253370_Marble_statue_of_a_kouros_youth.jpg` |
 | 9 (A) | 5.7 | Marble head of a kouros, Attic (mid-6th c. BCE) | Beaming bright-white head with beaded curls and archaic smile; detailed and well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_251042_Marble_head_of_a_kouros_youth.jpg` |
+| 8.5 (A) | 5.9 | Marble head of a sphinx (c. 540-520 BCE) | Archaic smile, braided hair and tall headdress against a grey studio ground | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/sculpture/cma_110236_Marble_head_of_a_sphinx.jpg` |
 | 8 (A) | 6.2 | Marble statue of a kore (maiden), Island Greek (late 6th c. BCE) | Draped standing maiden torso with long mantle folds on plinth; sober grey backdrop, very good detail | heritage-and-tradition, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_248008_Marble_statue_of_a_kore_maiden.jpg` |
 | 8 (A) | 5.9 | Marble head of a youth, Greek (c.490 BCE) | Late Archaic head with slight smile fading to Severe style, sharp, weathered marble | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_250744_Marble_head_of_a_youth.jpg` |
 | 8 (A) | 5.5 | Head of a youth from a marble grave stele, Attic (c.525 BCE) | Profile relief head with curled hair under a cap, pinkish marble; clear carving | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/05_archaic/sculpture/met_254479_Head_of_a_youth_from_a_marble_stele_grave_marker.jpg` |
@@ -2731,8 +2735,10 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 5.8 | Athenian tetradrachm: Athena and owl (480-449 BCE) | Both faces of a silver coin, helmeted profile and owl | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/cma_101482_Athenian_tetradrachm_Athena_and_owl.jpg` |
 | 9 (A) | 6.0 | Gold stater of Alexander the Great (336–323 BCE) | Lustrous gold coin with helmeted Athena head, centred, bright and sharp on grey | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_248131_Gold_stater_of_Alexander_the_Great.jpg` |
 | 9 (A) | 5.1 | Silver tetradrachm of Philip II of Macedon (c.359–355 BCE) | Large bearded Zeus portrait in high relief, shown in a coin holder; excellent macro detail | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg` |
+| 8.5 (A) | 6.2 | Athenian tetradrachm: Athena and owl (449-407 BCE) | Both faces of a silver coin, crisp relief | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/cma_97405_Athenian_tetradrachm_Athena_and_owl.jpg` |
 | 8 (A) | 3.3 | Silver triobol, Argos (c.420–370 BCE) | Macro of coin with wolf forepart in relief; high detail, blue cloth background | heritage-and-tradition, trade-and-value | `greek/06_classical/coins/met_330156_Silver_triobol.jpg` |
 | 7 (B) | 8.5 | Silver dekadrachm, Sicilian (400–390 BCE) | Syracusan dekadrachm showing fine female head with dolphins on grey; detail small | heritage-and-tradition, trade-and-value | `greek/06_classical/coins/met_247140_Silver_dekadrachm.jpg` |
 | 6 (B) | 2.2 | Silver tetradrachm, Greek (c.460 BCE) | Coin very small in frame; helmeted head visible; plain | heritage-and-tradition, leadership-and-vision, trade-and-value | `greek/06_classical/coins/met_247136_Tetradrachm.jpg` |
@@ -2792,6 +2798,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9 (A) | 6.2 | Marble grave stele of a woman, Attic (c.375–350 BCE) | Seated woman clasping hands with standing figures, architectural frame; tender narrative relief, excellent state | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/06_classical/sculpture/met_255192_Marble_stele_grave_marker_of_a_woman.jpg` |
 | 9 (A) | 4.7 | Marble head of a bearded man from a herm, Attic (c.450–425 BCE) | Calm bearded head, white marble with warm patina on grey; very clear modelling and light | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_255420_Marble_head_of_a_bearded_man_from_a_herm.jpg` |
 | 9 (A) | 5.4 | Marble head of a woman wearing diadem and veil (425–400 BCE) | Soft idealised female face with wavy hair under veil, golden patina; elegant, sharp | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg` |
+| 8 (A) | 4.1 | Head of a kore, Amorgos (c. 480-460 BCE) | Weathered marble head of a young woman, frontal, soft studio light | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/cma_106469_Head_of_a_kore_Amorgos.jpg` |
+| 8 (A) | 6.3 | Head of a youth, Severe style (c. 470 BCE) | Grey marble head with cap-like hair on a plinth | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/06_classical/sculpture/cma_109561_Head_of_a_youth_Severe_style.jpg` |
 | 8 (A) | 5.4 | Marble akroterion of the grave monument of Timotheos and Nikon, Attic | Fan-shaped palmette finial with volutes, white marble on grey; crisp carving, symmetrical | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_247985_Marble_akroterion_of_the_grave_monument_of_Timotheos_and_Nikon.jpg` |
 | 8 (A) | 6.2 | Marble statue of a lion, Parian (c.400–390 BCE) | Crouching lion with snarling mouth on a pedestal; dynamic, well lit | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_248140_Marble_statue_of_a_lion.jpg` |
 | 8 (A) | 6.5 | Marble lion, Attic (mid-4th c. BCE) | Warm-toned crouching lion with mane, on display plinth, black frame edge; strong form | heritage-and-tradition, craftsmanship-and-quality | `greek/06_classical/sculpture/met_248146_Marble_lion.jpg` |
@@ -2909,6 +2917,13 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 8 (A) | 8.4 | Marble Ionic column from the Temple of Artemis at Sardis (ca. 300 BCE) | Gallery installation view of a restored Ionic column with volute capital in a colonnaded hall; symmetrical and sharp, valuable architecture reference | heritage-and-tradition, craftsmanship-and-quality, trust-and-stability | `greek/07_hellenistic/sculpture/met_252453_Marble_column_from_the_Temple_of_Artemis_at_Sardis.jpg` |
 
+### greek/07_hellenistic/bronze
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.7 | Box mirror lid with the head of Athena (c. 330-270 BCE) | Turquoise-patinated relief profile with crested helmet | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/07_hellenistic/bronze/cma_147042_Box_mirror_lid_with_the_head_of_Athena.jpg` |
+| 8 (A) | 5.8 | Head of Herakles refashioned as a weight (c. 300-200 BCE) | Green-patinated bronze bearded bust with curled hair | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/bronze/cma_146178_Head_of_Herakles_refashioned_as_a_weight.jpg` |
+
 ### greek/07_hellenistic/bronze-figurine
 
 | Score | Auto | Subject | Features | Culture use | File |
@@ -3006,6 +3021,9 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 4.5 | Head of Alexander the Great (c. 300-200 BCE) | Youthful marble portrait with swept hair, turned gaze | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/07_hellenistic/sculpture/cma_109043_Head_of_Alexander_the_Great.jpg` |
+| 9 (A) | 5.4 | Head of a woman (Greek, 400-200 BCE) | Calm idealised marble face and neck, clean dark-to-light ground | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/sculpture/cma_117815_Head_of_a_woman.jpg` |
+| 9 (A) | 4.3 | Head of a woman (Hellenistic, 300-200 BCE) | Tilted marble head with gathered hair, strong modelling | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/sculpture/cma_97197_Head_of_a_woman.jpg` |
 | 8 (A) | 4.7 | Limestone head of Apollo (Cypriot) | Curly-haired head with wreath, almond eyes, grey studio background; strong 3/4 composition | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_242389_Limestone_head_of_Apollo.jpg` |
 | 8 (A) | 7.0 | Terracotta head of Dionysos (1st c. BCE, Greek or Roman) | Bearded god with ivy/vine crown, strongly modelled, grey background; sharp and expressive | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/07_hellenistic/portraits_thinkers/met_248106_Terracotta_head_of_Dionysos.jpg` |
 | 8 (A) | 5.6 | Small marble statue of an athlete (3rd–2nd c. BCE) | Nude youth with missing limbs, contrapposto, clean warm grey backdrop; elegant | heritage-and-tradition, craftsmanship-and-quality, excellence-and-achievement | `greek/07_hellenistic/sculpture/met_250541_Small_marble_statue_of_an_athlete.jpg` |
@@ -3120,9 +3138,11 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 4.9 | Head of Aphrodite (Roman, c. 100-200 CE) | Marble head with knotted hair, symmetrical and serene | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/cma_108854_Head_of_Aphrodite.jpg` |
 | 9 (A) | 6.6 | Marble head of an athlete (ca. 138–192 CE, Roman) | Youthful head with curly hair crown in Polykleitan tradition, mounted on pedestal; very clean and bright | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg` |
 | 9 (A) | 5.4 | Marble statue of Aphrodite (1st–2nd c. CE, Roman) | Complete white standing Venus with dolphin support, light backdrop, well exposed and iconic pose | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_254697_Marble_statue_of_Aphrodite.jpg` |
 | 9 (A) | 6.3 | Statue of Dionysos leaning on a female figure ('Hope Dionysos') (27 BCE–68 CE, Roman) | Near-complete statue group with hunting boots and companion, strong composition and lighting; stand-out piece | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `greek/08_roman_greece/sculpture/met_255973_Statue_of_Dionysos_leaning_on_a_female_figure_Hope_Dionysos.jpg` |
+| 8.5 (A) | 5.7 | Head of Apollo (Roman Imperial) | Marble head with centre-parted waves, mounted on a stand | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/cma_540827_Head_of_Apollo.jpg` |
 | 8 (A) | 5.8 | Marble statue of a bearded Hercules (68–98 CE, Roman) | Full-length bearded hero with lion skin, island marble; clean three-quarter view on dark gradient | heritage-and-tradition, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_247001_Marble_statue_of_a_bearded_Hercules.jpg` |
 | 8 (A) | 5.6 | Marble head of Athena (ca. 27 BCE–68 CE, Roman, archaizing) | Archaizing smiling face with diadem; island marble, clean grey backdrop | **login-screen** · heritage-and-tradition, wisdom-and-learning, leadership-and-vision | `greek/08_roman_greece/sculpture/met_248642_Marble_head_of_Athena.jpg` |
 | 8 (A) | 5.9 | Marble head of Herakles (1st–2nd c. CE, Roman) | Heavily bearded heroic head with curls, warm grey backdrop; strong 3/4 view | **login-screen** · heritage-and-tradition, wisdom-and-learning, craftsmanship-and-quality | `greek/08_roman_greece/sculpture/met_250678_Marble_head_of_Herakles.jpg` |
@@ -3195,7 +3215,29 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 8 (A) | 6.0 | Western portico of the Parthenon (photograph, 1882) | Deep perspective down a colonnade in raking light | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/photograph/cma_157135_Western_portico_of_the_Parthenon.jpg` |
+| 8 (A) | 7.2 | The Parthenon (photograph, 1852) | Early photograph of the temple above fallen blocks | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/photograph/cma_164755_The_Parthenon.jpg` |
+| 7.5 (B) | 6.5 | View of the Acropolis (photograph, c. 1880s) | Sepia view of the rock and temple of Hephaistos | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/photograph/cma_439484_View_of_the_Acropolis.jpg` |
+| 7 (B) | 5.6 | Temple of Athena Nike (photograph, c. 1850s-60s) | Small Ionic temple on its bastion, mounted print | heritage-and-tradition, leadership-and-vision, trust-and-stability | `greek/09_reception/photograph/cma_452652_Temple_of_Athena_Nike.jpg` |
 | 6 (B) | 5.4 | Old bearded man and youth in Greek-style clothing (Pluschow) | Black-and-white studio photograph, elderly bearded man in himation embracing a boy with a wreath; dramatic contrast, vintage 1900s staging of classical antiquity | **login-screen** · heritage-and-tradition, wisdom-and-learning, excellence-and-achievement | `greek/09_reception/photograph/Pl_schow_Wilhelm_von_1852_1930_n_10706_Un_uomo_anziano_e_un_ragazzo_in_abiti_greci.jpg` |
+
+### greek/09_reception/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.5 | Aristotle after Raphael (etching by P. Fidanza) | Bearded three-quarter bust with intent gaze | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_bdze7h8v_Aristotle_after_Raphael.jpg` |
+| 9 (A) | 7.3 | Socrates, bust after Rubens (engraving by P. Pontius, 1638) | Powerful bearded head on a pedestal, deep cross-hatching | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/wc_grhdbdvm_Socrates_bust_after_Rubens.jpg` |
+| 9 (A) | 6.2 | Pythagoras after Raphael (engraving by D. Cunego, 1782) | Large bowed bearded head, fine line shading | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/09_reception/prints_drawings/wc_s2ws3e6e_Pythagoras_after_Raphael.jpg` |
+| 9 (A) | 6.5 | Socrates in profile after Raphael (engraving by D. Cunego, 1783) | Draped profile figure, fine clean line work | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/wc_tvce7yjd_Socrates_in_profile_after_Raphael.jpg` |
+| 8.5 (A) | 6.4 | Pythagoras after Raphael (etching by P. Fidanza) | Bowed head over a book, strong shadow | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_q4f8vd2p_Pythagoras_after_Raphael.jpg` |
+| 8.5 (A) | 7.4 | Diogenes after Raphael (line engraving) | Close bearded head in warm sepia | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/wc_stku9ep7_Diogenes_after_Raphael.jpg` |
+| 8 (A) | 6.1 | Archimedes after Raphael (line engraving) | Bowed head seen from above, absorbed in work | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_h26kg8t7_Archimedes_after_Raphael.jpg` |
+| 8 (A) | 6.1 | Pythagoras, bust (line engraving by B. Bartoccini) | Frontal bearded bust, crisp and light | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/09_reception/prints_drawings/wc_jsgfwpus_Pythagoras_bust.jpg` |
+| 8 (A) | 7.2 | Aristotle in profile after Rubens (line engraving) | Profile relief head lettered 'Aristoteles' | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_p6wzvgfh_Aristotle_in_profile_after_Rubens.jpg` |
+| 8 (A) | 6.1 | Aristotle (stipple engraving by A. Tardieu) | Frontal bust in a soft oval, much white space | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_uqcwrgu6_Aristotle.jpg` |
+| 7.5 (B) | 9.3 | Diogenes holding a lantern (engraving, 1750-69) | Half-length figure in an oval with lantern | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/met_650907_Diogenes_holding_a_lantern.jpg` |
+| 7.5 (B) | 6.1 | Twenty portraits of ancient thinkers (engraving by J.W. Cook) | Grid of small busts, usable as a gallery sheet | **login-screen** · heritage-and-tradition, wisdom-and-learning | `greek/09_reception/prints_drawings/wc_nc3yfrtm_Twenty_portraits_of_ancient_thinkers.jpg` |
+| 7.5 (B) | 6.0 | Socrates, outline bust (line engraving) | Clean outline bust of a bearded man, lettered 'Socrate' | **login-screen** · heritage-and-tradition, wisdom-and-learning, integrity-and-ethics | `greek/09_reception/prints_drawings/wc_wwr33xdq_Socrates_outline_bust.jpg` |
 
 ### greek/09_reception/print
 
@@ -3218,6 +3260,14 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 3 (C) | 5.4 | Magazine page with photo of costumed Greek-style scene (1893) | Text-heavy German magazine page with a small halftone photo of figures in Greek dress beside a fountain; low visual appeal as an asset | heritage-and-tradition | `greek/09_reception/print-page/Pietsch_Ludwig_1824_1911_Kunst_und_Photographie_Velhagen_Klasings_Monatshefte_1893_94_p_39.jpg` |
+
+### greek/09_reception/prints_drawings
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.7 | The School of Athens (engraving after Raphael) | Vaulted hall filled with philosophers around Plato and Aristotle | **login-screen** · heritage-and-tradition, wisdom-and-learning, dialogue-and-collaboration | `greek/09_reception/prints_drawings/wc_ap97ub7z_The_School_of_Athens.jpg` |
+| 7 (B) | 7.7 | Plato discussing philosophy in the garden of the Academy (etching) | Tall scene of figures gathered under trees | **login-screen** · heritage-and-tradition, wisdom-and-learning, dialogue-and-collaboration | `greek/09_reception/prints_drawings/wc_cftvurbw_Plato_discussing_philosophy_in_the_garden_of_the.jpg` |
+| 7 (B) | 7.0 | Plato and his disciples at Cape Sounion (engraving, 1817) | Temple on a headland over the sea, dramatic sky | **login-screen** · heritage-and-tradition, wisdom-and-learning, innovation-and-curiosity | `greek/09_reception/prints_drawings/wc_kj9t256w_Plato_and_his_disciples_at_Cape_Sounion.jpg` |
 
 ### greek/09_reception/quotation
 
