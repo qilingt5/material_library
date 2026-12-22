@@ -9,6 +9,7 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, later
  ("laboratory","Laboratory","Scientists and their apparatus."),
  ("library","Library","Writers and poets."),
  ("concert-hall","Concert hall","Composers and musicians."),
+ ("street-scene","Street scene","Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion."),
  ("painted-world","Painted world","Paintings, prints and drawings to step into."),
  ("wilderness","Wilderness","Plants, landscapes and animals.")]
 ROLES=["character","creature","backdrop","prop","hazard"]

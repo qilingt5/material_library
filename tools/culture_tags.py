@@ -224,6 +224,22 @@ def culture(f):
         if a["score"]>=7 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan); not a portrait")
         if has(tg,r"museum-label"): note.append("card, caption or archival border is part of the image: crop before use")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
+    elif dom=="hiphop":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: grassroots creativity and later influence")
+        add("creativity-and-arts")
+        if cat=="street-art": add("freedom-and-ambition"); add("dialogue-and-collaboration")
+        elif cat=="sound-and-gear": add("innovation-and-curiosity"); add("craftsmanship-and-quality")
+        elif cat=="flyers-and-posters": add("teamwork-and-community"); add("craftsmanship-and-quality")
+        else: add("transformation-and-change"); add("heritage-and-tradition")
+        if has(T,r"battle|contest|showdown"): add("excellence-and-achievement")
+        if has(T,r"party|jam|community|dancers|family"): add("teamwork-and-community")
+        if cat=="street-art":
+            if a["score"]>=8 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan)")
+            note.append("the painted artwork may be under its artist's copyright: the photograph's rights statement does not cover it, so clear it before commercial use")
+        else: note.append("names or shows a real artist, designer or brand: check publicity and trademark rights before promotional use")
+        if has(tg,r"sensitive-content"): note.append("includes a prop weapon: review before external or employee-facing use")
+        if has(tg,r"people"): note.append("shows members of the public, including children: review before use")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
     else: hist=None
     # nature
     if dom in("plants","animals"):

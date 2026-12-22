@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2101 annotated images** · mean score 7.22 · tiers A/B/C = 837/1071/193
+**2189 annotated images** · mean score 7.24 · tiers A/B/C = 874/1122/193
 
 ## Classification summary
 
@@ -276,6 +276,13 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 09_reception | print-page | 1 | 3.0 |
 | greek | 09_reception | quotation | 1 | 3.0 |
 | greek | off-topic | — | 1 | 3.0 |
+| hiphop | fashion | artifact-photograph | 1 | 8.0 |
+| hiphop | fashion | costume-photograph | 9 | 7.5 |
+| hiphop | flyers-and-posters | flyer | 19 | 7.5 |
+| hiphop | flyers-and-posters | poster | 2 | 8.0 |
+| hiphop | sound-and-gear | artifact-photograph | 19 | 7.6 |
+| hiphop | street-art | graffiti-photograph | 12 | 7.5 |
+| hiphop | street-art | mural-photograph | 26 | 7.6 |
 | legal | allegory-of-justice | drawing | 9 | 6.6 |
 | legal | allegory-of-justice | medal | 1 | 6.5 |
 | legal | allegory-of-justice | object | 2 | 7.2 |
@@ -3224,6 +3231,141 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 3 (C) | 6.7 | Living statue performer holding a rose, Annecy | Street performer in silver make-up and hat holding a red rose; not a plant or animal asset, unrelated to library themes | heritage-and-tradition | `plants/flowers/Homme_statue_214.jpg` |
+
+## hiphop / fashion
+
+
+### hiphop/fashion/artifact-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.2 | Flavor Flav's clock necklace | Large clock on a white cord against black | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398752255_0_flavor_flav_s_clock_necklace.jpg` |
+
+### hiphop/fashion/costume-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 1.9 | MC Hammer's video outfit | Bright blue suit with dropped-crotch trousers | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398744126_0_mc_hammer_s_video_outfit.jpg` |
+| 8 (A) | 3.6 | Slick Rick's hat and eyepatch | Blue derby and eyepatch on a form | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398748833_0_slick_rick_s_hat_and_eyepatch.jpg` |
+| 8 (A) | 3.6 | Alicia Keys album-cover hat | Wide green hat on a grey head form | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398749850_0_alicia_keys_album_cover_hat.jpg` |
+| 8 (A) | 2.1 | Kurtis Blow's leather jacket | Black and red jacket on black ground | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398750083_0_kurtis_blow_s_leather_jacket.jpg` |
+| 7.5 (B) | 2.1 | Dapper Dan leather suit for Rakim | Dark brown leather jacket and trousers on black | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_83611343_1664883623306_1_dapper_dan_leather_suit_for_rakim.jpg` |
+| 7.5 (B) | 4.3 | S1W uniform beret | Red beret, close view | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398744985_0_s1w_uniform_beret.jpg` |
+| 7 (B) | 3.0 | Andre 3000's white wig | Fluffy white wig on a form | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398750748_1_andre_3000_s_white_wig.jpg` |
+| 7 (B) | 2.9 | Michael Holman's lettered sweatshirt | Black cut-off sweatshirt reading MIKE | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_98738600_1643398751059_1_michael_holman_s_lettered_sweatshirt.jpg` |
+| 6.5 (B) | 3.6 | S1W uniform on a mannequin | Full dark uniform with red beret and a prop weapon | creativity-and-arts, transformation-and-change, heritage-and-tradition | `hiphop/fashion/si_83611343_1664883616635_1_s1w_uniform_on_a_mannequin.jpg` |
+
+## hiphop / flyers-and-posters
+
+
+### hiphop/flyers-and-posters/flyer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.4 | Buddy Esquire Ecstasy Garage Disco flyer | Deco-patterned black and white lettering | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752594_0_buddy_esquire_ecstasy_garage_disco_flyer.jpg` |
+| 8.5 (A) | 7.6 | Krush Groove Christmas Party flyer | Black, yellow and white concert bill | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752629_0_krush_groove_christmas_party_flyer.jpg` |
+| 8 (A) | 6.1 | T-Connection flyer featuring Afrika Bambaataa | Black lettering on yellow stock | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_43186375_1669043199438_0_t_connection_flyer_featuring_afrika_bambaataa.jpg` |
+| 8 (A) | 6.1 | The Final Count Down battle flyer | Versus layout on yellow stock | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752601_0_the_final_count_down_battle_flyer.jpg` |
+| 8 (A) | 6.1 | Funky Four Plus One More flyer | Hand-lettered black and white party flyer with car drawing | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752608_0_funky_four_plus_one_more_flyer.jpg` |
+| 8 (A) | 6.1 | Fab 5 Freddy's Amphitheatre Jam flyer | Hand-drawn bandshell and marker lettering | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752609_0_fab_5_freddy_s_amphitheatre_jam_flyer.jpg` |
+| 8 (A) | 6.3 | 87 Def Jam Tour flyer | Crisp black and white tour bill | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752627_0_87_def_jam_tour_flyer.jpg` |
+| 7.5 (B) | 5.7 | Buddy Esquire rap battle flyer | Ornate block lettering on tan | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398748984_0_buddy_esquire_rap_battle_flyer.jpg` |
+| 7.5 (B) | 7.4 | Skate Fever speed skating contest flyer | Orange flyer with drawn skates | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752591_0_skate_fever_speed_skating_contest_flyer.jpg` |
+| 7.5 (B) | 6.1 | Chief Rocker Busy Bee birthday flyer | Flyer with cut-out figure and names | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752610_0_chief_rocker_busy_bee_birthday_flyer.jpg` |
+| 7.5 (B) | 6.3 | Dynasty Jam Boogie flyer | Hand-lettered yellow flyer | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752614_0_dynasty_jam_boogie_flyer.jpg` |
+| 7.5 (B) | 6.1 | Police Athletic League Hip Hop Showdown flyer | Dense black lettering with stars | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752615_0_police_athletic_league_hip_hop_showdown_flyer.jpg` |
+| 7.5 (B) | 6.1 | Beastie Boys and Fishbone flyer | Pink and purple concert flyer | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752626_0_beastie_boys_and_fishbone_flyer.jpg` |
+| 7 (B) | 6.2 | Patricia Hearon birthday party flyer | Pink listing with many crews | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752596_0_patricia_hearon_birthday_party_flyer.jpg` |
+| 7 (B) | 6.1 | NY's Best in Concert flyer | Star-studded black and white listing | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752598_0_ny_s_best_in_concert_flyer.jpg` |
+| 7 (B) | 6.2 | Biggest Hip Hop Birthday Party flyer | Yellow listing with script headline | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752633_0_biggest_hip_hop_birthday_party_flyer.jpg` |
+| 6.5 (B) | 6.1 | T-Connection flyer featuring DJ Love Squigg | Dense hand lettering | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_43186375_1669043199437_0_t_connection_flyer_featuring_dj_love_squigg.jpg` |
+| 6.5 (B) | 6.4 | Black History Month Freebee Jam flyer | Fine-type grey flyer | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752618_0_black_history_month_freebee_jam_flyer.jpg` |
+| 6.5 (B) | 6.1 | Zulu Nation 13th anniversary flyer | Text-heavy grey flyer | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752631_0_zulu_nation_13th_anniversary_flyer.jpg` |
+
+### hiphop/flyers-and-posters/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.7 | Club Paradise rap session poster | Bold black type on yellow | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_98738600_1643398752415_0_club_paradise_rap_session_poster.jpg` |
+| 7.5 (B) | 6.7 | Rock and Rap freestyle poster | High-contrast silhouettes and bold type | creativity-and-arts, teamwork-and-community, craftsmanship-and-quality | `hiphop/flyers-and-posters/si_43186375_1669043196850_0_rock_and_rap_freestyle_poster.jpg` |
+
+## hiphop / sound-and-gear
+
+
+### hiphop/sound-and-gear/artifact-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.9 | J Dilla's MPC 3000 sampler | Drum pads and screen, sharp detail on black | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg` |
+| 9 (A) | 1.7 | Grandmaster Theodore's twin turntables | Two silver decks spot-lit on a wooden floor | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398750083_1_grandmaster_theodore_s_twin_turntables.jpg` |
+| 8.5 (A) | 7.2 | Public Enemy's boombox | Silver twin-speaker boombox, frontal | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398747284_0_public_enemy_s_boombox.jpg` |
+| 8.5 (A) | 5.4 | J Dilla's Minimoog Voyager | Wood-cased synthesizer with knobs and keys | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398748653_0_j_dilla_s_minimoog_voyager.jpg` |
+| 8.5 (A) | 6.0 | Radio Raheem's boombox from Do the Right Thing | Large black boombox cut out on white | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398749065_0_radio_raheem_s_boombox_from_do_the_right_thin.jpg` |
+| 8.5 (A) | 3.6 | Rakim's cordless microphone | Spot-lit microphone on a wooden floor | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398750659_0_rakim_s_cordless_microphone.jpg` |
+| 8 (A) | 4.8 | DJ setup turntable | Single silver turntable on grey, very clear | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746524_0_dj_setup_turntable.jpg` |
+| 8 (A) | 3.2 | DJ amplifier and crossover rack | Stacked silver and black units with meters on black | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746836_0_dj_amplifier_and_crossover_rack.jpg` |
+| 8 (A) | 7.7 | Clubman DJ mixer | Wood-sided mixer with sliders on grey | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398748621_0_clubman_dj_mixer.jpg` |
+| 7.5 (B) | 3.7 | Prince Paul's drum machine | Grey drum machine with pad row | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_20228681_1658220241664_0_prince_paul_s_drum_machine.jpg` |
+| 7.5 (B) | 5.5 | Disco ball from 1520 Sedgwick Avenue | Mirror ball on pale ground | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_32960442_1688632972849_1_disco_ball_from_1520_sedgwick_avenue.jpg` |
+| 7.5 (B) | 4.4 | Altec horn loudspeaker cabinet | Large worn speaker with painted logo | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746526_0_altec_horn_loudspeaker_cabinet.jpg` |
+| 7 (B) | 2.2 | Pair of red horn speakers | Two red horns on black | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746518_0_pair_of_red_horn_speakers.jpg` |
+| 7 (B) | 4.1 | Phase Linear power amplifier | Silver amplifier with two meters | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746520_0_phase_linear_power_amplifier.jpg` |
+| 6.5 (B) | 2.1 | Pair of tweeter box speakers | Two tweeter arrays on black | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746512_0_pair_of_tweeter_box_speakers.jpg` |
+| 6.5 (B) | 2.1 | Folded horn speaker cabinet | Black horn cabinet, frontal | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746527_0_folded_horn_speaker_cabinet.jpg` |
+| 6.5 (B) | 2.2 | Video Music Box microphone flag | Small lettered cube on white | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398750085_0_video_music_box_microphone_flag.jpg` |
+| 6 (B) | 3.6 | Tweeter array | Strip of tweeters on grey | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746514_0_tweeter_array.jpg` |
+| 6 (B) | 1.2 | Subwoofer cabinet | Plain black bass cabinet | creativity-and-arts, innovation-and-curiosity, craftsmanship-and-quality | `hiphop/sound-and-gear/si_98738600_1643398746838_1_subwoofer_cabinet.jpg` |
+
+## hiphop / street-art
+
+
+### hiphop/street-art/graffiti-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.5 | Cartoon characters on a painted ruin wall | Dense characters and lettering with striped shadows | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702672_cartoon_characters_on_a_painted_ruin_wall.jpg` |
+| 8.5 (A) | 7.4 | Lettering and monster-face wall, Wynwood | Wildstyle lettering around a blue cartoon face | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020721152_lettering_and_monster_face_wall_wynwood.jpg` |
+| 8 (A) | 7.4 | Graffiti bath house ruin | Open pergola frame and painted walls and floor, deep blue sky | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702653_graffiti_bath_house_ruin.jpg` |
+| 8 (A) | 6.2 | ONCE lettering on a desert shed | Big green block lettering on a small building under open sky | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702703_once_lettering_on_a_desert_shed.jpg` |
+| 8 (A) | 7.5 | Black and white character faces mural | Cartoon heads and tags beside a parking bay | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020721145_black_and_white_character_faces_mural.jpg` |
+| 7.5 (B) | 7.1 | Graffiti-covered house on a street corner | Colourful pieces along the ground floor under blue sky | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018700366_graffiti_covered_house_on_a_street_corner.jpg` |
+| 7.5 (B) | 7.4 | Painted empty pool bowl with cartoon figures | Red and white swirls with character stickers in a disused pool | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702670_painted_empty_pool_bowl_with_cartoon_figures.jpg` |
+| 7 (B) | 7.5 | Graffiti-covered pool in open desert | Painted basin in the foreground with a wide horizon | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702652_graffiti_covered_pool_in_open_desert.jpg` |
+| 7 (B) | 7.0 | Tagged railway caboose | Rusty parked caboose carrying throw-ups and tags | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2019689008_tagged_railway_caboose.jpg` |
+| 7 (B) | 7.2 | Painted boulder known as the Rock | Boulder covered in layered tags and lettering | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021756700_painted_boulder_known_as_the_rock.jpg` |
+| 6.5 (B) | 7.0 | Kindness message painted over graffiti | Ornate old facade with a painted message on the wall above | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021757323_kindness_message_painted_over_graffiti.jpg` |
+| 6.5 (B) | 7.5 | Tagged freight cars in the desert | Small distant rail cars with lettering across scrubland | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023696952_tagged_freight_cars_in_the_desert.jpg` |
+
+### hiphop/street-art/mural-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.4 | Twin geometric portrait murals, Wynwood | Two vivid faces with feather and flower headdresses | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg` |
+| 9 (A) | 5.8 | Geometric portrait of a girl, Wynwood | Brilliant colour-block faces, very sharp | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720711_geometric_portrait_of_a_girl_wynwood.jpg` |
+| 8.5 (A) | 6.9 | Row of line-drawn women on a red wall | Repeating portraits receding in strong perspective | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021756813_row_of_line_drawn_women_on_a_red_wall.jpg` |
+| 8 (A) | 7.4 | Pedestrians passing a graffiti portrait mural | Bold face mural with tags; family walking along the pavement | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018697961_pedestrians_passing_a_graffiti_portrait_mural.jpg` |
+| 8 (A) | 6.3 | Alien and UFO wall painting | Close colourful wall with creature and saucer | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2018702673_alien_and_ufo_wall_painting.jpg` |
+| 8 (A) | 7.0 | Lush multicolour eyes mural, Wynwood | Faces and plants in saturated colour | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720712_lush_multicolour_eyes_mural_wynwood.jpg` |
+| 8 (A) | 7.3 | Comic-style portrait mural, Wynwood | Stylised face with red and blue on a corner wall | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720716_comic_style_portrait_mural_wynwood.jpg` |
+| 8 (A) | 5.0 | Dancing figures mural, Rapid City Art Alley | Outlined coloured dancers on black brick | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021757358_dancing_figures_mural_rapid_city_art_alley.jpg` |
+| 8 (A) | 6.7 | Portrait and skyline mural, Rapid City Art Alley | Large painted woman's face and city skyline above snow | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021757484_portrait_and_skyline_mural_rapid_city_art_all.jpg` |
+| 8 (A) | 6.9 | Tiger and flowers mural, Pocatello | Tiger head, flowers and figures across a wall | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023697560_tiger_and_flowers_mural_pocatello.jpg` |
+| 7.5 (B) | 7.5 | Fully painted building on a street corner | Three-storey facade wrapped in monochrome and green forms | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2019691369_fully_painted_building_on_a_street_corner.jpg` |
+| 7.5 (B) | 6.7 | Flower-crowned portrait mural, Wynwood | Bright folk-style portrait with tropical leaves | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720699_flower_crowned_portrait_mural_wynwood.jpg` |
+| 7.5 (B) | 5.9 | Mural with children and rusted steel figure | Painted children around a metal sculpture on a black wall | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720713_mural_with_children_and_rusted_steel_figure.jpg` |
+| 7.5 (B) | 5.4 | Cartoon creature mural, Wynwood | Bright bubbly characters on a pink wall | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720715_cartoon_creature_mural_wynwood.jpg` |
+| 7.5 (B) | 5.1 | Fantasy figure mural, Wynwood | Sculptural green and pink characters against swirls | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720717_fantasy_figure_mural_wynwood.jpg` |
+| 7.5 (B) | 7.0 | This Too Shall Pass lettering wall | Stark white lettering on a black building | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020721147_this_too_shall_pass_lettering_wall.jpg` |
+| 7.5 (B) | 6.8 | Giant cartoon creatures on a Miami building | Pastel monsters filling a whole facade | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020721148_giant_cartoon_creatures_on_a_miami_building.jpg` |
+| 7.5 (B) | 6.5 | Elephant and bus depot mural, Pocatello | Busy layered wall around a red door | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023697557_elephant_and_bus_depot_mural_pocatello.jpg` |
+| 7.5 (B) | 6.5 | Urban art wall with cafe sign, Pocatello | Dense collage mural with tiger and lettering | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023697559_urban_art_wall_with_cafe_sign_pocatello.jpg` |
+| 7 (B) | 7.5 | A Beautiful Moment Happened Here mural | Long wall of painted storefronts | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2019688683_a_beautiful_moment_happened_here_mural.jpg` |
+| 7 (B) | 6.8 | Mural of three performers clasping hands | Painted portrait of three men before a flag | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720714_mural_of_three_performers_clasping_hands.jpg` |
+| 7 (B) | 7.4 | Painted aeroplane in Wynwood | Small aircraft covered in multicolour artwork among palms | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020720719_painted_aeroplane_in_wynwood.jpg` |
+| 7 (B) | 6.3 | Comic-panel wall mural | Pop-art grid of comic faces; wide thin composition | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2020721150_comic_panel_wall_mural.jpg` |
+| 7 (B) | 7.3 | Painted shipping container at Tin Can Alley | Tilted striped container above a yard | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2021755525_painted_shipping_container_at_tin_can_alley.jpg` |
+| 7 (B) | 5.8 | Painted utility box with rabbit character | Small orange box art in raking light | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023697561_painted_utility_box_with_rabbit_character.jpg` |
+| 6.5 (B) | 7.4 | Bird and music mural, Pocatello | Tall wall with a bird playing guitar | creativity-and-arts, freedom-and-ambition, dialogue-and-collaboration | `hiphop/street-art/loc_2023697558_bird_and_music_mural_pocatello.jpg` |
 
 ## legal / allegory-of-justice
 
