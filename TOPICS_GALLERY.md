@@ -1,6 +1,6 @@
 # Conflict, mathematics, hip-hop and legal image sets
 
-**409 images**, all from keyless open sources: The Met Open Access (CC0), Smithsonian Open Access (CC0) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
+**472 images**, all from keyless open sources: The Met Open Access (CC0), Smithsonian Open Access (CC0) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
 
 Use notes:
 - **Conflict** images map to risk-awareness and resilience (crisis-simulation training, scenario planning, change-management sequences), not to celebration. Graphic casualty subjects are tagged `sensitive-content`; review them before any employee-facing use.
@@ -341,59 +341,117 @@ Tiers A/B/C = 10/74/3; mean score 6.9.
 | [`met_359981_Garden_of_Mathematical_Scienc`](assets/mathematics/history-of-mathematics/met_359981_Garden_of_Mathematical_Sciences.jpg) | Garden of Mathematical Sciences (17th century) | 17th century | 7.5 | print |
 | [`met_322022_Cuneiform_tablet_fragment_of_`](assets/mathematics/history-of-mathematics/met_322022_Cuneiform_tablet_fragment_of_a_mathemati.jpg) | Cuneiform Tablet: Fragment of a Mathematical Problem Text | ca. late 1st millennium BCE | 7 | object |
 
-## Hip-hop culture (88)
+## Hip-hop culture (151)
 
-Tiers A/B/C = 37/51/0; mean score 7.6.
+Tiers A/B/C = 68/83/0; mean score 7.6.
 
 | Theme | Images | Mean score | Best image |
 |---|---|---|---|
-| Graffiti and murals | 38 | 7.6 | [`loc_2020720710_twin_geometric_portrait_m`](assets/hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg) (9) |
-| DJ, production and sound gear | 19 | 7.6 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) (9) |
+| Graffiti and murals | 85 | 7.7 | [`loc_2020720621_red_and_teal_mirrored_fac`](assets/hiphop/street-art/loc_2020720621_red_and_teal_mirrored_faces_mural.jpg) (9) |
+| Skate, basketball and night streets | 5 | 7.8 | [`si_98738600_1643398745042_0_signed_spald`](assets/hiphop/street-life/si_98738600_1643398745042_0_signed_spalding_basketball.jpg) (8) |
+| DJ, production and sound gear | 21 | 7.6 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) (9) |
 | Event flyers and posters | 21 | 7.5 | [`si_98738600_1643398752594_0_buddy_esquir`](assets/hiphop/flyers-and-posters/si_98738600_1643398752594_0_buddy_esquire_ecstasy_garage_disco_flyer.jpg) (8.5) |
-| Fashion | 10 | 7.5 | [`si_98738600_1643398752255_0_flavor_flav_`](assets/hiphop/fashion/si_98738600_1643398752255_0_flavor_flav_s_clock_necklace.jpg) (8) |
+| Fashion | 19 | 7.7 | [`si_04146812_1774604162803_0_red_and_whit`](assets/hiphop/fashion/si_04146812_1774604162803_0_red_and_white_high_top_sneakers.jpg) (8.5) |
 
 ### Graffiti and murals
 
 | File | Subject | Date | Score | Form |
 |---|---|---|---|---|
 | [`loc_2018697961_pedestrians_passing_a_gra`](assets/hiphop/street-art/loc_2018697961_pedestrians_passing_a_graffiti_portrait_mural.jpg) | Pedestrians passing a graffiti portrait mural | 2015-04-18 | 8 | mural-photograph |
+| [`loc_2018663059_figure_in_red_glasses_mur`](assets/hiphop/street-art/loc_2018663059_figure_in_red_glasses_mural.jpg) | Figure in red glasses mural | 2018-03-14 | 8.5 | mural-photograph |
+| [`loc_2018663084_sunset_portrait_mural_on_`](assets/hiphop/street-art/loc_2018663084_sunset_portrait_mural_on_a_warehouse.jpg) | Sunset portrait mural on a warehouse | 2018-03-15 | 8.5 | mural-photograph |
 | [`loc_2018702672_cartoon_characters_on_a_p`](assets/hiphop/street-art/loc_2018702672_cartoon_characters_on_a_painted_ruin_wall.jpg) | Cartoon characters on a painted ruin wall | 2018-12-02 | 8.5 | graffiti-photograph |
+| [`loc_2018702651_graffiti_pool_and_ruin.jp`](assets/hiphop/street-art/loc_2018702651_graffiti_pool_and_ruin.jpg) | Graffiti pool and ruin | 2018-12-02 | 8 | graffiti-photograph |
 | [`loc_2018702653_graffiti_bath_house_ruin.`](assets/hiphop/street-art/loc_2018702653_graffiti_bath_house_ruin.jpg) | Graffiti bath house ruin | 2018-12-02 | 8 | graffiti-photograph |
 | [`loc_2018702673_alien_and_ufo_wall_painti`](assets/hiphop/street-art/loc_2018702673_alien_and_ufo_wall_painting.jpg) | Alien and UFO wall painting | 2018-12-02 | 8 | mural-photograph |
 | [`loc_2018702703_once_lettering_on_a_deser`](assets/hiphop/street-art/loc_2018702703_once_lettering_on_a_desert_shed.jpg) | ONCE lettering on a desert shed | 2018-11-27 | 8 | graffiti-photograph |
+| [`loc_2018663087_surreal_frog_costume_mura`](assets/hiphop/street-art/loc_2018663087_surreal_frog_costume_mural.jpg) | Surreal frog-costume mural | 2018-03-15 | 7.5 | mural-photograph |
+| [`loc_2018663088_surreal_rabbit_and_coyote`](assets/hiphop/street-art/loc_2018663088_surreal_rabbit_and_coyote_mural.jpg) | Surreal rabbit and coyote mural | 2018-03-15 | 7.5 | mural-photograph |
+| [`loc_2018663089_surreal_hummingbird_and_c`](assets/hiphop/street-art/loc_2018663089_surreal_hummingbird_and_cactus_mural.jpg) | Surreal hummingbird and cactus mural | 2018-03-15 | 7.5 | mural-photograph |
 | [`loc_2018700366_graffiti_covered_house_on`](assets/hiphop/street-art/loc_2018700366_graffiti_covered_house_on_a_street_corner.jpg) | Graffiti-covered house on a street corner | 2018-07-21 | 7.5 | graffiti-photograph |
+| [`loc_2018702648_painted_silo_with_skeleto`](assets/hiphop/street-art/loc_2018702648_painted_silo_with_skeleton_character.jpg) | Painted silo with skeleton character | 2018-12-02 | 7.5 | graffiti-photograph |
+| [`loc_2018702650_painted_silo_with_block_l`](assets/hiphop/street-art/loc_2018702650_painted_silo_with_block_lettering.jpg) | Painted silo with block lettering | 2018-12-02 | 7.5 | graffiti-photograph |
 | [`loc_2018702670_painted_empty_pool_bowl_w`](assets/hiphop/street-art/loc_2018702670_painted_empty_pool_bowl_with_cartoon_figures.jpg) | Painted empty pool bowl with cartoon figures | 2018-12-02 | 7.5 | graffiti-photograph |
+| [`loc_2018699249_grey_realist_face_mural.j`](assets/hiphop/street-art/loc_2018699249_grey_realist_face_mural.jpg) | Grey realist face mural | 2018-06-07 | 7 | mural-photograph |
+| [`loc_2018700095_wildstyle_pieces_on_a_par`](assets/hiphop/street-art/loc_2018700095_wildstyle_pieces_on_a_park_building.jpg) | Wildstyle pieces on a park building | 2018-07-16 | 7 | graffiti-photograph |
 | [`loc_2018702652_graffiti_covered_pool_in_`](assets/hiphop/street-art/loc_2018702652_graffiti_covered_pool_in_open_desert.jpg) | Graffiti-covered pool in open desert | 2018-12-02 | 7 | graffiti-photograph |
+| [`loc_2018702654_painted_silo_with_figure.`](assets/hiphop/street-art/loc_2018702654_painted_silo_with_figure.jpg) | Painted silo with figure | 2018-12-02 | 7 | graffiti-photograph |
+| [`loc_2018703815_laughing_face_mural.jpg`](assets/hiphop/street-art/loc_2018703815_laughing_face_mural.jpg) | Laughing face mural | 2019-02-24 | 8 | mural-photograph |
+| [`loc_2018703816_red_hooded_character_mura`](assets/hiphop/street-art/loc_2018703816_red_hooded_character_mural.jpg) | Red-hooded character mural | 2019-02-24 | 8 | mural-photograph |
+| [`loc_2018703817_prismatic_boxer_mural.jpg`](assets/hiphop/street-art/loc_2018703817_prismatic_boxer_mural.jpg) | Prismatic boxer mural | 2019-02-24 | 8 | mural-photograph |
+| [`loc_2019689894_flower_painted_roller_shu`](assets/hiphop/street-art/loc_2019689894_flower_painted_roller_shutter.jpg) | Flower-painted roller shutter | 2019-05-02 | 8 | graffiti-photograph |
+| [`loc_2019689902_tagged_doorway_in_a_concr`](assets/hiphop/street-art/loc_2019689902_tagged_doorway_in_a_concrete_ruin.jpg) | Tagged doorway in a concrete ruin | 2019-04-27 | 8 | graffiti-photograph |
+| [`loc_2019689904_purple_and_teal_pieces_on`](assets/hiphop/street-art/loc_2019689904_purple_and_teal_pieces_on_a_ruin.jpg) | Purple and teal pieces on a ruin | 2019-04-27 | 8 | graffiti-photograph |
+| [`loc_2019690092_mosaic_style_goddess_mura`](assets/hiphop/street-art/loc_2019690092_mosaic_style_goddess_mural_on_a_mill.jpg) | Mosaic-style goddess mural on a mill | 2019-05-19 | 8 | mural-photograph |
+| [`loc_2020722576_graffiti_lined_autumn_roa`](assets/hiphop/street-art/loc_2020722576_graffiti_lined_autumn_road.jpg) | Graffiti-lined autumn road | 2019-11-03 | 8 | graffiti-photograph |
+| [`loc_2019688724_sparrows_on_a_wire_mural.`](assets/hiphop/street-art/loc_2019688724_sparrows_on_a_wire_mural.jpg) | Sparrows on a wire mural | 2019-03-12 | 7.5 | mural-photograph |
+| [`loc_2019689903_tagged_concrete_wall_in_w`](assets/hiphop/street-art/loc_2019689903_tagged_concrete_wall_in_woodland.jpg) | Tagged concrete wall in woodland | 2019-04-27 | 7.5 | graffiti-photograph |
 | [`loc_2019691369_fully_painted_building_on`](assets/hiphop/street-art/loc_2019691369_fully_painted_building_on_a_street_corner.jpg) | Fully painted building on a street corner | 2019-07-03 | 7.5 | mural-photograph |
 | [`loc_2019688683_a_beautiful_moment_happen`](assets/hiphop/street-art/loc_2019688683_a_beautiful_moment_happened_here_mural.jpg) | A Beautiful Moment Happened Here mural | 2019-03-11 | 7 | mural-photograph |
 | [`loc_2019689008_tagged_railway_caboose.jp`](assets/hiphop/street-art/loc_2019689008_tagged_railway_caboose.jpg) | Tagged railway caboose | 2019-03-28 | 7 | graffiti-photograph |
+| [`loc_2019690093_characters_on_a_brick_mil`](assets/hiphop/street-art/loc_2019690093_characters_on_a_brick_mill_wall.jpg) | Characters on a brick mill wall | 2019-05-19 | 7 | mural-photograph |
+| [`loc_2020724365_geometric_collage_on_a_sh`](assets/hiphop/street-art/loc_2020724365_geometric_collage_on_a_shop_wall.jpg) | Geometric collage on a shop wall | 2019-11-14 | 7 | mural-photograph |
+| [`loc_2020724376_portrait_mural_on_a_main_`](assets/hiphop/street-art/loc_2020724376_portrait_mural_on_a_main_street.jpg) | Portrait mural on a main street | 2019-11-11 | 7 | mural-photograph |
+| [`loc_2020724377_painted_townhouse_with_ta`](assets/hiphop/street-art/loc_2020724377_painted_townhouse_with_tall_figure.jpg) | Painted townhouse with tall figure | 2019-11-11 | 7 | mural-photograph |
+| [`loc_2020720621_red_and_teal_mirrored_fac`](assets/hiphop/street-art/loc_2020720621_red_and_teal_mirrored_faces_mural.jpg) | Red and teal mirrored faces mural | 2020-01-18 | 9 | mural-photograph |
+| [`loc_2020720701_wall_of_painted_faces_in_`](assets/hiphop/street-art/loc_2020720701_wall_of_painted_faces_in_hats_and_shades.jpg) | Wall of painted faces in hats and shades | 2020-01-18 | 9 | mural-photograph |
 | [`loc_2020720710_twin_geometric_portrait_m`](assets/hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg) | Twin geometric portrait murals, Wynwood | 2020-01-18 | 9 | mural-photograph |
 | [`loc_2020720711_geometric_portrait_of_a_g`](assets/hiphop/street-art/loc_2020720711_geometric_portrait_of_a_girl_wynwood.jpg) | Geometric portrait of a girl, Wynwood | 2020-01-18 | 9 | mural-photograph |
+| [`loc_2020720704_pink_lettering_and_charac`](assets/hiphop/street-art/loc_2020720704_pink_lettering_and_character_wall.jpg) | Pink lettering and character wall | 2020-01-18 | 8.5 | graffiti-photograph |
 | [`loc_2020721152_lettering_and_monster_fac`](assets/hiphop/street-art/loc_2020721152_lettering_and_monster_face_wall_wynwood.jpg) | Lettering and monster-face wall, Wynwood | 2020-01-18 | 8.5 | graffiti-photograph |
 | [`loc_2020720712_lush_multicolour_eyes_mur`](assets/hiphop/street-art/loc_2020720712_lush_multicolour_eyes_mural_wynwood.jpg) | Lush multicolour eyes mural, Wynwood | 2020-01-18 | 8 | mural-photograph |
 | [`loc_2020720716_comic_style_portrait_mura`](assets/hiphop/street-art/loc_2020720716_comic_style_portrait_mural_wynwood.jpg) | Comic-style portrait mural, Wynwood | 2020-01-18 | 8 | mural-photograph |
 | [`loc_2020721145_black_and_white_character`](assets/hiphop/street-art/loc_2020721145_black_and_white_character_faces_mural.jpg) | Black and white character faces mural | 2020-01-18 | 8 | graffiti-photograph |
+| [`loc_2020722099_trumpeter_mural.jpg`](assets/hiphop/street-art/loc_2020722099_trumpeter_mural.jpg) | Trumpeter mural | 2020-07-06 | 8 | mural-photograph |
+| [`loc_2020720694_giant_instant_camera_mura`](assets/hiphop/street-art/loc_2020720694_giant_instant_camera_mural.jpg) | Giant instant camera mural | 2020-01-18 | 7.5 | mural-photograph |
+| [`loc_2020720698_all_we_need_is_amor_mural`](assets/hiphop/street-art/loc_2020720698_all_we_need_is_amor_mural.jpg) | All we need is amor mural | 2020-01-18 | 7.5 | mural-photograph |
 | [`loc_2020720699_flower_crowned_portrait_m`](assets/hiphop/street-art/loc_2020720699_flower_crowned_portrait_mural_wynwood.jpg) | Flower-crowned portrait mural, Wynwood | 2020-01-18 | 7.5 | mural-photograph |
+| [`loc_2020720700_wildstyle_portraits_wall_`](assets/hiphop/street-art/loc_2020720700_wildstyle_portraits_wall_miami.jpg) | Wildstyle portraits wall, Miami | 2020-01-18 | 7.5 | graffiti-photograph |
 | [`loc_2020720713_mural_with_children_and_r`](assets/hiphop/street-art/loc_2020720713_mural_with_children_and_rusted_steel_figure.jpg) | Mural with children and rusted steel figure | 2020-01-18 | 7.5 | mural-photograph |
 | [`loc_2020720715_cartoon_creature_mural_wy`](assets/hiphop/street-art/loc_2020720715_cartoon_creature_mural_wynwood.jpg) | Cartoon creature mural, Wynwood | 2020-01-18 | 7.5 | mural-photograph |
 | [`loc_2020720717_fantasy_figure_mural_wynw`](assets/hiphop/street-art/loc_2020720717_fantasy_figure_mural_wynwood.jpg) | Fantasy figure mural, Wynwood | 2020-01-18 | 7.5 | mural-photograph |
 | [`loc_2020721147_this_too_shall_pass_lette`](assets/hiphop/street-art/loc_2020721147_this_too_shall_pass_lettering_wall.jpg) | This Too Shall Pass lettering wall | 2020-01-18 | 7.5 | mural-photograph |
 | [`loc_2020721148_giant_cartoon_creatures_o`](assets/hiphop/street-art/loc_2020721148_giant_cartoon_creatures_on_a_miami_building.jpg) | Giant cartoon creatures on a Miami building | 2020-01-18 | 7.5 | mural-photograph |
+| [`loc_2020721153_cartoon_youth_with_dreadl`](assets/hiphop/street-art/loc_2020721153_cartoon_youth_with_dreadlocks_mural.jpg) | Cartoon youth with dreadlocks mural | 2020-01-18 | 7.5 | mural-photograph |
+| [`loc_2020722100_long_pop_collage_graffiti`](assets/hiphop/street-art/loc_2020722100_long_pop_collage_graffiti_wall.jpg) | Long pop collage graffiti wall | 2020-07-06 | 7.5 | graffiti-photograph |
+| [`loc_2020720696_long_black_and_white_figu`](assets/hiphop/street-art/loc_2020720696_long_black_and_white_figure_mural_with_wildst.jpg) | Long black and white figure mural with wildstyle | 2020-01-18 | 7 | mural-photograph |
 | [`loc_2020720714_mural_of_three_performers`](assets/hiphop/street-art/loc_2020720714_mural_of_three_performers_clasping_hands.jpg) | Mural of three performers clasping hands | 2020-01-18 | 7 | mural-photograph |
 | [`loc_2020720719_painted_aeroplane_in_wynw`](assets/hiphop/street-art/loc_2020720719_painted_aeroplane_in_wynwood.jpg) | Painted aeroplane in Wynwood | 2020-01-18 | 7 | mural-photograph |
 | [`loc_2020721150_comic_panel_wall_mural.jp`](assets/hiphop/street-art/loc_2020721150_comic_panel_wall_mural.jpg) | Comic-panel wall mural | 2020-01-18 | 7 | mural-photograph |
+| [`loc_2020722113_seated_monument_figure_mu`](assets/hiphop/street-art/loc_2020722113_seated_monument_figure_mural_with_stripes.jpg) | Seated monument figure mural with stripes | 2020-07-06 | 7 | mural-photograph |
+| [`loc_2021755536_love_lettering_storefront`](assets/hiphop/street-art/loc_2021755536_love_lettering_storefront.jpg) | Love lettering storefront | 2021 | 8.5 | mural-photograph |
+| [`loc_2021755537_monochrome_figures_on_a_b`](assets/hiphop/street-art/loc_2021755537_monochrome_figures_on_a_blue_house.jpg) | Monochrome figures on a blue house | 2021 | 8.5 | mural-photograph |
+| [`loc_2021755754_love_that_lettering_mural`](assets/hiphop/street-art/loc_2021755754_love_that_lettering_mural.jpg) | Love That lettering mural | 2021 | 8.5 | mural-photograph |
 | [`loc_2021756813_row_of_line_drawn_women_o`](assets/hiphop/street-art/loc_2021756813_row_of_line_drawn_women_on_a_red_wall.jpg) | Row of line-drawn women on a red wall | 2021 | 8.5 | mural-photograph |
+| [`loc_2020743307_portrait_mural_on_a_gable`](assets/hiphop/street-art/loc_2020743307_portrait_mural_on_a_gabled_wall.jpg) | Portrait mural on a gabled wall | 2021-01-04 | 8 | mural-photograph |
+| [`loc_2021756409_geometric_birds_mural_on_`](assets/hiphop/street-art/loc_2021756409_geometric_birds_mural_on_a_gable.jpg) | Geometric birds mural on a gable | 2021 | 8 | mural-photograph |
+| [`loc_2021757282_harlequin_diamond_alley_w`](assets/hiphop/street-art/loc_2021757282_harlequin_diamond_alley_wall.jpg) | Harlequin diamond alley wall | 2021 | 8 | mural-photograph |
 | [`loc_2021757358_dancing_figures_mural_rap`](assets/hiphop/street-art/loc_2021757358_dancing_figures_mural_rapid_city_art_alley.jpg) | Dancing figures mural, Rapid City Art Alley | 2021 | 8 | mural-photograph |
 | [`loc_2021757484_portrait_and_skyline_mura`](assets/hiphop/street-art/loc_2021757484_portrait_and_skyline_mural_rapid_city_art_all.jpg) | Portrait and skyline mural, Rapid City Art Alley | 2021 | 8 | mural-photograph |
+| [`loc_2021755453_land_back_mural_storefron`](assets/hiphop/street-art/loc_2021755453_land_back_mural_storefront.jpg) | Land Back mural storefront | 2021 | 7.5 | mural-photograph |
+| [`loc_2021756412_cartoon_townhouse_facade.`](assets/hiphop/street-art/loc_2021756412_cartoon_townhouse_facade.jpg) | Cartoon townhouse facade | 2021 | 7.5 | mural-photograph |
+| [`loc_2021756540_butterfly_wings_mural.jpg`](assets/hiphop/street-art/loc_2021756540_butterfly_wings_mural.jpg) | Butterfly wings mural | 2021 | 7.5 | mural-photograph |
 | [`loc_2021755525_painted_shipping_containe`](assets/hiphop/street-art/loc_2021755525_painted_shipping_container_at_tin_can_alley.jpg) | Painted shipping container at Tin Can Alley | 2021 | 7 | mural-photograph |
 | [`loc_2021756700_painted_boulder_known_as_`](assets/hiphop/street-art/loc_2021756700_painted_boulder_known_as_the_rock.jpg) | Painted boulder known as the Rock | 2021 | 7 | graffiti-photograph |
+| [`loc_2021756879_dancing_legs_mural.jpg`](assets/hiphop/street-art/loc_2021756879_dancing_legs_mural.jpg) | Dancing legs mural | 2021 | 7 | mural-photograph |
 | [`loc_2021757323_kindness_message_painted_`](assets/hiphop/street-art/loc_2021757323_kindness_message_painted_over_graffiti.jpg) | Kindness message painted over graffiti | 2021 | 6.5 | graffiti-photograph |
 | [`loc_2023697560_tiger_and_flowers_mural_p`](assets/hiphop/street-art/loc_2023697560_tiger_and_flowers_mural_pocatello.jpg) | Tiger and flowers mural, Pocatello | 2022-08-22 | 8 | mural-photograph |
+| [`loc_2023697555_geometric_stripe_mural_on`](assets/hiphop/street-art/loc_2023697555_geometric_stripe_mural_on_timber_wall.jpg) | Geometric stripe mural on timber wall | 2022-08-22 | 7.5 | mural-photograph |
 | [`loc_2023697557_elephant_and_bus_depot_mu`](assets/hiphop/street-art/loc_2023697557_elephant_and_bus_depot_mural_pocatello.jpg) | Elephant and bus depot mural, Pocatello | 2022-08-22 | 7.5 | mural-photograph |
 | [`loc_2023697559_urban_art_wall_with_cafe_`](assets/hiphop/street-art/loc_2023697559_urban_art_wall_with_cafe_sign_pocatello.jpg) | Urban art wall with cafe sign, Pocatello | 2022-08-22 | 7.5 | mural-photograph |
 | [`loc_2023697561_painted_utility_box_with_`](assets/hiphop/street-art/loc_2023697561_painted_utility_box_with_rabbit_character.jpg) | Painted utility box with rabbit character | 2022-08-22 | 7 | mural-photograph |
 | [`loc_2023696952_tagged_freight_cars_in_th`](assets/hiphop/street-art/loc_2023696952_tagged_freight_cars_in_the_desert.jpg) | Tagged freight cars in the desert | 2022-01-19 | 6.5 | graffiti-photograph |
 | [`loc_2023697558_bird_and_music_mural_poca`](assets/hiphop/street-art/loc_2023697558_bird_and_music_mural_pocatello.jpg) | Bird and music mural, Pocatello | 2022-08-22 | 6.5 | mural-photograph |
+
+### Skate, basketball and night streets
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_98738600_1643398748822_1_red_white_an`](assets/hiphop/street-life/si_98738600_1643398748822_1_red_white_and_blue_aba_basketball.jpg) | Red, white and blue ABA basketball | ca. 1967 | 8 | artifact-photograph |
+| [`si_98738600_1643398745042_0_signed_spald`](assets/hiphop/street-life/si_98738600_1643398745042_0_signed_spalding_basketball.jpg) | Signed Spalding basketball | 1992 | 8 | artifact-photograph |
+| [`loc_2018700051_skateboard_mural_on_a_par`](assets/hiphop/street-life/loc_2018700051_skateboard_mural_on_a_park_building.jpg) | Skateboard mural on a park building | 2018-07-16 | 7.5 | scene-photograph |
+| [`loc_2021756553_neon_arcade_entrance_at_n`](assets/hiphop/street-life/loc_2021756553_neon_arcade_entrance_at_night.jpg) | Neon arcade entrance at night | 2021 | 8 | scene-photograph |
+| [`loc_2023697349_skater_in_a_red_mini_ramp`](assets/hiphop/street-life/loc_2023697349_skater_in_a_red_mini_ramp.jpg) | Skater in a red mini ramp | 2022-08-13 | 7.5 | scene-photograph |
 
 ### DJ, production and sound gear
 
@@ -409,10 +467,12 @@ Tiers A/B/C = 37/51/0; mean score 7.6.
 | [`si_98738600_1643398746512_0_pair_of_twee`](assets/hiphop/sound-and-gear/si_98738600_1643398746512_0_pair_of_tweeter_box_speakers.jpg) | Pair of tweeter box speakers | 1970s | 6.5 | artifact-photograph |
 | [`si_98738600_1643398746527_0_folded_horn_`](assets/hiphop/sound-and-gear/si_98738600_1643398746527_0_folded_horn_speaker_cabinet.jpg) | Folded horn speaker cabinet | 1970s | 6.5 | artifact-photograph |
 | [`si_98738600_1643398746838_1_subwoofer_ca`](assets/hiphop/sound-and-gear/si_98738600_1643398746838_1_subwoofer_cabinet.jpg) | Subwoofer cabinet | ca. 1970 | 6 | artifact-photograph |
+| [`si_98738600_1643398752313_0_studio_conde`](assets/hiphop/sound-and-gear/si_98738600_1643398752313_0_studio_condenser_microphone.jpg) | Studio condenser microphone | 1980s - 1990s | 8 | artifact-photograph |
 | [`si_98738600_1643398747284_0_public_enemy`](assets/hiphop/sound-and-gear/si_98738600_1643398747284_0_public_enemy_s_boombox.jpg) | Public Enemy's boombox | ca. 1986 | 8.5 | artifact-photograph |
 | [`si_20228681_1658220241664_0_prince_paul_`](assets/hiphop/sound-and-gear/si_20228681_1658220241664_0_prince_paul_s_drum_machine.jpg) | Prince Paul's drum machine | 1988 | 7.5 | artifact-photograph |
 | [`si_98738600_1643398750085_0_video_music_`](assets/hiphop/sound-and-gear/si_98738600_1643398750085_0_video_music_box_microphone_flag.jpg) | Video Music Box microphone flag | ca. 1988 | 6.5 | artifact-photograph |
 | [`si_98738600_1643398749065_0_radio_raheem`](assets/hiphop/sound-and-gear/si_98738600_1643398749065_0_radio_raheem_s_boombox_from_do_the_right_thin.jpg) | Radio Raheem's boombox from Do the Right Thing | 1989 | 8.5 | artifact-photograph |
+| [`si_78604381_1658478618762_0_crystal_cove`](assets/hiphop/sound-and-gear/si_78604381_1658478618762_0_crystal_covered_stage_microphone.jpg) | Crystal-covered stage microphone | 1990-2019 | 8.5 | artifact-photograph |
 | [`si_98738600_1643398746514_0_tweeter_arra`](assets/hiphop/sound-and-gear/si_98738600_1643398746514_0_tweeter_array.jpg) | Tweeter array | 1990s | 6 | artifact-photograph |
 | [`si_98738600_1643398750659_0_rakim_s_cord`](assets/hiphop/sound-and-gear/si_98738600_1643398750659_0_rakim_s_cordless_microphone.jpg) | Rakim's cordless microphone | 1997 | 8.5 | artifact-photograph |
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 2000 | 9 | artifact-photograph |
@@ -449,12 +509,21 @@ Tiers A/B/C = 37/51/0; mean score 7.6.
 
 | File | Subject | Date | Score | Form |
 |---|---|---|---|---|
+| [`si_31898832_1729331901609_1_cream_quilte`](assets/hiphop/fashion/si_31898832_1729331901609_1_cream_quilted_bucket_hat.jpg) | Cream quilted bucket hat | ca. 1965 | 7 | costume-photograph |
+| [`si_98738600_1643398749151_0_milwaukee_nu`](assets/hiphop/fashion/si_98738600_1643398749151_0_milwaukee_number_33_jersey.jpg) | Milwaukee number 33 jersey | 1973-1975 | 8 | artifact-photograph |
+| [`si_98738600_1643398749052_0_denim_bucket`](assets/hiphop/fashion/si_98738600_1643398749052_0_denim_bucket_hat.jpg) | Denim bucket hat | 1974-1979 | 8 | costume-photograph |
+| [`si_32485857_1713432500806_0_pillbox_base`](assets/hiphop/fashion/si_32485857_1713432500806_0_pillbox_baseball_cap_with_gold_p.jpg) | Pillbox baseball cap with gold P | ca. 1979 | 8 | artifact-photograph |
 | [`si_98738600_1643398752255_0_flavor_flav_`](assets/hiphop/fashion/si_98738600_1643398752255_0_flavor_flav_s_clock_necklace.jpg) | Flavor Flav's clock necklace | mid 1980s | 8 | artifact-photograph |
 | [`si_98738600_1643398751059_1_michael_holm`](assets/hiphop/fashion/si_98738600_1643398751059_1_michael_holman_s_lettered_sweatshirt.jpg) | Michael Holman's lettered sweatshirt | 1980s | 7 | costume-photograph |
 | [`si_98738600_1643398750083_0_kurtis_blow_`](assets/hiphop/fashion/si_98738600_1643398750083_0_kurtis_blow_s_leather_jacket.jpg) | Kurtis Blow's leather jacket | 1981 | 8 | costume-photograph |
+| [`si_73087787_1790673091517_0_paisley_prin`](assets/hiphop/fashion/si_73087787_1790673091517_0_paisley_printed_sneaker.jpg) | Paisley printed sneaker | ca.1985 | 7.5 | artifact-photograph |
+| [`si_04146812_1774604162803_0_red_and_whit`](assets/hiphop/fashion/si_04146812_1774604162803_0_red_and_white_high_top_sneakers.jpg) | Red and white high-top sneakers | 1986 | 8.5 | artifact-photograph |
 | [`si_98738600_1643398744126_0_mc_hammer_s_`](assets/hiphop/fashion/si_98738600_1643398744126_0_mc_hammer_s_video_outfit.jpg) | MC Hammer's video outfit | 1988 | 8 | costume-photograph |
+| [`si_98738600_1643398749488_0_worn_navy_ru`](assets/hiphop/fashion/si_98738600_1643398749488_0_worn_navy_running_sneakers.jpg) | Worn navy running sneakers | 1991 | 7.5 | artifact-photograph |
+| [`si_98738600_1643398749051_0_shaq_attaq_b`](assets/hiphop/fashion/si_98738600_1643398749051_0_shaq_attaq_basketball_sneaker.jpg) | Shaq Attaq basketball sneaker | 1992-1993 | 8.5 | artifact-photograph |
 | [`si_98738600_1643398744985_0_s1w_uniform_`](assets/hiphop/fashion/si_98738600_1643398744985_0_s1w_uniform_beret.jpg) | S1W uniform beret | ca. 1992 | 7.5 | costume-photograph |
 | [`si_83611343_1664883616635_1_s1w_uniform_`](assets/hiphop/fashion/si_83611343_1664883616635_1_s1w_uniform_on_a_mannequin.jpg) | S1W uniform on a mannequin | ca. 1992 | 6.5 | costume-photograph |
+| [`si_13842397_1733913845810_0_sean_john_ve`](assets/hiphop/fashion/si_13842397_1733913845810_0_sean_john_velour_track_jacket.jpg) | Sean John velour track jacket | 1998-2007 | 7 | artifact-photograph |
 | [`si_98738600_1643398749850_0_alicia_keys_`](assets/hiphop/fashion/si_98738600_1643398749850_0_alicia_keys_album_cover_hat.jpg) | Alicia Keys album-cover hat | 2001 | 8 | costume-photograph |
 | [`si_98738600_1643398748833_0_slick_rick_s`](assets/hiphop/fashion/si_98738600_1643398748833_0_slick_rick_s_hat_and_eyepatch.jpg) | Slick Rick's hat and eyepatch | 2003 - 2004 | 8 | costume-photograph |
 | [`si_83611343_1664883623306_1_dapper_dan_l`](assets/hiphop/fashion/si_83611343_1664883623306_1_dapper_dan_leather_suit_for_rakim.jpg) | Dapper Dan leather suit for Rakim | 2006 | 7.5 | costume-photograph |

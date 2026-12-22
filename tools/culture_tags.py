@@ -227,13 +227,13 @@ def culture(f):
     elif dom=="hiphop":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: grassroots creativity and later influence")
         add("creativity-and-arts")
-        if cat=="street-art": add("freedom-and-ambition"); add("dialogue-and-collaboration")
+        if cat in("street-art","street-life"): add("freedom-and-ambition"); add("dialogue-and-collaboration")
         elif cat=="sound-and-gear": add("innovation-and-curiosity"); add("craftsmanship-and-quality")
         elif cat=="flyers-and-posters": add("teamwork-and-community"); add("craftsmanship-and-quality")
         else: add("transformation-and-change"); add("heritage-and-tradition")
         if has(T,r"battle|contest|showdown"): add("excellence-and-achievement")
         if has(T,r"party|jam|community|dancers|family"): add("teamwork-and-community")
-        if cat=="street-art":
+        if cat in("street-art","street-life") and "artifact" not in cls:
             if a["score"]>=8 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop (full-bleed or slow pan)")
             note.append("the painted artwork may be under its artist's copyright: the photograph's rights statement does not cover it, so clear it before commercial use")
         else: note.append("names or shows a real artist, designer or brand: check publicity and trademark rights before promotional use")

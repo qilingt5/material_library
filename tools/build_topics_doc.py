@@ -8,7 +8,7 @@ DOM=[("conflict","Historical conflict",
   ("franco-prussian-war","Franco-Prussian War"),("world-war-i","World War I"),("world-war-ii","World War II")]),
  ("mathematics","Mathematics",[("geometry-allegory","Geometry in allegory"),("astronomy-instruments","Astrolabes and astronomical instruments"),("perspective-and-geometry","Perspective and geometry"),
   ("calculating-machines","Calculating machines"),("geometric-models","Geometric models"),("measuring-and-drafting","Measuring and drafting"),("history-of-mathematics","History of mathematics")]),
- ("hiphop","Hip-hop culture",[("street-art","Graffiti and murals"),("sound-and-gear","DJ, production and sound gear"),("flyers-and-posters","Event flyers and posters"),("fashion","Fashion")]),
+ ("hiphop","Hip-hop culture",[("street-art","Graffiti and murals"),("street-life","Skate, basketball and night streets"),("sound-and-gear","DJ, production and sound gear"),("flyers-and-posters","Event flyers and posters"),("fashion","Fashion")]),
  ("legal","Legal topics",[("law-givers-and-codes","Law-givers and codes"),("allegory-of-justice","Allegories of Justice"),("courts-and-judges","Courts and judges"),
   ("founding-documents-and-constitutions","Founding documents and constitutions"),("treaties-and-legal-architecture","Treaties"),("legal-architecture","Courthouses and legal architecture")])]
 def L(r): return f"[`{os.path.basename(r['file'])[:40]}`](assets/{r['file']})"

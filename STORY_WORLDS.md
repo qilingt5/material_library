@@ -23,7 +23,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Laboratory (`laboratory`) | 89 | 0 | 34 | 10 | 0 | 133 |
 | Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
-| Street scene (`street-scene`) | 0 | 0 | 38 | 50 | 0 | 88 |
+| Street scene (`street-scene`) | 0 | 0 | 88 | 63 | 0 | 151 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
 
@@ -294,27 +294,27 @@ Composers and musicians.
 Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion.
 
 
-**backdrop** (top 6 of 38)
+**backdrop** (top 6 of 88)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`loc_2020720711_geometric_portrait_of_a_g`](assets/hiphop/street-art/loc_2020720711_geometric_portrait_of_a_girl_wynwood.jpg) | Geometric portrait of a girl, Wynwood | 9 |  |
+| [`loc_2020720621_red_and_teal_mirrored_fac`](assets/hiphop/street-art/loc_2020720621_red_and_teal_mirrored_faces_mural.jpg) | Red and teal mirrored faces mural | 9 |  |
+| [`loc_2020720701_wall_of_painted_faces_in_`](assets/hiphop/street-art/loc_2020720701_wall_of_painted_faces_in_hats_and_shades.jpg) | Wall of painted faces in hats and shades | 9 |  |
 | [`loc_2020720710_twin_geometric_portrait_m`](assets/hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg) | Twin geometric portrait murals, Wynwood | 9 |  |
-| [`loc_2018702672_cartoon_characters_on_a_p`](assets/hiphop/street-art/loc_2018702672_cartoon_characters_on_a_painted_ruin_wall.jpg) | Cartoon characters on a painted ruin wall | 8.5 |  |
-| [`loc_2021756813_row_of_line_drawn_women_o`](assets/hiphop/street-art/loc_2021756813_row_of_line_drawn_women_on_a_red_wall.jpg) | Row of line-drawn women on a red wall | 8.5 |  |
-| [`loc_2020721152_lettering_and_monster_fac`](assets/hiphop/street-art/loc_2020721152_lettering_and_monster_face_wall_wynwood.jpg) | Lettering and monster-face wall, Wynwood | 8.5 |  |
-| [`loc_2018697961_pedestrians_passing_a_gra`](assets/hiphop/street-art/loc_2018697961_pedestrians_passing_a_graffiti_portrait_mural.jpg) | Pedestrians passing a graffiti portrait mural | 8 |  |
+| [`loc_2018663084_sunset_portrait_mural_on_`](assets/hiphop/street-art/loc_2018663084_sunset_portrait_mural_on_a_warehouse.jpg) | Sunset portrait mural on a warehouse | 8.5 |  |
+| [`loc_2021755536_love_lettering_storefront`](assets/hiphop/street-art/loc_2021755536_love_lettering_storefront.jpg) | Love lettering storefront | 8.5 |  |
 
-**prop** (top 6 of 50)
+**prop** (top 6 of 63)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 9 |  |
 | [`si_98738600_1643398750083_1_grandmaster_`](assets/hiphop/sound-and-gear/si_98738600_1643398750083_1_grandmaster_theodore_s_twin_turntables.jpg) | Grandmaster Theodore's twin turntables | 9 |  |
+| [`si_04146812_1774604162803_0_red_and_whit`](assets/hiphop/fashion/si_04146812_1774604162803_0_red_and_white_high_top_sneakers.jpg) | Red and white high-top sneakers | 8.5 |  |
 | [`si_98738600_1643398750659_0_rakim_s_cord`](assets/hiphop/sound-and-gear/si_98738600_1643398750659_0_rakim_s_cordless_microphone.jpg) | Rakim's cordless microphone | 8.5 |  |
+| [`si_98738600_1643398749051_0_shaq_attaq_b`](assets/hiphop/fashion/si_98738600_1643398749051_0_shaq_attaq_basketball_sneaker.jpg) | Shaq Attaq basketball sneaker | 8.5 |  |
 | [`si_98738600_1643398752415_0_club_paradis`](assets/hiphop/flyers-and-posters/si_98738600_1643398752415_0_club_paradise_rap_session_poster.jpg) | Club Paradise rap session poster | 8.5 |  |
-| [`si_98738600_1643398752594_0_buddy_esquir`](assets/hiphop/flyers-and-posters/si_98738600_1643398752594_0_buddy_esquire_ecstasy_garage_disco_flyer.jpg) | Buddy Esquire Ecstasy Garage Disco flyer | 8.5 |  |
-| [`si_98738600_1643398752629_0_krush_groove`](assets/hiphop/flyers-and-posters/si_98738600_1643398752629_0_krush_groove_christmas_party_flyer.jpg) | Krush Groove Christmas Party flyer | 8.5 |  |
 
 ## Painted world
 

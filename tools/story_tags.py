@@ -14,7 +14,7 @@ def tags(f):
     a=ann[f]; parts=a["class"].split("/"); dom=parts[0]; cat=parts[1] if len(parts)>1 else ""; form=parts[-1]
     c=cul.get(f,{}); r=man[f]; T=" ".join([a["subject"]," ".join(a["tags"])]).lower().replace("no man's land","").replace("no man's-land","").replace("no-man's-land","")
     orient=c.get("orientation",""); login=c.get("login_screen_fit","none")
-    if dom=="hiphop": return {"file":f,"story_world":"street-scene","story_role":"backdrop" if cat=="street-art" else "prop"}
+    if dom=="hiphop": return {"file":f,"story_world":"street-scene","story_role":"backdrop" if form in("mural-photograph","graffiti-photograph","scene-photograph") else "prop"}
     if dom=="scenes": return {"file":f,"story_world":cat,"story_role":"backdrop"}
     if dom=="people":
         world="greek-academy" if r.get("person") in GREEK_PEOPLE else FIELD_WORLD.get(r.get("person_field",cat),"library")
