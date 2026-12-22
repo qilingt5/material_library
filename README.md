@@ -79,6 +79,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
 
+**Meme stickers and reaction pack:** `assets/memes/`, with sources and licences in `MEME_PACK.md`.
+
 **Hip-hop element kit:** `assets/hiphop_kit/` holds transparent cutouts, stickers, paint elements, lettering, backdrops and layouts in one style; see `HIPHOP_KIT.md`.
 
 **Hip-hop set:** `assets/hiphop/` holds graffiti and murals, DJ and production gear, event flyers and fashion; see `TOPICS_GALLERY.md`.
