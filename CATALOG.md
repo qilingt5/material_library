@@ -2,12 +2,18 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2284 annotated images** · mean score 7.27 · tiers A/B/C = 930/1161/193
+**2368 annotated images** · mean score 7.29 · tiers A/B/C = 986/1189/193
 
 ## Classification summary
 
 | Domain | Category | Class | Images | Mean score |
 |---|---|---|---|---|
+| ai | automata | manuscript | 1 | 9.0 |
+| ai | automata | object | 10 | 8.4 |
+| ai | calculating-machines | object | 6 | 8.2 |
+| ai | computer-rooms | photograph | 12 | 7.7 |
+| ai | robots-and-thinking-machines | object | 1 | 9.0 |
+| ai | robots-and-thinking-machines | photograph | 4 | 8.0 |
 | animals | amphibians | frog | 6 | 7.0 |
 | animals | amphibians | salamander | 2 | 6.0 |
 | animals | amphibians | toad | 1 | 7.0 |
@@ -163,6 +169,12 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | conflict | world-war-i | portrait | 1 | 7.5 |
 | conflict | world-war-i | poster | 3 | 6.5 |
 | conflict | world-war-ii | poster | 1 | 6.5 |
+| geometry | ancient-polyhedra | object | 2 | 9.0 |
+| geometry | descriptive-geometry | object | 5 | 7.4 |
+| geometry | geodesic-architecture | photograph | 4 | 8.0 |
+| geometry | historic-prints | print | 8 | 7.8 |
+| geometry | polyhedron-models | object | 19 | 8.1 |
+| geometry | surface-models | object | 12 | 8.2 |
 | greek | 01_neolithic_early_bronze | cycladic-figurine | 13 | 7.8 |
 | greek | 01_neolithic_early_bronze | cycladic-pottery | 6 | 7.3 |
 | greek | 01_neolithic_early_bronze | helladic-pottery | 6 | 6.3 |
@@ -495,6 +507,82 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | scenes | laboratory | interior-print | 11 | 7.2 |
 | scenes | library | interior-photograph | 27 | 7.1 |
 | scenes | library | interior-print | 2 | 7.0 |
+
+## ai / automata
+
+
+### ai/automata/manuscript
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.3 | Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Ja | Manuscript painting of al-Jazari's peacock washing machine, an early programmed device | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/cma_124421_Peacock_shaped_Hand_Washing_Device_Illustrat.jpg` |
+
+### ai/automata/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Diana and the Stag | Silver-gilt Diana riding a stag, a moving table automaton | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_193623_Diana_and_the_Stag.jpg` |
+| 9 (A) | 7.2 | Automaton in the Form of a Triumphal Chariot Drawn by Four Horses | Gold triumphal chariot automaton with horses and figures | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_207038_Automaton_in_the_Form_of_a_Triumphal_Chariot.jpg` |
+| 9 (A) | 2.8 | Automaton of a Friar | Wooden clockwork friar, standing, against a dark ground | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/si_98775873_1643398777962_0_Automaton_of_a_Friar.jpg` |
+| 8.5 (A) | 6.6 | Automaton clock in the form of an eagle | Gilt eagle automaton clock on an ebony base | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_196403_Automaton_clock_in_the_form_of_an_eagle.jpg` |
+| 8.5 (A) | 6.5 | Automaton clock in the form of a lion | Gilt lion automaton clock on an ebony base | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_196404_Automaton_clock_in_the_form_of_a_lion.jpg` |
+| 8.5 (A) | 6.1 | Automaton | Jewelled gold frog automaton on a soft grey ground | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_505643_Automaton.jpg` |
+| 8 (A) | 6.4 | Automaton in the form of a chariot pushed by a Chinese attendant and set with a clock | Ornate chariot automaton with clock dial | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_207039_Automaton_in_the_form_of_a_chariot_pushed_by.jpg` |
+| 8 (A) | 7.0 | Automaton clock in the form of Urania, Muse of Astronomy | Reclining gilt figure on an ebony automaton clock | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_679525_Automaton_clock_in_the_form_of_Urania_Muse_o.jpg` |
+| 8 (A) | 5.1 | Creeping Baby Doll Patent Model | Mechanical crawling doll with exposed clockwork (patent model) | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/si_99055209_1643399070343_0_Creeping_Baby_Doll_Patent_Model.jpg` |
+| 7.5 (B) | 6.3 | Pair-case automaton watch | Enamelled pair-case watch with automaton figures | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/automata/met_206705_Pair_case_automaton_watch.jpg` |
+
+## ai / calculating-machines
+
+
+### ai/calculating-machines/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 1.8 | Odhner Arithmometer | Pinwheel arithmometer on a wooden base, white ground | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398890826_0_Odhner_Arithmometer.jpg` |
+| 8.5 (A) | 2.8 | Baldwin Calculating Engine | Brass calculating engine with gears and drums | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398889552_0_Baldwin_Calculating_Engine.jpg` |
+| 8 (A) | 5.3 | Alexander Calculating Machine | Upright calculating machine with keys on a blue ground | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398890354_0_Alexander_Calculating_Machine.jpg` |
+| 8 (A) | 4.1 | Grant Calculating Machine, Centennial Model | Multi-drum calculating machine on a wooden stand | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398890370_0_Grant_Calculating_Machine_Centennial_Model.jpg` |
+| 8 (A) | 3.7 | Barbour Calculating Machine | Brass calculating machine with rows of numbered wheels | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398890701_0_Barbour_Calculating_Machine.jpg` |
+| 7.5 (B) | 4.5 | Rotating Mathematical Table, Sinclair's Freight Computer | Cylindrical rotating mathematical table with printed scale | innovation-and-curiosity, craftsmanship-and-quality, heritage-and-tradition | `ai/calculating-machines/si_98853934_1643398889550_0_Rotating_Mathematical_Table_Sinclair_s_Freig.jpg` |
+
+## ai / computer-rooms
+
+
+### ai/computer-rooms/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.6 | Dept. of Agriculture Computer Room | Operator at a mainframe console surrounded by cabinets | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2019636785_Dept_of_Agriculture_Computer_Room.jpg` |
+| 8.5 (A) | 6.1 | Computer room at the U.S. News & World Report Magazine offices | Wide-angle computer room with large tape reels in the foreground | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2023631866_Computer_room_at_the_U_S_News_World_Report_M.jpg` |
+| 8 (A) | 7.3 | Men looking at computer punch cards in a room with an IBM 709 computer after the 1960 election | Group of men examining punched cards beside computing equipment | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2023631599_Men_looking_at_computer_punch_cards_in_a_roo.jpg` |
+| 8 (A) | 6.4 | Rows of men seated at computer terminals in control room 1 of the Launch Control Center at Kennedy Space Center, Merritt Island, Florida | Long rows of operators at computer terminals seen from above | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2024640688_Rows_of_men_seated_at_computer_terminals_in.jpg` |
+| 7.5 (B) | 6.3 | Computer training room | Colour view of a training room with rows of early desktop computers | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2011636019_Computer_training_room.jpg` |
+| 7.5 (B) | 6.9 | Employees in the computer room of the Republican National Committee | Team gathered around line printers in a computer room | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2021638507_Employees_in_the_computer_room_of_the_Republ.jpg` |
+| 7.5 (B) | 7.2 | Woman in a computer room with drawers and shelves of computer tape canisters and reels, at the Public Health Service | Operator working at tape cabinets and consoles | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2024639979_Woman_in_a_computer_room_with_drawers_and_sh.jpg` |
+| 7.5 (B) | 7.5 | Men with computers in an IBM computer room in New Haven, Connecticut | Staff among mainframe units and card equipment | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_2024640506_Men_with_computers_in_an_IBM_computer_room_i.jpg` |
+| 7.5 (B) | 6.3 | 14. NBS Remote Manipulator Simulator (RMS) control room. The RMS control panel is identical to the Shuttle orbiter aft flight deck with all  | Person inside a curved remote-manipulator simulator | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_al1193_photos_047047p_14_NBS_Remote_Manipulator_Simulator_RMS_cont.jpg` |
+| 7.5 (B) | 6.5 | 15. NBS top side control room. The suit systems console is used to control air flow and water flow to the underwater space suit during the t | Operator at a control desk full of instruments | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_al1193_photos_047048p_15_NBS_top_side_control_room_The_suit_system.jpg` |
+| 7.5 (B) | 6.9 | VIEW OF COMPUTER/DATA COLLECTION AREA, SOUTH OF FIRING ROOM NO. 3, FACING SOUTHEAST - Cape Canaveral Air Force Station, Launch Complex 39, L | Deep view of a data collection hall with consoles | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_fl0694_photos_575213p_VIEW_OF_COMPUTER_DATA_COLLECTION_AREA_SOUTH.jpg` |
+| 7 (B) | 5.9 | INTERIOR OF COMPUTER ROOM. VIEW TO NORTHWEST - Plattsburgh Air Force Base, Telecommunications Facility, Connecticut Road, Plattsburgh, Clint | Empty computer hall with raised floor and ceiling lights | innovation-and-curiosity, teamwork-and-community, transformation-and-change | `ai/computer-rooms/loc_ny1885_photos_202030p_INTERIOR_OF_COMPUTER_ROOM_VIEW_TO_NORTHWEST.jpg` |
+
+## ai / robots-and-thinking-machines
+
+
+### ai/robots-and-thinking-machines/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.3 | Robonaut 1A | Robonaut humanoid robot torso with gold visor on black | innovation-and-curiosity, transformation-and-change, leadership-and-vision | `ai/robots-and-thinking-machines/si_00021979_1643400045046_0_Robonaut_1A.jpg` |
+
+### ai/robots-and-thinking-machines/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.5 | Computer, Super, Cray-1, CPU | Cray-1 supercomputer column with exposed wiring under blue gallery light | innovation-and-curiosity, transformation-and-change, leadership-and-vision | `ai/robots-and-thinking-machines/si_00021979_1643400035842_0_Computer_Super_Cray_1_CPU.jpg` |
+| 8 (A) | 6.9 | The Radio Robot. Ralph Stair of the Bureau of Standards has invented the Radio Robot, an electrical and mechanical trouble-shooter for radio | Engineer operating the 'radio robot' apparatus in a study | innovation-and-curiosity, transformation-and-change, leadership-and-vision | `ai/robots-and-thinking-machines/loc_2016889431_The_Radio_Robot_Ralph_Stair_of_the_Bureau_of.jpg` |
+| 7.5 (B) | 5.3 | Hand on a "Boris Diplomat" electronic computer chessboard | Hand moving a piece on a Boris Diplomat electronic chess computer | innovation-and-curiosity, transformation-and-change, leadership-and-vision | `ai/robots-and-thinking-machines/loc_2021637544_Hand_on_a_Boris_Diplomat_electronic_computer.jpg` |
+| 7.5 (B) | 6.4 | If it keeps a home or a whole town clean, you'll probably find it (even robots) at the Museum of Clean in Pocatello, a city in the southeast | Silver robot figure with shield on display | innovation-and-curiosity, transformation-and-change, leadership-and-vision | `ai/robots-and-thinking-machines/loc_2023697648_If_it_keeps_a_home_or_a_whole_town_clean_you.jpg` |
 
 ## animals / amphibians
 
@@ -2137,6 +2225,104 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 6.5 (B) | 5.8 | United We Are Strong, United We Will Win (1943) | Allied-flag artillery shells in orange-lit sky, bold slogan; photographed with border and colour bars | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg` |
+
+## geometry / ancient-polyhedra
+
+
+### geometry/ancient-polyhedra/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | Greenstone polyhedron inscribed with letters of the Greek alphabet | Dark greenstone twenty-sided die with incised letters | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/ancient-polyhedra/met_252920_Greenstone_polyhedron_inscribed_with_letters.jpg` |
+| 9 (A) | 5.2 | Faience polyhedron inscribed with letters of the Greek alphabet | Green faience twenty-sided die with incised letters | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/ancient-polyhedra/met_253530_Faience_polyhedron_inscribed_with_letters_of.jpg` |
+
+## geometry / descriptive-geometry
+
+
+### geometry/descriptive-geometry/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.3 | Model for Descriptive Geometry by A. Jullien - Image (Rotation) of a Vertical Plane about a Line in the Horizontal Plane | Hinged folding model with projection lines | innovation-and-curiosity, wisdom-and-learning | `geometry/descriptive-geometry/si_99055209_1643399087929_1_Model_for_Descriptive_Geometry_by_A_Jullien.jpg` |
+| 7.5 (B) | 4.9 | Model for Descriptive Geometry by A. Jullien - Representation of a Line, Special Case | Folding card showing representation of a line by projections | innovation-and-curiosity, wisdom-and-learning | `geometry/descriptive-geometry/si_99055209_1643399087922_0_Model_for_Descriptive_Geometry_by_A_Jullien.jpg` |
+| 7.5 (B) | 5.0 | Model for Descriptive Geometry by A. Jullien - Parallel Lines (Given a Plane and a Line Parallel to the Plane, Construct the Parallel Plane  | Folding card with parallel-line construction | innovation-and-curiosity, wisdom-and-learning | `geometry/descriptive-geometry/si_99055209_1643399087925_0_Model_for_Descriptive_Geometry_by_A_Jullien.jpg` |
+| 7 (B) | 2.7 | Geometric Model, L. Brill No. 148. Ser. 10 No. 1d, Minimal Surface | Row of wire solids on stands | innovation-and-curiosity, wisdom-and-learning | `geometry/descriptive-geometry/si_99055209_1643399072332_0_Geometric_Model_L_Brill_No_148_Ser_10_No_1d.jpg` |
+| 7 (B) | 4.5 | Models for Descriptive Geometry by A. Jullien | Wooden box set of descriptive geometry models | innovation-and-curiosity, wisdom-and-learning | `geometry/descriptive-geometry/si_99549356_1643399605534_0_Models_for_Descriptive_Geometry_by_A_Jullien.jpg` |
+
+## geometry / geodesic-architecture
+
+
+### geometry/geodesic-architecture/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.6 | Missouri Botanical Garden, Climatron, 2345 Tower Grove Avenue, Saint Louis, St. Louis (Independent City), MO | Geodesic dome greenhouse reflected behind a formal pool | innovation-and-curiosity, wisdom-and-learning, growth-and-renewal | `geometry/geodesic-architecture/loc_mo0413_Missouri_Botanical_Garden_Climatron_2345_Tow.jpg` |
+| 8 (A) | 7.1 | Expo '67, Montreal, Quebec, Canada | Close view of a geodesic lattice dome with monorail track | innovation-and-curiosity, wisdom-and-learning, growth-and-renewal | `geometry/geodesic-architecture/loc_2018648091_Expo_67_Montreal_Quebec_Canada.jpg` |
+| 8 (A) | 5.7 | Ontario Place and Cinesphere, Toronto, Canada]. [Exterior]. [Night view | Illuminated geodesic sphere over water at dusk | innovation-and-curiosity, wisdom-and-learning, growth-and-renewal | `geometry/geodesic-architecture/loc_2021643394_Ontario_Place_and_Cinesphere_Toronto_Canada.jpg` |
+| 7.5 (B) | 6.7 | Exterior of the Soviet Union pavilon (right) and the United States pavilion (left) at Expo 67, Montréal, Canada | Geodesic dome beside a sweeping-roof pavilion at Expo 67 | innovation-and-curiosity, wisdom-and-learning, growth-and-renewal | `geometry/geodesic-architecture/loc_2024640589_Exterior_of_the_Soviet_Union_pavilon_right_a.jpg` |
+
+## geometry / historic-prints
+
+
+### geometry/historic-prints/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.4 | Perspectiva Corporum Regularium | Jamnitzer's engraving of two intricate star polyhedra on stands (Perspectiva Corporum Regularium) | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/met_339008_Perspectiva_Corporum_Regularium.jpg` |
+| 8.5 (A) | 6.7 | Geometria, from "The Seven Liberal Arts" | Geometry personified measuring a globe among instruments | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/met_739491_Geometria_from_The_Seven_Liberal_Arts.jpg` |
+| 8 (A) | 5.7 | Libro de Geometría, Práctica y Traça | Page of plane-geometry diagrams from a Spanish treatise | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/met_344686_Libro_de_Geometr_a_Pr_ctica_y_Tra_a.jpg` |
+| 8 (A) | 5.7 | Geometria, from "The Seven Liberal Arts" | Allegorical figure of Geometry with compass and square | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/met_416157_Geometria_from_The_Seven_Liberal_Arts.jpg` |
+| 7.5 (B) | 7.3 | Putti plan war manoeuvres on maps with the help of geometrical diagrams; representing geometry and military science. Etching by B. Picart, 1 | Putti surveying and drawing fortification plans | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/wc_ktwx9wmw_Putti_plan_war_manoeuvres_on_maps_with_the_h.jpg` |
+| 7 (B) | 5.2 | Geometry (from the Tarocchi, series C: Liberal Arts, #24) | Tarocchi card of Geometry, a seated figure with shapes | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/cma_106367_Geometry_from_the_Tarocchi_series_C_Liberal.jpg` |
+| 7 (B) | 4.9 | A Treatise on Shades and Shadows and Linear Perspective | Plate showing how shadows are constructed on columns | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/met_348408_A_Treatise_on_Shades_and_Shadows_and_Linear.jpg` |
+| 7 (B) | 7.3 | An academy in which men discuss the branches of study required in the education of artists: the antique, anatomy, perspective and geometry E | Academy scene of scholars studying with models and drawings | innovation-and-curiosity, wisdom-and-learning, heritage-and-tradition | `geometry/historic-prints/wc_atnp3bz5_An_academy_in_which_men_discuss_the_branches.jpg` |
+
+## geometry / polyhedron-models
+
+
+### geometry/polyhedron-models/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.6 | Geometric Model by A. Harry Wheeler, Union of Three Cubes | Multicolour stellated compound model | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398889741_1_Geometric_Model_by_A_Harry_Wheeler_Union_of.jpg` |
+| 9 (A) | 2.9 | Geometric Model by A. Harry Wheeler, Moebius Polyhedron (Polyhedron of Musical Chords) | Turquoise and white twisted ring polyhedron | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398889969_0_Geometric_Model_by_A_Harry_Wheeler_Moebius_P.jpg` |
+| 9 (A) | 3.4 | Geometric Model by A. Harry Wheeler, One-Sided Polyhedron | Coloured open card compound of intersecting frames | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398889974_0_Geometric_Model_by_A_Harry_Wheeler_One_Sided.jpg` |
+| 9 (A) | 6.3 | Geometric Model by A. Harry Wheeler, Five Intersecting Regular Octahedra Inscriptible in a Regular Dodecahedron | Open wooden-rod stellated polyhedron on grey | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398890313_0_Geometric_Model_by_A_Harry_Wheeler_Five_Inte.jpg` |
+| 8.5 (A) | 5.4 | Polyhedron Model by Martin Berman, Snub Icosidodecahedron | Many-faced near-spherical card polyhedron | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437398_0_Polyhedron_Model_by_Martin_Berman_Snub_Icosi.jpg` |
+| 8.5 (A) | 5.6 | Polyhedron Model by Martin Berman, Metabigyrate Rhombicosidodecahedron | Near-spherical polyhedron of squares and triangles | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437543_0_Polyhedron_Model_by_Martin_Berman_Metabigyra.jpg` |
+| 8 (A) | 2.8 | Geometric Model by A. Harry Wheeler or One of His Students, Snub Cube | White many-triangle geodesic solid | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398889695_0_Geometric_Model_by_A_Harry_Wheeler_or_One_of.jpg` |
+| 8 (A) | 3.2 | Geometric Model by R. Anderson, a Student of A. Harry Wheeler, Great Rhombicuboctahedron | Solid wooden truncated polyhedron | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_98853934_1643398889700_0_Geometric_Model_by_R_Anderson_a_Student_of_A.jpg` |
+| 8 (A) | 3.8 | Polyhedron Model by Martin Berman, Regular Dodecahedron | Card solid with pentagonal faces | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437376_0_Polyhedron_Model_by_Martin_Berman_Regular_Do.jpg` |
+| 8 (A) | 5.1 | Polyhedron Model by Michael Berman, Truncated Icosahedron | Card solid of hexagons and pentagons | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437386_0_Polyhedron_Model_by_Michael_Berman_Truncated.jpg` |
+| 8 (A) | 5.4 | Polyhedron Model by Martin Berman, Snub Cuboctahedron | Triangulated near-spherical card solid | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437396_0_Polyhedron_Model_by_Martin_Berman_Snub_Cuboc.jpg` |
+| 8 (A) | 5.4 | Polyhedron Model by Martin Berman, Gyroelongated Pentagonal Bicupola | Card polyhedron with triangular and square faces on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437494_0_Polyhedron_Model_by_Martin_Berman_Gyroelonga.jpg` |
+| 8 (A) | 4.1 | Polyhedron Model by Martin Berman, Metabidiminished Icosahedron | Card icosahedron-type solid on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437521_0_Polyhedron_Model_by_Martin_Berman_Metabidimi.jpg` |
+| 8 (A) | 4.8 | Polyhedron Model by Martin Berman, Augmented Truncated Dodecahedron | Large card polyhedron with square and triangle bands | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437532_0_Polyhedron_Model_by_Martin_Berman_Augmented.jpg` |
+| 8 (A) | 5.1 | Polyhedron Model by Martin Berman, Parabigyrate Rhombicosidodecahedron | Faceted card solid with mixed polygon faces | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437541_0_Polyhedron_Model_by_Martin_Berman_Parabigyra.jpg` |
+| 7.5 (B) | 3.9 | Polyhedron Model by Martin Berman, Pentagonal Gyrocupolarotunda | Card polyhedron, low dome form, on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437472_0_Polyhedron_Model_by_Martin_Berman_Pentagonal.jpg` |
+| 7.5 (B) | 4.8 | Polyhedron Model by Martin Berman, Metabiaugmented Dodecahedron | Truncated card polyhedron on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437518_0_Polyhedron_Model_by_Martin_Berman_Metabiaugm.jpg` |
+| 7 (B) | 3.2 | Polyhedron Model by Martin Berman, Regular Tetrahedron | Card tetrahedron on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437370_0_Polyhedron_Model_by_Martin_Berman_Regular_Te.jpg` |
+| 7 (B) | 3.1 | Polyhedron Model by Martin Berman, Cube | Card cube on a blue ground | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/polyhedron-models/si_99414441_1643399437373_0_Polyhedron_Model_by_Martin_Berman_Cube.jpg` |
+
+## geometry / surface-models
+
+
+### geometry/surface-models/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.8 | Model of a Riemann Surface by Richard P. Baker, Baker #405w | Layered coloured Riemann surface on a stand | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg` |
+| 9 (A) | 3.3 | Model of a Riemann Surface by Richard P. Baker, Baker #405z | Stacked coloured discs modelling a Riemann surface | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889452_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg` |
+| 8.5 (A) | 5.4 | Model of a Riemann Surface by Richard P. Baker, Baker #405zn | Painted spheres and colour grid demonstrating a mapping | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889453_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg` |
+| 8.5 (A) | 3.1 | Geometric Model by A. Harry Wheeler, Intersecting Polar Spherical Triangles | Interlocking card arcs forming a curved solid | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889783_0_Geometric_Model_by_A_Harry_Wheeler_Intersect.jpg` |
+| 8.5 (A) | 2.7 | Geometric Model by A. Harry Wheeler, Polar Triangles | Translucent intersecting quarter-surfaces on blue | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398890036_0_Geometric_Model_by_A_Harry_Wheeler_Polar_Tri.jpg` |
+| 8 (A) | 4.3 | Model of a Riemann Surface by Richard P. Baker, Baker #405wn | Three painted spheres on a base, a Riemann surface set | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889451_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg` |
+| 8 (A) | 3.1 | Geometric Model by A. Harry Wheeler, Spherical Polar Triangles | Card dome with star-shaped internal sections | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889770_1_Geometric_Model_by_A_Harry_Wheeler_Spherical.jpg` |
+| 8 (A) | 3.8 | Geometric Model by A. Harry Wheeler, Two Polar Spherical Triangles | Spiralling card surface model | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398890126_0_Geometric_Model_by_A_Harry_Wheeler_Two_Polar.jpg` |
+| 8 (A) | 2.5 | Geometric Model by A. Harry Wheeler, Great Circles on a Sphere | Brown intersecting ellipse sections | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398890230_0_Geometric_Model_by_A_Harry_Wheeler_Great_Cir.jpg` |
+| 7.5 (B) | 3.0 | Geometric Model by A. Harry Wheeler, Two Collapsible Intersecting Spherical Polar Triangles | Card model of intersecting curved surfaces | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_98853934_1643398889779_1_Geometric_Model_by_A_Harry_Wheeler_Two_Colla.jpg` |
+| 7.5 (B) | 3.2 | Geometric Model by A. Harry Wheeler, Quadrantal Spherical Triangle | Clear plastic spherical octant model | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_99414441_1643399439158_0_Geometric_Model_by_A_Harry_Wheeler_Quadranta.jpg` |
+| 7.5 (B) | 2.1 | Geometric Model by A. Harry Wheeler, Lunes on the Surface of a Sphere | Small card solid of crossed discs | innovation-and-curiosity, wisdom-and-learning, craftsmanship-and-quality | `geometry/surface-models/si_99414441_1643399439258_1_Geometric_Model_by_A_Harry_Wheeler_Lunes_on.jpg` |
 
 ## greek / 01_neolithic_early_bronze
 

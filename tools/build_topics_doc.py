@@ -2,7 +2,9 @@
 import json, collections, os, re
 ROOT="/home/user/material_library"; A=ROOT+"/assets"
 rows=json.load(open(A+"/catalog.json"))
-DOM=[("conflict","Historical conflict",
+DOM=[("ai","Artificial intelligence: history",[("automata","Automata and mechanical figures"),("calculating-machines","Calculating machines"),("computer-rooms","Computer rooms"),("robots-and-thinking-machines","Robots and thinking machines")]),
+ ("geometry","Geometric mathematics",[("ancient-polyhedra","Ancient polyhedra"),("historic-prints","Historic geometry prints"),("polyhedron-models","Polyhedron models"),("surface-models","Curved-surface models"),("descriptive-geometry","Descriptive geometry"),("geodesic-architecture","Geodesic architecture")]),
+ ("conflict","Historical conflict",
  [("ancient-and-mythic-battles","Ancient and mythic battles"),("early-modern-warfare","Early modern warfare"),("thirty-years-war","Thirty Years' War (Callot)"),
   ("american-revolution","American Revolution"),("peninsular-war-and-napoleon","Peninsular War and Napoleonic era"),("american-civil-war","American Civil War"),
   ("franco-prussian-war","Franco-Prussian War"),("world-war-i","World War I"),("world-war-ii","World War II")]),
@@ -15,7 +17,7 @@ def L(r): return f"[`{os.path.basename(r['file'])[:40]}`](assets/{r['file']})"
 def yr(r):
     m=re.search(r"\d{4}",r.get("date_text","") or ""); return int(m.group()) if m else 9999
 n=sum(1 for r in rows if r["domain"] in dict((d[0],1) for d in DOM))
-out=[f"# Conflict, mathematics, hip-hop and legal image sets\n\n**{n} images**, all from keyless open sources: The Met Open Access (CC0), Smithsonian Open Access (CC0) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).\n",
+out=[f"# AI, geometry, conflict, mathematics, hip-hop and legal image sets\n\n**{n} images**, all from keyless open sources: The Met, Cleveland Museum of Art and Smithsonian Open Access (CC0), Wellcome Collection (public domain) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).\n",
 "Use notes:\n- **Conflict** images map to risk-awareness and resilience (crisis-simulation training, scenario planning, change-management sequences), not to celebration. Graphic casualty subjects are tagged `sensitive-content`; review them before any employee-facing use.\n- **Mathematics** images suit learning, innovation and precision themes; **legal** images suit ethics, governance, trust and compliance pages.\n- Items with a museum frame, mount, label, stereograph pair or colour bar say so in `culture_note`; crop before use. Near-duplicate impressions are tagged `near-duplicate`.\n"]
 for dom,lab,subs in DOM:
     rs=[r for r in rows if r["domain"]==dom]

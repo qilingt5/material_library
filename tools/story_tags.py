@@ -6,7 +6,7 @@ def load(n): return {r["file"]:r for r in map(json.loads,open(f"{A}/{n}"))}
 man=load("manifest.jsonl"); ann=load("annotations.jsonl"); cul=load("culture_tags.jsonl")
 GREEK_PEOPLE={"Pythagoras","Euclid","Archimedes","Homer","Hippocrates","Aristotle","Plato","Socrates","Sappho","Aeschylus","Sophocles","Euripides","Aristophanes","Herodotus","Thucydides","Hypatia","Ptolemy (astronomer)"}
 FIELD_WORLD={"mathematicians":"mathematics-maze","scientists":"laboratory","writers":"library","musicians":"concert-hall"}
-DOMAIN_WORLD={"greek":"greek-academy","legal":"courtroom","conflict":"battlefield","mathematics":"mathematics-maze","art":"painted-world","plants":"wilderness","animals":"wilderness"}
+DOMAIN_WORLD={"greek":"greek-academy","legal":"courtroom","conflict":"battlefield","mathematics":"mathematics-maze","geometry":"mathematics-maze","ai":"laboratory","art":"painted-world","plants":"wilderness","animals":"wilderness"}
 SCENERY=re.compile(r"^(forest|woodland|swamp|park|avenue|mountain|sunset|mist|winter-forest|winter-trees|winter-landscape|panorama|tunnel|orchard|wetland-park|lone-tree|meadow-grass|reeds|pine-forest|architecture|birch|oak|pine|acacia|rain-tree|autumn|bare-tree|dead-tree|frost)$")
 TEXT=re.compile(r"facsimile|broadside|document|title-page|title page|frontispiece|text-heavy|\bmap\b|tablet|magazine|cover")
 PERSON=re.compile(r"\b(portrait|woman|man|girl|boy|child|lady|justice|moses|philosopher|warrior|soldier|officer|figure)\b")
@@ -15,6 +15,7 @@ def tags(f):
     c=cul.get(f,{}); r=man[f]; T=" ".join([a["subject"]," ".join(a["tags"])]).lower().replace("no man's land","").replace("no man's-land","").replace("no-man's-land","")
     orient=c.get("orientation",""); login=c.get("login_screen_fit","none")
     if dom=="hiphop": return {"file":f,"story_world":"street-scene","story_role":"backdrop" if form in("mural-photograph","graffiti-photograph","scene-photograph") else "prop"}
+    if dom in("ai","geometry"): return {"file":f,"story_world":DOMAIN_WORLD[dom],"story_role":"backdrop" if cat in("computer-rooms","geodesic-architecture") else "prop"}
     if dom=="scenes": return {"file":f,"story_world":cat,"story_role":"backdrop"}
     if dom=="people":
         world="greek-academy" if r.get("person") in GREEK_PEOPLE else FIELD_WORLD.get(r.get("person_field",cat),"library")

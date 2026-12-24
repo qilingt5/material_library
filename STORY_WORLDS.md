@@ -19,8 +19,8 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Greek academy (`greek-academy`) | 76 | 0 | 63 | 419 | 0 | 558 |
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
-| Mathematics maze (`mathematics-maze`) | 27 | 0 | 16 | 66 | 0 | 109 |
-| Laboratory (`laboratory`) | 89 | 0 | 34 | 10 | 0 | 133 |
+| Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
+| Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
 | Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
 | Street scene (`street-scene`) | 0 | 0 | 88 | 63 | 0 | 151 |
@@ -157,27 +157,27 @@ Instruments, calculating machines, geometric models and mathematicians.
 | [`wellcome_L0016620_joseph_louis_lagrange.`](assets/people/mathematicians/joseph_louis_lagrange/wellcome_L0016620_joseph_louis_lagrange.jpg) | Joseph-Louis Lagrange (Belliard lithograph, 1830) | 8 |  |
 | [`si_chndm_009_portrait_of_blaise_pascal_1`](assets/people/mathematicians/blaise_pascal/si_chndm_009_portrait_of_blaise_pascal_1623_1662.jpg) | Blaise Pascal, oval engraving with caption | 8 |  |
 
-**backdrop** (top 6 of 16)
+**backdrop** (top 6 of 20)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`loc_mo0413_Missouri_Botanical_Garden_Cli`](assets/geometry/geodesic-architecture/loc_mo0413_Missouri_Botanical_Garden_Climatron_2345_Tow.jpg) | Missouri Botanical Garden, Climatron, 2345 Tower Grove Avenue, Saint Louis, St. Louis (Independent City), MO | 8.5 |  |
 | [`met_353700_Opera_Mathematica_ou_Oeuvres_`](assets/mathematics/history-of-mathematics/met_353700_Opera_Mathematica_ou_Oeuvres_Mathematiqu.jpg) | Opera Mathematica (Perspective plate) | 8 |  |
 | [`met_377877_Galileo_and_personifications_`](assets/mathematics/history-of-mathematics/met_377877_Galileo_and_personifications_of_Astronom.jpg) | Galileo and Personifications of Astronomy, Perspective and Geometry | 8 |  |
+| [`loc_2018648091_Expo_67_Montreal_Quebec_C`](assets/geometry/geodesic-architecture/loc_2018648091_Expo_67_Montreal_Quebec_Canada.jpg) | Expo '67, Montreal, Quebec, Canada | 8 |  |
+| [`loc_2021643394_Ontario_Place_and_Cinesph`](assets/geometry/geodesic-architecture/loc_2021643394_Ontario_Place_and_Cinesphere_Toronto_Canada.jpg) | Ontario Place and Cinesphere, Toronto, Canada]. [Exterior]. [Night view | 8 |  |
 | [`met_359981_Garden_of_Mathematical_Scienc`](assets/mathematics/history-of-mathematics/met_359981_Garden_of_Mathematical_Sciences.jpg) | Garden of Mathematical Sciences (17th century) | 7.5 |  |
-| [`met_368744_Allegory_of_Geometry.jpg`](assets/mathematics/geometry-allegory/met_368744_Allegory_of_Geometry.jpg) | Allegory of Geometry (late 16th century drawing) | 7.5 |  |
-| [`met_416156_Geometria_from_The_Seven_Libe`](assets/mathematics/geometry-allegory/met_416156_Geometria_from_The_Seven_Liberal_Arts.jpg) | Geometria, from The Seven Liberal Arts | 7.5 |  |
-| [`met_739495_Geometry_Geometria_XXIIII.jpg`](assets/mathematics/geometry-allegory/met_739495_Geometry_Geometria_XXIIII.jpg) | Geometry (Geometria XXIIII, Tarocchi of Mantegna) | 7 |  |
 
-**prop** (top 6 of 66)
+**prop** (top 6 of 112)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`met_923639_Astrolabe.jpg`](assets/mathematics/astronomy-instruments/met_923639_Astrolabe.jpg) | Astrolabe (1462) | 8.5 |  |
-| [`si_nmah_ld1_1643398853934_1643398889458_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889458_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (second view) | 8 |  |
-| [`si_nmah_ld1_1643398853934_1643398889449_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_.jpg) | Model of a Riemann Surface (Richard P.) | 8 |  |
-| [`si_nmah_ld1_1643398853934_1643398889696_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889696_0_Geometric_Model_by_A_Harry_Wheeler_Snub_.jpg) | Geometric Model by A. Harry Wheeler: Snub Cube | 8 |  |
-| [`si_nmah_ld1_1643398853934_1643398889798_`](assets/mathematics/geometric-models/si_nmah_ld1_1643398853934_1643398889798_0_Geometric_Model_by_A_Harry_Wheeler_Fifte.jpg) | Geometric Model by A. Harry Wheeler: Fifteen-Pointed Star Polyhedron | 8 |  |
-| [`si_nmah_ld1_1643399414441_1643399437387_`](assets/mathematics/geometric-models/si_nmah_ld1_1643399414441_1643399437387_0_Polyhedron_Model_by_Michael_Berman_Trunc.jpg) | Polyhedron Model by Michael Berman: Truncated Dodecahedron | 8 |  |
+| [`met_339008_Perspectiva_Corporum_Regulari`](assets/geometry/historic-prints/met_339008_Perspectiva_Corporum_Regularium.jpg) | Perspectiva Corporum Regularium | 9.5 |  |
+| [`si_98853934_1643398889741_1_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889741_1_Geometric_Model_by_A_Harry_Wheeler_Union_of.jpg) | Geometric Model by A. Harry Wheeler, Union of Three Cubes | 9 |  |
+| [`si_98853934_1643398889969_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889969_0_Geometric_Model_by_A_Harry_Wheeler_Moebius_P.jpg) | Geometric Model by A. Harry Wheeler, Moebius Polyhedron (Polyhedron of Musical Chords) | 9 |  |
+| [`si_98853934_1643398889974_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889974_0_Geometric_Model_by_A_Harry_Wheeler_One_Sided.jpg) | Geometric Model by A. Harry Wheeler, One-Sided Polyhedron | 9 |  |
+| [`si_98853934_1643398890313_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398890313_0_Geometric_Model_by_A_Harry_Wheeler_Five_Inte.jpg) | Geometric Model by A. Harry Wheeler, Five Intersecting Regular Octahedra Inscriptible in a Regular Dodecahedron | 9 |  |
+| [`si_98853934_1643398889449_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) | Model of a Riemann Surface by Richard P. Baker, Baker #405w | 9 |  |
 
 ## Laboratory
 
@@ -195,27 +195,27 @@ Scientists and their apparatus.
 | [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) | Sir John Herschel by Julia Margaret Cameron, carbon print | 9 |  |
 | [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) | Sir John Herschel, Cameron carbon print, grey tone | 9 |  |
 
-**backdrop** (top 6 of 34)
+**backdrop** (top 6 of 46)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`loc_2019636785_Dept_of_Agriculture_Compu`](assets/ai/computer-rooms/loc_2019636785_Dept_of_Agriculture_Computer_Room.jpg) | Dept. of Agriculture Computer Room | 8.5 |  |
+| [`loc_2023631866_Computer_room_at_the_U_S_`](assets/ai/computer-rooms/loc_2023631866_Computer_room_at_the_U_S_News_World_Report_M.jpg) | Computer room at the U.S. News & World Report Magazine offices | 8.5 |  |
 | [`wellcome_p2qsq2eq_alchemist_s_laboratory`](assets/scenes/laboratory/wellcome_p2qsq2eq_alchemist_s_laboratory_oil_painting.jpg) | Alchemist's laboratory (oil painting) | 8 |  |
 | [`wellcome_y3gxpwfd_design_for_a_general_c`](assets/scenes/laboratory/wellcome_y3gxpwfd_design_for_a_general_chemical_laboratory_1822.jpg) | Design for a general chemical laboratory, 1822 | 8 |  |
 | [`loc_2014646471_chemistry_laboratory_at_t`](assets/scenes/laboratory/loc_2014646471_chemistry_laboratory_at_tuskegee_institute_c_.jpg) | Chemistry laboratory at Tuskegee Institute, c.1902 | 8 |  |
 | [`loc_2001705795_howard_university_bacteri`](assets/scenes/laboratory/loc_2001705795_howard_university_bacteriology_class_c_1900.jpg) | Howard University bacteriology class, c.1900 | 8 |  |
-| [`wellcome_mqsypdkh_romantic_alchemist_s_s`](assets/scenes/laboratory/wellcome_mqsypdkh_romantic_alchemist_s_study_watercolour.jpg) | Romantic alchemist's study (watercolour) | 7.5 |  |
-| [`wellcome_csvyp2yw_chemical_laboratory_wi`](assets/scenes/laboratory/wellcome_csvyp2yw_chemical_laboratory_with_table_of_relations.jpg) | Chemical laboratory with table of relations | 7.5 |  |
 
-**prop** (top 6 of 10)
+**prop** (top 6 of 32)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`si_nmah_043_alexander_graham_bell_experi`](assets/people/scientists/alexander_graham_bell/si_nmah_043_alexander_graham_bell_experimental_telephone.jpg) | Bell experimental telephone, 1876 | 7 |  |
-| [`si_npg_057_edison_s_phonograph.jpg`](assets/people/scientists/thomas_edison/si_npg_057_edison_s_phonograph.jpg) | Edison's Phonograph, c. 1878 advertising poster | 7 |  |
-| [`met_230967_sir_edmund_halley_1656_1742.j`](assets/people/scientists/edmond_halley/met_230967_sir_edmund_halley_1656_1742.jpg) | Sir Edmond Halley, bronze portrait medal | 6 |  |
-| [`met_191303_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_191303_benjamin_franklin.jpg) | Franklin silver medal, profile | 6 |  |
-| [`met_189180_benjamin_franklin.jpg`](assets/people/scientists/benjamin_franklin/met_189180_benjamin_franklin.jpg) | Franklin medal, obverse and reverse | 6 |  |
-| [`si_nmah_048_edison_new_year_s_eve_lamp.j`](assets/people/scientists/thomas_edison/si_nmah_048_edison_new_year_s_eve_lamp.jpg) | Edison New Year's Eve lamp 1879 | 6 |  |
+| [`si_98853934_1643398890826_0_Odhner_Arith`](assets/ai/calculating-machines/si_98853934_1643398890826_0_Odhner_Arithmometer.jpg) | Odhner Arithmometer | 9 |  |
+| [`si_00021979_1643400045046_0_Robonaut_1A.`](assets/ai/robots-and-thinking-machines/si_00021979_1643400045046_0_Robonaut_1A.jpg) | Robonaut 1A | 9 |  |
+| [`si_00021979_1643400035842_0_Computer_Sup`](assets/ai/robots-and-thinking-machines/si_00021979_1643400035842_0_Computer_Super_Cray_1_CPU.jpg) | Computer, Super, Cray-1, CPU | 9 |  |
+| [`si_98775873_1643398777962_0_Automaton_of`](assets/ai/automata/si_98775873_1643398777962_0_Automaton_of_a_Friar.jpg) | Automaton of a Friar | 9 |  |
+| [`cma_124421_Peacock_shaped_Hand_Washing_D`](assets/ai/automata/cma_124421_Peacock_shaped_Hand_Washing_Device_Illustrat.jpg) | Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Ja | 9 |  |
+| [`met_193623_Diana_and_the_Stag.jpg`](assets/ai/automata/met_193623_Diana_and_the_Stag.jpg) | Diana and the Stag | 9 |  |
 
 ## Library
 

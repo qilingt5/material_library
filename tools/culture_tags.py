@@ -61,6 +61,16 @@ ART_PHASE={"old-masters":("emergence-and-institutions","company-history: craft t
  "symbolism":("legacy-and-continuity","company-history: imagination, myth and inner life"),
  "chinese-painting":("expansion-and-reach","company-history: long craft traditions and global exchange")}
 TOPIC_PHASE={
+ "ai":{"automata":("emergence-and-institutions","company-history: early mechanisation and invention"),
+   "calculating-machines":("expansion-and-reach","company-history: automation and scale"),
+   "computer-rooms":("legacy-and-continuity","company-history: digital transformation"),
+   "robots-and-thinking-machines":("legacy-and-continuity","company-history: intelligent systems and the future")},
+ "geometry":{"ancient-polyhedra":("origins-and-foundations","company-history: first principles"),
+   "historic-prints":("emergence-and-institutions","company-history: method and design thinking"),
+   "polyhedron-models":("expansion-and-reach","company-history: structure and modelling"),
+   "surface-models":("expansion-and-reach","company-history: structure and modelling"),
+   "descriptive-geometry":("expansion-and-reach","company-history: engineering method"),
+   "geodesic-architecture":("legacy-and-continuity","company-history: modern structures")},
  "conflict":{"ancient-and-mythic-battles":("origins-and-foundations","company-history: founding epics and first contests"),
    "early-modern-warfare":("emergence-and-institutions","company-history: early rivalry, institutions and logistics"),
    "thirty-years-war":("emergence-and-institutions","company-history: long disruption and its human cost"),
@@ -214,6 +224,21 @@ def culture(f):
         if has(tg,r"near-duplicate"): note.append("another impression or view of the same subject is in the library")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
         note.append(f"{r.get('artist','')} ({r.get('artist_years','')}), {r.get('date_text','')}".strip(" (),"))
+    elif dom in("ai","geometry"):
+        tg=" ".join(a["tags"]); hist=TOPIC_PHASE[dom].get(cat,("legacy-and-continuity","company-history: later influence"))
+        add("innovation-and-curiosity")
+        if dom=="ai":
+            if cat in("automata","calculating-machines"): add("craftsmanship-and-quality"); add("heritage-and-tradition")
+            elif cat=="computer-rooms": add("teamwork-and-community"); add("transformation-and-change")
+            else: add("transformation-and-change"); add("leadership-and-vision")
+            if has(T,r"calculat|console|control"): add("trust-and-stability")
+        else:
+            add("wisdom-and-learning")
+            if cat in("polyhedron-models","surface-models","ancient-polyhedra"): add("craftsmanship-and-quality")
+            if cat=="geodesic-architecture": add("growth-and-renewal"); add("trust-and-stability")
+            if cat in("historic-prints","ancient-polyhedra"): add("heritage-and-tradition")
+        if cat in("computer-rooms","geodesic-architecture") and a["score"]>=7.5 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop; not a portrait")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
     elif dom=="scenes":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: places of learning, research and performance")
         if cat=="library": add("wisdom-and-learning"); add("heritage-and-tradition")

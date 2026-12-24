@@ -1,12 +1,170 @@
-# Conflict, mathematics, hip-hop and legal image sets
+# AI, geometry, conflict, mathematics, hip-hop and legal image sets
 
-**472 images**, all from keyless open sources: The Met Open Access (CC0), Smithsonian Open Access (CC0) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
+**556 images**, all from keyless open sources: The Met, Cleveland Museum of Art and Smithsonian Open Access (CC0), Wellcome Collection (public domain) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
 
 Use notes:
 - **Conflict** images map to risk-awareness and resilience (crisis-simulation training, scenario planning, change-management sequences), not to celebration. Graphic casualty subjects are tagged `sensitive-content`; review them before any employee-facing use.
 - **Mathematics** images suit learning, innovation and precision themes; **legal** images suit ethics, governance, trust and compliance pages.
 - Items with a museum frame, mount, label, stereograph pair or colour bar say so in `culture_note`; crop before use. Near-duplicate impressions are tagged `near-duplicate`.
 
+
+## Artificial intelligence: history (34)
+
+Tiers A/B/C = 22/12/0; mean score 8.1.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Automata and mechanical figures | 11 | 8.5 | [`cma_124421_Peacock_shaped_Hand_Washing_D`](assets/ai/automata/cma_124421_Peacock_shaped_Hand_Washing_Device_Illustrat.jpg) (9) |
+| Calculating machines | 6 | 8.2 | [`si_98853934_1643398890826_0_Odhner_Arith`](assets/ai/calculating-machines/si_98853934_1643398890826_0_Odhner_Arithmometer.jpg) (9) |
+| Computer rooms | 12 | 7.7 | [`loc_2019636785_Dept_of_Agriculture_Compu`](assets/ai/computer-rooms/loc_2019636785_Dept_of_Agriculture_Computer_Room.jpg) (8.5) |
+| Robots and thinking machines | 5 | 8.2 | [`si_00021979_1643400045046_0_Robonaut_1A.`](assets/ai/robots-and-thinking-machines/si_00021979_1643400045046_0_Robonaut_1A.jpg) (9) |
+
+### Automata and mechanical figures
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`cma_124421_Peacock_shaped_Hand_Washing_D`](assets/ai/automata/cma_124421_Peacock_shaped_Hand_Washing_Device_Illustrat.jpg) | Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Ja | 1315 | 9 | manuscript |
+| [`met_193623_Diana_and_the_Stag.jpg`](assets/ai/automata/met_193623_Diana_and_the_Stag.jpg) | Diana and the Stag | ca. 1620 | 9 | object |
+| [`met_196404_Automaton_clock_in_the_form_o`](assets/ai/automata/met_196404_Automaton_clock_in_the_form_of_a_lion.jpg) | Automaton clock in the form of a lion | ca. 1620–35 | 8.5 | object |
+| [`met_679525_Automaton_clock_in_the_form_o`](assets/ai/automata/met_679525_Automaton_clock_in_the_form_of_Urania_Muse_o.jpg) | Automaton clock in the form of Urania, Muse of Astronomy | ca. 1620–30 | 8 | object |
+| [`met_196403_Automaton_clock_in_the_form_o`](assets/ai/automata/met_196403_Automaton_clock_in_the_form_of_an_eagle.jpg) | Automaton clock in the form of an eagle | ca. 1630 | 8.5 | object |
+| [`met_207038_Automaton_in_the_Form_of_a_Tr`](assets/ai/automata/met_207038_Automaton_in_the_Form_of_a_Triumphal_Chariot.jpg) | Automaton in the Form of a Triumphal Chariot Drawn by Four Horses | ca. 1760–70 | 9 | object |
+| [`met_207039_Automaton_in_the_form_of_a_ch`](assets/ai/automata/met_207039_Automaton_in_the_form_of_a_chariot_pushed_by.jpg) | Automaton in the form of a chariot pushed by a Chinese attendant and set with a clock | 1766 | 8 | object |
+| [`met_206705_Pair_case_automaton_watch.jpg`](assets/ai/automata/met_206705_Pair_case_automaton_watch.jpg) | Pair-case automaton watch | ca. 1770 | 7.5 | object |
+| [`met_505643_Automaton.jpg`](assets/ai/automata/met_505643_Automaton.jpg) | Automaton | ca. 1820 | 8.5 | object |
+| [`si_99055209_1643399070343_0_Creeping_Bab`](assets/ai/automata/si_99055209_1643399070343_0_Creeping_Baby_Doll_Patent_Model.jpg) | Creeping Baby Doll Patent Model | 1871 | 8 | object |
+| [`si_98775873_1643398777962_0_Automaton_of`](assets/ai/automata/si_98775873_1643398777962_0_Automaton_of_a_Friar.jpg) | Automaton of a Friar | mid 16th century | 9 | object |
+
+### Calculating machines
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_98853934_1643398890354_0_Alexander_Ca`](assets/ai/calculating-machines/si_98853934_1643398890354_0_Alexander_Calculating_Machine.jpg) | Alexander Calculating Machine | 1864 | 8 | object |
+| [`si_98853934_1643398889550_0_Rotating_Mat`](assets/ai/calculating-machines/si_98853934_1643398889550_0_Rotating_Mathematical_Table_Sinclair_s_Freig.jpg) | Rotating Mathematical Table, Sinclair's Freight Computer | 1869 | 7.5 | object |
+| [`si_98853934_1643398889552_0_Baldwin_Calc`](assets/ai/calculating-machines/si_98853934_1643398889552_0_Baldwin_Calculating_Engine.jpg) | Baldwin Calculating Engine | 1875 | 8.5 | object |
+| [`si_98853934_1643398890701_0_Barbour_Calc`](assets/ai/calculating-machines/si_98853934_1643398890701_0_Barbour_Calculating_Machine.jpg) | Barbour Calculating Machine | 1875 | 8 | object |
+| [`si_98853934_1643398890370_0_Grant_Calcul`](assets/ai/calculating-machines/si_98853934_1643398890370_0_Grant_Calculating_Machine_Centennial_Model.jpg) | Grant Calculating Machine, Centennial Model | 1876 | 8 | object |
+| [`si_98853934_1643398890826_0_Odhner_Arith`](assets/ai/calculating-machines/si_98853934_1643398890826_0_Odhner_Arithmometer.jpg) | Odhner Arithmometer | ca 1896 | 9 | object |
+
+### Computer rooms
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_2023631599_Men_looking_at_computer_p`](assets/ai/computer-rooms/loc_2023631599_Men_looking_at_computer_punch_cards_in_a_roo.jpg) | Men looking at computer punch cards in a room with an IBM 709 computer after the 1960 election | 11/15/60 [15 November 1960] | 8 | photograph |
+| [`loc_2024640688_Rows_of_men_seated_at_com`](assets/ai/computer-rooms/loc_2024640688_Rows_of_men_seated_at_computer_terminals_in.jpg) | Rows of men seated at computer terminals in control room 1 of the Launch Control Center at Kennedy Space Center, Merritt Island, Florida | 09/19/1967 [19 September 1967] | 8 | photograph |
+| [`loc_2024639979_Woman_in_a_computer_room_`](assets/ai/computer-rooms/loc_2024639979_Woman_in_a_computer_room_with_drawers_and_sh.jpg) | Woman in a computer room with drawers and shelves of computer tape canisters and reels, at the Public Health Service | 03/24/1967 [24 March 1967] | 7.5 | photograph |
+| [`loc_2024640506_Men_with_computers_in_an_`](assets/ai/computer-rooms/loc_2024640506_Men_with_computers_in_an_IBM_computer_room_i.jpg) | Men with computers in an IBM computer room in New Haven, Connecticut | 04/18/1967 [18 April 1967] | 7.5 | photograph |
+| [`loc_2019636785_Dept_of_Agriculture_Compu`](assets/ai/computer-rooms/loc_2019636785_Dept_of_Agriculture_Computer_Room.jpg) | Dept. of Agriculture Computer Room | 10/29/69 [29 October 1969] | 8.5 | photograph |
+| [`loc_2021638507_Employees_in_the_computer`](assets/ai/computer-rooms/loc_2021638507_Employees_in_the_computer_room_of_the_Republ.jpg) | Employees in the computer room of the Republican National Committee | 9/18/1979 [18 September 1979] | 7.5 | photograph |
+| [`loc_2011636019_Computer_training_room.jp`](assets/ai/computer-rooms/loc_2011636019_Computer_training_room.jpg) | Computer training room | between 1980 and 1990. | 7.5 | photograph |
+| [`loc_2023631866_Computer_room_at_the_U_S_`](assets/ai/computer-rooms/loc_2023631866_Computer_room_at_the_U_S_News_World_Report_M.jpg) | Computer room at the U.S. News & World Report Magazine offices | 12/08/1982 [8 December 1982] | 8.5 | photograph |
+| [`loc_al1193_photos_047047p_14_NBS_Remote_`](assets/ai/computer-rooms/loc_al1193_photos_047047p_14_NBS_Remote_Manipulator_Simulator_RMS_cont.jpg) | 14. NBS Remote Manipulator Simulator (RMS) control room. The RMS control panel is identical to the Shuttle orbiter aft flight deck with all  | 1995 | 7.5 | photograph |
+| [`loc_al1193_photos_047048p_15_NBS_top_sid`](assets/ai/computer-rooms/loc_al1193_photos_047048p_15_NBS_top_side_control_room_The_suit_system.jpg) | 15. NBS top side control room. The suit systems console is used to control air flow and water flow to the underwater space suit during the t | 1995 | 7.5 | photograph |
+| [`loc_ny1885_photos_202030p_INTERIOR_OF_CO`](assets/ai/computer-rooms/loc_ny1885_photos_202030p_INTERIOR_OF_COMPUTER_ROOM_VIEW_TO_NORTHWEST.jpg) | INTERIOR OF COMPUTER ROOM. VIEW TO NORTHWEST - Plattsburgh Air Force Base, Telecommunications Facility, Connecticut Road, Plattsburgh, Clint | 2000 | 7 | photograph |
+| [`loc_fl0694_photos_575213p_VIEW_OF_COMPUT`](assets/ai/computer-rooms/loc_fl0694_photos_575213p_VIEW_OF_COMPUTER_DATA_COLLECTION_AREA_SOUTH.jpg) | VIEW OF COMPUTER/DATA COLLECTION AREA, SOUTH OF FIRING ROOM NO. 3, FACING SOUTHEAST - Cape Canaveral Air Force Station, Launch Complex 39, L | 2008 | 7.5 | photograph |
+
+### Robots and thinking machines
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_2016889431_The_Radio_Robot_Ralph_Sta`](assets/ai/robots-and-thinking-machines/loc_2016889431_The_Radio_Robot_Ralph_Stair_of_the_Bureau_of.jpg) | The Radio Robot. Ralph Stair of the Bureau of Standards has invented the Radio Robot, an electrical and mechanical trouble-shooter for radio | 1929 August 24. | 8 | photograph |
+| [`loc_2021637544_Hand_on_a_Boris_Diplomat_`](assets/ai/robots-and-thinking-machines/loc_2021637544_Hand_on_a_Boris_Diplomat_electronic_computer.jpg) | Hand on a "Boris Diplomat" electronic computer chessboard | 2/14/1979 [14 February 1979] | 7.5 | photograph |
+| [`loc_2023697648_If_it_keeps_a_home_or_a_w`](assets/ai/robots-and-thinking-machines/loc_2023697648_If_it_keeps_a_home_or_a_whole_town_clean_you.jpg) | If it keeps a home or a whole town clean, you'll probably find it (even robots) at the Museum of Clean in Pocatello, a city in the southeast | 2022-08-24. | 7.5 | photograph |
+| [`si_00021979_1643400035842_0_Computer_Sup`](assets/ai/robots-and-thinking-machines/si_00021979_1643400035842_0_Computer_Super_Cray_1_CPU.jpg) | Computer, Super, Cray-1, CPU |  | 9 | photograph |
+| [`si_00021979_1643400045046_0_Robonaut_1A.`](assets/ai/robots-and-thinking-machines/si_00021979_1643400045046_0_Robonaut_1A.jpg) | Robonaut 1A |  | 9 | object |
+
+## Geometric mathematics (50)
+
+Tiers A/B/C = 34/16/0; mean score 8.0.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Ancient polyhedra | 2 | 9.0 | [`met_252920_Greenstone_polyhedron_inscrib`](assets/geometry/ancient-polyhedra/met_252920_Greenstone_polyhedron_inscribed_with_letters.jpg) (9) |
+| Historic geometry prints | 8 | 7.8 | [`met_339008_Perspectiva_Corporum_Regulari`](assets/geometry/historic-prints/met_339008_Perspectiva_Corporum_Regularium.jpg) (9.5) |
+| Polyhedron models | 19 | 8.1 | [`si_98853934_1643398889741_1_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889741_1_Geometric_Model_by_A_Harry_Wheeler_Union_of.jpg) (9) |
+| Curved-surface models | 12 | 8.2 | [`si_98853934_1643398889449_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) (9) |
+| Descriptive geometry | 5 | 7.4 | [`si_99055209_1643399087929_1_Model_for_De`](assets/geometry/descriptive-geometry/si_99055209_1643399087929_1_Model_for_Descriptive_Geometry_by_A_Jullien.jpg) (8) |
+| Geodesic architecture | 4 | 8.0 | [`loc_mo0413_Missouri_Botanical_Garden_Cli`](assets/geometry/geodesic-architecture/loc_mo0413_Missouri_Botanical_Garden_Climatron_2345_Tow.jpg) (8.5) |
+
+### Ancient polyhedra
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`met_252920_Greenstone_polyhedron_inscrib`](assets/geometry/ancient-polyhedra/met_252920_Greenstone_polyhedron_inscribed_with_letters.jpg) | Greenstone polyhedron inscribed with letters of the Greek alphabet | 2nd–1st century BCE | 9 | object |
+| [`met_253530_Faience_polyhedron_inscribed_`](assets/geometry/ancient-polyhedra/met_253530_Faience_polyhedron_inscribed_with_letters_of.jpg) | Faience polyhedron inscribed with letters of the Greek alphabet | 2nd–3rd century CE | 9 | object |
+
+### Historic geometry prints
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`cma_106367_Geometry_from_the_Tarocchi_se`](assets/geometry/historic-prints/cma_106367_Geometry_from_the_Tarocchi_series_C_Liberal.jpg) | Geometry (from the Tarocchi, series C: Liberal Arts, #24) | before 1467 | 7 | print |
+| [`met_339008_Perspectiva_Corporum_Regulari`](assets/geometry/historic-prints/met_339008_Perspectiva_Corporum_Regularium.jpg) | Perspectiva Corporum Regularium | 1568 | 9.5 | print |
+| [`met_739491_Geometria_from_The_Seven_Libe`](assets/geometry/historic-prints/met_739491_Geometria_from_The_Seven_Liberal_Arts.jpg) | Geometria, from "The Seven Liberal Arts" | ca. 1570–1600 | 8.5 | print |
+| [`met_344686_Libro_de_Geometr_a_Pr_ctica_y`](assets/geometry/historic-prints/met_344686_Libro_de_Geometr_a_Pr_ctica_y_Tra_a.jpg) | Libro de Geometría, Práctica y Traça | 1589 | 8 | print |
+| [`met_348408_A_Treatise_on_Shades_and_Shad`](assets/geometry/historic-prints/met_348408_A_Treatise_on_Shades_and_Shadows_and_Linear.jpg) | A Treatise on Shades and Shadows and Linear Perspective | 1840 | 7 | print |
+| [`met_416157_Geometria_from_The_Seven_Libe`](assets/geometry/historic-prints/met_416157_Geometria_from_The_Seven_Liberal_Arts.jpg) | Geometria, from "The Seven Liberal Arts" |  | 8 | print |
+| [`wc_ktwx9wmw_Putti_plan_war_manoeuvres_on`](assets/geometry/historic-prints/wc_ktwx9wmw_Putti_plan_war_manoeuvres_on_maps_with_the_h.jpg) | Putti plan war manoeuvres on maps with the help of geometrical diagrams; representing geometry and military science. Etching by B. Picart, 1 |  | 7.5 | print |
+| [`wc_atnp3bz5_An_academy_in_which_men_disc`](assets/geometry/historic-prints/wc_atnp3bz5_An_academy_in_which_men_discuss_the_branches.jpg) | An academy in which men discuss the branches of study required in the education of artists: the antique, anatomy, perspective and geometry E |  | 7 | print |
+
+### Polyhedron models
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_98853934_1643398889695_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889695_0_Geometric_Model_by_A_Harry_Wheeler_or_One_of.jpg) | Geometric Model by A. Harry Wheeler or One of His Students, Snub Cube | 1915-1945 | 8 | object |
+| [`si_98853934_1643398889741_1_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889741_1_Geometric_Model_by_A_Harry_Wheeler_Union_of.jpg) | Geometric Model by A. Harry Wheeler, Union of Three Cubes | ca 1935 | 9 | object |
+| [`si_98853934_1643398889700_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889700_0_Geometric_Model_by_R_Anderson_a_Student_of_A.jpg) | Geometric Model by R. Anderson, a Student of A. Harry Wheeler, Great Rhombicuboctahedron | 1938 | 8 | object |
+| [`si_98853934_1643398889969_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889969_0_Geometric_Model_by_A_Harry_Wheeler_Moebius_P.jpg) | Geometric Model by A. Harry Wheeler, Moebius Polyhedron (Polyhedron of Musical Chords) | ca 1940 | 9 | object |
+| [`si_98853934_1643398889974_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398889974_0_Geometric_Model_by_A_Harry_Wheeler_One_Sided.jpg) | Geometric Model by A. Harry Wheeler, One-Sided Polyhedron | ca 1940 | 9 | object |
+| [`si_99414441_1643399437398_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437398_0_Polyhedron_Model_by_Martin_Berman_Snub_Icosi.jpg) | Polyhedron Model by Martin Berman, Snub Icosidodecahedron | 1970 | 8.5 | object |
+| [`si_99414441_1643399437543_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437543_0_Polyhedron_Model_by_Martin_Berman_Metabigyra.jpg) | Polyhedron Model by Martin Berman, Metabigyrate Rhombicosidodecahedron | 1970 | 8.5 | object |
+| [`si_99414441_1643399437376_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437376_0_Polyhedron_Model_by_Martin_Berman_Regular_Do.jpg) | Polyhedron Model by Martin Berman, Regular Dodecahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437386_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437386_0_Polyhedron_Model_by_Michael_Berman_Truncated.jpg) | Polyhedron Model by Michael Berman, Truncated Icosahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437396_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437396_0_Polyhedron_Model_by_Martin_Berman_Snub_Cuboc.jpg) | Polyhedron Model by Martin Berman, Snub Cuboctahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437494_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437494_0_Polyhedron_Model_by_Martin_Berman_Gyroelonga.jpg) | Polyhedron Model by Martin Berman, Gyroelongated Pentagonal Bicupola | 1970 | 8 | object |
+| [`si_99414441_1643399437521_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437521_0_Polyhedron_Model_by_Martin_Berman_Metabidimi.jpg) | Polyhedron Model by Martin Berman, Metabidiminished Icosahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437532_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437532_0_Polyhedron_Model_by_Martin_Berman_Augmented.jpg) | Polyhedron Model by Martin Berman, Augmented Truncated Dodecahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437541_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437541_0_Polyhedron_Model_by_Martin_Berman_Parabigyra.jpg) | Polyhedron Model by Martin Berman, Parabigyrate Rhombicosidodecahedron | 1970 | 8 | object |
+| [`si_99414441_1643399437472_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437472_0_Polyhedron_Model_by_Martin_Berman_Pentagonal.jpg) | Polyhedron Model by Martin Berman, Pentagonal Gyrocupolarotunda | 1970 | 7.5 | object |
+| [`si_99414441_1643399437518_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437518_0_Polyhedron_Model_by_Martin_Berman_Metabiaugm.jpg) | Polyhedron Model by Martin Berman, Metabiaugmented Dodecahedron | 1970 | 7.5 | object |
+| [`si_99414441_1643399437370_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437370_0_Polyhedron_Model_by_Martin_Berman_Regular_Te.jpg) | Polyhedron Model by Martin Berman, Regular Tetrahedron | 1970 | 7 | object |
+| [`si_99414441_1643399437373_0_Polyhedron_M`](assets/geometry/polyhedron-models/si_99414441_1643399437373_0_Polyhedron_Model_by_Martin_Berman_Cube.jpg) | Polyhedron Model by Martin Berman, Cube | 1970 | 7 | object |
+| [`si_98853934_1643398890313_0_Geometric_Mo`](assets/geometry/polyhedron-models/si_98853934_1643398890313_0_Geometric_Model_by_A_Harry_Wheeler_Five_Inte.jpg) | Geometric Model by A. Harry Wheeler, Five Intersecting Regular Octahedra Inscriptible in a Regular Dodecahedron |  | 9 | object |
+
+### Curved-surface models
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_98853934_1643398889449_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889449_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) | Model of a Riemann Surface by Richard P. Baker, Baker #405w | ca 1915-1935 | 9 | object |
+| [`si_98853934_1643398889452_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889452_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) | Model of a Riemann Surface by Richard P. Baker, Baker #405z | ca 1915-1935 | 9 | object |
+| [`si_98853934_1643398889453_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889453_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) | Model of a Riemann Surface by Richard P. Baker, Baker #405zn | ca 1915-1935 | 8.5 | object |
+| [`si_98853934_1643398889451_0_Model_of_a_R`](assets/geometry/surface-models/si_98853934_1643398889451_0_Model_of_a_Riemann_Surface_by_Richard_P_Bake.jpg) | Model of a Riemann Surface by Richard P. Baker, Baker #405wn | ca 1915-1935 | 8 | object |
+| [`si_99414441_1643399439258_1_Geometric_Mo`](assets/geometry/surface-models/si_99414441_1643399439258_1_Geometric_Model_by_A_Harry_Wheeler_Lunes_on.jpg) | Geometric Model by A. Harry Wheeler, Lunes on the Surface of a Sphere | 1915 12 14 | 7.5 | object |
+| [`si_98853934_1643398889783_0_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398889783_0_Geometric_Model_by_A_Harry_Wheeler_Intersect.jpg) | Geometric Model by A. Harry Wheeler, Intersecting Polar Spherical Triangles | 1916 08 30 | 8.5 | object |
+| [`si_98853934_1643398889770_1_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398889770_1_Geometric_Model_by_A_Harry_Wheeler_Spherical.jpg) | Geometric Model by A. Harry Wheeler, Spherical Polar Triangles | 1916 | 8 | object |
+| [`si_98853934_1643398890126_0_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398890126_0_Geometric_Model_by_A_Harry_Wheeler_Two_Polar.jpg) | Geometric Model by A. Harry Wheeler, Two Polar Spherical Triangles | 1916 | 8 | object |
+| [`si_98853934_1643398890036_0_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398890036_0_Geometric_Model_by_A_Harry_Wheeler_Polar_Tri.jpg) | Geometric Model by A. Harry Wheeler, Polar Triangles |  | 8.5 | object |
+| [`si_98853934_1643398890230_0_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398890230_0_Geometric_Model_by_A_Harry_Wheeler_Great_Cir.jpg) | Geometric Model by A. Harry Wheeler, Great Circles on a Sphere |  | 8 | object |
+| [`si_98853934_1643398889779_1_Geometric_Mo`](assets/geometry/surface-models/si_98853934_1643398889779_1_Geometric_Model_by_A_Harry_Wheeler_Two_Colla.jpg) | Geometric Model by A. Harry Wheeler, Two Collapsible Intersecting Spherical Polar Triangles |  | 7.5 | object |
+| [`si_99414441_1643399439158_0_Geometric_Mo`](assets/geometry/surface-models/si_99414441_1643399439158_0_Geometric_Model_by_A_Harry_Wheeler_Quadranta.jpg) | Geometric Model by A. Harry Wheeler, Quadrantal Spherical Triangle |  | 7.5 | object |
+
+### Descriptive geometry
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_99055209_1643399087929_1_Model_for_De`](assets/geometry/descriptive-geometry/si_99055209_1643399087929_1_Model_for_Descriptive_Geometry_by_A_Jullien.jpg) | Model for Descriptive Geometry by A. Jullien - Image (Rotation) of a Vertical Plane about a Line in the Horizontal Plane | ca 1880 | 8 | object |
+| [`si_99055209_1643399087922_0_Model_for_De`](assets/geometry/descriptive-geometry/si_99055209_1643399087922_0_Model_for_Descriptive_Geometry_by_A_Jullien.jpg) | Model for Descriptive Geometry by A. Jullien - Representation of a Line, Special Case | ca 1880 | 7.5 | object |
+| [`si_99055209_1643399087925_0_Model_for_De`](assets/geometry/descriptive-geometry/si_99055209_1643399087925_0_Model_for_Descriptive_Geometry_by_A_Jullien.jpg) | Model for Descriptive Geometry by A. Jullien - Parallel Lines (Given a Plane and a Line Parallel to the Plane, Construct the Parallel Plane  | ca 1880 | 7.5 | object |
+| [`si_99549356_1643399605534_0_Models_for_D`](assets/geometry/descriptive-geometry/si_99549356_1643399605534_0_Models_for_Descriptive_Geometry_by_A_Jullien.jpg) | Models for Descriptive Geometry by A. Jullien | ca 1880 | 7 | object |
+| [`si_99055209_1643399072332_0_Geometric_Mo`](assets/geometry/descriptive-geometry/si_99055209_1643399072332_0_Geometric_Model_L_Brill_No_148_Ser_10_No_1d.jpg) | Geometric Model, L. Brill No. 148. Ser. 10 No. 1d, Minimal Surface | 1892 | 7 | object |
+
+### Geodesic architecture
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`loc_mo0413_Missouri_Botanical_Garden_Cli`](assets/geometry/geodesic-architecture/loc_mo0413_Missouri_Botanical_Garden_Climatron_2345_Tow.jpg) | Missouri Botanical Garden, Climatron, 2345 Tower Grove Avenue, Saint Louis, St. Louis (Independent City), MO | Documentation compiled after 1933 | 8.5 | photograph |
+| [`loc_2018648091_Expo_67_Montreal_Quebec_C`](assets/geometry/geodesic-architecture/loc_2018648091_Expo_67_Montreal_Quebec_Canada.jpg) | Expo '67, Montreal, Quebec, Canada | 1967. | 8 | photograph |
+| [`loc_2024640589_Exterior_of_the_Soviet_Un`](assets/geometry/geodesic-architecture/loc_2024640589_Exterior_of_the_Soviet_Union_pavilon_right_a.jpg) | Exterior of the Soviet Union pavilon (right) and the United States pavilion (left) at Expo 67, Montréal, Canada | 5/6-8/67 [6-8 May 1967] | 7.5 | photograph |
+| [`loc_2021643394_Ontario_Place_and_Cinesph`](assets/geometry/geodesic-architecture/loc_2021643394_Ontario_Place_and_Cinesphere_Toronto_Canada.jpg) | Ontario Place and Cinesphere, Toronto, Canada]. [Exterior]. [Night view | 1982. | 8 | photograph |
 
 ## Historical conflict (136)
 
