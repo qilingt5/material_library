@@ -24,6 +24,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
 | Street scene (`street-scene`) | 0 | 0 | 88 | 63 | 0 | 151 |
+| Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
 
@@ -315,6 +316,44 @@ Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion.
 | [`si_98738600_1643398750659_0_rakim_s_cord`](assets/hiphop/sound-and-gear/si_98738600_1643398750659_0_rakim_s_cordless_microphone.jpg) | Rakim's cordless microphone | 8.5 |  |
 | [`si_98738600_1643398749051_0_shaq_attaq_b`](assets/hiphop/fashion/si_98738600_1643398749051_0_shaq_attaq_basketball_sneaker.jpg) | Shaq Attaq basketball sneaker | 8.5 |  |
 | [`si_98738600_1643398752415_0_club_paradis`](assets/hiphop/flyers-and-posters/si_98738600_1643398752415_0_club_paradise_rap_session_poster.jpg) | Club Paradise rap session poster | 8.5 |  |
+
+## Winter festival
+
+Christmas artworks: nativity scenes, Santa, cards, winter landscapes and celebrations.
+
+
+**character** (top 6 of 9)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_471939_Saint_Nicholas.jpg`](assets/christmas/santa-and-folklore/met_471939_Saint_Nicholas.jpg) | Saint Nicholas | 9 |  |
+| [`si_81040022_1643381057468_0_St_Nicholas.`](assets/christmas/santa-and-folklore/si_81040022_1643381057468_0_St_Nicholas.jpg) | St. Nicholas | 9 |  |
+| [`cma_146982_Figure_from_a_Cr_che_Youthful`](assets/christmas/nativity-art/cma_146982_Figure_from_a_Cr_che_Youthful_Magus.jpg) | Figure from a Crèche: Youthful Magus | 8.5 |  |
+| [`si_99887910_1643399970919_0_Santa_Claus.`](assets/christmas/santa-and-folklore/si_99887910_1643399970919_0_Santa_Claus.jpg) | Santa Claus | 8.5 |  |
+| [`met_393182_Santa_Claus_and_His_Presents_`](assets/christmas/santa-and-folklore/met_393182_Santa_Claus_and_His_Presents_from_Harper_s_W.jpg) | Santa Claus and His Presents (from "Harper's Weekly," Vol. II) | 8 |  |
+| [`cma_146999_Figure_from_a_Cr_che_Attendan`](assets/christmas/nativity-art/cma_146999_Figure_from_a_Cr_che_Attendant_of_the_Magi.jpg) | Figure from a Crèche: Attendant of the Magi | 8 |  |
+
+**backdrop** (top 6 of 31)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_339890_Central_Park_Winter_The_Skati`](assets/christmas/winter-scenes/met_339890_Central_Park_Winter_The_Skating_Pond.jpg) | Central Park, Winter – The Skating Pond | 9.5 |  |
+| [`met_11258_Christmas_Time_The_Blodgett_Fa`](assets/christmas/family-and-celebration/met_11258_Christmas_Time_The_Blodgett_Family.jpg) | Christmas-Time, The Blodgett Family | 9 |  |
+| [`met_436826_Winter_Landscape_Holland.jpg`](assets/christmas/winter-scenes/met_436826_Winter_Landscape_Holland.jpg) | Winter Landscape, Holland | 9 |  |
+| [`met_773107_The_Farmer_s_Home_Winter.jpg`](assets/christmas/winter-scenes/met_773107_The_Farmer_s_Home_Winter.jpg) | The Farmer's Home -- Winter | 9 |  |
+| [`met_349271_Skating_in_Central_Park_New_Y`](assets/christmas/winter-scenes/met_349271_Skating_in_Central_Park_New_York.jpg) | Skating in Central Park, New York | 9 |  |
+| [`met_435633_Skating_at_Sloten_near_Amster`](assets/christmas/winter-scenes/met_435633_Skating_at_Sloten_near_Amsterdam.jpg) | Skating at Sloten, near Amsterdam | 9 |  |
+
+**prop** (top 6 of 41)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_713073_Adoration_of_the_Magi.jpg`](assets/christmas/nativity-art/met_713073_Adoration_of_the_Magi.jpg) | Adoration of the Magi | 9 |  |
+| [`cma_97171_Adoration_of_the_Shepherds.jpg`](assets/christmas/nativity-art/cma_97171_Adoration_of_the_Shepherds.jpg) | Adoration of the Shepherds | 9 |  |
+| [`met_437212_The_Adoration_of_the_Magi.jpg`](assets/christmas/nativity-art/met_437212_The_Adoration_of_the_Magi.jpg) | The Adoration of the Magi | 9 |  |
+| [`met_459133_The_Adoration_of_the_Magi.jpg`](assets/christmas/nativity-art/met_459133_The_Adoration_of_the_Magi.jpg) | The Adoration of the Magi | 9 |  |
+| [`met_680839_St_Nicholas_Christmas_Number.`](assets/christmas/cards-and-posters/met_680839_St_Nicholas_Christmas_Number.jpg) | St. Nicholas, Christmas Number | 9 |  |
+| [`met_437231_The_Adoration_of_the_Shepherd`](assets/christmas/nativity-art/met_437231_The_Adoration_of_the_Shepherds.jpg) | The Adoration of the Shepherds | 9 |  |
 
 ## Painted world
 

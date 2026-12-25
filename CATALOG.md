@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2368 annotated images** · mean score 7.29 · tiers A/B/C = 986/1189/193
+**2449 annotated images** · mean score 7.33 · tiers A/B/C = 1048/1208/193
 
 ## Classification summary
 
@@ -148,6 +148,26 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | art | ukiyo-e | seascape | 6 | 8.7 |
 | art | ukiyo-e | snow-scene | 5 | 8.1 |
 | art | ukiyo-e | stormscape | 2 | 9.2 |
+| christmas | botanicals | botanical-plate | 3 | 8.0 |
+| christmas | cards-and-posters | card | 8 | 8.4 |
+| christmas | cards-and-posters | poster | 6 | 8.2 |
+| christmas | family-and-celebration | painting | 3 | 8.5 |
+| christmas | family-and-celebration | photograph | 1 | 7.0 |
+| christmas | family-and-celebration | print | 9 | 8.1 |
+| christmas | nativity-art | creche-figure | 2 | 8.2 |
+| christmas | nativity-art | enamel | 1 | 8.5 |
+| christmas | nativity-art | manuscript | 4 | 8.5 |
+| christmas | nativity-art | painting | 9 | 8.8 |
+| christmas | nativity-art | print | 2 | 8.0 |
+| christmas | nativity-art | sculpture | 1 | 9.0 |
+| christmas | ornaments-and-objects | ornament | 4 | 7.2 |
+| christmas | ornaments-and-objects | sleigh | 3 | 7.8 |
+| christmas | santa-and-folklore | card | 2 | 7.5 |
+| christmas | santa-and-folklore | painting | 1 | 9.0 |
+| christmas | santa-and-folklore | print | 3 | 8.0 |
+| christmas | santa-and-folklore | stained-glass | 1 | 9.0 |
+| christmas | winter-scenes | painting | 8 | 8.4 |
+| christmas | winter-scenes | print | 10 | 8.5 |
 | conflict | american-civil-war | drawing | 1 | 5.5 |
 | conflict | american-civil-war | photograph | 29 | 6.6 |
 | conflict | american-civil-war | portrait | 9 | 6.3 |
@@ -1957,6 +1977,208 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9.5 (A) | 5.0 | Hokusai, Storm below Mount Fuji | Dark base of Fuji with red lightning below a clear peak, thunderstorm beneath calm summit | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36492_Storm_below_Mount_Fuji_Sanka_no_haku_u_from_the_series_Thirty_six_View.jpg` |
 | 9 (A) | 8.0 | Hokusai, Ejiri in Suruga Province (windy field) | Travellers struggling in strong wind as papers and hats fly over rice fields, Fuji small in distance | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg` |
+
+## christmas / botanicals
+
+
+### christmas/botanicals/botanical-plate
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.1 | Mistletoe (Viscum album): fruiting stem. Coloured lithograph by W. G. Smith, c. 1863, after himself. | Botanical study of a mistletoe stem with white berries | sustainability-and-nature, growth-and-renewal | `christmas/botanicals/wc_gq4kd7se_Mistletoe_Viscum_album_fruiting_stem_Coloure.jpg` |
+| 8 (A) | 6.1 | A Christmas rose or black hellebore (Helleborus niger): flowering stem. Etching by N. Robert, c. 1660, after himself. | Engraved Christmas rose with leaves and flowers | sustainability-and-nature, growth-and-renewal | `christmas/botanicals/wc_gpr947br_A_Christmas_rose_or_black_hellebore_Hellebor.jpg` |
+| 7.5 (B) | 6.3 | A Christmas rose (Helleborus niger), a poppy (Papaver species) and borage (Borago officinalis): flowering stems. Etching by N. Robert, c. 16 | Engraved study plate led by the Christmas rose | sustainability-and-nature, growth-and-renewal | `christmas/botanicals/wc_bawhfbrz_A_Christmas_rose_Helleborus_niger_a_poppy_Pa.jpg` |
+
+## christmas / cards-and-posters
+
+
+### christmas/cards-and-posters/card
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.9 | Merry Christmas! (Frohe Weihnachten!) | Vienna Workshop card with a hedgehog and small tree in blue snowfall | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/met_389199_Merry_Christmas_Frohe_Weihnachten.jpg` |
+| 9 (A) | 6.3 | Christmas | Victorian card of a child and a robin hauling holly on a cart in snow | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/met_768558_Christmas.jpg` |
+| 9 (A) | 7.2 | A Merry Christmas/A Happy New-Year | Chromolithograph greeting with a horse-drawn sleigh inside a fir border | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/si_98853934_1643398865689_0_A_Merry_Christmas_A_Happy_New_Year.jpg` |
+| 8.5 (A) | 6.2 | Christmas Card (First Prize Winner of Louis Prang's Christmas Card Competition, 1881) | Prize-winning 1881 card with an allegorical figure and fringed silk border | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/met_835010_Christmas_Card_First_Prize_Winner_of_Louis_P.jpg` |
+| 8.5 (A) | 3.3 | Christmas Greeting | Victorian card of child cooks in a kitchen | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/si_99887910_1643399933464_0_Christmas_Greeting.jpg` |
+| 8.5 (A) | 5.0 | Christmas Greeting | Fairy figure with tiny dancers on a snowy greeting card | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/si_99887910_1643399933465_0_Christmas_Greeting.jpg` |
+| 7.5 (B) | 5.7 | Directions for taking Mother Seigel's Curative Syrup / A.J. White Ltd. | Chromolithograph of a girl in a red shawl walking through snow | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/wc_zx6cm5r7_Directions_for_taking_Mother_Seigel_s_Curati.jpg` |
+| 7 (B) | 5.1 | Christmas Greetings 1939 | Hand-lettered 1939 greeting with dancers under holly | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/si_81040022_1643381048894_0_Christmas_Greetings_1939.jpg` |
+
+### christmas/cards-and-posters/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.6 | Harper's Magazine, Christmas | 1898 magazine poster of the Magi under a radiating star in green and cream | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/met_339102_Harper_s_Magazine_Christmas.jpg` |
+| 9 (A) | 7.6 | St. Nicholas, Christmas Number | Poster of a child in a red hood reading in a winter wood | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/met_680839_St_Nicholas_Christmas_Number.jpg` |
+| 9 (A) | 5.5 | Merry Xmas, 1921 | Modern 1921 greeting with an orange striped cat on a flat ochre ground | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/si_81040022_1643381052737_0_Merry_Xmas_1921.jpg` |
+| 8 (A) | 6.6 | Undated handbill advertising George Conquest as 'Harlequin, the Yellow Dwarf', a grand Christmas pantomime at Alexandra Palace, London]. | Bright yellow and red handbill for a Christmas pantomime | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/wc_ahngr5un_Undated_handbill_advertising_George_Conquest.jpg` |
+| 7.5 (B) | 6.7 | Jack o'Lantern | Poster of children with a lighting outfit for Christmas trees | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/loc_2024641550_Jack_o_Lantern.jpg` |
+| 7 (B) | 7.2 | Federal Theatre Marionettes present "A Christmas carol" | 1930s poster for a marionette performance of A Christmas Carol | creativity-and-arts, dialogue-and-collaboration, heritage-and-tradition | `christmas/cards-and-posters/loc_98513136_Federal_Theatre_Marionettes_present_A_Christ.jpg` |
+
+## christmas / family-and-celebration
+
+
+### christmas/family-and-celebration/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.8 | Christmas-Time, The Blodgett Family | Family gathered in a panelled room as a visitor arrives, warm oil | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/met_11258_Christmas_Time_The_Blodgett_Family.jpg` |
+| 8.5 (A) | 6.1 | Preparing for Christmas (Plucking Turkeys) | Farmers preparing turkeys beside a snowy yard | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/met_20888_Preparing_for_Christmas_Plucking_Turkeys.jpg` |
+| 8 (A) | 5.5 | Christmas Morn | A woman kneeling with a child by a window at dawn | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/si_81040022_1643381049442_0_Christmas_Morn.jpg` |
+
+### christmas/family-and-celebration/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Small children gazing at Macy's Christmas window display, New York City. | Children gazing at a department-store Christmas window, about 1910 | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/loc_2017658563_Small_children_gazing_at_Macy_s_Christmas_wi.jpg` |
+
+### christmas/family-and-celebration/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.7 | The Christmas Tree | Children carrying a tree and greenery, hand-coloured lithograph | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/si_98853934_1643398865306_0_The_Christmas_Tree.jpg` |
+| 9 (A) | 4.0 | Christmas Tree | Two children carrying home a fir tree through snow | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/si_98853934_1643398865521_1_Christmas_Tree.jpg` |
+| 8 (A) | 8.0 | Christmas–Gathering Evergreens | Engraving of people cutting evergreens in the woods | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/cma_121355_Christmas_Gathering_Evergreens.jpg` |
+| 8 (A) | 6.1 | The Christmas-Tree | Engraving of a household dancing around a decorated tree | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/si_99887910_1643399918667_0_The_Christmas_Tree.jpg` |
+| 8 (A) | 7.3 | The Middlesex Hospital: a party in a ward, with a Christmas tree and other decorations. Wood engraving, 1874. | Hospital ward party around a tall decorated tree | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/wc_tc2a36xa_The_Middlesex_Hospital_a_party_in_a_ward_wit.jpg` |
+| 8 (A) | 7.0 | A family sit around a table eating their Christmas meal and greet the arrival of the plum pudding which is being carried in on a large tray. | Coloured drawing of a family at the Christmas table | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/wc_wnsmwesu_A_family_sit_around_a_table_eating_their_Chr.jpg` |
+| 7.5 (B) | 8.6 | Christmas Out of Doors | Engraving of a winter street with wreaths and passers-by | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/cma_121359_Christmas_Out_of_Doors.jpg` |
+| 7.5 (B) | 7.6 | A street market at Christmas time: reindeer, pigs, fruit, turkeys and Christmas trees for sale. Wood engraving by C. Roberts. | Busy street market in snow with trees and livestock | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/wc_hgztp3h5_A_street_market_at_Christmas_time_reindeer_p.jpg` |
+| 7.5 (B) | 6.3 | A woman takes a large plum pudding in a cloth bag off a hot stove in a kitchen. Etching by R. Seymour. | A cook lifting a plum pudding from the pot | teamwork-and-community, heritage-and-tradition | `christmas/family-and-celebration/wc_ux6jaw5y_A_woman_takes_a_large_plum_pudding_in_a_clot.jpg` |
+
+## christmas / nativity-art
+
+
+### christmas/nativity-art/creche-figure
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.3 | Figure from a Crèche: Youthful Magus | Costumed crib figure of the young king in a blue cloak and turban | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_146982_Figure_from_a_Cr_che_Youthful_Magus.jpg` |
+| 8 (A) | 9.2 | Figure from a Crèche: Attendant of the Magi | Costumed crib figure of an attendant of the Magi on a grey ground | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_146999_Figure_from_a_Cr_che_Attendant_of_the_Magi.jpg` |
+
+### christmas/nativity-art/enamel
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.5 | Adoration of the Magi | Glossy enamel plaque of the Adoration in deep blue and ochre | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/si_99887910_1643399938215_0_Adoration_of_the_Magi.jpg` |
+
+### christmas/nativity-art/manuscript
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.5 | Miniature Excised from a Psalter: The Nativity | Psalter miniature of the Nativity on a gold and orange ground | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_106344_Miniature_Excised_from_a_Psalter_The_Nativit.jpg` |
+| 8.5 (A) | 8.6 | Leaf Excised from a Psalter: The Nativity | Gothic psalter leaf of the Nativity in blue and gold | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_130384_Leaf_Excised_from_a_Psalter_The_Nativity.jpg` |
+| 8.5 (A) | 8.6 | Book of Hours (Use of Utrecht): fol. 221v, Adoration of the Magi | Book of Hours page with a Nativity miniature inside a bright floral border | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_160218_Book_of_Hours_Use_of_Utrecht_fol_221v_Adorat.jpg` |
+| 8.5 (A) | 5.5 | Leaf Excised from a Book of Hours: The Nativity | Illuminated Nativity leaf with a painted border of flowers and insects | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_169749_Leaf_Excised_from_a_Book_of_Hours_The_Nativi.jpg` |
+
+### christmas/nativity-art/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Adoration of the Magi | Gold-toned panel of the three kings offering gifts to the Child under a timber stable | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_115394_Adoration_of_the_Magi.jpg` |
+| 9 (A) | 4.9 | Adoration of the Shepherds | Shepherds and Mary bending over the infant inside a ruined stable | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_97171_Adoration_of_the_Shepherds.jpg` |
+| 9 (A) | 6.0 | The Adoration of the Magi | Richly coloured Adoration of the Magi before classical arches | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/met_437212_The_Adoration_of_the_Magi.jpg` |
+| 9 (A) | 6.6 | The Adoration of the Shepherds | Mary, Joseph and shepherds kneeling around the child in an open landscape | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/met_437231_The_Adoration_of_the_Shepherds.jpg` |
+| 9 (A) | 8.8 | The Adoration of the Magi | Gold-ground panel of the Magi with a hill town behind | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/met_459133_The_Adoration_of_the_Magi.jpg` |
+| 9 (A) | 3.3 | La Natividad | Warmly lit Nativity with cherubs around the sleeping infant | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/si_81040022_1643381061907_0_La_Natividad.jpg` |
+| 8.5 (A) | 3.4 | The Magi | The three kings against a deep blue sky, flat decorative style | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/si_81040022_1643381051868_0_The_Magi.jpg` |
+| 8.5 (A) | 5.0 | Adoration of the Kings | Close half-length view of a king presenting a gift to the Child | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/si_81040022_1643381055465_0_Adoration_of_the_Kings.jpg` |
+| 8 (A) | 5.6 | The Nativity | Long predella panel of the Nativity in a rocky landscape | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/met_435584_The_Nativity.jpg` |
+
+### christmas/nativity-art/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.6 | Life of the Virgin: The Nativity | Woodcut Nativity under an open timber roof with angels | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_104133_Life_of_the_Virgin_The_Nativity.jpg` |
+| 8 (A) | 7.7 | The Nativity | Finely engraved Nativity beneath Gothic arches | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/cma_118411_The_Nativity.jpg` |
+
+### christmas/nativity-art/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.4 | Adoration of the Magi | Painted and gilded relief of the Adoration of the Magi | heritage-and-tradition, craftsmanship-and-quality, creativity-and-arts | `christmas/nativity-art/met_713073_Adoration_of_the_Magi.jpg` |
+
+## christmas / ornaments-and-objects
+
+
+### christmas/ornaments-and-objects/ornament
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.5 | Ornament, Christmas tree | Iced and painted diamond-shaped biscuit ornament | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/si_99887910_1643399927259_0_Ornament_Christmas_tree.jpg` |
+| 7.5 (B) | 1.9 | Ornament, Christmas tree | Pink lantern-shaped tree ornament on a plain ground | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/si_99887910_1643399927256_0_Ornament_Christmas_tree.jpg` |
+| 7 (B) | 2.9 | Ornament, Christmas | Baked dough dog ornament on a plain ground | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/si_99887910_1643399927251_0_Ornament_Christmas.jpg` |
+| 6.5 (B) | 3.2 | Glass Christmas Ornament | Mid-century glass ornament photographed with a colour bar | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/si_98853934_1643398859161_0_Glass_Christmas_Ornament.jpg` |
+
+### christmas/ornaments-and-objects/sleigh
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.7 | Sleigh #3659 | Coachbuilder's colour drawing of a red-runnered sleigh | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/met_364123_Sleigh_3659.jpg` |
+| 8 (A) | 3.1 | Sleigh | Carved and painted sleigh with swan-neck runners | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/si_99887910_1643399906019_1_Sleigh.jpg` |
+| 7.5 (B) | 3.8 | Sleigh (unnumbered) | Line-and-wash design for a blue sleigh | craftsmanship-and-quality, heritage-and-tradition | `christmas/ornaments-and-objects/met_379524_Sleigh_unnumbered.jpg` |
+
+## christmas / santa-and-folklore
+
+
+### christmas/santa-and-folklore/card
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | Woman Suffrage Postcard | Red-suited Santa carrying a Votes for Women banner on a holiday postcard | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/si_99414441_1643399446025_0_Woman_Suffrage_Postcard.jpg` |
+| 7.5 (B) | 6.9 | Saint Nicholas of Myra and Bari. Colour lithograph. | Devotional card of Saint Nicholas with mitre and crozier in a lace-like frame | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/wc_fpaqu35g_Saint_Nicholas_of_Myra_and_Bari_Colour_litho.jpg` |
+
+### christmas/santa-and-folklore/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 1.4 | St. Nicholas | Saint Nicholas with his sack pausing by a fireplace at night, 1830s oil | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/si_81040022_1643381057468_0_St_Nicholas.jpg` |
+
+### christmas/santa-and-folklore/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.9 | Santa Claus | Printed cloth with a round, bearded Santa holding toys, framed by small scenes | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/si_99887910_1643399970919_0_Santa_Claus.jpg` |
+| 8 (A) | 8.1 | Santa Claus and His Presents (from "Harper's Weekly," Vol. II) | Two-part magazine engraving of Santa's presents, night above and street below | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/met_393182_Santa_Claus_and_His_Presents_from_Harper_s_W.jpg` |
+| 7.5 (B) | 8.1 | Santa Claus in Camp (published in "Harper's Weekly," January 3, 1863) | Engraving of Santa handing out gifts in an army camp | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/met_427502_Santa_Claus_in_Camp_published_in_Harper_s_We.jpg` |
+
+### christmas/santa-and-folklore/stained-glass
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.1 | Saint Nicholas | Stained-glass window of Saint Nicholas in bishop's vestments, jewel colours | heritage-and-tradition, teamwork-and-community | `christmas/santa-and-folklore/met_471939_Saint_Nicholas.jpg` |
+
+## christmas / winter-scenes
+
+
+### christmas/winter-scenes/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Skating on the Wissahickon | Skaters on a river under a wide winter sky with russet trees | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_10590_Skating_on_the_Wissahickon.jpg` |
+| 9 (A) | 5.5 | Skating at Sloten, near Amsterdam | Dutch village church and skaters under a heavy grey sky | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_435633_Skating_at_Sloten_near_Amsterdam.jpg` |
+| 9 (A) | 7.7 | Winter Landscape, Holland | Dutch winter landscape with figures on a frozen stream | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_436826_Winter_Landscape_Holland.jpg` |
+| 8.5 (A) | 3.5 | Winter Sunlight | Snowy town street in low evening sun | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_488106_Winter_Sunlight.jpg` |
+| 8.5 (A) | 7.5 | The Sleigh Ride, Albany, NY | Horse sleigh racing across snow, shown in its gilt frame | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/si_44633141_1768644655355_1_The_Sleigh_Ride_Albany_NY.jpg` |
+| 8 (A) | 7.2 | Winter Scene with Two Men | Two figures on a quiet snow-covered avenue | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_357877_Winter_Scene_with_Two_Men.jpg` |
+| 7.5 (B) | 5.4 | Mannequin in the Snow | Red-clad figure in a snowy yard, loose brushwork | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_12131_Mannequin_in_the_Snow.jpg` |
+| 7.5 (B) | 4.7 | Postilion on Horse in a Winter Landscape | Riders and children on a snowy road, watercolour | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_372206_Postilion_on_Horse_in_a_Winter_Landscape.jpg` |
+
+### christmas/winter-scenes/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 6.7 | Central Park, Winter – The Skating Pond | Crowded skating pond with a bridge, hand-coloured lithograph | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_339890_Central_Park_Winter_The_Skating_Pond.jpg` |
+| 9 (A) | 5.6 | Skating in Central Park, New York | Lively hand-coloured view of skaters in Central Park | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_349271_Skating_in_Central_Park_New_York.jpg` |
+| 9 (A) | 8.4 | The Farmer's Home -- Winter | Snowbound farmhouse and yard, hand-coloured | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_773107_The_Farmer_s_Home_Winter.jpg` |
+| 9 (A) | 3.8 | A Home in the Country | Sleighs passing a large country house in snow | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/si_98853934_1643398865683_0_A_Home_in_the_Country.jpg` |
+| 8.5 (A) | 6.0 | Seaside Village in Winter, from Hokusai’s Album of Realistic Pictures (Hokusai shashin gafu) | Japanese woodblock of a snow-covered seaside village | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_37193_Seaside_Village_in_Winter_from_Hokusai_s_Alb.jpg` |
+| 8.5 (A) | 5.7 | Central Park, N.Y. Winter Sports | Glossy print of sleigh and skaters with a child on the steps | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/si_98853934_1643398865522_0_Central_Park_N_Y_Winter_Sports.jpg` |
+| 8 (A) | 7.7 | Home Town Winter | Lithograph of a lamp-lit street piled with snow | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_374153_Home_Town_Winter.jpg` |
+| 8 (A) | 5.8 | Winter Morning | Small snowy farm with haystack on a cream sheet | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/met_849540_Winter_Morning.jpg` |
+| 8 (A) | 6.2 | Christmas Belles | Engraving of young people packed into a speeding sleigh | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/si_99887910_1643399918650_0_Christmas_Belles.jpg` |
+| 7.5 (B) | 6.9 | The Sleigh Ride | Dark mezzotint of a sleigh passing a village church | sustainability-and-nature, heritage-and-tradition | `christmas/winter-scenes/si_81040022_1643381057484_1_The_Sleigh_Ride.jpg` |
 
 ## conflict / american-civil-war
 

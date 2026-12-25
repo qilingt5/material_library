@@ -239,6 +239,22 @@ def culture(f):
             if cat in("historic-prints","ancient-polyhedra"): add("heritage-and-tradition")
         if cat in("computer-rooms","geodesic-architecture") and a["score"]>=7.5 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop; not a portrait")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
+    elif dom=="christmas":
+        V={"nativity-art":["heritage-and-tradition","craftsmanship-and-quality","creativity-and-arts"],
+           "santa-and-folklore":["heritage-and-tradition","teamwork-and-community"],
+           "cards-and-posters":["creativity-and-arts","dialogue-and-collaboration","heritage-and-tradition"],
+           "winter-scenes":["sustainability-and-nature","heritage-and-tradition"],
+           "family-and-celebration":["teamwork-and-community","heritage-and-tradition"],
+           "ornaments-and-objects":["craftsmanship-and-quality","heritage-and-tradition"],
+           "botanicals":["sustainability-and-nature","growth-and-renewal"]}
+        for v in V[cat]: add(v)
+        hist=("legacy-and-continuity","company-history: traditions and year-end milestones")
+        note.append("seasonal: year-end and holiday communications")
+        if cat=="nativity-art" or has(T,r"saint-nicholas"): note.append("religious imagery: use where a faith-specific theme is appropriate")
+        if cat=="winter-scenes" and a["score"]>=8.5 and w>=h and w>=1200: login="secondary"; note.append("works as a holiday login-screen backdrop; not a portrait")
+        if has(T,r"civil-war"): note.append("shows an army camp; check before festive use")
+        if has(T,r"suffrage"): note.append("carries a political campaign message")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
     elif dom=="scenes":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: places of learning, research and performance")
         if cat=="library": add("wisdom-and-learning"); add("heritage-and-tradition")
