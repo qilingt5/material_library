@@ -23,6 +23,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
 | Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
+| Trading floor (`trading-floor`) | 55 | 0 | 28 | 221 | 0 | 304 |
 | Street scene (`street-scene`) | 0 | 0 | 88 | 63 | 0 | 151 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
@@ -288,6 +289,44 @@ Composers and musicians.
 |---|---|---|---|
 | [`met_188458_gioachino_rossini_1792_1868_i`](assets/people/musicians/gioachino_rossini/met_188458_gioachino_rossini_1792_1868_italian_composer.jpg) | Gioachino Rossini, silver-grey profile medal | 7 |  |
 | [`met_207778_frantz_liszt_1811_1866.jpg`](assets/people/musicians/franz_liszt/met_207778_frantz_liszt_1811_1866.jpg) | Franz Liszt, dark bronze profile medal | 6 |  |
+
+## Trading floor
+
+Money, banks, exchanges, insurance and the people who ran them.
+
+
+**character** (top 6 of 55)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_npg_99787339_1_Alexander_Hamilton.jpg`](assets/finance/treasury-secretaries/si_npg_99787339_1_Alexander_Hamilton.jpg) | Alexander Hamilton | 9 |  |
+| [`si_npg_99759125_1_Nelson_Wilmarth_Aldric`](assets/finance/financiers-and-merchants/si_npg_99759125_1_Nelson_Wilmarth_Aldrich.jpg) | Nelson Wilmarth Aldrich | 9 |  |
+| [`si_npg_99786360_1_John_Sherman.jpg`](assets/finance/treasury-secretaries/si_npg_99786360_1_John_Sherman.jpg) | John Sherman | 8.5 |  |
+| [`si_npg_99794576_0_Albert_Gallatin.jpg`](assets/finance/treasury-secretaries/si_npg_99794576_0_Albert_Gallatin.jpg) | Albert Gallatin | 8.5 |  |
+| [`si_npg_99767201_0_William_Morris_Meredit`](assets/finance/treasury-secretaries/si_npg_99767201_0_William_Morris_Meredith.jpg) | William Morris Meredith | 8.5 |  |
+| [`si_npg_99762105_0_William_Pitt_Fessenden`](assets/finance/treasury-secretaries/si_npg_99762105_0_William_Pitt_Fessenden.jpg) | William Pitt Fessenden | 8.5 |  |
+
+**backdrop** (top 6 of 28)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_chndm_99920882_1_Christ_Driving_the_M`](assets/finance/trade-and-industry/si_chndm_99920882_1_Christ_Driving_the_Money_Changers_from_the_T.jpg) | Christ Driving the Money-Changers from the Temple | 9 |  |
+| [`si_npg_99773176_0_Kings_of_Wall_Street.j`](assets/finance/markets-and-exchanges/si_npg_99773176_0_Kings_of_Wall_Street.jpg) | Kings of Wall Street | 9 |  |
+| [`si_chndm_99933267_0_The_Great_Hall_Bank_`](assets/finance/banking-and-saving/si_chndm_99933267_0_The_Great_Hall_Bank_of_England_from_Ackerman.jpg) | The Great Hall, Bank of England, from "Ackermann's Repository" | 9 |  |
+| [`si_chndm_99933305_1_The_Mint_from_Ackerm`](assets/finance/banking-and-saving/si_chndm_99933305_1_The_Mint_from_Ackermann_s_Repository.jpg) | The Mint, from "Ackermann's Repository" | 9 |  |
+| [`si_chndm_99933265_1_Christie_s_Auction_R`](assets/finance/markets-and-exchanges/si_chndm_99933265_1_Christie_s_Auction_Room.jpg) | Christie's Auction Room | 9 |  |
+| [`si_saam_81046679_0_Tontine_Building_Wall`](assets/finance/markets-and-exchanges/si_saam_81046679_0_Tontine_Building_Wall_Street_N_Y_1797.jpg) | Tontine Building, Wall Street, N.Y., 1797 | 9 |  |
+
+**prop** (top 6 of 221)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_nmah_98870865_0_Stock_Ticker.jpg`](assets/finance/markets-and-exchanges/si_nmah_98870865_0_Stock_Ticker.jpg) | Stock Ticker | 9.5 |  |
+| [`si_nmah_99095859_0_Early_American_coins_`](assets/finance/coins-and-bullion/si_nmah_99095859_0_Early_American_coins_with_the_Brasher_Doublo.jpg) | Early American coins with the Brasher Doubloon | 9 |  |
+| [`si_nmah_99240734_0_1_6_Dollar_Continenta`](assets/finance/paper-money/si_nmah_99240734_0_1_6_Dollar_Continental_Congress_1776.jpg) | 1/6 Dollar, Continental Congress, 1776 | 9 |  |
+| [`si_nmah_99462801_0_New_York_Stock_Exchan`](assets/finance/markets-and-exchanges/si_nmah_99462801_0_New_York_Stock_Exchange_Post_13_1930.jpg) | New York Stock Exchange Post #13, 1930 | 9 |  |
+| [`si_chndm_99933816_1_The_Stock_Exchange.j`](assets/finance/markets-and-exchanges/si_chndm_99933816_1_The_Stock_Exchange.jpg) | The Stock Exchange | 9 |  |
+| [`si_npg_99780600_0_The_Penny_Image_of_Abr`](assets/finance/coins-and-bullion/si_npg_99780600_0_The_Penny_Image_of_Abraham_Lincoln.jpg) | The Penny Image of Abraham Lincoln | 9 |  |
 
 ## Street scene
 
