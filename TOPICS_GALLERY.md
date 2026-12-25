@@ -1,12 +1,396 @@
-# AI, geometry, conflict, mathematics, hip-hop and legal image sets
+# Finance, AI, geometry, conflict, mathematics, hip-hop and legal image sets
 
-**556 images**, all from keyless open sources: The Met, Cleveland Museum of Art and Smithsonian Open Access (CC0), Wellcome Collection (public domain) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
+**860 images**, all from keyless open sources: The Met, Cleveland Museum of Art and Smithsonian Open Access (CC0), Wellcome Collection (public domain) and the Library of Congress Prints & Photographs Division (rights statement *no known restrictions on publication*, which is not a CC0 dedication). Each image has a 1–10 visual score, feature description, class path (`<domain>/<theme>/<form>`, for example `legal/allegory-of-justice/print`) and the usual culture-use fields (`culture_values`, `applications`, `history_phase`).
 
 Use notes:
 - **Conflict** images map to risk-awareness and resilience (crisis-simulation training, scenario planning, change-management sequences), not to celebration. Graphic casualty subjects are tagged `sensitive-content`; review them before any employee-facing use.
+- **Finance** images suit investor-relations, governance and risk pages. Items on the slave trade or poll taxes are tagged `sensitive-content`: use them only with context.
 - **Mathematics** images suit learning, innovation and precision themes; **legal** images suit ethics, governance, trust and compliance pages.
 - Items with a museum frame, mount, label, stereograph pair or colour bar say so in `culture_note`; crop before use. Near-duplicate impressions are tagged `near-duplicate`.
 
+
+## Economics and finance (304)
+
+Tiers A/B/C = 218/86/0; mean score 8.1.
+
+| Theme | Images | Mean score | Best image |
+|---|---|---|---|
+| Early and commodity money | 17 | 8.2 | [`si_nmah_98954326_0_Five_Character_Knife_`](assets/finance/early-and-commodity-money/si_nmah_98954326_0_Five_Character_Knife_Money_China_5th_1st_cen.jpg) (9) |
+| Coins and bullion | 29 | 8.3 | [`si_nmah_99073940_1_5_Dollars_United_Stat`](assets/finance/coins-and-bullion/si_nmah_99073940_1_5_Dollars_United_States_1815.jpg) (9) |
+| Paper money | 21 | 8.0 | [`si_nmah_99164084_1_25_Daler_Bank_Note.jp`](assets/finance/paper-money/si_nmah_99164084_1_25_Daler_Bank_Note.jpg) (9) |
+| Bank-note design and engraving | 21 | 7.9 | [`si_chndm_99893107_0_Design_for_a_Bank_No`](assets/finance/bank-note-art/si_chndm_99893107_0_Design_for_a_Bank_Note.jpg) (9) |
+| Banking and saving | 31 | 8.0 | [`si_chndm_99933267_0_The_Great_Hall_Bank_`](assets/finance/banking-and-saving/si_chndm_99933267_0_The_Great_Hall_Bank_of_England_from_Ackerman.jpg) (9) |
+| Markets and exchanges | 30 | 8.3 | [`si_nmah_98870865_0_Stock_Ticker.jpg`](assets/finance/markets-and-exchanges/si_nmah_98870865_0_Stock_Ticker.jpg) (9.5) |
+| Securities, tax and public finance | 24 | 7.8 | [`si_npm_40912634_0_Two_25c_Documentary_Ce`](assets/finance/securities-and-public-finance/si_npm_40912634_0_Two_25c_Documentary_Certificate_revenue_stam.jpg) (9) |
+| Insurance | 32 | 7.9 | [`si_nmah_99189645_0_City_Insurance_Compan`](assets/finance/insurance/si_nmah_99189645_0_City_Insurance_Company_Fire_Mark.jpg) (9) |
+| Accounting and measurement | 17 | 7.8 | [`si_nmah_98997814_0_Balance.jpg`](assets/finance/accounting-and-measurement/si_nmah_98997814_0_Balance.jpg) (9) |
+| Trade and industry | 26 | 8.2 | [`si_chndm_99920882_1_Christ_Driving_the_M`](assets/finance/trade-and-industry/si_chndm_99920882_1_Christ_Driving_the_Money_Changers_from_the_T.jpg) (9) |
+| Treasury secretaries | 18 | 8.3 | [`si_npg_99787339_1_Alexander_Hamilton.jpg`](assets/finance/treasury-secretaries/si_npg_99787339_1_Alexander_Hamilton.jpg) (9) |
+| Financiers and merchants | 38 | 8.1 | [`si_npg_99759125_1_Nelson_Wilmarth_Aldric`](assets/finance/financiers-and-merchants/si_npg_99759125_1_Nelson_Wilmarth_Aldrich.jpg) (9) |
+
+### Early and commodity money
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmaahc_98752051_1_Barbados_Pineapple_`](assets/finance/early-and-commodity-money/si_nmaahc_98752051_1_Barbados_Pineapple_Penny.jpg) | Barbados Pineapple Penny | 1788 | 8.5 | object |
+| [`si_nmaahc_98748766_0_Contemporary_manill`](assets/finance/early-and-commodity-money/si_nmaahc_98748766_0_Contemporary_manilla.jpg) | Contemporary manilla | 1800-1968 | 8.5 | object |
+| [`si_nmaahc_98748767_1_String_of_cowrie_sh`](assets/finance/early-and-commodity-money/si_nmaahc_98748767_1_String_of_cowrie_shells.jpg) | String of cowrie shells | 1800 - 1968 | 8 | object |
+| [`si_nmah_99464593_1_Hard_Times_Token.jpg`](assets/finance/early-and-commodity-money/si_nmah_99464593_1_Hard_Times_Token.jpg) | Hard Times Token | 1834 | 8.5 | object |
+| [`si_nmah_99674959_0_Medal_token_Perish_Cr`](assets/finance/early-and-commodity-money/si_nmah_99674959_0_Medal_token_Perish_Credit_1834.jpg) | Medal token, "Perish Credit", 1834 | 1834 | 8 | object |
+| [`si_npg_99817487_0_Marcus_Root_Daguerreia`](assets/finance/early-and-commodity-money/si_npg_99817487_0_Marcus_Root_Daguerreian_Token.jpg) | Marcus Root Daguerreian Token | c. 1850 | 8 | object |
+| [`si_npg_99817487_1_Marcus_Root_Daguerreia`](assets/finance/early-and-commodity-money/si_npg_99817487_1_Marcus_Root_Daguerreian_Token.jpg) | Marcus Root Daguerreian Token | c. 1850 | 8 | object |
+| [`si_npm_33275554_1_Stamp_Money_Packet.jpg`](assets/finance/early-and-commodity-money/si_npm_33275554_1_Stamp_Money_Packet.jpg) | Stamp Money Packet | 1860-1865 | 8 | ephemera |
+| [`si_nmaahc_98742707_1_Kissi_iron_currency`](assets/finance/early-and-commodity-money/si_nmaahc_98742707_1_Kissi_iron_currency.jpg) | Kissi iron currency | ca. 1863 | 8.5 | object |
+| [`si_npm_99842302_1_Bank_of_St_Helena_Owne`](assets/finance/early-and-commodity-money/si_npm_99842302_1_Bank_of_St_Helena_Owney_tag.jpg) | Bank of St. Helena Owney tag | 1888-1897 | 7.5 | object |
+| [`si_nmah_99449059_0_Emergency_money_clams`](assets/finance/early-and-commodity-money/si_nmah_99449059_0_Emergency_money_clamshell_scrip.jpg) | Emergency money: clamshell scrip | 1933 | 9 | object |
+| [`si_nmaahc_98750942_0_Ceremonial_basket_a`](assets/finance/early-and-commodity-money/si_nmaahc_98750942_0_Ceremonial_basket_adorned_with_cowrie_shells.jpg) | Ceremonial basket adorned with cowrie shells | 2015 | 8.5 | object |
+| [`si_nmah_98954326_0_Five_Character_Knife_`](assets/finance/early-and-commodity-money/si_nmah_98954326_0_Five_Character_Knife_Money_China_5th_1st_cen.jpg) | Five Character Knife Money, China, 5th-1st century BCE | 5th - 1st century BCE | 9 | object |
+| [`si_nmah_98954325_0_Three_Character_Knife`](assets/finance/early-and-commodity-money/si_nmah_98954325_0_Three_Character_Knife_Money_China_5th_1st_ce.jpg) | Three Character Knife Money, China, 5th-1st century BCE | 5th - 1st century BCE | 8.5 | object |
+| [`si_nmaahc_98749312_0_French_manilla.jpg`](assets/finance/early-and-commodity-money/si_nmaahc_98749312_0_French_manilla.jpg) | French manilla | 17th - 18th century | 8 | object |
+| [`si_nmaahc_98749316_0_French_manilla.jpg`](assets/finance/early-and-commodity-money/si_nmaahc_98749316_0_French_manilla.jpg) | French manilla | 18th or 19th century | 8 | object |
+| [`si_nmaahc_98751820_0_Trade_token_for_the`](assets/finance/early-and-commodity-money/si_nmaahc_98751820_0_Trade_token_for_the_Sanitary_Dairy_of_Barnes.jpg) | Trade token for the Sanitary Dairy of Barnesville, OH owned by Marquis Peterson | late 19th century | 7.5 | object |
+
+### Coins and bullion
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_99232617_0_1_Gold_Gulden_Branden`](assets/finance/coins-and-bullion/si_nmah_99232617_0_1_Gold_Gulden_Brandenburg_Franconia_1486_149.jpg) | 1 Gold Gulden, Brandenburg-Franconia, 1486 - 1495 | 1486 - 1495 | 8.5 | object |
+| [`si_nmah_99095859_0_Early_American_coins_`](assets/finance/coins-and-bullion/si_nmah_99095859_0_Early_American_coins_with_the_Brasher_Doublo.jpg) | Early American coins with the Brasher Doubloon | 1787 | 9 | object |
+| [`si_nmah_99449004_1_1_Cent.jpg`](assets/finance/coins-and-bullion/si_nmah_99449004_1_1_Cent.jpg) | 1 Cent | 1791 | 8.5 | object |
+| [`si_nmah_99025940_1_1_Cent_United_States_`](assets/finance/coins-and-bullion/si_nmah_99025940_1_1_Cent_United_States_1793.jpg) | 1 Cent, United States, 1793 | 1793 | 8.5 | object |
+| [`si_nmah_99644208_0_Castorland_Medal.jpg`](assets/finance/coins-and-bullion/si_nmah_99644208_0_Castorland_Medal.jpg) | Castorland Medal | 1796 | 8.5 | object |
+| [`si_nmah_99229161_0_5_Dollars_United_Stat`](assets/finance/coins-and-bullion/si_nmah_99229161_0_5_Dollars_United_States_1803.jpg) | 5 Dollars, United States, 1803 | 1803 | 9 | object |
+| [`si_nmah_99073940_1_5_Dollars_United_Stat`](assets/finance/coins-and-bullion/si_nmah_99073940_1_5_Dollars_United_States_1815.jpg) | 5 Dollars, United States, 1815 | 1815 | 9 | object |
+| [`si_nmah_99232593_0_1_Gold_Gulden_Bavaria`](assets/finance/coins-and-bullion/si_nmah_99232593_0_1_Gold_Gulden_Bavaria_Germany_1815.jpg) | 1 Gold Gulden, Bavaria, Germany, 1815 | 1815 | 8.5 | object |
+| [`si_nmah_99003739_0_Spanish_Silver_Dollar`](assets/finance/coins-and-bullion/si_nmah_99003739_0_Spanish_Silver_Dollar_1821.jpg) | Spanish Silver Dollar, 1821 | 1821 | 8 | object |
+| [`si_nmah_99232596_0_1_Rhine_Gold_Ducat_Ba`](assets/finance/coins-and-bullion/si_nmah_99232596_0_1_Rhine_Gold_Ducat_Bavaria_Germany_1830.jpg) | 1 Rhine Gold Ducat, Bavaria, Germany, 1830 | 1830 | 8.5 | object |
+| [`si_nmah_99643124_1_1_Cent_Liberia_1833.j`](assets/finance/coins-and-bullion/si_nmah_99643124_1_1_Cent_Liberia_1833.jpg) | 1 Cent, Liberia, 1833 | 1833 | 7.5 | object |
+| [`si_nmah_99075353_0_10_Dollars_Mormon_Min`](assets/finance/coins-and-bullion/si_nmah_99075353_0_10_Dollars_Mormon_Mint_United_States_1849.jpg) | 10 Dollars, Mormon Mint, United States, 1849 | 1849 | 8.5 | object |
+| [`si_nmah_99229409_0_1_Dollar_Coin_United_`](assets/finance/coins-and-bullion/si_nmah_99229409_0_1_Dollar_Coin_United_States_1849.jpg) | 1 Dollar Coin, United States, 1849 | 1849 | 8.5 | object |
+| [`si_nmah_98994806_0_9_43_Dollar_Ingot_Mof`](assets/finance/coins-and-bullion/si_nmah_98994806_0_9_43_Dollar_Ingot_Moffat_Co_United_States_18.jpg) | 9.43 Dollar Ingot, Moffat & Co., United States, 1849 | 1849 | 8 | object |
+| [`si_nmah_99448898_0_25_Cents_United_State`](assets/finance/coins-and-bullion/si_nmah_99448898_0_25_Cents_United_States_1853.jpg) | 25 Cents, United States, 1853 | 1853 | 9 | object |
+| [`si_nmah_99230345_0_50_Dollars_United_Sta`](assets/finance/coins-and-bullion/si_nmah_99230345_0_50_Dollars_United_States_Assay_Office_of_Gol.jpg) | 50 Dollars, United States Assay Office of Gold, United States, 1853 | 1853 | 8 | object |
+| [`si_nmah_99230286_0_5_Dollars_Mormon_Mint`](assets/finance/coins-and-bullion/si_nmah_99230286_0_5_Dollars_Mormon_Mint_United_States_1860.jpg) | 5 Dollars, Mormon Mint, United States, 1860 | 1860 | 7.5 | object |
+| [`si_nmah_99230288_0_20_Dollars_Deseret_As`](assets/finance/coins-and-bullion/si_nmah_99230288_0_20_Dollars_Deseret_Assay_Office_United_State.jpg) | 20 Dollars, Deseret Assay Office, United States, 1860 | 1860 | 7.5 | object |
+| [`si_nmaahc_98749077_1_Indian_Head_penny_o`](assets/finance/coins-and-bullion/si_nmaahc_98749077_1_Indian_Head_penny_owned_by_the_Dennis_family.jpg) | Indian Head penny owned by the Dennis family | 1863 | 8 | object |
+| [`si_npg_99780600_0_The_Penny_Image_of_Abr`](assets/finance/coins-and-bullion/si_npg_99780600_0_The_Penny_Image_of_Abraham_Lincoln.jpg) | The Penny Image of Abraham Lincoln | 1864 | 9 | painting |
+| [`si_nmah_98994167_0_2_Cents_United_States`](assets/finance/coins-and-bullion/si_nmah_98994167_0_2_Cents_United_States_1864.jpg) | 2 Cents, United States, 1864 | 1864 | 8.5 | object |
+| [`si_nmaa_90186038_0_Japanese_copper_two_s`](assets/finance/coins-and-bullion/si_nmaa_90186038_0_Japanese_copper_two_sen_coin_on_black.jpg) | Japanese copper two-sen coin on black | 1876 | 8 | object |
+| [`si_nmaa_90186038_1_Japanese_copper_one_s`](assets/finance/coins-and-bullion/si_nmaa_90186038_1_Japanese_copper_one_sen_coin_on_black.jpg) | Japanese copper one-sen coin on black | 1877 | 8.5 | object |
+| [`si_nmah_99452126_0_1_Dollar_United_State`](assets/finance/coins-and-bullion/si_nmah_99452126_0_1_Dollar_United_States_1878.jpg) | 1 Dollar, United States, 1878 | 1878 | 7.5 | object |
+| [`si_nmah_99075257_1_5_Cents_Pattern_Unite`](assets/finance/coins-and-bullion/si_nmah_99075257_1_5_Cents_Pattern_United_States_1882.jpg) | 5 Cents, Pattern, United States, 1882 | 1882 | 7.5 | object |
+| [`si_nmah_99235010_1_1_Liang_Guangxu_China`](assets/finance/coins-and-bullion/si_nmah_99235010_1_1_Liang_Guangxu_China_1907.jpg) | 1 Liang, Guangxu, China, 1907 | 1907 | 9 | object |
+| [`si_nmah_99235274_0_1_Solidus_Byzantine_E`](assets/finance/coins-and-bullion/si_nmah_99235274_0_1_Solidus_Byzantine_Empire_659_668.jpg) | 1 Solidus, Byzantine Empire, 659 - 668 | 659 - 668 | 8.5 | object |
+| [`si_nmah_99235276_0_1_Solidus_Byzantine_E`](assets/finance/coins-and-bullion/si_nmah_99235276_0_1_Solidus_Byzantine_Empire_668_680.jpg) | 1 Solidus, Byzantine Empire, 668 - 680 | 668 - 680 | 8.5 | object |
+| [`si_nmah_99235069_0_1_Solidus_Byzantine_E`](assets/finance/coins-and-bullion/si_nmah_99235069_0_1_Solidus_Byzantine_Empire_711_713.jpg) | 1 Solidus, Byzantine Empire, 711 - 713 | 711 - 713 | 8 | object |
+
+### Paper money
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_99164084_1_25_Daler_Bank_Note.jp`](assets/finance/paper-money/si_nmah_99164084_1_25_Daler_Bank_Note.jpg) | 25 Daler Bank Note | 1666-03-21 | 9 | note |
+| [`si_nmah_99246358_0_20_Shillings_Massachu`](assets/finance/paper-money/si_nmah_99246358_0_20_Shillings_Massachusetts_1690.jpg) | 20 Shillings, Massachusetts, 1690 | 1690-02-03 | 8.5 | note |
+| [`si_nmah_99636511_1_4_Dollars_Continental`](assets/finance/paper-money/si_nmah_99636511_1_4_Dollars_Continental_Congress_1775.jpg) | 4 Dollars, Continental Congress, 1775 | 1775 | 7 | note |
+| [`si_nmah_99240734_0_1_6_Dollar_Continenta`](assets/finance/paper-money/si_nmah_99240734_0_1_6_Dollar_Continental_Congress_1776.jpg) | 1/6 Dollar, Continental Congress, 1776 | 1776 | 9 | note |
+| [`si_nmah_99643361_0_1_2_Dollar_Continenta`](assets/finance/paper-money/si_nmah_99643361_0_1_2_Dollar_Continental_Congress_1776.jpg) | 1/2 Dollar, Continental Congress 1776 | 1776 | 8.5 | note |
+| [`si_nmah_99241058_0_30_Dollars_Continenta`](assets/finance/paper-money/si_nmah_99241058_0_30_Dollars_Continental_Congress_1776.jpg) | 30 Dollars, Continental Congress, 1776 | 1776 | 8 | note |
+| [`si_nmah_99643376_0_4_Pence_Pennsylvania_`](assets/finance/paper-money/si_nmah_99643376_0_4_Pence_Pennsylvania_1777.jpg) | 4 Pence, Pennsylvania, 1777 | 1777 | 6.5 | note |
+| [`si_nmah_99007581_0_5_Dollars_Farmers_and`](assets/finance/paper-money/si_nmah_99007581_0_5_Dollars_Farmers_and_Mechanics_Bank_Ohio_Un.jpg) | 5 Dollars, Farmers and Mechanics Bank, Ohio, United States, 1816 | 1816 | 8 | note |
+| [`si_nmah_99628945_0_5_Dollars_Merchants_P`](assets/finance/paper-money/si_nmah_99628945_0_5_Dollars_Merchants_Planters_Bank_Georgia_Un.jpg) | 5 Dollars, Merchants & Planters Bank, Georgia, United States, ca 1830 | 1830 | 8 | note |
+| [`si_nmah_99007586_1_5_Dollars_Kirtland_Sa`](assets/finance/paper-money/si_nmah_99007586_1_5_Dollars_Kirtland_Safety_Society_Bank_Ohio.jpg) | 5 Dollars, Kirtland Safety Society Bank, Ohio, United States, 1837 | 1837-02-10 | 8.5 | note |
+| [`si_chndm_99920974_0_Allegany_County_Bank`](assets/finance/paper-money/si_chndm_99920974_0_Allegany_County_Bank_five_dollar_note_with_c.jpg) | Allegany County Bank five-dollar note with colour overprint | February 13, 1861 | 8.5 | note |
+| [`si_npm_99851621_0_10c_Washington_postage`](assets/finance/paper-money/si_npm_99851621_0_10c_Washington_postage_currency.jpg) | 10c Washington postage currency | 1862 | 8.5 | note |
+| [`si_npm_99851697_0_25c_Thomas_Jefferson_p`](assets/finance/paper-money/si_npm_99851697_0_25c_Thomas_Jefferson_postage_currency.jpg) | 25c Thomas Jefferson postage currency | 1862 | 8 | note |
+| [`si_chndm_99920965_0_Mississippi_one_doll`](assets/finance/paper-money/si_chndm_99920965_0_Mississippi_one_dollar_note_with_steam_train.jpg) | Mississippi one-dollar note with steam train | May 1, 1862 | 7 | note |
+| [`si_chndm_99920965_1_Parish_of_Concordia_`](assets/finance/paper-money/si_chndm_99920965_1_Parish_of_Concordia_one_dollar_note_in_green.jpg) | Parish of Concordia one-dollar note in green | April 15, 1862 | 7 | note |
+| [`si_nmah_99269797_0_100_Dollars_Legal_Ten`](assets/finance/paper-money/si_nmah_99269797_0_100_Dollars_Legal_Tender_Note_United_States.jpg) | 100 Dollars, Legal Tender Note, United States, 1863 | 1863 | 9 | note |
+| [`si_nmah_98794574_1_1_00_Dollar_Georgia_S`](assets/finance/paper-money/si_nmah_98794574_1_1_00_Dollar_Georgia_Savings_Bank_Georgia.jpg) | 1.00 Dollar, Georgia Savings Bank, Georgia | 09/15/1863 | 7.5 | note |
+| [`si_chndm_99920973_1_Haitian_25_centimes_`](assets/finance/paper-money/si_chndm_99920973_1_Haitian_25_centimes_note_with_portrait.jpg) | Haitian 25-centimes note with portrait | September 1875 | 8.5 | note |
+| [`si_nmah_99262082_0_100_Dollars_Legal_Ten`](assets/finance/paper-money/si_nmah_99262082_0_100_Dollars_Legal_Tender_Note_United_States.jpg) | 100 Dollars, Legal Tender Note, United States, 1880 | 1880 | 8.5 | note |
+| [`si_nmah_99177905_2_100_Dollars_Counterfe`](assets/finance/paper-money/si_nmah_99177905_2_100_Dollars_Counterfeit_Legal_Tender_Note_Un.jpg) | 100 Dollars, Counterfeit, Legal Tender Note, United States, 1880 | 1880 | 7.5 | note |
+| [`si_nmah_99261811_0_20_Dollars_Federal_Re`](assets/finance/paper-money/si_nmah_99261811_0_20_Dollars_Federal_Reserve_Bank_Note_United.jpg) | 20 Dollars, Federal Reserve Bank Note, United States, 1915 | 1915 | 8 | note |
+
+### Bank-note design and engraving
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_chndm_99903251_0_Design_for_a_Banknot`](assets/finance/bank-note-art/si_chndm_99903251_0_Design_for_a_Banknote.jpg) | Design for a Banknote | ca. 1815 | 8 | drawing |
+| [`si_nmah_98889215_0_Patent_Model_for_an_A`](assets/finance/bank-note-art/si_nmah_98889215_0_Patent_Model_for_an_Apparatus_for_Printing_B.jpg) | Patent Model for an Apparatus for Printing Bank Notes and Drafts | ca 1861 | 6.5 | object |
+| [`si_nmah_98889220_1_Patent_model_for_bank`](assets/finance/bank-note-art/si_nmah_98889220_1_Patent_model_for_bank_note_printing_method_o.jpg) | Patent model for bank note printing: method of making plates of requisite hardness | ca 1864 | 6.5 | object |
+| [`si_chndm_99922691_0_Landing_of_Columbus.`](assets/finance/bank-note-art/si_chndm_99922691_0_Landing_of_Columbus.jpg) | Landing of Columbus | ca. 1870 | 8.5 | print |
+| [`si_chndm_99893107_0_Design_for_a_Bank_No`](assets/finance/bank-note-art/si_chndm_99893107_0_Design_for_a_Bank_Note.jpg) | Design for a Bank Note | ca. 1895 | 9 | drawing |
+| [`si_chndm_99893063_1_Bank_Note_Design.jpg`](assets/finance/bank-note-art/si_chndm_99893063_1_Bank_Note_Design.jpg) | Bank Note Design | ca. 1895 | 8.5 | drawing |
+| [`si_chndm_99893100_0_Motif_for_Bank_Note_`](assets/finance/bank-note-art/si_chndm_99893100_0_Motif_for_Bank_Note_Design.jpg) | Motif for Bank Note Design | ca. 1895 | 8.5 | drawing |
+| [`si_chndm_99893108_0_Bank_Note_Design.jpg`](assets/finance/bank-note-art/si_chndm_99893108_0_Bank_Note_Design.jpg) | Bank Note Design | ca. 1895 | 8.5 | drawing |
+| [`si_chndm_99893064_0_Design_for_Bank_Note`](assets/finance/bank-note-art/si_chndm_99893064_0_Design_for_Bank_Note.jpg) | Design for Bank Note | ca. 1895 | 8 | drawing |
+| [`si_chndm_99893086_0_Bank_Note_Design_Com`](assets/finance/bank-note-art/si_chndm_99893086_0_Bank_Note_Design_Commerce.jpg) | Bank Note Design: Commerce | ca. 1895 | 8 | drawing |
+| [`si_chndm_99893098_0_Bank_Note_Design.jpg`](assets/finance/bank-note-art/si_chndm_99893098_0_Bank_Note_Design.jpg) | Bank Note Design | ca. 1895 | 8 | drawing |
+| [`si_chndm_99893083_1_Bank_Note_Design.jpg`](assets/finance/bank-note-art/si_chndm_99893083_1_Bank_Note_Design.jpg) | Bank Note Design | ca. 1895 | 7.5 | drawing |
+| [`si_chndm_99893097_1_Commerce_Motif_for_B`](assets/finance/bank-note-art/si_chndm_99893097_1_Commerce_Motif_for_Bank_Note_Design.jpg) | Commerce (Motif for Bank Note Design) | ca. 1895 | 7.5 | drawing |
+| [`si_chndm_99893099_0_Commerce_and_Another`](assets/finance/bank-note-art/si_chndm_99893099_0_Commerce_and_Another_Allegorical_Figure_Moti.jpg) | Commerce and Another Allegorical Figure (Motif for Bank Note Design) | ca. 1895 | 7.5 | drawing |
+| [`si_chndm_99893104_1_Motif_for_Bank_Note_`](assets/finance/bank-note-art/si_chndm_99893104_1_Motif_for_Bank_Note_Design.jpg) | Motif for Bank Note Design | ca. 1895 | 7.5 | drawing |
+| [`si_chndm_99893097_0_Electricity_Motif_fo`](assets/finance/bank-note-art/si_chndm_99893097_0_Electricity_Motif_for_Bank_Note_Design.jpg) | Electricity (Motif for Bank Note Design) | ca. 1895 | 7 | drawing |
+| [`si_chndm_99893102_1_Motif_for_Bank_Note_`](assets/finance/bank-note-art/si_chndm_99893102_1_Motif_for_Bank_Note_Design.jpg) | Motif for Bank Note Design | ca. 1895 | 7 | drawing |
+| [`si_chndm_99918876_1_Banknote_Proof_The_C`](assets/finance/bank-note-art/si_chndm_99918876_1_Banknote_Proof_The_Capitol.jpg) | Banknote Proof: The Capitol | ca. 1900 | 8.5 | print |
+| [`si_chndm_99918877_0_Banknote_Proof_The_L`](assets/finance/bank-note-art/si_chndm_99918877_0_Banknote_Proof_The_Library_of_Congress.jpg) | Banknote Proof: The Library of Congress | ca. 1900 | 8.5 | print |
+| [`si_chndm_99918877_1_Banknote_Proof_The_T`](assets/finance/bank-note-art/si_chndm_99918877_1_Banknote_Proof_The_Treasury_Department.jpg) | Banknote Proof: The Treasury Department | ca. 1900 | 8.5 | print |
+| [`si_chndm_99918878_0_Banknote_Proof_The_W`](assets/finance/bank-note-art/si_chndm_99918878_0_Banknote_Proof_The_White_House.jpg) | Banknote Proof: The White House | ca. 1900 | 8.5 | print |
+
+### Banking and saving
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_chndm_99928852_1_Caricature_Bank_Meet`](assets/finance/banking-and-saving/si_chndm_99928852_1_Caricature_Bank_Meeting.jpg) | Caricature: "Bank Meeting" | 1775 | 7 | print |
+| [`si_chndm_99901036_0_Iron_Gates_of_the_Mi`](assets/finance/banking-and-saving/si_chndm_99901036_0_Iron_Gates_of_the_Mint_Paris.jpg) | Iron Gates of the Mint, Paris | ca. 1776 | 8 | drawing |
+| [`si_nmah_99269584_1_400_Dollar_Check_Benj`](assets/finance/banking-and-saving/si_nmah_99269584_1_400_Dollar_Check_Benjamin_Franklin_United_St.jpg) | 400 Dollar Check, Benjamin Franklin, United States, 1787 | 1787 | 8.5 | document |
+| [`si_nmah_99269586_1_906_57_Dollar_Check_G`](assets/finance/banking-and-saving/si_nmah_99269586_1_906_57_Dollar_Check_George_Washington_United.jpg) | 906.57 Dollar Check, George Washington, United States, 1799 | 1799-11-26 | 8.5 | document |
+| [`si_chndm_99888949_1_Coin_chest.jpg`](assets/finance/banking-and-saving/si_chndm_99888949_1_Coin_chest.jpg) | Coin chest | ca. 1800 | 7 | drawing |
+| [`si_chndm_99933267_0_The_Great_Hall_Bank_`](assets/finance/banking-and-saving/si_chndm_99933267_0_The_Great_Hall_Bank_of_England_from_Ackerman.jpg) | The Great Hall, Bank of England, from "Ackermann's Repository" | 1808 | 9 | interior-print |
+| [`si_chndm_99933305_1_The_Mint_from_Ackerm`](assets/finance/banking-and-saving/si_chndm_99933305_1_The_Mint_from_Ackermann_s_Repository.jpg) | The Mint, from "Ackermann's Repository" | 1809 | 9 | interior-print |
+| [`si_chndm_99903220_0_Coin_Bank_with_Swan_`](assets/finance/banking-and-saving/si_chndm_99903220_0_Coin_Bank_with_Swan_Finial.jpg) | Coin Bank with Swan Finial | 1829–1854 | 8.5 | object |
+| [`si_nmah_98865582_0_The_Art_of_Making_Mon`](assets/finance/banking-and-saving/si_nmah_98865582_0_The_Art_of_Making_Money_Plenty_by_E_B_E_C_Ke.jpg) | The Art of Making Money Plenty by E. B. & E. C. Kellogg | 1843-1852 | 8 | print |
+| [`si_npm_40937306_0_2c_Eagle_with_10c_Fren`](assets/finance/banking-and-saving/si_npm_40937306_0_2c_Eagle_with_10c_French_handstamp_revenue_s.jpg) | 2c Eagle with 10c French handstamp revenue stamped paper bank check pair | c. 1865 | 7.5 | document |
+| [`si_npm_40937241_1_2c_Eagle_revenue_stamp`](assets/finance/banking-and-saving/si_npm_40937241_1_2c_Eagle_revenue_stamped_bank_check.jpg) | 2c Eagle revenue stamped bank check | June 14, 1869 | 8 | document |
+| [`si_nmah_99676793_0_Coin_Bank.jpg`](assets/finance/banking-and-saving/si_nmah_99676793_0_Coin_Bank.jpg) | Coin Bank | 1873 | 9 | object |
+| [`si_nmaahc_98752751_0_Letter_Signed_by_Fr`](assets/finance/banking-and-saving/si_nmaahc_98752751_0_Letter_Signed_by_Frederick_Douglass_on_Freed.jpg) | Letter Signed by Frederick Douglass on Freedmen's Savings Bank letterhead | 1874 | 7.5 | document |
+| [`si_npm_40937242_0_2c_Franklin_revenue_st`](assets/finance/banking-and-saving/si_npm_40937242_0_2c_Franklin_revenue_stamped_bank_check.jpg) | 2c Franklin revenue stamped bank check | January 25, 1875 | 8 | document |
+| [`si_npm_40937316_0_2c_Franklin_revenue_st`](assets/finance/banking-and-saving/si_npm_40937316_0_2c_Franklin_revenue_stamped_bank_check.jpg) | 2c Franklin revenue stamped bank check | May 20, 1876 | 8.5 | document |
+| [`si_saam_81061289_0_Opening_Miller_and_Bi`](assets/finance/banking-and-saving/si_saam_81061289_0_Opening_Miller_and_Bisbee_s_Safe.jpg) | [Opening Miller and Bisbee's Safe] | ca. 1880 | 7.5 | photograph |
+| [`si_nmah_98938036_0_Red_School_House_Chil`](assets/finance/banking-and-saving/si_nmah_98938036_0_Red_School_House_Child_s_Bank.jpg) | Red School House Child's Bank | 1892-1906 | 8.5 | object |
+| [`si_npm_99842390_2_Iowa_Banker_s_Associat`](assets/finance/banking-and-saving/si_npm_99842390_2_Iowa_Banker_s_Association_Owney_tag.jpg) | Iowa Banker's Association Owney tag | May 23 & 24, 1893 | 8 | object |
+| [`si_chndm_99924226_1_Preliminary_Design_f`](assets/finance/banking-and-saving/si_chndm_99924226_1_Preliminary_Design_for_a_Bank_and_Office_Bui.jpg) | Preliminary Design for a Bank and Office Building in New York City, N.Y. | May 10, 1916 | 7.5 | drawing |
+| [`si_chndm_99924222_0_Design_for_main_entr`](assets/finance/banking-and-saving/si_chndm_99924222_0_Design_for_main_entrance_door_for_the_Banker.jpg) | Design for main entrance door for the Bankers' Trust Company, New York, NY | 1922 | 8.5 | drawing |
+| [`si_npm_99846820_0_Little_America_Post_Of`](assets/finance/banking-and-saving/si_npm_99846820_0_Little_America_Post_Office_safe.jpg) | Little America Post Office safe | 1934 | 8.5 | object |
+| [`si_npm_13140848_1_Buy_Defense_Savings_St`](assets/finance/banking-and-saving/si_npm_13140848_1_Buy_Defense_Savings_Stamps_Here_poster.jpg) | Buy Defense Savings Stamps Here poster | 1941 | 8.5 | poster |
+| [`si_npm_13140847_1_Buy_Bonds_poster.jpg`](assets/finance/banking-and-saving/si_npm_13140847_1_Buy_Bonds_poster.jpg) | Buy Bonds poster | c. 1945 | 8 | poster |
+| [`si_npm_99847330_0_Toy_mailbox_bank.jpg`](assets/finance/banking-and-saving/si_npm_99847330_0_Toy_mailbox_bank.jpg) | Toy mailbox bank | c. 1946 | 8 | object |
+| [`si_npm_26734559_3_Bank_bag_from_mail_tru`](assets/finance/banking-and-saving/si_npm_26734559_3_Bank_bag_from_mail_truck_robbery.jpg) | Bank bag from mail truck robbery | 1962 | 6.5 | object |
+| [`si_nmaahc_32672137_0_Cornerstone_plaque_`](assets/finance/banking-and-saving/si_nmaahc_32672137_0_Cornerstone_plaque_from_the_Bank_of_Finance.jpg) | Cornerstone plaque from the Bank of Finance | 1964 | 7.5 | object |
+| [`si_npm_26734527_1_PO_burned_safe_door.jp`](assets/finance/banking-and-saving/si_npm_26734527_1_PO_burned_safe_door.jpg) | PO burned safe door | 1997 | 8 | object |
+| [`si_chndm_99947067_0_Coin_box.jpg`](assets/finance/banking-and-saving/si_chndm_99947067_0_Coin_box.jpg) | Coin box | 19th century | 8 | object |
+| [`si_nmaahc_98748128_0_Money_box_used_by_B`](assets/finance/banking-and-saving/si_nmaahc_98748128_0_Money_box_used_by_Bishop_Richard_Allen.jpg) | Money box used by Bishop Richard Allen | early 19th century | 8 | object |
+| [`si_nmah_99580729_1_Blown_glass_footed_ba`](assets/finance/banking-and-saving/si_nmah_99580729_1_Blown_glass_footed_bank_with_finial.jpg) | Blown-glass footed bank with finial |  | 7 | object |
+| [`si_saam_81049235_1_New_Mint_Building.jpg`](assets/finance/banking-and-saving/si_saam_81049235_1_New_Mint_Building.jpg) | New Mint Building | n.d. | 7 | print |
+
+### Markets and exchanges
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_chndm_99933265_1_Christie_s_Auction_R`](assets/finance/markets-and-exchanges/si_chndm_99933265_1_Christie_s_Auction_Room.jpg) | Christie's Auction Room | February 1, 1808 | 9 | interior-print |
+| [`si_chndm_99933318_0_New_Stock_Exchange_f`](assets/finance/markets-and-exchanges/si_chndm_99933318_0_New_Stock_Exchange_from_Ackermann_s_Reposito.jpg) | New Stock Exchange, from "Ackermann's Repository" | 1809 | 9 | interior-print |
+| [`si_chndm_99933304_0_Lottery_Drawing_Coop`](assets/finance/markets-and-exchanges/si_chndm_99933304_0_Lottery_Drawing_Coopers_Hall_from_Ackermann.jpg) | Lottery Drawing: Coopers Hall, from "Ackermann's Repository" | 1809 | 8.5 | interior-print |
+| [`si_chndm_99924804_1_View_of_the_Old_City`](assets/finance/markets-and-exchanges/si_chndm_99924804_1_View_of_the_Old_City_Hall_Wall_Street.jpg) | View of the Old City Hall, Wall Street | ca. 1830 | 8 | print |
+| [`si_nmah_99190145_0_Lithograph_Exchange_B`](assets/finance/markets-and-exchanges/si_nmah_99190145_0_Lithograph_Exchange_Building_New_York_City.jpg) | Lithograph, "Exchange Building, New York City" | ca 1834 | 8.5 | print |
+| [`si_saam_81069858_0_Market_Day_Outside_th`](assets/finance/markets-and-exchanges/si_saam_81069858_0_Market_Day_Outside_the_Walls_of_Tangier.jpg) | Market Day Outside the Walls of Tangier | ca. 1870 | 7.5 | photograph |
+| [`si_nmah_98870865_0_Stock_Ticker.jpg`](assets/finance/markets-and-exchanges/si_nmah_98870865_0_Stock_Ticker.jpg) | Stock Ticker | 1873 | 9.5 | object |
+| [`si_saam_81055315_1_Market_Day_Outside_th`](assets/finance/markets-and-exchanges/si_saam_81055315_1_Market_Day_Outside_the_Walls_of_Tangiers_Mor.jpg) | Market Day Outside the Walls of Tangiers, Morocco | 1873 | 9 | painting |
+| [`si_nmaahc_98752224_0_Stereograph_of_men_`](assets/finance/markets-and-exchanges/si_nmaahc_98752224_0_Stereograph_of_men_at_a_vegetable_market_sta.jpg) | Stereograph of men at a vegetable market stall | 1880-1888 | 6.5 | photograph |
+| [`si_npg_99773176_0_Kings_of_Wall_Street.j`](assets/finance/markets-and-exchanges/si_npg_99773176_0_Kings_of_Wall_Street.jpg) | Kings of Wall Street | 1882 | 9 | print |
+| [`si_saam_81057372_0_Hindu_Merchants.jpg`](assets/finance/markets-and-exchanges/si_saam_81057372_0_Hindu_Merchants.jpg) | Hindu Merchants | ca. 1885 | 8.5 | painting |
+| [`si_nmaa_90185580_1_Flower_Market_Dieppe.`](assets/finance/markets-and-exchanges/si_nmaa_90185580_1_Flower_Market_Dieppe.jpg) | Flower Market: Dieppe | 1885 | 8 | painting |
+| [`si_nmaa_90184261_0_The_Market_Bruges.jpg`](assets/finance/markets-and-exchanges/si_nmaa_90184261_0_The_Market_Bruges.jpg) | The Market, Bruges | 1887 | 8 | print |
+| [`si_chndm_99893533_1_The_Telephone_and_th`](assets/finance/markets-and-exchanges/si_chndm_99893533_1_The_Telephone_and_the_Ticker_Study_for_Elect.jpg) | The Telephone and the Ticker, Study for "Electricity as Applied to Commerce," Manufactures and Liberal Arts Building, World's Columbian Expo | 1892 | 7 | drawing |
+| [`si_chndm_99982771_1_Chicago_Stock_Exchan`](assets/finance/markets-and-exchanges/si_chndm_99982771_1_Chicago_Stock_Exchange.jpg) | Chicago Stock Exchange | 1893–94 | 7.5 | object |
+| [`si_chndm_99924281_2_Trinity_Church_from_`](assets/finance/markets-and-exchanges/si_chndm_99924281_2_Trinity_Church_from_Wall_Street.jpg) | Trinity Church from Wall Street | ca. 1896–1910 | 8.5 | print |
+| [`si_saam_81045991_0_A_Market_Day_Church_o`](assets/finance/markets-and-exchanges/si_saam_81045991_0_A_Market_Day_Church_of_St_Jacques_Ghent_Belg.jpg) | A Market Day (Church of St. Jacques, Ghent, Belgium) | 1897 | 8 | painting |
+| [`si_chndm_99933816_1_The_Stock_Exchange.j`](assets/finance/markets-and-exchanges/si_chndm_99933816_1_The_Stock_Exchange.jpg) | The Stock Exchange | 1904 | 9 | print |
+| [`si_saam_81052791_1_The_Stock_Exchange_fr`](assets/finance/markets-and-exchanges/si_saam_81052791_1_The_Stock_Exchange_from_portfolio_Lithograph.jpg) | The Stock Exchange (from portfolio, Lithographs of New York in 1904) | 1905 | 8 | print |
+| [`si_saam_81052786_0_London_Stock_Exchange`](assets/finance/markets-and-exchanges/si_saam_81052786_0_London_Stock_Exchange.jpg) | London Stock Exchange | ca. 1915 | 8.5 | print |
+| [`si_nmah_98966001_0_The_Market_Place_Fere`](assets/finance/markets-and-exchanges/si_nmah_98966001_0_The_Market_Place_Fere_En_Tardenois.jpg) | The Market Place, Fere-En-Tardenois | 1918-08 | 7.5 | drawing |
+| [`si_saam_81053882_0_Wall_Street.jpg`](assets/finance/markets-and-exchanges/si_saam_81053882_0_Wall_Street.jpg) | Wall Street | 1925 | 9 | print |
+| [`si_nmah_99462801_0_New_York_Stock_Exchan`](assets/finance/markets-and-exchanges/si_nmah_99462801_0_New_York_Stock_Exchange_Post_13_1930.jpg) | New York Stock Exchange Post #13, 1930 | 1930 | 9 | object |
+| [`si_saam_81045144_0_No_1_Wall_Street.jpg`](assets/finance/markets-and-exchanges/si_saam_81045144_0_No_1_Wall_Street.jpg) | No. 1 Wall Street | 1930 | 8.5 | print |
+| [`si_saam_81055806_1_Stock_Ticker.jpg`](assets/finance/markets-and-exchanges/si_saam_81055806_1_Stock_Ticker.jpg) | Stock-Ticker | ca. 1933-1943 | 9 | drawing |
+| [`si_saam_81046679_0_Tontine_Building_Wall`](assets/finance/markets-and-exchanges/si_saam_81046679_0_Tontine_Building_Wall_Street_N_Y_1797.jpg) | Tontine Building, Wall Street, N.Y., 1797 | n.d. | 9 | print |
+| [`si_saam_81045310_0_Merchants_Exchange_Ne`](assets/finance/markets-and-exchanges/si_saam_81045310_0_Merchants_Exchange_New_York.jpg) | Merchants' Exchange, New York |  | 8.5 | print |
+| [`si_saam_81052265_0_Merchants_Exchange.jp`](assets/finance/markets-and-exchanges/si_saam_81052265_0_Merchants_Exchange.jpg) | Merchants Exchange |  | 8.5 | print |
+| [`si_saam_81053273_0_Marketplace_at_Bruges`](assets/finance/markets-and-exchanges/si_saam_81053273_0_Marketplace_at_Bruges.jpg) | Marketplace at Bruges | n.d. | 8 | painting |
+| [`si_saam_81053775_1_The_Old_Boston_Stock_`](assets/finance/markets-and-exchanges/si_saam_81053775_1_The_Old_Boston_Stock_Exchange_from_Change_Av.jpg) | The Old Boston Stock Exchange from Change Avenue about 1890 | n.d. | 7.5 | print |
+
+### Securities, tax and public finance
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmaahc_98751490_0_Stock_share_certifi`](assets/finance/securities-and-public-finance/si_nmaahc_98751490_0_Stock_share_certificate_for_the_Royal_Africa.jpg) | Stock share certificate for the Royal African Company | 1691 | 7 | document |
+| [`si_nmah_99690044_0_Pamphlet_Consideratio`](assets/finance/securities-and-public-finance/si_nmah_99690044_0_Pamphlet_Consideration_on_the_Propriety_of_I.jpg) | Pamphlet, "Consideration on the Propriety of Imposing Taxes", 1766 | 1766 | 8 | document |
+| [`si_nmaahc_98742905_0_Petition_signed_by_`](assets/finance/securities-and-public-finance/si_nmaahc_98742905_0_Petition_signed_by_John_Cuffe_and_Paul_Cuffe.jpg) | Petition signed by John Cuffe and Paul Cuffe regarding taxation | December 19, 1780 | 7.5 | document |
+| [`si_saam_81046254_0_Share_Salem_Iron_Fact`](assets/finance/securities-and-public-finance/si_saam_81046254_0_Share_Salem_Iron_Factory.jpg) | Share: Salem Iron Factory | ca. 1810 | 7.5 | document |
+| [`si_nmah_98856679_0_Memorandum_about_taxe`](assets/finance/securities-and-public-finance/si_nmah_98856679_0_Memorandum_about_taxes.jpg) | Memorandum about taxes | 1848 | 6 | document |
+| [`si_npg_99775721_0_Fancied_Security_or_th`](assets/finance/securities-and-public-finance/si_npg_99775721_0_Fancied_Security_or_the_Rats_on_a_Bender.jpg) | Fancied Security, or the Rats on a Bender | 1856 | 8 | print |
+| [`si_nmah_99657485_0_Design_for_the_Contin`](assets/finance/securities-and-public-finance/si_nmah_99657485_0_Design_for_the_Continuation_of_the_Treasury.jpg) | Design for the Continuation of the Treasury Building | after 1858 | 7.5 | photograph |
+| [`si_npm_40937237_0_Tobacco_Tax_Paid_and_E`](assets/finance/securities-and-public-finance/si_npm_40937237_0_Tobacco_Tax_Paid_and_Export_revenue_stamp_pr.jpg) | Tobacco Tax Paid and Export revenue stamp proofs | 1868 | 7.5 | ephemera |
+| [`si_npm_40912634_0_Two_25c_Documentary_Ce`](assets/finance/securities-and-public-finance/si_npm_40912634_0_Two_25c_Documentary_Certificate_revenue_stam.jpg) | Two 25c Documentary Certificate revenue stamps on stock certificate | April 13, 1870 | 9 | document |
+| [`si_npm_40937236_0_1_Washington_imprinted`](assets/finance/securities-and-public-finance/si_npm_40937236_0_1_Washington_imprinted_revenue_stamped_paper.jpg) | $1 Washington imprinted revenue stamped paper on $1000 railroad company bond | March 2, 1872 | 8 | document |
+| [`si_npm_26730723_0_30c_Alexander_Hamilton`](assets/finance/securities-and-public-finance/si_npm_26730723_0_30c_Alexander_Hamilton_Treasury_Department_c.jpg) | 30c Alexander Hamilton Treasury Department card plate proof | 1879-1894 | 8.5 | ephemera |
+| [`si_npm_99850108_1_36_Commerce_Newspaper_`](assets/finance/securities-and-public-finance/si_npm_99850108_1_36_Commerce_Newspaper_and_Periodical_single.jpg) | $36 Commerce Newspaper and Periodical single | 1879 | 8.5 | ephemera |
+| [`si_npm_99850126_0_36_Commerce_Newspaper_`](assets/finance/securities-and-public-finance/si_npm_99850126_0_36_Commerce_Newspaper_and_Periodical_imperfo.jpg) | $36 Commerce Newspaper and Periodical imperforate proof pair | 1879 | 8.5 | ephemera |
+| [`si_npg_99790258_0_Greenback_Labor_Advoca`](assets/finance/securities-and-public-finance/si_npg_99790258_0_Greenback_Labor_Advocates_of_1880.jpg) | Greenback-Labor Advocates of 1880 | 1881 | 7.5 | print |
+| [`si_npm_40926368_0_30_Peddler_1st_Class_S`](assets/finance/securities-and-public-finance/si_npm_40926368_0_30_Peddler_1st_Class_Special_Tax_Stamp_reven.jpg) | $30 Peddler 1st Class Special Tax Stamp revenue stamp proof | 1886 | 7 | document |
+| [`si_saam_81044105_1_Study_for_Mural_at_U_`](assets/finance/securities-and-public-finance/si_saam_81044105_1_Study_for_Mural_at_U_S_Custom_House_Clevelan.jpg) | Study for Mural at U.S. Custom House, Cleveland, OH, "Passing Commerce Pays Tribute to the Port of Cleveland" | 1909 | 9 | painting |
+| [`si_saam_81062043_0_That_Liberty_Shall_No`](assets/finance/securities-and-public-finance/si_saam_81062043_0_That_Liberty_Shall_Not_Perish_from_the_Earth.jpg) | That Liberty Shall Not Perish from the Earth, Buy Liberty Bonds | ca. 1917 | 9 | poster |
+| [`si_saam_81052789_1_Provide_the_Sinews_of`](assets/finance/securities-and-public-finance/si_saam_81052789_1_Provide_the_Sinews_of_War_Buy_Liberty_Bonds.jpg) | Provide the Sinews of War, Buy Liberty Bonds | 1918 | 8.5 | poster |
+| [`si_npm_99843168_0_Liberty_Bonds_promotio`](assets/finance/securities-and-public-finance/si_npm_99843168_0_Liberty_Bonds_promotional_postcard.jpg) | Liberty Bonds promotional postcard | September 28, 1918 | 7.5 | photograph |
+| [`si_npm_13140855_0_First_Liberty_Loan_Bon`](assets/finance/securities-and-public-finance/si_npm_13140855_0_First_Liberty_Loan_Bonds_poster.jpg) | First Liberty Loan Bonds poster | 1935 | 7 | poster |
+| [`si_npm_13140847_0_War_Defense_Bonds_Stam`](assets/finance/securities-and-public-finance/si_npm_13140847_0_War_Defense_Bonds_Stamps_poster.jpg) | War Defense Bonds Stamps poster | 1942 | 8.5 | poster |
+| [`si_npm_99845758_2_Treasury_Department_Se`](assets/finance/securities-and-public-finance/si_npm_99845758_2_Treasury_Department_Seal_plate_proof.jpg) | Treasury Department Seal plate proof | January 7, 1942 | 6 | ephemera |
+| [`si_nmaahc_98745448_0_Poll_tax_receipt_fo`](assets/finance/securities-and-public-finance/si_nmaahc_98745448_0_Poll_tax_receipt_for_Lee_Carr_from_Hardin_Co.jpg) | Poll tax receipt for Lee Carr from Hardin County, Texas | 1955 | 7.5 | document |
+| [`si_npg_99787788_0_Hayes_Platform_of_Soun`](assets/finance/securities-and-public-finance/si_npg_99787788_0_Hayes_Platform_of_Sound_Money.jpg) | Hayes Platform of Sound Money |  | 8 | painting |
+
+### Insurance
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_nmah_99189752_0_Royal_Exchange_Assura`](assets/finance/insurance/si_nmah_99189752_0_Royal_Exchange_Assurance_Fire_Mark.jpg) | Royal Exchange Assurance Fire Mark | ca 1778 | 7 | object |
+| [`si_nmah_99189751_0_Sun_Fire_Office_Fire_`](assets/finance/insurance/si_nmah_99189751_0_Sun_Fire_Office_Fire_Mark.jpg) | Sun Fire Office Fire Mark | 1785-1790 | 9 | object |
+| [`si_nmah_99189556_0_Insurance_Company_of_`](assets/finance/insurance/si_nmah_99189556_0_Insurance_Company_of_North_America_Star_Fire.jpg) | Insurance Company of North America Star Fire Mark | 1794 | 8.5 | object |
+| [`si_nmah_99189649_0_Charleston_Mutual_Ins`](assets/finance/insurance/si_nmah_99189649_0_Charleston_Mutual_Insurance_Company_Fire_Mar.jpg) | Charleston Mutual Insurance Company Fire Mark | ca 1798 | 7.5 | object |
+| [`si_nmah_99189598_0_Mutual_Assurance_Comp`](assets/finance/insurance/si_nmah_99189598_0_Mutual_Assurance_Company_Fire_Mark.jpg) | Mutual Assurance Company Fire Mark | 1799 | 8.5 | object |
+| [`si_nmah_99189615_0_Philadelphia_Insuranc`](assets/finance/insurance/si_nmah_99189615_0_Philadelphia_Insurance_Company_Fire_Mark.jpg) | Philadelphia Insurance Company Fire Mark | 1804 | 8.5 | object |
+| [`si_nmah_99189754_0_Birmingham_Fire_Offic`](assets/finance/insurance/si_nmah_99189754_0_Birmingham_Fire_Office_Company_Fire_Mark.jpg) | Birmingham Fire Office Company Fire Mark | 1805-1867 | 7.5 | object |
+| [`si_nmah_99189538_0_Philadelphia_Contribu`](assets/finance/insurance/si_nmah_99189538_0_Philadelphia_Contributionship_Fire_Mark.jpg) | Philadelphia Contributionship Fire Mark | 1817 | 8.5 | object |
+| [`si_nmah_99189691_0_Hartford_County_Mutua`](assets/finance/insurance/si_nmah_99189691_0_Hartford_County_Mutual_Fire_Insurance_Compan.jpg) | Hartford County Mutual Fire Insurance Company Fire Mark | 1831 | 7.5 | object |
+| [`si_nmah_99189750_0_Hand_in_Hand_Fire_Off`](assets/finance/insurance/si_nmah_99189750_0_Hand_in_Hand_Fire_Office_Fire_Mark.jpg) | Hand-in-Hand Fire Office Fire Mark | ca 1832 | 8 | object |
+| [`si_nmah_99189736_0_Niagara_District_Mutu`](assets/finance/insurance/si_nmah_99189736_0_Niagara_District_Mutual_Fire_Insurance_Compa.jpg) | Niagara District Mutual Fire Insurance Company | 1836 | 7.5 | object |
+| [`si_nmah_99189761_0_Baltimore_Equitable_S`](assets/finance/insurance/si_nmah_99189761_0_Baltimore_Equitable_Society_Fire_Mark.jpg) | Baltimore Equitable Society Fire Mark | 1840 | 7.5 | object |
+| [`si_nmah_99189696_0_Penn_Insurance_Compan`](assets/finance/insurance/si_nmah_99189696_0_Penn_Insurance_Company_Fire_Mark.jpg) | Penn Insurance Company Fire Mark | 1841 | 8.5 | object |
+| [`si_nmah_99189554_0_Insurance_Company_of_`](assets/finance/insurance/si_nmah_99189554_0_Insurance_Company_of_Florida_Fire_Mark.jpg) | Insurance Company of Florida Fire Mark | 1841 | 7.5 | object |
+| [`si_nmah_99189679_0_Mutual_Insurance_Comp`](assets/finance/insurance/si_nmah_99189679_0_Mutual_Insurance_Company_of_Washington_Count.jpg) | Mutual Insurance Company of Washington County Fire Mark | 1847 | 7.5 | object |
+| [`si_nmah_99189645_0_City_Insurance_Compan`](assets/finance/insurance/si_nmah_99189645_0_City_Insurance_Company_Fire_Mark.jpg) | City Insurance Company Fire Mark | 1849 | 9 | object |
+| [`si_nmah_99190543_0_Helmet_Frontpiece_Ins`](assets/finance/insurance/si_nmah_99190543_0_Helmet_Frontpiece_Insurance_Patrol_1.jpg) | Helmet Frontpiece "Insurance Patrol 1" | ca 1850-1900 | 8 | object |
+| [`si_nmah_99189694_0_Associated_Firemen_s_`](assets/finance/insurance/si_nmah_99189694_0_Associated_Firemen_s_Insurance_Company_Fire.jpg) | Associated Firemen's Insurance Company Fire Mark | 1851 | 8.5 | object |
+| [`si_nmah_99189713_0_St_Louis_Mutual_Fire_`](assets/finance/insurance/si_nmah_99189713_0_St_Louis_Mutual_Fire_and_Marine_Insurance_Co.jpg) | St. Louis Mutual Fire and Marine Insurance Company Fire Mark | 1851 | 7.5 | object |
+| [`si_nmah_99189619_0_Hope_Mutual_Insurance`](assets/finance/insurance/si_nmah_99189619_0_Hope_Mutual_Insurance_Company_Fire_Mark.jpg) | Hope Mutual Insurance Company Fire Mark | 1854 | 8 | object |
+| [`si_nmah_99189639_0_Eagle_Insurance_Compa`](assets/finance/insurance/si_nmah_99189639_0_Eagle_Insurance_Company_Fire_Mark.jpg) | Eagle Insurance Company Fire Mark | 1855 | 7.5 | object |
+| [`si_nmah_99189660_0_Mobile_Fire_Departmen`](assets/finance/insurance/si_nmah_99189660_0_Mobile_Fire_Department_Insurance_Company_Fir.jpg) | Mobile Fire Department Insurance Company Fire Mark | 1866-1879 | 8 | object |
+| [`si_nmah_99189646_0_Guardian_Fire_and_Mar`](assets/finance/insurance/si_nmah_99189646_0_Guardian_Fire_and_Marine_Insurance_Company_F.jpg) | Guardian Fire and Marine Insurance Company Fire Mark | 1867 | 8.5 | object |
+| [`si_nmah_99189658_0_New_Orleans_Mutual_In`](assets/finance/insurance/si_nmah_99189658_0_New_Orleans_Mutual_Insurance_Association_Fir.jpg) | New Orleans Mutual Insurance Association Fire Mark | 1869 | 7.5 | object |
+| [`si_npm_40907769_1_50c_Documentary_Second`](assets/finance/insurance/si_npm_40907769_1_50c_Documentary_Second_Issue_revenue_stamp_s.jpg) | 50c Documentary Second Issue revenue stamp single on life insurance policy | March 2, 1872 | 7.5 | document |
+| [`si_nmah_99189617_0_Lumbermen_s_Insurance`](assets/finance/insurance/si_nmah_99189617_0_Lumbermen_s_Insurance_Company_Fire_Mark.jpg) | Lumbermen's Insurance Company Fire Mark | 1873 | 7.5 | object |
+| [`si_nmah_99189655_0_Firemen_s_Insurance_C`](assets/finance/insurance/si_nmah_99189655_0_Firemen_s_Insurance_Company_Fire_Mark.jpg) | Firemen's Insurance Company Fire Mark | ca 1875 | 9 | object |
+| [`si_nmah_99189635_0_United_Firemen_s_Insu`](assets/finance/insurance/si_nmah_99189635_0_United_Firemen_s_Insurance_Company_Fire_Mark.jpg) | United Firemen's Insurance Company Fire Mark | 1878 | 8.5 | object |
+| [`si_nmaahc_69819584_0_Insurance_policy_is`](assets/finance/insurance/si_nmaahc_69819584_0_Insurance_policy_issued_to_Arthur_S_Smith.jpg) | Insurance policy issued to Arthur S. Smith | 1918 | 6.5 | document |
+| [`si_nmaahc_69819583_0_Plan_of_Group_Insur`](assets/finance/insurance/si_nmaahc_69819583_0_Plan_of_Group_Insurance_for_Employes_of_The.jpg) | Plan of Group Insurance for Employes of The Pullman Company | 1929 | 7 | document |
+| [`si_nmaahc_98748183_1_Pinback_button_for_`](assets/finance/insurance/si_nmaahc_98748183_1_Pinback_button_for_United_Mutual_Life_Insura.jpg) | Pinback button for United Mutual Life Insurance Company | 1950-2000 | 7.5 | object |
+| [`si_nmah_99189652_0_Charleston_Fire_Insur`](assets/finance/insurance/si_nmah_99189652_0_Charleston_Fire_Insurance_Company_Fire_Mark.jpg) | Charleston Fire Insurance Company Fire Mark | early 19th century | 7.5 | object |
+
+### Accounting and measurement
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_npm_99846760_1_Ledger_page_from_Frank`](assets/finance/accounting-and-measurement/si_npm_99846760_1_Ledger_page_from_Franklin_s_GPO_account_book.jpg) | Ledger page from Franklin's GPO account book | April 5, 1770-April 5, 1772 | 8 | document |
+| [`si_chndm_99904116_0_Journal_de_distribut`](assets/finance/accounting-and-measurement/si_chndm_99904116_0_Journal_de_distribution_des_Fourrages_pour_l.jpg) | Journal de distribution des Fourrages pour l'Ecurie de S. A.sse S.me E.me M.gr le Cardinal de Rohan, precede du tariff des prix des ouvrages | 1782–85 | 8 | document |
+| [`si_nmaahc_98742826_0_Ledger_of_supply_co`](assets/finance/accounting-and-measurement/si_nmaahc_98742826_0_Ledger_of_supply_costs_for_eleven_Revolution.jpg) | Ledger of supply costs for eleven Revolutionary War soldiers | 1782 | 7 | document |
+| [`si_npg_99806933_0_Ledger_book_of_William`](assets/finance/accounting-and-measurement/si_npg_99806933_0_Ledger_book_of_William_Bache_with_associated.jpg) | Ledger book of William Bache, with associated pieces | c. 1803-12 | 7 | object |
+| [`si_npm_99845771_2_Wurttemberg_postal_tar`](assets/finance/accounting-and-measurement/si_npm_99845771_2_Wurttemberg_postal_tariff_table_rate_chart.jpg) | Wurttemberg postal tariff table rate chart | 1821 | 7.5 | document |
+| [`si_nmah_98889541_0_Hill_Arithmometer.jpg`](assets/finance/accounting-and-measurement/si_nmah_98889541_0_Hill_Arithmometer.jpg) | Hill Arithmometer | 1857 | 7.5 | object |
+| [`si_nmah_98866122_0_Hampton_Aten_Co_Commi`](assets/finance/accounting-and-measurement/si_nmah_98866122_0_Hampton_Aten_Co_Commission_Merchants.jpg) | Hampton Aten & Co. Commission Merchants | 1859 or before | 6.5 | document |
+| [`si_npm_63490011_1_Ledger_with_plates_for`](assets/finance/accounting-and-measurement/si_npm_63490011_1_Ledger_with_plates_for_stamped_foil_wrappers.jpg) | Ledger with plates for stamped foil wrappers | 1872-1918 | 7.5 | object |
+| [`si_nmah_98890335_0_Baldwin_Arithmometer.`](assets/finance/accounting-and-measurement/si_nmah_98890335_0_Baldwin_Arithmometer.jpg) | Baldwin Arithmometer | 1874 | 8 | object |
+| [`si_nmah_98890337_0_Carroll_Adding_Machin`](assets/finance/accounting-and-measurement/si_nmah_98890337_0_Carroll_Adding_Machine.jpg) | Carroll Adding Machine | 1876 | 8 | object |
+| [`si_npm_26720555_0_Coin_scale.jpg`](assets/finance/accounting-and-measurement/si_npm_26720555_0_Coin_scale.jpg) | Coin scale | c. 1885-1915 | 8.5 | object |
+| [`si_nmah_98890357_0_McGill_Cash_Register_`](assets/finance/accounting-and-measurement/si_nmah_98890357_0_McGill_Cash_Register_Patent_Model.jpg) | McGill Cash Register Patent Model | 1886 | 8.5 | object |
+| [`si_nmah_98890352_0_Lang_Sales_Register.j`](assets/finance/accounting-and-measurement/si_nmah_98890352_0_Lang_Sales_Register.jpg) | Lang Sales Register | 1890 | 8 | object |
+| [`si_npm_99843254_0_Peerless_hanging_lette`](assets/finance/accounting-and-measurement/si_npm_99843254_0_Peerless_hanging_letter_scale.jpg) | Peerless hanging letter scale | c. 1900 | 7.5 | object |
+| [`si_npm_26720557_1_Postal_money_order_mac`](assets/finance/accounting-and-measurement/si_npm_26720557_1_Postal_money_order_machine.jpg) | Postal money order machine | c. 1913 | 8 | object |
+| [`si_nmah_98997814_0_Balance.jpg`](assets/finance/accounting-and-measurement/si_nmah_98997814_0_Balance.jpg) | Balance |  | 9 | object |
+| [`si_nmaahc_19792233_0_Cash_register_used_`](assets/finance/accounting-and-measurement/si_nmaahc_19792233_0_Cash_register_used_by_The_Chicago_Defender.jpg) | Cash register used by The Chicago Defender | mid 20th Century | 8.5 | object |
+
+### Trade and industry
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_chndm_99921946_0_Christ_Driving_the_M`](assets/finance/trade-and-industry/si_chndm_99921946_0_Christ_Driving_the_Merchants_or_Money_Change.jpg) | Christ Driving the Merchants (or Money Changers) from the Temple, from The Little Passion Series | ca. 1509–1511 | 8 | print |
+| [`si_chndm_99920882_1_Christ_Driving_the_M`](assets/finance/trade-and-industry/si_chndm_99920882_1_Christ_Driving_the_Money_Changers_from_the_T.jpg) | Christ Driving the Money-Changers from the Temple | 1635 | 9 | print |
+| [`si_chndm_99895866_0_Title_Page_of_Le_Gra`](assets/finance/trade-and-industry/si_chndm_99895866_0_Title_Page_of_Le_Grand_Commerce_ou_Le_Nouvea.jpg) | Title Page of "Le Grand Commerce ou Le Nouveau Lire Des Changes Estranges" by Bertrand-François Barrême (1640–1703) | 1670–1700 | 8.5 | print |
+| [`si_chndm_99918335_2_The_Interior_of_a_Te`](assets/finance/trade-and-industry/si_chndm_99918335_2_The_Interior_of_a_Textile_Factory.jpg) | The Interior of a Textile Factory | 1720–50 | 8.5 | drawing |
+| [`si_chndm_99896826_1_Cartouche_Surrounded`](assets/finance/trade-and-industry/si_chndm_99896826_1_Cartouche_Surrounded_by_Elements_of_Naval_Co.jpg) | Cartouche Surrounded by Elements of Naval Commerce | 1743-1763 | 8 | print |
+| [`si_chndm_99903736_0_Possible_Trade_Card_`](assets/finance/trade-and-industry/si_chndm_99903736_0_Possible_Trade_Card_for_Clothier.jpg) | Possible Trade Card for Clothier | 1750–1800 | 8.5 | ephemera |
+| [`si_chndm_99895853_1_The_Opening_of_Trade`](assets/finance/trade-and-industry/si_chndm_99895853_1_The_Opening_of_Trade.jpg) | The Opening of Trade | ca. 1750 | 8 | print |
+| [`si_chndm_99896876_0_Cartel_d_cor_pour_le`](assets/finance/trade-and-industry/si_chndm_99896876_0_Cartel_d_cor_pour_le_Commerce.jpg) | Cartel décoré pour le Commerce | ca. 1758 | 7.5 | print |
+| [`si_nmaa_90184738_1_A_Cloth_Merchant.jpg`](assets/finance/trade-and-industry/si_nmaa_90184738_1_A_Cloth_Merchant.jpg) | A Cloth Merchant | 1760-1849 | 8.5 | painting |
+| [`si_chndm_99900894_1_Design_for_the_Trade`](assets/finance/trade-and-industry/si_chndm_99900894_1_Design_for_the_Trade_Card_of_Arrivet_Paris_U.jpg) | Design for the Trade Card of Arrivet, Paris, Unfinished | ca. 1770 | 8 | ephemera |
+| [`si_chndm_99970077_0_La_peche_et_le_comme`](assets/finance/trade-and-industry/si_chndm_99970077_0_La_peche_et_le_commerce_maritime.jpg) | La peche et le commerce maritime | ca. 1780 | 8.5 | textile |
+| [`si_chndm_99904414_1_Sketch_of_a_Textile_`](assets/finance/trade-and-industry/si_chndm_99904414_1_Sketch_of_a_Textile_Printing_Factory.jpg) | Sketch of a Textile Printing Factory | 1800–1810 | 7.5 | drawing |
+| [`si_chndm_99903670_0_Playing_With_Money.j`](assets/finance/trade-and-industry/si_chndm_99903670_0_Playing_With_Money.jpg) | Playing With Money | 1807–08 | 8 | drawing |
+| [`si_chndm_99933327_0_Board_of_Trade_from_`](assets/finance/trade-and-industry/si_chndm_99933327_0_Board_of_Trade_from_Ackermann_s_Repository.jpg) | Board of Trade, from "Ackermann's Repository" | 1809 | 8.5 | interior-print |
+| [`si_chndm_99916335_0_Trade_Card_of_John_W`](assets/finance/trade-and-industry/si_chndm_99916335_0_Trade_Card_of_John_Williams_Clothier.jpg) | Trade Card of John Williams, Clothier | ca. 1830 | 8 | ephemera |
+| [`si_chndm_99916551_1_Vignette_A_Factory.j`](assets/finance/trade-and-industry/si_chndm_99916551_1_Vignette_A_Factory.jpg) | Vignette, A Factory | ca. 1840 | 8 | print |
+| [`si_chndm_99916552_1_Vignette_Locality_wi`](assets/finance/trade-and-industry/si_chndm_99916552_1_Vignette_Locality_with_a_Factory_at_a_Port.jpg) | Vignette, Locality with a Factory at a Port | ca. 1840 | 8 | print |
+| [`si_saam_81053847_1_Is_It_So_Nominated_in`](assets/finance/trade-and-industry/si_saam_81053847_1_Is_It_So_Nominated_in_the_Bond.jpg) | "Is It So Nominated in the Bond?" | patented 1860 | 8.5 | sculpture |
+| [`si_chndm_99919759_0_Wall_Street_Ferry_Ne`](assets/finance/trade-and-industry/si_chndm_99919759_0_Wall_Street_Ferry_New_York.jpg) | Wall Street Ferry, New York | 1867 | 7 | drawing |
+| [`si_saam_81062949_0_New_England_Factory_L`](assets/finance/trade-and-industry/si_saam_81062949_0_New_England_Factory_Life_Bell_Time_from_Harp.jpg) | New England Factory Life--"Bell-Time", from Harper's Weekly, July 25,1868 | 1868 | 9 | print |
+| [`si_saam_81041312_0_Wharf_and_Shipping_Ne`](assets/finance/trade-and-industry/si_saam_81041312_0_Wharf_and_Shipping_New_York.jpg) | Wharf and Shipping, New York | 1869 | 9 | print |
+| [`si_saam_81062963_1_Ship_building_Glouces`](assets/finance/trade-and-industry/si_saam_81062963_1_Ship_building_Gloucester_Harbor_from_Harper.jpg) | Ship-building, Gloucester Harbor, from Harper's Weekly, October 11, 1873 | 1873 | 8.5 | print |
+| [`si_chndm_99893111_1_Industry_and_Commerc`](assets/finance/trade-and-industry/si_chndm_99893111_1_Industry_and_Commerce_Design_for_Pediment.jpg) | Industry and Commerce (Design for Pediment) | 1875–80 | 8 | drawing |
+| [`si_nmaa_90183372_0_Free_Trade_Wharf.jpg`](assets/finance/trade-and-industry/si_nmaa_90183372_0_Free_Trade_Wharf.jpg) | Free Trade Wharf | 1877 | 8.5 | print |
+| [`si_saam_81044109_0_The_Progress_of_Civil`](assets/finance/trade-and-industry/si_saam_81044109_0_The_Progress_of_Civilization_The_Forge_Comme.jpg) | The Progress of Civilization: The Forge, Commerce, and Education (mural study, State Capitol, Des Moines, Iowa) | 1905-1906 | 8 | painting |
+| [`si_saam_81044634_0_Norwich_Harbor.jpg`](assets/finance/trade-and-industry/si_saam_81044634_0_Norwich_Harbor.jpg) | Norwich Harbor | 1923 | 8.5 | print |
+
+### Treasury secretaries
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_npg_99787339_1_Alexander_Hamilton.jpg`](assets/finance/treasury-secretaries/si_npg_99787339_1_Alexander_Hamilton.jpg) | Alexander Hamilton | c. 1796 | 9 | portrait-drawing |
+| [`si_npg_99820940_0_Alexander_James_Dallas`](assets/finance/treasury-secretaries/si_npg_99820940_0_Alexander_James_Dallas.jpg) | Alexander James Dallas | 1801 | 8 | portrait-print |
+| [`si_npg_99791526_0_Louis_McLane.jpg`](assets/finance/treasury-secretaries/si_npg_99791526_0_Louis_McLane.jpg) | Louis McLane | c. 1820 | 8.5 | portrait-painting |
+| [`si_npg_99794194_0_William_Harris_Crawfor`](assets/finance/treasury-secretaries/si_npg_99794194_0_William_Harris_Crawford.jpg) | William Harris Crawford | 1820-35 | 8 | portrait-print |
+| [`si_npg_99783686_0_Levi_Woodbury.jpg`](assets/finance/treasury-secretaries/si_npg_99783686_0_Levi_Woodbury.jpg) | Levi Woodbury | 1833 | 8 | portrait-drawing |
+| [`si_npg_99762292_0_Levi_Woodbury.jpg`](assets/finance/treasury-secretaries/si_npg_99762292_0_Levi_Woodbury.jpg) | Levi Woodbury | 1837 | 8 | portrait-print |
+| [`si_npg_99767822_1_John_Canfield_Spencer.`](assets/finance/treasury-secretaries/si_npg_99767822_1_John_Canfield_Spencer.jpg) | John Canfield Spencer | 1843 | 8 | portrait-print |
+| [`si_npg_99767201_0_William_Morris_Meredit`](assets/finance/treasury-secretaries/si_npg_99767201_0_William_Morris_Meredith.jpg) | William Morris Meredith | c. 1845 | 8.5 | portrait-painting |
+| [`si_npg_99785197_1_Howell_Cobb.jpg`](assets/finance/treasury-secretaries/si_npg_99785197_1_Howell_Cobb.jpg) | Howell Cobb | c. 1851-54 | 8 | portrait-print |
+| [`si_npg_99788347_0_Richard_Rush.jpg`](assets/finance/treasury-secretaries/si_npg_99788347_0_Richard_Rush.jpg) | Richard Rush | 1856 | 8 | portrait-painting |
+| [`si_npg_99794576_0_Albert_Gallatin.jpg`](assets/finance/treasury-secretaries/si_npg_99794576_0_Albert_Gallatin.jpg) | Albert Gallatin | after 1859 | 8.5 | portrait-painting |
+| [`si_npg_99762105_0_William_Pitt_Fessenden`](assets/finance/treasury-secretaries/si_npg_99762105_0_William_Pitt_Fessenden.jpg) | William Pitt Fessenden | 1860 | 8.5 | portrait-painting |
+| [`si_npg_99798121_0_Hugh_McCulloch.jpg`](assets/finance/treasury-secretaries/si_npg_99798121_0_Hugh_McCulloch.jpg) | Hugh McCulloch | c. 1860-70 | 7.5 | portrait-photograph |
+| [`si_npg_99796448_0_Salmon_P_Chase.jpg`](assets/finance/treasury-secretaries/si_npg_99796448_0_Salmon_P_Chase.jpg) | Salmon P. Chase | 1861 | 8.5 | portrait-painting |
+| [`si_npg_99772240_0_Gen_Benjamin_Helm_Bris`](assets/finance/treasury-secretaries/si_npg_99772240_0_Gen_Benjamin_Helm_Bristow.jpg) | Gen. Benjamin Helm Bristow | 1874 | 8.5 | portrait-painting |
+| [`si_npg_99786360_1_John_Sherman.jpg`](assets/finance/treasury-secretaries/si_npg_99786360_1_John_Sherman.jpg) | John Sherman | 1886 | 8.5 | portrait-bust |
+| [`si_npg_99759895_1_Alexander_Hamilton.jpg`](assets/finance/treasury-secretaries/si_npg_99759895_1_Alexander_Hamilton.jpg) | Alexander Hamilton | 1903 | 8.5 | portrait-print |
+| [`si_npg_99771372_1_William_Hartman_Woodin`](assets/finance/treasury-secretaries/si_npg_99771372_1_William_Hartman_Woodin.jpg) | William Hartman Woodin | 1933 | 8.5 | portrait-drawing |
+
+### Financiers and merchants
+
+| File | Subject | Date | Score | Form |
+|---|---|---|---|---|
+| [`si_npg_99821121_0_Christopher_Grant_Cham`](assets/finance/financiers-and-merchants/si_npg_99821121_0_Christopher_Grant_Champlin.jpg) | Christopher Grant Champlin | 1800 | 8 | portrait-print |
+| [`si_npg_99821058_1_John_Hollins.jpg`](assets/finance/financiers-and-merchants/si_npg_99821058_1_John_Hollins.jpg) | John Hollins | 1804 | 8 | portrait-print |
+| [`si_npg_99821185_0_John_C_Hubner.jpg`](assets/finance/financiers-and-merchants/si_npg_99821185_0_John_C_Hubner.jpg) | John C. Hubner | 1808 | 8 | portrait-print |
+| [`si_npg_99821034_1_Felix_Constant_de_Bois`](assets/finance/financiers-and-merchants/si_npg_99821034_1_Felix_Constant_de_Boisgerard.jpg) | Felix Constant de Boisgerard | 1809 | 8 | portrait-print |
+| [`si_npg_99774026_0_John_Jacob_Astor.jpg`](assets/finance/financiers-and-merchants/si_npg_99774026_0_John_Jacob_Astor.jpg) | John Jacob Astor | c. 1825 | 8.5 | portrait-painting |
+| [`si_npg_99779491_0_Nicholas_Biddle.jpg`](assets/finance/financiers-and-merchants/si_npg_99779491_0_Nicholas_Biddle.jpg) | Nicholas Biddle | c. 1830 | 8.5 | portrait-drawing |
+| [`si_npg_99824168_0_Daniel_Embury.jpg`](assets/finance/financiers-and-merchants/si_npg_99824168_0_Daniel_Embury.jpg) | Daniel Embury | c. 1830 | 8.5 | portrait-painting |
+| [`si_npg_99779325_1_Stephen_Girard.jpg`](assets/finance/financiers-and-merchants/si_npg_99779325_1_Stephen_Girard.jpg) | Stephen Girard | 1832 | 8 | portrait-print |
+| [`si_npg_99769227_0_Nicholas_Biddle.jpg`](assets/finance/financiers-and-merchants/si_npg_99769227_0_Nicholas_Biddle.jpg) | Nicholas Biddle | 1837 (cast 1838) | 8.5 | portrait-bust |
+| [`si_npg_99764036_0_Nathaniel_Bowditch.jpg`](assets/finance/financiers-and-merchants/si_npg_99764036_0_Nathaniel_Bowditch.jpg) | Nathaniel Bowditch | 1838-39 (casting date unknown) | 8 | portrait-bust |
+| [`si_npg_99766889_0_John_Cresson_and_Frede`](assets/finance/financiers-and-merchants/si_npg_99766889_0_John_Cresson_and_Frederick_Fraley.jpg) | John Cresson and Frederick Fraley | 1843 | 7.5 | portrait-silhouette |
+| [`si_npg_99770848_0_George_W_Jones_and_Wil`](assets/finance/financiers-and-merchants/si_npg_99770848_0_George_W_Jones_and_William_Stockton.jpg) | George W. Jones and William Stockton | 1843 | 7.5 | portrait-silhouette |
+| [`si_npg_99777313_0_John_Nicholson.jpg`](assets/finance/financiers-and-merchants/si_npg_99777313_0_John_Nicholson.jpg) | John Nicholson | 1843 | 7.5 | portrait-silhouette |
+| [`si_npg_99757411_0_Cornelius_Vanderbilt.j`](assets/finance/financiers-and-merchants/si_npg_99757411_0_Cornelius_Vanderbilt.jpg) | Cornelius Vanderbilt | 1846 | 8.5 | portrait-painting |
+| [`si_npg_99772812_1_Stephen_Girard.jpg`](assets/finance/financiers-and-merchants/si_npg_99772812_1_Stephen_Girard.jpg) | Stephen Girard | c. 1846 | 8 | portrait-print |
+| [`si_npg_99786991_0_George_Peabody.jpg`](assets/finance/financiers-and-merchants/si_npg_99786991_0_George_Peabody.jpg) | George Peabody | c. 1854 | 8.5 | portrait-painting |
+| [`si_npg_99758791_0_William_Henry_Vanderbi`](assets/finance/financiers-and-merchants/si_npg_99758791_0_William_Henry_Vanderbilt.jpg) | William Henry Vanderbilt | c. 1865 | 7.5 | portrait-photograph |
+| [`si_npg_99759761_0_Cornelius_Vanderbilt.j`](assets/finance/financiers-and-merchants/si_npg_99759761_0_Cornelius_Vanderbilt.jpg) | Cornelius Vanderbilt | c. 1870 | 7.5 | portrait-photograph |
+| [`si_npg_99761395_1_James_Fisk.jpg`](assets/finance/financiers-and-merchants/si_npg_99761395_1_James_Fisk.jpg) | James Fisk | c. 1870 | 7.5 | portrait-photograph |
+| [`si_npg_99772279_0_William_Henry_Vanderbi`](assets/finance/financiers-and-merchants/si_npg_99772279_0_William_Henry_Vanderbilt.jpg) | William Henry Vanderbilt | 1882 | 9 | print |
+| [`si_npg_99806917_1_Album_of_Portraits_of_`](assets/finance/financiers-and-merchants/si_npg_99806917_1_Album_of_Portraits_of_Celebrities.jpg) | Album of Portraits of Celebrities | c. 1882 | 7.5 | portrait-print |
+| [`si_npg_99763170_1_Levi_Parsons_Morton.jp`](assets/finance/financiers-and-merchants/si_npg_99763170_1_Levi_Parsons_Morton.jpg) | Levi Parsons Morton | 1883 | 8.5 | portrait-painting |
+| [`si_npg_99790094_1_William_Wilson_Corcora`](assets/finance/financiers-and-merchants/si_npg_99790094_1_William_Wilson_Corcoran.jpg) | William Wilson Corcoran | 1884 | 8.5 | portrait-painting |
+| [`si_npg_99760065_0_Sidney_Dillon.jpg`](assets/finance/financiers-and-merchants/si_npg_99760065_0_Sidney_Dillon.jpg) | Sidney Dillon | 1889 | 8 | portrait-painting |
+| [`si_npg_99765137_0_Henry_Gurdon_Marquand.`](assets/finance/financiers-and-merchants/si_npg_99765137_0_Henry_Gurdon_Marquand.jpg) | Henry Gurdon Marquand | 1893 | 8 | portrait-print |
+| [`si_npg_99813992_0_James_J_Hill.jpg`](assets/finance/financiers-and-merchants/si_npg_99813992_0_James_J_Hill.jpg) | James J. Hill | 1898 | 8 | portrait-print |
+| [`si_npg_99772453_0_Collis_Potter_Huntingt`](assets/finance/financiers-and-merchants/si_npg_99772453_0_Collis_Potter_Huntington.jpg) | Collis Potter Huntington | 1900 | 7.5 | portrait-painting |
+| [`si_npg_99757623_0_Henry_Baldwin_Hyde.jpg`](assets/finance/financiers-and-merchants/si_npg_99757623_0_Henry_Baldwin_Hyde.jpg) | Henry Baldwin Hyde | 1901 | 8.5 | portrait-sculpture |
+| [`si_npg_99763465_1_Marcus_Alonzo_Hanna.jp`](assets/finance/financiers-and-merchants/si_npg_99763465_1_Marcus_Alonzo_Hanna.jpg) | Marcus Alonzo Hanna | 1904 | 8 | portrait-print |
+| [`si_npg_99775211_0_Henry_Huttleston_Roger`](assets/finance/financiers-and-merchants/si_npg_99775211_0_Henry_Huttleston_Rogers.jpg) | Henry Huttleston Rogers | 1910 | 8 | portrait-print |
+| [`si_npg_99794265_0_Frank_Arthur_Vanderlip`](assets/finance/financiers-and-merchants/si_npg_99794265_0_Frank_Arthur_Vanderlip.jpg) | Frank Arthur Vanderlip | c. 1910 | 8 | portrait-photograph |
+| [`si_npg_99759125_1_Nelson_Wilmarth_Aldric`](assets/finance/financiers-and-merchants/si_npg_99759125_1_Nelson_Wilmarth_Aldrich.jpg) | Nelson Wilmarth Aldrich | 1913 | 9 | portrait-painting |
+| [`si_npg_99784158_0_Jacob_Henry_Schiff.jpg`](assets/finance/financiers-and-merchants/si_npg_99784158_0_Jacob_Henry_Schiff.jpg) | Jacob Henry Schiff | 1913 | 7.5 | portrait-print |
+| [`si_npg_99764264_0_James_Jerome_Hill.jpg`](assets/finance/financiers-and-merchants/si_npg_99764264_0_James_Jerome_Hill.jpg) | James Jerome Hill | c. 1916 | 8.5 | portrait-painting |
+| [`si_npg_99791185_0_Myron_Charles_Taylor.j`](assets/finance/financiers-and-merchants/si_npg_99791185_0_Myron_Charles_Taylor.jpg) | Myron Charles Taylor | 1929 | 8.5 | portrait-drawing |
+| [`si_npg_99786895_0_Cyrus_Stephen_Eaton.jp`](assets/finance/financiers-and-merchants/si_npg_99786895_0_Cyrus_Stephen_Eaton.jpg) | Cyrus Stephen Eaton | 1930 | 8.5 | portrait-drawing |
+| [`si_npg_99769037_1_Eugene_Isaac_Meyer.jpg`](assets/finance/financiers-and-merchants/si_npg_99769037_1_Eugene_Isaac_Meyer.jpg) | Eugene Isaac Meyer | 1932 | 8.5 | portrait-drawing |
+| [`si_npg_99794274_0_James_Cash_Penney.jpg`](assets/finance/financiers-and-merchants/si_npg_99794274_0_James_Cash_Penney.jpg) | James Cash Penney | c. 1947 | 8.5 | portrait-photograph |
 
 ## Artificial intelligence: history (34)
 

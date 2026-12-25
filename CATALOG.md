@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2449 annotated images** · mean score 7.33 · tiers A/B/C = 1048/1208/193
+**2753 annotated images** · mean score 7.41 · tiers A/B/C = 1266/1294/193
 
 ## Classification summary
 
@@ -189,6 +189,57 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | conflict | world-war-i | portrait | 1 | 7.5 |
 | conflict | world-war-i | poster | 3 | 6.5 |
 | conflict | world-war-ii | poster | 1 | 6.5 |
+| finance | accounting-and-measurement | document | 5 | 7.4 |
+| finance | accounting-and-measurement | object | 12 | 8.0 |
+| finance | bank-note-art | drawing | 14 | 7.9 |
+| finance | bank-note-art | object | 2 | 6.5 |
+| finance | bank-note-art | print | 5 | 8.5 |
+| finance | banking-and-saving | document | 7 | 8.1 |
+| finance | banking-and-saving | drawing | 4 | 7.8 |
+| finance | banking-and-saving | interior-print | 2 | 9.0 |
+| finance | banking-and-saving | object | 12 | 8.0 |
+| finance | banking-and-saving | photograph | 1 | 7.5 |
+| finance | banking-and-saving | poster | 2 | 8.2 |
+| finance | banking-and-saving | print | 3 | 7.3 |
+| finance | coins-and-bullion | object | 28 | 8.3 |
+| finance | coins-and-bullion | painting | 1 | 9.0 |
+| finance | early-and-commodity-money | ephemera | 1 | 8.0 |
+| finance | early-and-commodity-money | object | 16 | 8.2 |
+| finance | financiers-and-merchants | portrait-bust | 2 | 8.2 |
+| finance | financiers-and-merchants | portrait-drawing | 4 | 8.5 |
+| finance | financiers-and-merchants | portrait-painting | 10 | 8.4 |
+| finance | financiers-and-merchants | portrait-photograph | 5 | 7.8 |
+| finance | financiers-and-merchants | portrait-print | 12 | 7.9 |
+| finance | financiers-and-merchants | portrait-sculpture | 1 | 8.5 |
+| finance | financiers-and-merchants | portrait-silhouette | 3 | 7.5 |
+| finance | financiers-and-merchants | print | 1 | 9.0 |
+| finance | insurance | document | 3 | 7.0 |
+| finance | insurance | object | 29 | 8.0 |
+| finance | markets-and-exchanges | drawing | 3 | 7.8 |
+| finance | markets-and-exchanges | interior-print | 3 | 8.8 |
+| finance | markets-and-exchanges | object | 3 | 8.7 |
+| finance | markets-and-exchanges | painting | 5 | 8.3 |
+| finance | markets-and-exchanges | photograph | 2 | 7.0 |
+| finance | markets-and-exchanges | print | 14 | 8.5 |
+| finance | paper-money | note | 21 | 8.0 |
+| finance | securities-and-public-finance | document | 9 | 7.5 |
+| finance | securities-and-public-finance | ephemera | 5 | 7.8 |
+| finance | securities-and-public-finance | painting | 2 | 8.5 |
+| finance | securities-and-public-finance | photograph | 2 | 7.5 |
+| finance | securities-and-public-finance | poster | 4 | 8.2 |
+| finance | securities-and-public-finance | print | 2 | 7.8 |
+| finance | trade-and-industry | drawing | 5 | 7.8 |
+| finance | trade-and-industry | ephemera | 3 | 8.2 |
+| finance | trade-and-industry | interior-print | 1 | 8.5 |
+| finance | trade-and-industry | painting | 2 | 8.2 |
+| finance | trade-and-industry | print | 13 | 8.3 |
+| finance | trade-and-industry | sculpture | 1 | 8.5 |
+| finance | trade-and-industry | textile | 1 | 8.5 |
+| finance | treasury-secretaries | portrait-bust | 1 | 8.5 |
+| finance | treasury-secretaries | portrait-drawing | 3 | 8.5 |
+| finance | treasury-secretaries | portrait-painting | 7 | 8.4 |
+| finance | treasury-secretaries | portrait-photograph | 1 | 7.5 |
+| finance | treasury-secretaries | portrait-print | 6 | 8.1 |
 | geometry | ancient-polyhedra | object | 2 | 9.0 |
 | geometry | descriptive-geometry | object | 5 | 7.4 |
 | geometry | geodesic-architecture | photograph | 4 | 8.0 |
@@ -2447,6 +2498,601 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 6.5 (B) | 5.8 | United We Are Strong, United We Will Win (1943) | Allied-flag artillery shells in orange-lit sky, bold slogan; photographed with border and colour bars | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg` |
+
+## finance / accounting-and-measurement
+
+
+### finance/accounting-and-measurement/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | Journal de distribution des Fourrages pour l'Ecurie de S. A.sse S.me E.me M.gr le Cardinal de Rohan, precede du tariff des prix des ouvrages | Open handwritten account book with columns, 1780s | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_chndm_99904116_0_Journal_de_distribution_des_Fourrages_pour_l.jpg` |
+| 8 (A) | 7.8 | Ledger page from Franklin's GPO account book | Post Office ledger page from Franklin's accounts | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_99846760_1_Ledger_page_from_Franklin_s_GPO_account_book.jpg` |
+| 7.5 (B) | 7.2 | Wurttemberg postal tariff table rate chart | Dense printed tariff table of 1821 | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_99845771_2_Wurttemberg_postal_tariff_table_rate_chart.jpg` |
+| 7 (B) | 8.1 | Ledger of supply costs for eleven Revolutionary War soldiers | 1782 ledger of soldiers' supply costs | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_nmaahc_98742826_0_Ledger_of_supply_costs_for_eleven_Revolution.jpg` |
+| 6.5 (B) | 6.7 | Hampton Aten & Co. Commission Merchants | Commission merchants' billhead with handwritten account | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_nmah_98866122_0_Hampton_Aten_Co_Commission_Merchants.jpg` |
+
+### finance/accounting-and-measurement/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.1 | Balance | Balance scale with hanging pans on a wooden drawer base | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_nmah_98997814_0_Balance.jpg` |
+| 8.5 (A) | 6.6 | Cash register used by The Chicago Defender | Cash register used by The Chicago Defender | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmaahc_19792233_0_Cash_register_used_by_The_Chicago_Defender.jpg` |
+| 8.5 (A) | 5.8 | McGill Cash Register Patent Model | Early cash register patent model with open drawer | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmah_98890357_0_McGill_Cash_Register_Patent_Model.jpg` |
+| 8.5 (A) | 2.8 | Coin scale | Brass coin scale, on black | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_26720555_0_Coin_scale.jpg` |
+| 8 (A) | 2.3 | Baldwin Arithmometer | Brass arithmometer on dark blue | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmah_98890335_0_Baldwin_Arithmometer.jpg` |
+| 8 (A) | 5.1 | Carroll Adding Machine | Wooden keyed adding machine on blue | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmah_98890337_0_Carroll_Adding_Machine.jpg` |
+| 8 (A) | 8.3 | Lang Sales Register | Dial-type sales register on blue | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmah_98890352_0_Lang_Sales_Register.jpg` |
+| 8 (A) | 3.0 | Postal money order machine | Black enamelled money order machine | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_26720557_1_Postal_money_order_machine.jpg` |
+| 7.5 (B) | 3.2 | Hill Arithmometer | Wooden arithmometer patent model on green | integrity-and-ethics, craftsmanship-and-quality, innovation-and-curiosity | `finance/accounting-and-measurement/si_nmah_98889541_0_Hill_Arithmometer.jpg` |
+| 7.5 (B) | 4.9 | Ledger with plates for stamped foil wrappers | Marbled ledger with handwritten label | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_63490011_1_Ledger_with_plates_for_stamped_foil_wrappers.jpg` |
+| 7.5 (B) | 2.4 | Peerless hanging letter scale | Hanging quadrant letter scale, on black | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npm_99843254_0_Peerless_hanging_letter_scale.jpg` |
+| 7 (B) | 6.0 | Ledger book of William Bache, with associated pieces | Worn leather ledger cover, on black | integrity-and-ethics, craftsmanship-and-quality | `finance/accounting-and-measurement/si_npg_99806933_0_Ledger_book_of_William_Bache_with_associated.jpg` |
+
+## finance / bank-note-art
+
+
+### finance/bank-note-art/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.6 | Design for a Bank Note | Three allegorical women with sickle and locomotive | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893107_0_Design_for_a_Bank_Note.jpg` |
+| 8.5 (A) | 4.5 | Bank Note Design | Two seated figures with garland and ships behind | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893063_1_Bank_Note_Design.jpg` |
+| 8.5 (A) | 4.0 | Motif for Bank Note Design | Reclining group before a panel with laurel branches | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893100_0_Motif_for_Bank_Note_Design.jpg` |
+| 8.5 (A) | 5.8 | Bank Note Design | Lunette with winged figure above two seated workers | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893108_0_Bank_Note_Design.jpg` |
+| 8 (A) | 4.1 | Design for Bank Note | Two allegorical figures, one with hammer and anvil | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893064_0_Design_for_Bank_Note.jpg` |
+| 8 (A) | 5.1 | Bank Note Design: Commerce | Two reclining figures representing commerce | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893086_0_Bank_Note_Design_Commerce.jpg` |
+| 8 (A) | 4.9 | Bank Note Design | Three clustered allegorical women in grey wash | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893098_0_Bank_Note_Design.jpg` |
+| 8 (A) | 4.9 | Design for a Banknote | Frieze-like early design with eagle in a central wreath | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99903251_0_Design_for_a_Banknote.jpg` |
+| 7.5 (B) | 5.5 | Bank Note Design | Standing worker and seated figure amid machinery, wash | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893083_1_Bank_Note_Design.jpg` |
+| 7.5 (B) | 4.1 | Commerce (Motif for Bank Note Design) | Pencil group for a Commerce motif | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893097_1_Commerce_Motif_for_Bank_Note_Design.jpg` |
+| 7.5 (B) | 5.1 | Commerce and Another Allegorical Figure (Motif for Bank Note Design) | Pencil sketch of Commerce with a second figure | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893099_0_Commerce_and_Another_Allegorical_Figure_Moti.jpg` |
+| 7.5 (B) | 5.4 | Motif for Bank Note Design | Oil study of a seated figure with bird of prey above | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893104_1_Motif_for_Bank_Note_Design.jpg` |
+| 7 (B) | 3.5 | Electricity (Motif for Bank Note Design) | Pencil sketch of a flying figure for Electricity | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893097_0_Electricity_Motif_for_Bank_Note_Design.jpg` |
+| 7 (B) | 5.0 | Motif for Bank Note Design | Pencil sketch of a winged torch-bearer | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99893102_1_Motif_for_Bank_Note_Design.jpg` |
+
+### finance/bank-note-art/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 3.4 | Patent Model for an Apparatus for Printing Bank Notes and Drafts | Wooden patent model of a note and draft printing apparatus | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_nmah_98889215_0_Patent_Model_for_an_Apparatus_for_Printing_B.jpg` |
+| 6.5 (B) | 4.0 | Patent model for bank note printing: method of making plates of requisite hardness | Three dark plates, patent model for bank-note printing | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_nmah_98889220_1_Patent_model_for_bank_note_printing_method_o.jpg` |
+
+### finance/bank-note-art/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 3.1 | Banknote Proof: The Capitol | Engraved proof of the Capitol | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99918876_1_Banknote_Proof_The_Capitol.jpg` |
+| 8.5 (A) | 3.2 | Banknote Proof: The Library of Congress | Engraved proof of the Library of Congress | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99918877_0_Banknote_Proof_The_Library_of_Congress.jpg` |
+| 8.5 (A) | 3.2 | Banknote Proof: The Treasury Department | Engraved proof of the Treasury building | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99918877_1_Banknote_Proof_The_Treasury_Department.jpg` |
+| 8.5 (A) | 4.9 | Banknote Proof: The White House | Engraved proof of the White House between bare trees | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99918878_0_Banknote_Proof_The_White_House.jpg` |
+| 8.5 (A) | 4.3 | Landing of Columbus | Engraved bank-note proof of the landing of Columbus in an oval frame | craftsmanship-and-quality, creativity-and-arts, trust-and-stability | `finance/bank-note-art/si_chndm_99922691_0_Landing_of_Columbus.jpg` |
+
+## finance / banking-and-saving
+
+
+### finance/banking-and-saving/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.6 | 400 Dollar Check, Benjamin Franklin, United States, 1787 | Handwritten check signed by Benjamin Franklin | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_99269584_1_400_Dollar_Check_Benjamin_Franklin_United_St.jpg` |
+| 8.5 (A) | 5.8 | 906.57 Dollar Check, George Washington, United States, 1799 | Handwritten check signed by George Washington | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_99269586_1_906_57_Dollar_Check_George_Washington_United.jpg` |
+| 8.5 (A) | 6.5 | 2c Franklin revenue stamped bank check | Engraved National Bank of the Republic check with vignettes | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_40937316_0_2c_Franklin_revenue_stamped_bank_check.jpg` |
+| 8 (A) | 7.4 | 2c Eagle revenue stamped bank check | Yellow City Banking Company check, engraved | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_40937241_1_2c_Eagle_revenue_stamped_bank_check.jpg` |
+| 8 (A) | 6.7 | 2c Franklin revenue stamped bank check | Trenton Banking Company check | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_40937242_0_2c_Franklin_revenue_stamped_bank_check.jpg` |
+| 7.5 (B) | 6.7 | Letter Signed by Frederick Douglass on Freedmen's Savings Bank letterhead | Freedmen's Savings Bank letter signed by Frederick Douglass | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmaahc_98752751_0_Letter_Signed_by_Frederick_Douglass_on_Freed.jpg` |
+| 7.5 (B) | 6.9 | 2c Eagle with 10c French handstamp revenue stamped paper bank check pair | Pair of unissued exchange drafts to a Paris house | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_40937306_0_2c_Eagle_with_10c_French_handstamp_revenue_s.jpg` |
+
+### finance/banking-and-saving/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.5 | Design for main entrance door for the Bankers' Trust Company, New York, NY | Watercolour elevation of the Bankers Trust entrance with clock | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99924222_0_Design_for_main_entrance_door_for_the_Banker.jpg` |
+| 8 (A) | 8.5 | Iron Gates of the Mint, Paris | Elevation of the iron gates of the Paris Mint | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99901036_0_Iron_Gates_of_the_Mint_Paris.jpg` |
+| 7.5 (B) | 5.7 | Preliminary Design for a Bank and Office Building in New York City, N.Y. | Elevation of a narrow bank and office tower | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99924226_1_Preliminary_Design_for_a_Bank_and_Office_Bui.jpg` |
+| 7 (B) | 7.4 | Coin chest | Annotated design for a coin chest | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99888949_1_Coin_chest.jpg` |
+
+### finance/banking-and-saving/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.6 | The Great Hall, Bank of England, from "Ackermann's Repository" | Crowded hall of the Bank of England, hand-coloured aquatint | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99933267_0_The_Great_Hall_Bank_of_England_from_Ackerman.jpg` |
+| 9 (A) | 5.8 | The Mint, from "Ackermann's Repository" | Workers striking coin in the Royal Mint, hand-coloured aquatint | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99933305_1_The_Mint_from_Ackermann_s_Repository.jpg` |
+
+### finance/banking-and-saving/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.7 | Coin Bank | Cast-iron mechanical bank of a seated politician pocketing coins | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_99676793_0_Coin_Bank.jpg` |
+| 8.5 (A) | 3.9 | Coin Bank with Swan Finial | Silver coin bank with swan finial | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99903220_0_Coin_Bank_with_Swan_Finial.jpg` |
+| 8.5 (A) | 5.9 | Red School House Child's Bank | Painted schoolhouse-shaped child's bank | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_98938036_0_Red_School_House_Child_s_Bank.jpg` |
+| 8.5 (A) | 2.2 | Little America Post Office safe | Small painted safe of the Little America post office | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_99846820_0_Little_America_Post_Office_safe.jpg` |
+| 8 (A) | 6.8 | Coin box | Engraved silver case with slots for named coins | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99947067_0_Coin_box.jpg` |
+| 8 (A) | 5.1 | Money box used by Bishop Richard Allen | Studded leather-covered money box, on black | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmaahc_98748128_0_Money_box_used_by_Bishop_Richard_Allen.jpg` |
+| 8 (A) | 7.8 | PO burned safe door | Safe door burned out, showing its wrecked mechanism | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_26734527_1_PO_burned_safe_door.jpg` |
+| 8 (A) | 2.9 | Iowa Banker's Association Owney tag | Medal tag of the 1893 Iowa Bankers' Association convention | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_99842390_2_Iowa_Banker_s_Association_Owney_tag.jpg` |
+| 8 (A) | 1.9 | Toy mailbox bank | Green toy mailbox bank | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_99847330_0_Toy_mailbox_bank.jpg` |
+| 7.5 (B) | 7.1 | Cornerstone plaque from the Bank of Finance | Bronze plaque naming the organisers of the Bank of Finance | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmaahc_32672137_0_Cornerstone_plaque_from_the_Bank_of_Finance.jpg` |
+| 7 (B) | 5.4 | Blown-glass footed bank with finial | Blown-glass footed bank with finial | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_99580729_1_Blown_glass_footed_bank_with_finial.jpg` |
+| 6.5 (B) | 3.9 | Bank bag from mail truck robbery | Canvas bank bag from a mail-truck robbery | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_26734559_3_Bank_bag_from_mail_truck_robbery.jpg` |
+
+### finance/banking-and-saving/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.2 | [Opening Miller and Bisbee's Safe] | Crowd watching a safe being opened among ruins | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_saam_81061289_0_Opening_Miller_and_Bisbee_s_Safe.jpg` |
+
+### finance/banking-and-saving/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.4 | Buy Defense Savings Stamps Here poster | Blue and red 'Buy Defense Savings Stamps' poster | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_13140848_1_Buy_Defense_Savings_Stamps_Here_poster.jpg` |
+| 8 (A) | 5.8 | Buy Bonds poster | 'Buy Bonds' poster with three riders on camels | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_npm_13140847_1_Buy_Bonds_poster.jpg` |
+
+### finance/banking-and-saving/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.5 | The Art of Making Money Plenty by E. B. & E. C. Kellogg | Franklin's rebus on 'the art of making money plenty' | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_nmah_98865582_0_The_Art_of_Making_Money_Plenty_by_E_B_E_C_Ke.jpg` |
+| 7 (B) | 6.1 | Caricature: "Bank Meeting" | Small satirical etching of customers at a bank table | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_chndm_99928852_1_Caricature_Bank_Meeting.jpg` |
+| 7 (B) | 4.4 | New Mint Building | Panorama of a hillside city with the new mint building | trade-and-value, trust-and-stability, integrity-and-ethics | `finance/banking-and-saving/si_saam_81049235_1_New_Mint_Building.jpg` |
+
+## finance / coins-and-bullion
+
+
+### finance/coins-and-bullion/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.3 | 5 Dollars, United States, 1815 | Gold five dollars with Liberty head ringed by stars, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99073940_1_5_Dollars_United_States_1815.jpg` |
+| 9 (A) | 5.6 | Early American coins with the Brasher Doubloon | Seven early American coins laid out on white, with the gold Brasher doubloon at right | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99095859_0_Early_American_coins_with_the_Brasher_Doublo.jpg` |
+| 9 (A) | 8.0 | 5 Dollars, United States, 1803 | Toned gold five dollars with capped Liberty | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99229161_0_5_Dollars_United_States_1803.jpg` |
+| 9 (A) | 4.0 | 1 Liang, Guangxu, China, 1907 | Gold Chinese coin with central characters inside a dotted ring | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99235010_1_1_Liang_Guangxu_China_1907.jpg` |
+| 9 (A) | 5.4 | 25 Cents, United States, 1853 | Seated Liberty quarter with arrows, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99448898_0_25_Cents_United_States_1853.jpg` |
+| 8.5 (A) | 3.8 | Japanese copper one-sen coin on black | Japanese copper one-sen coin on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmaa_90186038_1_Japanese_copper_one_sen_coin_on_black.jpg` |
+| 8.5 (A) | 3.1 | 2 Cents, United States, 1864 | Bronze two-cent piece with shield, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_98994167_0_2_Cents_United_States_1864.jpg` |
+| 8.5 (A) | 3.6 | 1 Cent, United States, 1793 | Liberty with flowing hair on an early US cent, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99025940_1_1_Cent_United_States_1793.jpg` |
+| 8.5 (A) | 7.0 | 10 Dollars, Mormon Mint, United States, 1849 | Mormon gold coin with the all-seeing eye | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99075353_0_10_Dollars_Mormon_Mint_United_States_1849.jpg` |
+| 8.5 (A) | 1.7 | 1 Dollar Coin, United States, 1849 | Gold dollar with Liberty head ringed by stars | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99229409_0_1_Dollar_Coin_United_States_1849.jpg` |
+| 8.5 (A) | 2.1 | 1 Gold Gulden, Bavaria, Germany, 1815 | Gold gulden with royal profile portrait | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99232593_0_1_Gold_Gulden_Bavaria_Germany_1815.jpg` |
+| 8.5 (A) | 2.4 | 1 Rhine Gold Ducat, Bavaria, Germany, 1830 | Rhine-gold ducat with profile of Ludwig I | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99232596_0_1_Rhine_Gold_Ducat_Bavaria_Germany_1830.jpg` |
+| 8.5 (A) | 2.7 | 1 Gold Gulden, Brandenburg-Franconia, 1486 - 1495 | Late medieval gold gulden with a standing figure | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99232617_0_1_Gold_Gulden_Brandenburg_Franconia_1486_149.jpg` |
+| 8.5 (A) | 2.3 | 1 Solidus, Byzantine Empire, 659 - 668 | Byzantine gold solidus with two facing imperial busts | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99235274_0_1_Solidus_Byzantine_Empire_659_668.jpg` |
+| 8.5 (A) | 2.2 | 1 Solidus, Byzantine Empire, 668 - 680 | Byzantine gold solidus with helmeted imperial bust | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99235276_0_1_Solidus_Byzantine_Empire_668_680.jpg` |
+| 8.5 (A) | 4.7 | 1 Cent | Copper cent with a bust of Washington, on white | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99449004_1_1_Cent.jpg` |
+| 8.5 (A) | 5.9 | Castorland Medal | Silver Castorland piece with veiled, crowned head | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99644208_0_Castorland_Medal.jpg` |
+| 8 (A) | 3.5 | Japanese copper two-sen coin on black | Japanese copper two-sen coin on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmaa_90186038_0_Japanese_copper_two_sen_coin_on_black.jpg` |
+| 8 (A) | 7.2 | Indian Head penny owned by the Dennis family | Worn Indian Head penny | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmaahc_98749077_1_Indian_Head_penny_owned_by_the_Dennis_family.jpg` |
+| 8 (A) | 5.8 | 9.43 Dollar Ingot, Moffat & Co., United States, 1849 | Small stamped gold ingot by Moffat & Co. | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_98994806_0_9_43_Dollar_Ingot_Moffat_Co_United_States_18.jpg` |
+| 8 (A) | 2.7 | Spanish Silver Dollar, 1821 | Worn Spanish silver dollar with royal profile, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99003739_0_Spanish_Silver_Dollar_1821.jpg` |
+| 8 (A) | 8.1 | 50 Dollars, United States Assay Office of Gold, United States, 1853 | Fifty-dollar gold piece with eagle | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99230345_0_50_Dollars_United_States_Assay_Office_of_Gol.jpg` |
+| 8 (A) | 3.9 | 1 Solidus, Byzantine Empire, 711 - 713 | Small Byzantine gold solidus on dark blue | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99235069_0_1_Solidus_Byzantine_Empire_711_713.jpg` |
+| 7.5 (B) | 6.0 | 5 Cents, Pattern, United States, 1882 | Pattern five-cent piece with Liberty head | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99075257_1_5_Cents_Pattern_United_States_1882.jpg` |
+| 7.5 (B) | 6.3 | 5 Dollars, Mormon Mint, United States, 1860 | Mormon gold five dollars with a reclining lion | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99230286_0_5_Dollars_Mormon_Mint_United_States_1860.jpg` |
+| 7.5 (B) | 7.2 | 20 Dollars, Deseret Assay Office, United States, 1860 | Rectangular gold bar with a presentation inscription | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99230288_0_20_Dollars_Deseret_Assay_Office_United_State.jpg` |
+| 7.5 (B) | 6.8 | 1 Dollar, United States, 1878 | Silver dollar with Liberty head on white | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99452126_0_1_Dollar_United_States_1878.jpg` |
+| 7.5 (B) | 5.1 | 1 Cent, Liberia, 1833 | Liberian copper cent with palm tree and ship | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_nmah_99643124_1_1_Cent_Liberia_1833.jpg` |
+
+### finance/coins-and-bullion/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | The Penny Image of Abraham Lincoln | Profile of Lincoln against gold ground, linked with the design of the cent | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/coins-and-bullion/si_npg_99780600_0_The_Penny_Image_of_Abraham_Lincoln.jpg` |
+
+## finance / early-and-commodity-money
+
+
+### finance/early-and-commodity-money/ephemera
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.1 | Stamp Money Packet | Printed 50-cent postage-stamp envelope used as small change | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_npm_33275554_1_Stamp_Money_Packet.jpg` |
+
+### finance/early-and-commodity-money/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | Five Character Knife Money, China, 5th-1st century BCE | Two green-patinated bronze knife-shaped coins with ring handles | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmah_98954326_0_Five_Character_Knife_Money_China_5th_1st_cen.jpg` |
+| 9 (A) | 6.6 | Emergency money: clamshell scrip | Clamshell written as 50-cent scrip by a pharmacy during the 1933 bank holiday | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmah_99449059_0_Emergency_money_clamshell_scrip.jpg` |
+| 8.5 (A) | 4.4 | Kissi iron currency | Group of tall twisted iron currency rods with flared ends | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98742707_1_Kissi_iron_currency.jpg` |
+| 8.5 (A) | 3.6 | Contemporary manilla | Green-patinated horseshoe-shaped manilla | heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98748766_0_Contemporary_manilla.jpg` |
+| 8.5 (A) | 4.4 | Ceremonial basket adorned with cowrie shells | Lidded basket covered with cowrie shells | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98750942_0_Ceremonial_basket_adorned_with_cowrie_shells.jpg` |
+| 8.5 (A) | 4.5 | Barbados Pineapple Penny | Copper penny token with crowned head and plumes, 'I serve' | heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98752051_1_Barbados_Pineapple_Penny.jpg` |
+| 8.5 (A) | 4.1 | Three Character Knife Money, China, 5th-1st century BCE | Single bronze knife coin with ring handle | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmah_98954325_0_Three_Character_Knife_Money_China_5th_1st_ce.jpg` |
+| 8.5 (A) | 4.8 | Hard Times Token | Copper token satirising Andrew Jackson rising from a strongbox | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmah_99464593_1_Hard_Times_Token.jpg` |
+| 8 (A) | 4.8 | String of cowrie shells | String of cowrie shells once used as currency | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98748767_1_String_of_cowrie_shells.jpg` |
+| 8 (A) | 4.9 | French manilla | Heavy bronze manilla with flat ends | heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98749312_0_French_manilla.jpg` |
+| 8 (A) | 5.7 | French manilla | Reddish worn manilla on grey | heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98749316_0_French_manilla.jpg` |
+| 8 (A) | 3.9 | Medal token, "Perish Credit", 1834 | Dark token with running boar, 'Perish credit, perish commerce' | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmah_99674959_0_Medal_token_Perish_Credit_1834.jpg` |
+| 8 (A) | 5.3 | Marcus Root Daguerreian Token | Brass advertising token of a daguerreotype gallery | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_npg_99817487_0_Marcus_Root_Daguerreian_Token.jpg` |
+| 8 (A) | 2.4 | Marcus Root Daguerreian Token | Copper token with eagle and shield | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_npg_99817487_1_Marcus_Root_Daguerreian_Token.jpg` |
+| 7.5 (B) | 5.6 | Trade token for the Sanitary Dairy of Barnesville, OH owned by Marquis Peterson | Aluminium token good for one quart of milk | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_nmaahc_98751820_0_Trade_token_for_the_Sanitary_Dairy_of_Barnes.jpg` |
+| 7.5 (B) | 1.5 | Bank of St. Helena Owney tag | Brass tag of the Bank of St. Helena | trade-and-value, heritage-and-tradition, wisdom-and-learning | `finance/early-and-commodity-money/si_npm_99842302_1_Bank_of_St_Helena_Owney_tag.jpg` |
+
+## finance / financiers-and-merchants
+
+
+### finance/financiers-and-merchants/portrait-bust
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.9 | Nicholas Biddle | White bust of Nicholas Biddle | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99769227_0_Nicholas_Biddle.jpg` |
+| 8 (A) | 4.8 | Nathaniel Bowditch | Bust of Nathaniel Bowditch, mathematician and insurance executive | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99764036_0_Nathaniel_Bowditch.jpg` |
+
+### finance/financiers-and-merchants/portrait-drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.9 | Eugene Isaac Meyer | Charcoal portrait of Eugene Meyer | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99769037_1_Eugene_Isaac_Meyer.jpg` |
+| 8.5 (A) | 5.1 | Nicholas Biddle | Coloured drawing of Nicholas Biddle before a red curtain | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99779491_0_Nicholas_Biddle.jpg` |
+| 8.5 (A) | 7.8 | Cyrus Stephen Eaton | Charcoal portrait of Cyrus Eaton | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99786895_0_Cyrus_Stephen_Eaton.jpg` |
+| 8.5 (A) | 8.2 | Myron Charles Taylor | Charcoal portrait of Myron Taylor | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99791185_0_Myron_Charles_Taylor.jpg` |
+
+### finance/financiers-and-merchants/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.4 | Nelson Wilmarth Aldrich | Nelson Aldrich standing, linked with central-bank reform | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99759125_1_Nelson_Wilmarth_Aldrich.jpg` |
+| 8.5 (A) | 3.8 | Cornelius Vanderbilt | Cornelius Vanderbilt before a red curtain | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99757411_0_Cornelius_Vanderbilt.jpg` |
+| 8.5 (A) | 3.9 | Levi Parsons Morton | Levi Parsons Morton, full figure, hand on hip | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99763170_1_Levi_Parsons_Morton.jpg` |
+| 8.5 (A) | 6.3 | James Jerome Hill | Oval portrait of James J. Hill | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99764264_0_James_Jerome_Hill.jpg` |
+| 8.5 (A) | 4.0 | John Jacob Astor | John Jacob Astor, seated half length | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99774026_0_John_Jacob_Astor.jpg` |
+| 8.5 (A) | 4.0 | George Peabody | George Peabody standing by a desk of papers | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99786991_0_George_Peabody.jpg` |
+| 8.5 (A) | 4.1 | William Wilson Corcoran | William Wilson Corcoran, white-haired, in black | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99790094_1_William_Wilson_Corcoran.jpg` |
+| 8.5 (A) | 3.9 | Daniel Embury | Daniel Embury before an evening landscape | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99824168_0_Daniel_Embury.jpg` |
+| 8 (A) | 4.1 | Sidney Dillon | Sidney Dillon seated with a dog | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99760065_0_Sidney_Dillon.jpg` |
+| 7.5 (B) | 4.3 | Collis Potter Huntington | Collis Huntington in hat, deep shadow | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99772453_0_Collis_Potter_Huntington.jpg` |
+
+### finance/financiers-and-merchants/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.9 | James Cash Penney | James Cash Penney seated with folded hands | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99794274_0_James_Cash_Penney.jpg` |
+| 8 (A) | 3.6 | Frank Arthur Vanderlip | Profile photograph of Frank Vanderlip | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99794265_0_Frank_Arthur_Vanderlip.jpg` |
+| 7.5 (B) | 5.7 | William Henry Vanderbilt | Cabinet card of William H. Vanderbilt | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99758791_0_William_Henry_Vanderbilt.jpg` |
+| 7.5 (B) | 5.5 | Cornelius Vanderbilt | Cabinet card of Cornelius Vanderbilt | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99759761_0_Cornelius_Vanderbilt.jpg` |
+| 7.5 (B) | 4.7 | James Fisk | Cabinet card of James Fisk | leadership-and-vision, freedom-and-ambition, risk-awareness-and-resilience | `finance/financiers-and-merchants/si_npg_99761395_1_James_Fisk.jpg` |
+
+### finance/financiers-and-merchants/portrait-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.5 | Marcus Alonzo Hanna | Portrait of Marcus Hanna | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99763465_1_Marcus_Alonzo_Hanna.jpg` |
+| 8 (A) | 9.2 | Henry Gurdon Marquand | Zorn etching of Henry Marquand among his ceramics | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99765137_0_Henry_Gurdon_Marquand.jpg` |
+| 8 (A) | 6.7 | Stephen Girard | Engraving of the Stephen Girard statue | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99772812_1_Stephen_Girard.jpg` |
+| 8 (A) | 5.1 | Henry Huttleston Rogers | Dark portrait of Henry Huttleston Rogers | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99775211_0_Henry_Huttleston_Rogers.jpg` |
+| 8 (A) | 5.3 | Stephen Girard | Lithograph of Stephen Girard | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99779325_1_Stephen_Girard.jpg` |
+| 8 (A) | 6.2 | James J. Hill | Etched head of James J. Hill | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99813992_0_James_J_Hill.jpg` |
+| 8 (A) | 4.5 | Felix Constant de Boisgerard | Round profile of Felix de Boisgerard | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99821034_1_Felix_Constant_de_Boisgerard.jpg` |
+| 8 (A) | 4.5 | John Hollins | Round profile of John Hollins | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99821058_1_John_Hollins.jpg` |
+| 8 (A) | 4.5 | Christopher Grant Champlin | Round profile of Christopher Champlin | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99821121_0_Christopher_Grant_Champlin.jpg` |
+| 8 (A) | 4.5 | John C. Hubner | Round profile of John Hubner | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99821185_0_John_C_Hubner.jpg` |
+| 7.5 (B) | 4.3 | Jacob Henry Schiff | Faint etched portrait of Jacob Schiff | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99784158_0_Jacob_Henry_Schiff.jpg` |
+| 7.5 (B) | 8.2 | Album of Portraits of Celebrities | Paired portraits of William H. Vanderbilt and Jay Gould | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99806917_1_Album_of_Portraits_of_Celebrities.jpg` |
+
+### finance/financiers-and-merchants/portrait-sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.8 | Henry Baldwin Hyde | Bronze statuette of Henry Baldwin Hyde | **login-screen** · leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99757623_0_Henry_Baldwin_Hyde.jpg` |
+
+### finance/financiers-and-merchants/portrait-silhouette
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 7.1 | John Cresson and Frederick Fraley | Two cut silhouettes in conversation | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99766889_0_John_Cresson_and_Frederick_Fraley.jpg` |
+| 7.5 (B) | 7.1 | George W. Jones and William Stockton | Two standing cut silhouettes, a merchant and a broker | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99770848_0_George_W_Jones_and_William_Stockton.jpg` |
+| 7.5 (B) | 5.4 | John Nicholson | Cut silhouette of a banker holding a paper | leadership-and-vision, freedom-and-ambition | `finance/financiers-and-merchants/si_npg_99777313_0_John_Nicholson.jpg` |
+
+### finance/financiers-and-merchants/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.4 | William Henry Vanderbilt | Puck cover of Vanderbilt, 'The public be damned' | leadership-and-vision, freedom-and-ambition, risk-awareness-and-resilience | `finance/financiers-and-merchants/si_npg_99772279_0_William_Henry_Vanderbilt.jpg` |
+
+## finance / insurance
+
+
+### finance/insurance/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.8 | 50c Documentary Second Issue revenue stamp single on life insurance policy | Connecticut Mutual life insurance policy with revenue stamp | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_npm_40907769_1_50c_Documentary_Second_Issue_revenue_stamp_s.jpg` |
+| 7 (B) | 8.1 | Plan of Group Insurance for Employes of The Pullman Company | Cover of the Pullman group insurance plan, 1929 | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmaahc_69819583_0_Plan_of_Group_Insurance_for_Employes_of_The.jpg` |
+| 6.5 (B) | 8.2 | Insurance policy issued to Arthur S. Smith | Printed insurance policy of 1918 | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmaahc_69819584_0_Insurance_policy_issued_to_Arthur_S_Smith.jpg` |
+
+### finance/insurance/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | City Insurance Company Fire Mark | Red and gold fire-engine mark of City Insurance, Cincinnati | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189645_0_City_Insurance_Company_Fire_Mark.jpg` |
+| 9 (A) | 4.6 | Firemen's Insurance Company Fire Mark | Painted hydrant and hose fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189655_0_Firemen_s_Insurance_Company_Fire_Mark.jpg` |
+| 9 (A) | 3.5 | Sun Fire Office Fire Mark | Smiling sun with policy number, Sun Fire Office | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189751_0_Sun_Fire_Office_Fire_Mark.jpg` |
+| 8.5 (A) | 3.4 | Philadelphia Contributionship Fire Mark | Clasped-hands fire mark on a weathered board | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189538_0_Philadelphia_Contributionship_Fire_Mark.jpg` |
+| 8.5 (A) | 4.1 | Insurance Company of North America Star Fire Mark | Lead star fire mark on a shield-shaped board | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189556_0_Insurance_Company_of_North_America_Star_Fire.jpg` |
+| 8.5 (A) | 3.7 | Mutual Assurance Company Fire Mark | Green-tree fire mark, oval | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189598_0_Mutual_Assurance_Company_Fire_Mark.jpg` |
+| 8.5 (A) | 3.9 | Philadelphia Insurance Company Fire Mark | Eagle fire mark on a carved board | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189615_0_Philadelphia_Insurance_Company_Fire_Mark.jpg` |
+| 8.5 (A) | 3.8 | United Firemen's Insurance Company Fire Mark | Steam fire engine on an oval fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189635_0_United_Firemen_s_Insurance_Company_Fire_Mark.jpg` |
+| 8.5 (A) | 4.2 | Guardian Fire and Marine Insurance Company Fire Mark | Flying angel fire mark of the Guardian company | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189646_0_Guardian_Fire_and_Marine_Insurance_Company_F.jpg` |
+| 8.5 (A) | 3.1 | Associated Firemen's Insurance Company Fire Mark | Fireman blowing a trumpet, cast fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189694_0_Associated_Firemen_s_Insurance_Company_Fire.jpg` |
+| 8.5 (A) | 2.3 | Penn Insurance Company Fire Mark | Bust of William Penn above 'Insured' | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189696_0_Penn_Insurance_Company_Fire_Mark.jpg` |
+| 8 (A) | 3.8 | Hope Mutual Insurance Company Fire Mark | Hope with her anchor on an oval fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189619_0_Hope_Mutual_Insurance_Company_Fire_Mark.jpg` |
+| 8 (A) | 3.5 | Mobile Fire Department Insurance Company Fire Mark | Fireman's helmet on an oval fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189660_0_Mobile_Fire_Department_Insurance_Company_Fir.jpg` |
+| 8 (A) | 3.2 | Hand-in-Hand Fire Office Fire Mark | Crown over clasped hands, Hand-in-Hand Fire Office | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189750_0_Hand_in_Hand_Fire_Office_Fire_Mark.jpg` |
+| 8 (A) | 3.7 | Helmet Frontpiece "Insurance Patrol 1" | Leather helmet front lettered 'Insurance Patrol 1' | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99190543_0_Helmet_Frontpiece_Insurance_Patrol_1.jpg` |
+| 7.5 (B) | 4.1 | Pinback button for United Mutual Life Insurance Company | 'Unite Buy' button of United Mutual Life | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmaahc_98748183_1_Pinback_button_for_United_Mutual_Life_Insura.jpg` |
+| 7.5 (B) | 3.0 | Insurance Company of Florida Fire Mark | Shield with raised letters, Insurance Company of Florida | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189554_0_Insurance_Company_of_Florida_Fire_Mark.jpg` |
+| 7.5 (B) | 2.9 | Lumbermen's Insurance Company Fire Mark | Crossed-log diamond of the Lumbermen's company | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189617_0_Lumbermen_s_Insurance_Company_Fire_Mark.jpg` |
+| 7.5 (B) | 3.1 | Eagle Insurance Company Fire Mark | Eagle on a red oval fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189639_0_Eagle_Insurance_Company_Fire_Mark.jpg` |
+| 7.5 (B) | 3.4 | Charleston Mutual Insurance Company Fire Mark | Oval Charleston mark with winged figure | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189649_0_Charleston_Mutual_Insurance_Company_Fire_Mar.jpg` |
+| 7.5 (B) | 3.5 | Charleston Fire Insurance Company Fire Mark | Oval Charleston fire mark with allegorical figure | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189652_0_Charleston_Fire_Insurance_Company_Fire_Mark.jpg` |
+| 7.5 (B) | 2.7 | New Orleans Mutual Insurance Association Fire Mark | Round copper mark, New Orleans Mutual | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189658_0_New_Orleans_Mutual_Insurance_Association_Fir.jpg` |
+| 7.5 (B) | 3.0 | Mutual Insurance Company of Washington County Fire Mark | Clasped hands on a rectangular fire mark | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189679_0_Mutual_Insurance_Company_of_Washington_Count.jpg` |
+| 7.5 (B) | 3.5 | Hartford County Mutual Fire Insurance Company Fire Mark | Gold-lettered 'Insured Mutual Hartford' oval | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189691_0_Hartford_County_Mutual_Fire_Insurance_Compan.jpg` |
+| 7.5 (B) | 3.1 | St. Louis Mutual Fire and Marine Insurance Company Fire Mark | Scrolled St. Louis Mutual fire mark | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189713_0_St_Louis_Mutual_Fire_and_Marine_Insurance_Co.jpg` |
+| 7.5 (B) | 2.3 | Niagara District Mutual Fire Insurance Company | Scalloped mark with clasped hands, Niagara District | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189736_0_Niagara_District_Mutual_Fire_Insurance_Compa.jpg` |
+| 7.5 (B) | 3.1 | Birmingham Fire Office Company Fire Mark | Standing fireman on a Birmingham fire mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189754_0_Birmingham_Fire_Office_Company_Fire_Mark.jpg` |
+| 7.5 (B) | 3.3 | Baltimore Equitable Society Fire Mark | Clasped hands on a square Baltimore fire mark | risk-awareness-and-resilience, trust-and-stability, teamwork-and-community | `finance/insurance/si_nmah_99189761_0_Baltimore_Equitable_Society_Fire_Mark.jpg` |
+| 7 (B) | 3.6 | Royal Exchange Assurance Fire Mark | Royal Exchange building on a numbered lead mark | risk-awareness-and-resilience, trust-and-stability | `finance/insurance/si_nmah_99189752_0_Royal_Exchange_Assurance_Fire_Mark.jpg` |
+
+## finance / markets-and-exchanges
+
+
+### finance/markets-and-exchanges/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.8 | Stock-Ticker | Broker reading ticker tape beside a domed ticker | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81055806_1_Stock_Ticker.jpg` |
+| 7.5 (B) | 8.0 | The Market Place, Fere-En-Tardenois | War-damaged market place with fountain, 1918 | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmah_98966001_0_The_Market_Place_Fere_En_Tardenois.jpg` |
+| 7 (B) | 5.3 | The Telephone and the Ticker, Study for "Electricity as Applied to Commerce," Manufactures and Liberal Arts Building, World's Columbian Expo | Mural study of a figure for the telephone and ticker | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99893533_1_The_Telephone_and_the_Ticker_Study_for_Elect.jpg` |
+
+### finance/markets-and-exchanges/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.8 | Christie's Auction Room | Picture auction at Christie's, hand-coloured aquatint | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99933265_1_Christie_s_Auction_Room.jpg` |
+| 9 (A) | 5.5 | New Stock Exchange, from "Ackermann's Repository" | Traders in the new London Stock Exchange, hand-coloured aquatint | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99933318_0_New_Stock_Exchange_from_Ackermann_s_Reposito.jpg` |
+| 8.5 (A) | 7.2 | Lottery Drawing: Coopers Hall, from "Ackermann's Repository" | State lottery draw in Coopers' Hall, hand-coloured aquatint | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99933304_0_Lottery_Drawing_Coopers_Hall_from_Ackermann.jpg` |
+
+### finance/markets-and-exchanges/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.5 | Stock Ticker | Stock ticker with brass wheel under a glass dome | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmah_98870865_0_Stock_Ticker.jpg` |
+| 9 (A) | 4.7 | New York Stock Exchange Post #13, 1930 | Brass and wood trading post no. 13 from the New York Stock Exchange floor | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmah_99462801_0_New_York_Stock_Exchange_Post_13_1930.jpg` |
+| 7.5 (B) | 6.7 | Chicago Stock Exchange | Ornamental metal panel from the Chicago Stock Exchange | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99982771_1_Chicago_Stock_Exchange.jpg` |
+
+### finance/markets-and-exchanges/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.7 | Market Day Outside the Walls of Tangiers, Morocco | Golden-lit market crowd outside the walls of Tangier | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81055315_1_Market_Day_Outside_the_Walls_of_Tangiers_Mor.jpg` |
+| 8.5 (A) | 8.5 | Hindu Merchants | Horseman at a merchant's stall under a wooden awning | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81057372_0_Hindu_Merchants.jpg` |
+| 8 (A) | 5.1 | Flower Market: Dieppe | Whistler watercolour of a flower market in Dieppe | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmaa_90185580_1_Flower_Market_Dieppe.jpg` |
+| 8 (A) | 7.0 | A Market Day (Church of St. Jacques, Ghent, Belgium) | Watercolour market day below a church in Ghent | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81045991_0_A_Market_Day_Church_of_St_Jacques_Ghent_Belg.jpg` |
+| 8 (A) | 6.0 | Marketplace at Bruges | Watercolour market stalls beneath a tall facade in Bruges | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81053273_0_Marketplace_at_Bruges.jpg` |
+
+### finance/markets-and-exchanges/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.2 | Market Day Outside the Walls of Tangier | Sepia view of market day outside Tangier | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81069858_0_Market_Day_Outside_the_Walls_of_Tangier.jpg` |
+| 6.5 (B) | 4.9 | Stereograph of men at a vegetable market stall | Stereograph of men at a vegetable market stall | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmaahc_98752224_0_Stereograph_of_men_at_a_vegetable_market_sta.jpg` |
+
+### finance/markets-and-exchanges/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.6 | The Stock Exchange | Etched canyon of towers above the New York Stock Exchange | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99933816_1_The_Stock_Exchange.jpg` |
+| 9 (A) | 6.7 | Kings of Wall Street | Financiers gathered around a table, 'The Kings of Wall Street' | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_npg_99773176_0_Kings_of_Wall_Street.jpg` |
+| 9 (A) | 7.2 | Tontine Building, Wall Street, N.Y., 1797 | Tontine building and Wall Street in 1797, coloured lithograph | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81046679_0_Tontine_Building_Wall_Street_N_Y_1797.jpg` |
+| 9 (A) | 8.2 | Wall Street | Looking straight up between Wall Street towers, black and white | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81053882_0_Wall_Street.jpg` |
+| 8.5 (A) | 8.4 | Trinity Church from Wall Street | Trinity Church at the end of Wall Street, etching | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99924281_2_Trinity_Church_from_Wall_Street.jpg` |
+| 8.5 (A) | 3.6 | Lithograph, "Exchange Building, New York City" | Exchange building on fire, hand-coloured lithograph | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmah_99190145_0_Lithograph_Exchange_Building_New_York_City.jpg` |
+| 8.5 (A) | 6.9 | No. 1 Wall Street | Church spire and construction site at No. 1 Wall Street | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81045144_0_No_1_Wall_Street.jpg` |
+| 8.5 (A) | 6.4 | Merchants' Exchange, New York | Domed Merchants' Exchange, New York, lithograph | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81045310_0_Merchants_Exchange_New_York.jpg` |
+| 8.5 (A) | 7.5 | Merchants Exchange | Street crowd before the colonnaded Merchants' Exchange | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81052265_0_Merchants_Exchange.jpg` |
+| 8.5 (A) | 5.6 | London Stock Exchange | Crowds before the columned exchange in London, etching | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81052786_0_London_Stock_Exchange.jpg` |
+| 8 (A) | 7.5 | View of the Old City Hall, Wall Street | Engraved view of the old City Hall on Wall Street | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_chndm_99924804_1_View_of_the_Old_City_Hall_Wall_Street.jpg` |
+| 8 (A) | 5.1 | The Market, Bruges | Whistler etching of the market square in Bruges | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_nmaa_90184261_0_The_Market_Bruges.jpg` |
+| 8 (A) | 6.7 | The Stock Exchange (from portfolio, Lithographs of New York in 1904) | Lithograph of the Stock Exchange street with towers | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81052791_1_The_Stock_Exchange_from_portfolio_Lithograph.jpg` |
+| 7.5 (B) | 4.6 | The Old Boston Stock Exchange from Change Avenue about 1890 | Narrow lane to the old Boston exchange, sepia | trade-and-value, growth-and-renewal, dialogue-and-collaboration | `finance/markets-and-exchanges/si_saam_81053775_1_The_Old_Boston_Stock_Exchange_from_Change_Av.jpg` |
+
+## finance / paper-money
+
+
+### finance/paper-money/note
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.6 | 25 Daler Bank Note | Swedish printed bank note of 1666, among Europe's earliest paper money | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99164084_1_25_Daler_Bank_Note.jpg` |
+| 9 (A) | 7.0 | 1/6 Dollar, Continental Congress, 1776 | Continental one-sixth dollar with thirteen linked rings | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99240734_0_1_6_Dollar_Continental_Congress_1776.jpg` |
+| 9 (A) | 5.9 | 100 Dollars, Legal Tender Note, United States, 1863 | 1863 hundred-dollar legal tender note with large eagle | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99269797_0_100_Dollars_Legal_Tender_Note_United_States.jpg` |
+| 8.5 (A) | 6.8 | Haitian 25-centimes note with portrait | Haitian 25-centimes note with portrait | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_chndm_99920973_1_Haitian_25_centimes_note_with_portrait.jpg` |
+| 8.5 (A) | 7.6 | Allegany County Bank five-dollar note with colour overprint | Allegany County Bank five-dollar note with colour overprint | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_chndm_99920974_0_Allegany_County_Bank_five_dollar_note_with_c.jpg` |
+| 8.5 (A) | 7.3 | 5 Dollars, Kirtland Safety Society Bank, Ohio, United States, 1837 | Kirtland Safety Society five-dollar note, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99007586_1_5_Dollars_Kirtland_Safety_Society_Bank_Ohio.jpg` |
+| 8.5 (A) | 5.9 | 20 Shillings, Massachusetts, 1690 | Massachusetts bill of 1690, handwritten and printed with seal | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99246358_0_20_Shillings_Massachusetts_1690.jpg` |
+| 8.5 (A) | 7.0 | 100 Dollars, Legal Tender Note, United States, 1880 | 1880 hundred-dollar note with Lincoln and red seal | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99262082_0_100_Dollars_Legal_Tender_Note_United_States.jpg` |
+| 8.5 (A) | 5.9 | 1/2 Dollar, Continental Congress 1776 | Continental half dollar with sundial emblem | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99643361_0_1_2_Dollar_Continental_Congress_1776.jpg` |
+| 8.5 (A) | 6.3 | 10c Washington postage currency | Green ten-cent postage currency with Washington | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_npm_99851621_0_10c_Washington_postage_currency.jpg` |
+| 8 (A) | 7.3 | 5 Dollars, Farmers and Mechanics Bank, Ohio, United States, 1816 | Ohio bank note with a building vignette, on black | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99007581_0_5_Dollars_Farmers_and_Mechanics_Bank_Ohio_Un.jpg` |
+| 8 (A) | 6.7 | 30 Dollars, Continental Congress, 1776 | Continental thirty-dollar bill on a turquoise ground | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99241058_0_30_Dollars_Continental_Congress_1776.jpg` |
+| 8 (A) | 8.2 | 20 Dollars, Federal Reserve Bank Note, United States, 1915 | Federal Reserve Bank twenty-dollar note of Kansas City | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99261811_0_20_Dollars_Federal_Reserve_Bank_Note_United.jpg` |
+| 8 (A) | 6.9 | 5 Dollars, Merchants & Planters Bank, Georgia, United States, ca 1830 | Unissued Georgia five-dollar note with engraved vignettes | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99628945_0_5_Dollars_Merchants_Planters_Bank_Georgia_Un.jpg` |
+| 8 (A) | 7.7 | 25c Thomas Jefferson postage currency | Twenty-five-cent postage currency with five Jefferson heads | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_npm_99851697_0_25c_Thomas_Jefferson_postage_currency.jpg` |
+| 7.5 (B) | 6.5 | 1.00 Dollar, Georgia Savings Bank, Georgia | Georgia Savings Bank one-dollar note with red overprint | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_98794574_1_1_00_Dollar_Georgia_Savings_Bank_Georgia.jpg` |
+| 7.5 (B) | 7.0 | 100 Dollars, Counterfeit, Legal Tender Note, United States, 1880 | Counterfeit hundred-dollar note modelled on the 1880 issue | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99177905_2_100_Dollars_Counterfeit_Legal_Tender_Note_Un.jpg` |
+| 7 (B) | 6.8 | Mississippi one-dollar note with steam train | Mississippi one-dollar note with steam train | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_chndm_99920965_0_Mississippi_one_dollar_note_with_steam_train.jpg` |
+| 7 (B) | 6.9 | Parish of Concordia one-dollar note in green | Parish of Concordia one-dollar note in green | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_chndm_99920965_1_Parish_of_Concordia_one_dollar_note_in_green.jpg` |
+| 7 (B) | 8.2 | 4 Dollars, Continental Congress, 1775 | Continental four-dollar bill with emblem | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99636511_1_4_Dollars_Continental_Congress_1775.jpg` |
+| 6.5 (B) | 8.2 | 4 Pence, Pennsylvania, 1777 | Small Pennsylvania four-pence note | trade-and-value, trust-and-stability, heritage-and-tradition | `finance/paper-money/si_nmah_99643376_0_4_Pence_Pennsylvania_1777.jpg` |
+
+## finance / securities-and-public-finance
+
+
+### finance/securities-and-public-finance/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.2 | Two 25c Documentary Certificate revenue stamps on stock certificate | Lehigh Coal & Navigation share certificate with rail vignette | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_40912634_0_Two_25c_Documentary_Certificate_revenue_stam.jpg` |
+| 8 (A) | 6.9 | Pamphlet, "Consideration on the Propriety of Imposing Taxes", 1766 | Title page of a 1766 pamphlet against taxing the colonies | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_nmah_99690044_0_Pamphlet_Consideration_on_the_Propriety_of_I.jpg` |
+| 8 (A) | 7.8 | $1 Washington imprinted revenue stamped paper on $1000 railroad company bond | Thousand-dollar railroad bond with uncut coupons | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_40937236_0_1_Washington_imprinted_revenue_stamped_paper.jpg` |
+| 7.5 (B) | 7.7 | Petition signed by John Cuffe and Paul Cuffe regarding taxation | Petition on taxation by John and Paul Cuffe | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_nmaahc_98742905_0_Petition_signed_by_John_Cuffe_and_Paul_Cuffe.jpg` |
+| 7.5 (B) | 8.2 | Poll tax receipt for Lee Carr from Hardin County, Texas | 1955 Texas poll tax receipt | wisdom-and-learning | `finance/securities-and-public-finance/si_nmaahc_98745448_0_Poll_tax_receipt_for_Lee_Carr_from_Hardin_Co.jpg` |
+| 7.5 (B) | 6.7 | Share: Salem Iron Factory | Blank share of the Salem Iron Factory Company | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_saam_81046254_0_Share_Salem_Iron_Factory.jpg` |
+| 7 (B) | 7.8 | Stock share certificate for the Royal African Company | 1691 share transfer of the Royal African Company with wax seal | wisdom-and-learning | `finance/securities-and-public-finance/si_nmaahc_98751490_0_Stock_share_certificate_for_the_Royal_Africa.jpg` |
+| 7 (B) | 7.4 | $30 Peddler 1st Class Special Tax Stamp revenue stamp proof | Proof of a peddler's special tax stamp with coupons | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_40926368_0_30_Peddler_1st_Class_Special_Tax_Stamp_reven.jpg` |
+| 6 (B) | 5.2 | Memorandum about taxes | Faded handwritten memorandum about taxes | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_nmah_98856679_0_Memorandum_about_taxes.jpg` |
+
+### finance/securities-and-public-finance/ephemera
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.0 | 30c Alexander Hamilton Treasury Department card plate proof | Brown Treasury Department stamp with Hamilton's profile | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_26730723_0_30c_Alexander_Hamilton_Treasury_Department_c.jpg` |
+| 8.5 (A) | 7.5 | $36 Commerce Newspaper and Periodical single | Red 36-dollar stamp with standing figure of Commerce | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_99850108_1_36_Commerce_Newspaper_and_Periodical_single.jpg` |
+| 8.5 (A) | 6.4 | $36 Commerce Newspaper and Periodical imperforate proof pair | Imperforate pair of 36-dollar Commerce proofs | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_99850126_0_36_Commerce_Newspaper_and_Periodical_imperfo.jpg` |
+| 7.5 (B) | 7.0 | Tobacco Tax Paid and Export revenue stamp proofs | Sheet of tobacco revenue stamp proofs | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_40937237_0_Tobacco_Tax_Paid_and_Export_revenue_stamp_pr.jpg` |
+| 6 (B) | 4.1 | Treasury Department Seal plate proof | Approved proof of the Treasury Department seal | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_99845758_2_Treasury_Department_Seal_plate_proof.jpg` |
+
+### finance/securities-and-public-finance/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.2 | Study for Mural at U.S. Custom House, Cleveland, OH, "Passing Commerce Pays Tribute to the Port of Cleveland" | Mercury and seated Cleveland, oval custom-house mural study | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_saam_81044105_1_Study_for_Mural_at_U_S_Custom_House_Clevelan.jpg` |
+| 8 (A) | 5.2 | Hayes Platform of Sound Money | Hayes with eagle, flag and sack of coin, on sound money | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npg_99787788_0_Hayes_Platform_of_Sound_Money.jpg` |
+
+### finance/securities-and-public-finance/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.9 | Design for the Continuation of the Treasury Building | Album page with the Treasury building colonnade | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_nmah_99657485_0_Design_for_the_Continuation_of_the_Treasury.jpg` |
+| 7.5 (B) | 7.4 | Liberty Bonds promotional postcard | Postcard of long rows of supplies paid for by Liberty Bonds | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_99843168_0_Liberty_Bonds_promotional_postcard.jpg` |
+
+### finance/securities-and-public-finance/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.3 | That Liberty Shall Not Perish from the Earth, Buy Liberty Bonds | Liberty in ruins under a red sky, Liberty Loan poster | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_saam_81062043_0_That_Liberty_Shall_Not_Perish_from_the_Earth.jpg` |
+| 8.5 (A) | 5.4 | War Defense Bonds Stamps poster | Smiling pilot on a war bonds and stamps poster | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_13140847_0_War_Defense_Bonds_Stamps_poster.jpg` |
+| 8.5 (A) | 8.1 | Provide the Sinews of War, Buy Liberty Bonds | Shipyard cranes and warship, 'Provide the sinews of war' | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_saam_81052789_1_Provide_the_Sinews_of_War_Buy_Liberty_Bonds.jpg` |
+| 7 (B) | 7.9 | First Liberty Loan Bonds poster | Yellow redemption notice for First Liberty Loan bonds | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npm_13140855_0_First_Liberty_Loan_Bonds_poster.jpg` |
+
+### finance/securities-and-public-finance/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.2 | Fancied Security, or the Rats on a Bender | Cartoon of politicians as rats raiding the government crib | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npg_99775721_0_Fancied_Security_or_the_Rats_on_a_Bender.jpg` |
+| 7.5 (B) | 8.0 | Greenback-Labor Advocates of 1880 | Oval portraits of the Greenback-Labor movement | trade-and-value, trust-and-stability, teamwork-and-community | `finance/securities-and-public-finance/si_npg_99790258_0_Greenback_Labor_Advocates_of_1880.jpg` |
+
+## finance / trade-and-industry
+
+
+### finance/trade-and-industry/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.9 | The Interior of a Textile Factory | Workers inside an eighteenth-century textile factory | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99918335_2_The_Interior_of_a_Textile_Factory.jpg` |
+| 8 (A) | 7.4 | Industry and Commerce (Design for Pediment) | Pediment design for Industry and Commerce | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99893111_1_Industry_and_Commerce_Design_for_Pediment.jpg` |
+| 8 (A) | 4.6 | Playing With Money | Group playing for money by a wall, watercolour | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99903670_0_Playing_With_Money.jpg` |
+| 7.5 (B) | 5.9 | Sketch of a Textile Printing Factory | View of a textile printing works with drying cloth | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99904414_1_Sketch_of_a_Textile_Printing_Factory.jpg` |
+| 7 (B) | 5.8 | Wall Street Ferry, New York | Crowded sketch of the Wall Street ferry landing | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99919759_0_Wall_Street_Ferry_New_York.jpg` |
+
+### finance/trade-and-industry/ephemera
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.0 | Possible Trade Card for Clothier | Rococo card with a coat hanging at centre | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99903736_0_Possible_Trade_Card_for_Clothier.jpg` |
+| 8 (A) | 6.4 | Design for the Trade Card of Arrivet, Paris, Unfinished | Neoclassical Paris engraver's trade card | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99900894_1_Design_for_the_Trade_Card_of_Arrivet_Paris_U.jpg` |
+| 8 (A) | 2.5 | Trade Card of John Williams, Clothier | New York clothier's trade card with shopfront | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99916335_0_Trade_Card_of_John_Williams_Clothier.jpg` |
+
+### finance/trade-and-industry/interior-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.0 | Board of Trade, from "Ackermann's Repository" | Officials meeting in the Board of Trade, hand-coloured aquatint | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99933327_0_Board_of_Trade_from_Ackermann_s_Repository.jpg` |
+
+### finance/trade-and-industry/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.0 | A Cloth Merchant | Cloth merchant holding up a length of fabric | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_nmaa_90184738_1_A_Cloth_Merchant.jpg` |
+| 8 (A) | 4.9 | The Progress of Civilization: The Forge, Commerce, and Education (mural study, State Capitol, Des Moines, Iowa) | Three lunettes of the Forge, Commerce and Education | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81044109_0_The_Progress_of_Civilization_The_Forge_Comme.jpg` |
+
+### finance/trade-and-industry/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.4 | Christ Driving the Money-Changers from the Temple | Rembrandt etching of Christ driving the money-changers from the Temple | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99920882_1_Christ_Driving_the_Money_Changers_from_the_T.jpg` |
+| 9 (A) | 6.5 | Wharf and Shipping, New York | Forest of masts at a New York wharf, coloured engraving | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81041312_0_Wharf_and_Shipping_New_York.jpg` |
+| 9 (A) | 8.2 | New England Factory Life--"Bell-Time", from Harper's Weekly, July 25,1868 | Homer engraving of mill workers at bell-time | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81062949_0_New_England_Factory_Life_Bell_Time_from_Harp.jpg` |
+| 8.5 (A) | 6.5 | Title Page of "Le Grand Commerce ou Le Nouveau Lire Des Changes Estranges" by Bertrand-François Barrême (1640–1703) | Title page of a book on foreign exchange with a merchant ship | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99895866_0_Title_Page_of_Le_Grand_Commerce_ou_Le_Nouvea.jpg` |
+| 8.5 (A) | 6.5 | Free Trade Wharf | Whistler etching of Free Trade Wharf on the Thames | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_nmaa_90183372_0_Free_Trade_Wharf.jpg` |
+| 8.5 (A) | 7.5 | Norwich Harbor | Harbour cranes and pilings, etching | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81044634_0_Norwich_Harbor.jpg` |
+| 8.5 (A) | 8.2 | Ship-building, Gloucester Harbor, from Harper's Weekly, October 11, 1873 | Homer engraving of shipbuilding at Gloucester | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81062963_1_Ship_building_Gloucester_Harbor_from_Harper.jpg` |
+| 8 (A) | 6.7 | The Opening of Trade | Hand-coloured allegory of the opening of trade | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99895853_1_The_Opening_of_Trade.jpg` |
+| 8 (A) | 7.2 | Cartouche Surrounded by Elements of Naval Commerce | Rococo cartouche with figures of naval commerce, empty centre | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99896826_1_Cartouche_Surrounded_by_Elements_of_Naval_Co.jpg` |
+| 8 (A) | 6.7 | Vignette, A Factory | Small engraved vignette of a smoking factory | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99916551_1_Vignette_A_Factory.jpg` |
+| 8 (A) | 6.6 | Vignette, Locality with a Factory at a Port | Engraved vignette of factories at a port | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99916552_1_Vignette_Locality_with_a_Factory_at_a_Port.jpg` |
+| 8 (A) | 6.8 | Christ Driving the Merchants (or Money Changers) from the Temple, from The Little Passion Series | Duerer woodcut of Christ driving out the money changers | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99921946_0_Christ_Driving_the_Merchants_or_Money_Change.jpg` |
+| 7.5 (B) | 8.2 | Cartel décoré pour le Commerce | Ornamental frame decorated for commerce, empty centre | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99896876_0_Cartel_d_cor_pour_le_Commerce.jpg` |
+
+### finance/trade-and-industry/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.6 | "Is It So Nominated in the Bond?" | Trial scene from The Merchant of Venice, plaster group | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_saam_81053847_1_Is_It_So_Nominated_in_the_Bond.jpg` |
+
+### finance/trade-and-industry/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.9 | La peche et le commerce maritime | Red toile with fishing and maritime trade scenes | trade-and-value, growth-and-renewal, teamwork-and-community | `finance/trade-and-industry/si_chndm_99970077_0_La_peche_et_le_commerce_maritime.jpg` |
+
+## finance / treasury-secretaries
+
+
+### finance/treasury-secretaries/portrait-bust
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | John Sherman | Marble bust of John Sherman | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99786360_1_John_Sherman.jpg` |
+
+### finance/treasury-secretaries/portrait-drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.0 | Alexander Hamilton | Pastel profile of Alexander Hamilton on blue | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99787339_1_Alexander_Hamilton.jpg` |
+| 8.5 (A) | 8.3 | William Hartman Woodin | Charcoal portrait of William Hartman Woodin | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99771372_1_William_Hartman_Woodin.jpg` |
+| 8 (A) | 4.3 | Levi Woodbury | Sepia wash portrait of Levi Woodbury | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99783686_0_Levi_Woodbury.jpg` |
+
+### finance/treasury-secretaries/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.7 | William Pitt Fessenden | Oval portrait of William Pitt Fessenden | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99762105_0_William_Pitt_Fessenden.jpg` |
+| 8.5 (A) | 4.0 | William Morris Meredith | William Morris Meredith on dark red | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99767201_0_William_Morris_Meredith.jpg` |
+| 8.5 (A) | 4.5 | Gen. Benjamin Helm Bristow | Benjamin Helm Bristow, half length | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99772240_0_Gen_Benjamin_Helm_Bristow.jpg` |
+| 8.5 (A) | 4.1 | Louis McLane | Louis McLane seated in a dark coat | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99791526_0_Louis_McLane.jpg` |
+| 8.5 (A) | 4.5 | Albert Gallatin | Gallatin in dark coat against a red ground | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99794576_0_Albert_Gallatin.jpg` |
+| 8.5 (A) | 5.1 | Salmon P. Chase | Salmon P. Chase against a green ground | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99796448_0_Salmon_P_Chase.jpg` |
+| 8 (A) | 4.0 | Richard Rush | Richard Rush, half length, dark ground | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99788347_0_Richard_Rush.jpg` |
+
+### finance/treasury-secretaries/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.5 | Hugh McCulloch | Glass-negative portrait of Hugh McCulloch | leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99798121_0_Hugh_McCulloch.jpg` |
+
+### finance/treasury-secretaries/portrait-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.2 | Alexander Hamilton | Dark mezzotint-style portrait of Alexander Hamilton | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99759895_1_Alexander_Hamilton.jpg` |
+| 8 (A) | 6.1 | Levi Woodbury | Lithograph of Levi Woodbury | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99762292_0_Levi_Woodbury.jpg` |
+| 8 (A) | 6.3 | John Canfield Spencer | Lithograph of John Canfield Spencer | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99767822_1_John_Canfield_Spencer.jpg` |
+| 8 (A) | 6.1 | Howell Cobb | Lithograph of Howell Cobb | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99785197_1_Howell_Cobb.jpg` |
+| 8 (A) | 9.2 | William Harris Crawford | Engraving of William Harris Crawford | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99794194_0_William_Harris_Crawford.jpg` |
+| 8 (A) | 4.5 | Alexander James Dallas | Round profile of Alexander James Dallas | **login-screen** · leadership-and-vision, trust-and-stability | `finance/treasury-secretaries/si_npg_99820940_0_Alexander_James_Dallas.jpg` |
 
 ## geometry / ancient-polyhedra
 

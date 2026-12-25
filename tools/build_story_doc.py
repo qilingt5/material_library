@@ -9,6 +9,7 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, later
  ("laboratory","Laboratory","Scientists and their apparatus."),
  ("library","Library","Writers and poets."),
  ("concert-hall","Concert hall","Composers and musicians."),
+ ("trading-floor","Trading floor","Money, banks, exchanges, insurance and the people who ran them."),
  ("street-scene","Street scene","Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion."),
  ("winter-festival","Winter festival","Christmas artworks: nativity scenes, Santa, cards, winter landscapes and celebrations."),
  ("painted-world","Painted world","Paintings, prints and drawings to step into."),

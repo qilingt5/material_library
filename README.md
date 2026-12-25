@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2449 images, 908 MB.**
+**2753 images, 1006 MB.**
 
 ## Contents
 
@@ -42,6 +42,18 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | conflict | thirty-years-war | 10 |
 | conflict | world-war-i | 21 |
 | conflict | world-war-ii | 4 |
+| finance | accounting-and-measurement | 17 |
+| finance | bank-note-art | 21 |
+| finance | banking-and-saving | 31 |
+| finance | coins-and-bullion | 29 |
+| finance | early-and-commodity-money | 17 |
+| finance | financiers-and-merchants | 38 |
+| finance | insurance | 32 |
+| finance | markets-and-exchanges | 30 |
+| finance | paper-money | 21 |
+| finance | securities-and-public-finance | 24 |
+| finance | trade-and-industry | 26 |
+| finance | treasury-secretaries | 18 |
 | geometry | ancient-polyhedra | 2 |
 | geometry | descriptive-geometry | 5 |
 | geometry | geodesic-architecture | 4 |
@@ -98,6 +110,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Christmas:** historical artworks in `assets/christmas/`, original designs (elements, login backgrounds, cards, wrapping patterns, loops) in `assets/christmas_kit/`; see `CHRISTMAS_KIT.md`.
 
+**Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
+
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.
 
 **Greek modern series:** `assets/greek_modern/` holds login-screen artwork, cut-out layers and loops of classical Greek subjects; see `GREEK_MODERN_SERIES.md`. Search terms and sources are in `GREEK_MODERN_SOURCES.md`.
@@ -116,7 +130,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 1816
+- CC0 1.0: 2120
 - No known restrictions (Library of Congress): 277
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
@@ -136,7 +150,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Status
 
-Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 122 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). The GBIF/iNaturalist photos are citizen-science snapshots with uneven quality (animals below score 6 were discarded). The better animal and bird shots are Commons Quality-image photos released as CC0 (files prefixed `cc0_`). **Artworks:** 494 public-domain paintings, prints and drawings (Met Open Access CC0 plus two Commons files); Monet is missing because the Met API returns no open-access image for his works. **Conflict, mathematics and legal topics:** 321 images from the Met, Smithsonian and Library of Congress (see `TOPICS_GALLERY.md`; Library of Congress items carry a no-known-restrictions rights statement, graphic casualty images are flagged `sensitive-content`). **Plants/insects and Commons CC0 animals:** 697 Wikimedia Commons images. **Not yet done:** more CC0 mammals, reptiles, amphibians and grasses (the Commons harvest was stopped early because of rate limiting), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
+Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 122 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). The GBIF/iNaturalist photos are citizen-science snapshots with uneven quality (animals below score 6 were discarded). The better animal and bird shots are Commons Quality-image photos released as CC0 (files prefixed `cc0_`). **Artworks:** 494 public-domain paintings, prints and drawings (Met Open Access CC0 plus two Commons files); Monet is missing because the Met API returns no open-access image for his works. **Conflict, mathematics and legal topics:** 321 images from the Met, Smithsonian and Library of Congress (see `TOPICS_GALLERY.md`; Library of Congress items carry a no-known-restrictions rights statement, graphic casualty images are flagged `sensitive-content`). **Plants/insects and Commons CC0 animals:** 278 Wikimedia Commons images. **Not yet done:** more CC0 mammals, reptiles, amphibians and grasses (the Commons harvest was stopped early because of rate limiting), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
 
 ## Quality scores and classes
 

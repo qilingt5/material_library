@@ -65,6 +65,18 @@ TOPIC_PHASE={
    "calculating-machines":("expansion-and-reach","company-history: automation and scale"),
    "computer-rooms":("legacy-and-continuity","company-history: digital transformation"),
    "robots-and-thinking-machines":("legacy-and-continuity","company-history: intelligent systems and the future")},
+ "finance":{"early-and-commodity-money":("origins-and-foundations","company-history: first means of exchange"),
+   "coins-and-bullion":("origins-and-foundations","company-history: founding value and trust"),
+   "trade-and-industry":("expansion-and-reach","company-history: trade, production and new markets"),
+   "paper-money":("emergence-and-institutions","company-history: credit and institutions"),
+   "bank-note-art":("emergence-and-institutions","company-history: craft and symbols of trust"),
+   "banking-and-saving":("emergence-and-institutions","company-history: institutions and stewardship"),
+   "markets-and-exchanges":("expansion-and-reach","company-history: capital and growth"),
+   "securities-and-public-finance":("expansion-and-reach","company-history: raising capital and public funding"),
+   "insurance":("emergence-and-institutions","company-history: mutual protection"),
+   "accounting-and-measurement":("expansion-and-reach","company-history: control and automation"),
+   "treasury-secretaries":("emergence-and-institutions","company-history: public financial leadership"),
+   "financiers-and-merchants":("expansion-and-reach","company-history: enterprise and investment")},
  "geometry":{"ancient-polyhedra":("origins-and-foundations","company-history: first principles"),
    "historic-prints":("emergence-and-institutions","company-history: method and design thinking"),
    "polyhedron-models":("expansion-and-reach","company-history: structure and modelling"),
@@ -255,6 +267,29 @@ def culture(f):
         if has(T,r"civil-war"): note.append("shows an army camp; check before festive use")
         if has(T,r"suffrage"): note.append("carries a political campaign message")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
+    elif dom=="finance":
+        tg=" ".join(a["tags"]); hist=TOPIC_PHASE[dom].get(cat,("legacy-and-continuity","company-history: later influence"))
+        sens=has(tg,r"sensitive-content")
+        for v in {"coins-and-bullion":["trust-and-stability","heritage-and-tradition","craftsmanship-and-quality"],"early-and-commodity-money":["heritage-and-tradition","wisdom-and-learning"],
+          "paper-money":["trust-and-stability","heritage-and-tradition"],"bank-note-art":["craftsmanship-and-quality","creativity-and-arts","trust-and-stability"],
+          "banking-and-saving":["trust-and-stability","integrity-and-ethics"],"markets-and-exchanges":["growth-and-renewal","dialogue-and-collaboration"],
+          "securities-and-public-finance":["trust-and-stability","teamwork-and-community"],"insurance":["risk-awareness-and-resilience","trust-and-stability"],
+          "accounting-and-measurement":["integrity-and-ethics","craftsmanship-and-quality"],"trade-and-industry":["growth-and-renewal","teamwork-and-community"],
+          "treasury-secretaries":["leadership-and-vision","trust-and-stability"],"financiers-and-merchants":["leadership-and-vision","freedom-and-ambition"]}[cat]: add(v)
+        if cat in("coins-and-bullion","early-and-commodity-money","paper-money","banking-and-saving","markets-and-exchanges","securities-and-public-finance","trade-and-industry"): vals.insert(0,"trade-and-value")
+        if has(T,r"ticker|cash-register|adding-machine|patent-model"): add("innovation-and-curiosity")
+        if has(tg,r"mutual|unity"): add("teamwork-and-community")
+        if has(tg,r"counterfeit|crisis|fire-damage|hard-times|great-depression|bank-war|speculator|monopoly|public-spending"): add("risk-awareness-and-resilience")
+        if sens: vals=[v for v in vals if v in("heritage-and-tradition","wisdom-and-learning")]or["wisdom-and-learning"]; note.append("sensitive history (slave trade or voter suppression): use only with context, never as decoration or celebration")
+        elif not has(tg,r"museum-label|scan-target|satire|nudity|crisis|near-duplicate"):
+            if cls.startswith("portrait") and a["score"]>=8 and max(w,h)>=1200: login="candidate"
+            elif re.match(r"(interior-print|print|painting)$",cls) and cat in("markets-and-exchanges","banking-and-saving","trade-and-industry") and a["score"]>=8 and w>=h: login="secondary"; note.append("works as a login-screen or sequence backdrop; not a portrait")
+        if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
+        if has(tg,r"scan-target"): note.append("scan includes a colour or grey scale bar: crop before use")
+        if has(tg,r"museum-label"): note.append("museum label is part of the image: crop before use")
+        if has(tg,r"near-duplicate"): note.append("another impression or view of the same subject is in the library")
+        if has(tg,r"satire"): note.append("satirical: check tone before use")
+        if cat=="paper-money": note.append("reproduction of currency: check local rules before printing at or near actual size")
     elif dom=="scenes":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: places of learning, research and performance")
         if cat=="library": add("wisdom-and-learning"); add("heritage-and-tradition")
