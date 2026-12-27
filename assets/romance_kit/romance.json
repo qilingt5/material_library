@@ -1,0 +1,694 @@
+[
+ {
+  "slug": "moonlit",
+  "title": "Moonlit devotion",
+  "mood": "Quiet, steady affection. Two people who do not need to fill the silence.",
+  "palette": [
+   {
+    "name": "Midnight",
+    "hex": "#0E1A3A"
+   },
+   {
+    "name": "Deep water",
+    "hex": "#1F3A68"
+   },
+   {
+    "name": "Moon silver",
+    "hex": "#C9D3E0"
+   },
+   {
+    "name": "Lamp gold",
+    "hex": "#E8B54A"
+   },
+   {
+    "name": "Slate violet",
+    "hex": "#5A5478"
+   }
+  ],
+  "lighting": [
+   "One cool key from high and behind, soft enough to keep faces readable.",
+   "Small warm points (windows, lamps) reflected in water, under 10% of the frame.",
+   "Lift the shadows to blue rather than black."
+  ],
+  "textures": "Rippled water, damp stone, wool coats, breath in cold air.",
+  "phrases": [
+   "the hour that belongs to two",
+   "silver on the water",
+   "we walked until the lamps gave up",
+   "your shoulder, my whole horizon",
+   "nothing to say and all night to say it",
+   "the tide keeps our secret",
+   "a moon we agreed to share",
+   "stay one more bridge",
+   "quiet enough to hear you smile",
+   "the long way home, on purpose"
+  ],
+  "scenes": [
+   {
+    "title": "The last ferry",
+    "concept": "They miss the last ferry on purpose, though each pretends it was an accident. The next one is at dawn.",
+    "visual": "Low horizon, two small figures, lamp reflections drawn out in long vertical strokes."
+   },
+   {
+    "title": "Same sky",
+    "concept": "Two people in different cities agree to look up at the same time each night. One evening a message arrives early: 'Look left.'",
+    "visual": "Split frame: matching moon, different rooftops; cool on both sides, one warm window each."
+   },
+   {
+    "title": "The astronomer's mistake",
+    "concept": "An amateur stargazer keeps inventing celestial events so a neighbour will come back to the roof. The neighbour has checked the almanac.",
+    "visual": "Silhouettes against a deep blue gradient, a single red torch for reading star charts."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#0E1A3A",
+   "background": "#C9D3E0",
+   "contrast": 11.3
+  },
+  "references": [
+   {
+    "file": "art/post-impressionism/commons_Van_Gogh_Starry_Night_Over_the_Rhone.jpg",
+    "artist": "Vincent van Gogh",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
+   },
+   {
+    "file": "art/romanticism/met_438417_Two_Men_Contemplating_the_Moon.jpg",
+    "artist": "Caspar David Friedrich",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/438417"
+   },
+   {
+    "file": "art/romanticism/met_439343_Copenhagen_Harbor_by_Moonlight.jpg",
+    "artist": "Johan Christian Dahl",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/439343"
+   }
+  ],
+  "board": "boards/moonlit.jpg"
+ },
+ {
+  "slug": "garden",
+  "title": "Garden in bloom",
+  "mood": "New love: open, bright, a little clumsy.",
+  "palette": [
+   {
+    "name": "Petal blush",
+    "hex": "#F2C4C9"
+   },
+   {
+    "name": "Poppy",
+    "hex": "#D9483B"
+   },
+   {
+    "name": "Fresh leaf",
+    "hex": "#6F9A5A"
+   },
+   {
+    "name": "Cream",
+    "hex": "#FBF3E4"
+   },
+   {
+    "name": "Sea blue",
+    "hex": "#6FA3C7"
+   }
+  ],
+  "lighting": [
+   "Late-morning sun, diffused through leaves for dappled light.",
+   "Bounce from pale paths or linen fills faces without flattening them.",
+   "Keep highlights warm and shadows green-blue."
+  ],
+  "textures": "Loose petals, grass stains, sun-warmed terracotta, cotton, pollen in the air.",
+  "phrases": [
+   "you arrived like a second spring",
+   "pollen on your sleeve",
+   "the roses were only an excuse",
+   "bloom first, explain later",
+   "I planted this hoping you'd ask",
+   "a whole afternoon, unpruned",
+   "sweet as the last strawberry",
+   "we grew toward each other",
+   "your laugh through the hedge",
+   "something is taking root"
+  ],
+  "scenes": [
+   {
+    "title": "Seed packet",
+    "concept": "Someone leaves an unlabelled seed packet on the shared allotment gate. Two plot holders tend the mystery plant all summer.",
+    "visual": "Close-ups of hands and soil, then a wide shot when it finally flowers."
+   },
+   {
+    "title": "The wrong bouquet",
+    "concept": "A florist's apprentice delivers confession flowers to the wrong door. The recipient writes back.",
+    "visual": "Saturated blooms against a plain painted door; the paper tag sharp in the foreground."
+   },
+   {
+    "title": "Painting day",
+    "concept": "One sets up an easel to paint the garden; the other keeps standing in the view and is eventually painted in.",
+    "visual": "Broken brushwork, high-key colour, the figure in pale clothing among red flowers."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#D9483B",
+   "background": "#FBF3E4",
+   "contrast": 3.9
+  },
+  "references": [
+   {
+    "file": "art/impressionism/si_saam_ld1_1643381040022_1643381046625_0_In_the_Garden_Celia_Thaxter_in_Her_Garde.jpg",
+    "artist": "Childe Hassam",
+    "license": "CC0 1.0",
+    "source": "https://americanart.si.edu/collections/search/artwork/?id=10073"
+   },
+   {
+    "file": "art/post-impressionism/met_436534_Roses.jpg",
+    "artist": "Vincent van Gogh",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/436534"
+   },
+   {
+    "file": "art/impressionism/si_saam_ld1_1643381040022_1643381046621_0_Thaxter_s_Garden.jpg",
+    "artist": "Childe Hassam",
+    "license": "CC0 1.0",
+    "source": "https://americanart.si.edu/collections/search/artwork/?id=10067"
+   }
+  ],
+  "board": "boards/garden.jpg"
+ },
+ {
+  "slug": "rain",
+  "title": "Rain and shelter",
+  "mood": "Closeness forced by weather: one umbrella, a doorway, nowhere to be.",
+  "palette": [
+   {
+    "name": "Storm indigo",
+    "hex": "#233A5E"
+   },
+   {
+    "name": "Rain slate",
+    "hex": "#6E7F91"
+   },
+   {
+    "name": "Wet paper",
+    "hex": "#D9D5C8"
+   },
+   {
+    "name": "Umbrella red",
+    "hex": "#B8433A"
+   },
+   {
+    "name": "Window amber",
+    "hex": "#E0A458"
+   }
+  ],
+  "lighting": [
+   "Flat overcast key; let one saturated object carry the colour.",
+   "Backlight the rain so it reads as fine bright lines.",
+   "At night, wet pavement doubles every warm light."
+  ],
+  "textures": "Streaked glass, soaked cuffs, paper bags, the smell of wet stone, drumming on tin.",
+  "phrases": [
+   "half an umbrella is enough",
+   "the rain chose for us",
+   "your coat smells of weather",
+   "let it pour a little longer",
+   "two cups, one window",
+   "we ran and then we didn't",
+   "puddles full of streetlight",
+   "stay until it eases",
+   "I hoped it wouldn't",
+   "drenched and delighted"
+  ],
+  "scenes": [
+   {
+    "title": "Borrowed umbrella",
+    "concept": "A stranger lends an umbrella and names a café for its return. It hasn't rained since, but they keep meeting.",
+    "visual": "One red umbrella in a slate-blue crowd."
+   },
+   {
+    "title": "Power cut",
+    "concept": "The storm takes out the lights in the laundrette. Two regulars finally talk, lit by a phone torch.",
+    "visual": "Deep shadow, one hard warm source, round machine windows behind."
+   },
+   {
+    "title": "Forecast",
+    "concept": "A radio weather presenter begins hiding messages in the forecast for one listener.",
+    "visual": "Night interior, dial glow, rain sheeting across the studio window."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#233A5E",
+   "background": "#D9D5C8",
+   "contrast": 7.8
+  },
+  "references": [
+   {
+    "file": "art/ukiyo-e/met_36461_Sudden_Shower_over_Shin_hashi_Bridge_and_Atake_hashi_Atake_no_y_dachi_.jpg",
+    "artist": "Utagawa Hiroshige",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/36461"
+   },
+   {
+    "file": "art/ukiyo-e/met_36531_Night_Rain_at_Karasaki_from_the_series_Eight_Views_of_mi_mi_hakkei_no_.jpg",
+    "artist": "Utagawa Hiroshige",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/36531"
+   },
+   {
+    "file": "art/impressionism/si_nmaa_ld1_1643390182193_1643390184116_0_Nocturne_Black_and_Red_Back_Canal_Hollan.jpg",
+    "artist": "James McNeill Whistler",
+    "license": "CC0 1.0",
+    "source": "https://asia.si.edu/object/F1902.159a-b/"
+   }
+  ],
+  "board": "boards/rain.jpg"
+ },
+ {
+  "slug": "golden-hour",
+  "title": "Golden hour",
+  "mood": "Warmth with an ending in sight: the best part of a day, noticed together.",
+  "palette": [
+   {
+    "name": "Honey",
+    "hex": "#E9A13B"
+   },
+   {
+    "name": "Apricot",
+    "hex": "#F3B98A"
+   },
+   {
+    "name": "Burnt umber",
+    "hex": "#5B3A24"
+   },
+   {
+    "name": "Olive shade",
+    "hex": "#6B6B3A"
+   },
+   {
+    "name": "Faded sky",
+    "hex": "#A9BFC4"
+   }
+  ],
+  "lighting": [
+   "Sun 10 degrees or less above the horizon, from the side or behind.",
+   "Rim light on hair and shoulders; expose for the sky for silhouettes.",
+   "Long shadows as leading lines toward the pair."
+  ],
+  "textures": "Dry grass, dust in the light, old brick still warm, linen rolled to the elbow.",
+  "phrases": [
+   "gold on everything, mostly you",
+   "the day saved its best for last",
+   "our shadows got there first",
+   "linger is a verb we practise",
+   "the light will not wait, so don't",
+   "warm as a kept promise",
+   "just until the sun is down",
+   "you, in the colour of apricots",
+   "an ordinary evening I'd keep",
+   "slow down, it's now"
+  ],
+  "scenes": [
+   {
+    "title": "The last shift",
+    "concept": "Two orchard pickers work the final row of the season, stretching it out so neither has to say goodbye yet.",
+    "visual": "Ladders, crates, figures rim-lit between the trees."
+   },
+   {
+    "title": "Milestone",
+    "concept": "A couple photograph the same field on the same evening each year. This year the frame has a third shadow: a dog, or a pram.",
+    "visual": "Fixed composition repeated; only the figures and foliage change."
+   },
+   {
+    "title": "Directions",
+    "concept": "A lost cyclist asks a gardener the way and is given a very long, very scenic route that happens to pass the gardener's porch.",
+    "visual": "Winding road, low sun, dust trail glowing behind the wheels."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#5B3A24",
+   "background": "#F3B98A",
+   "contrast": 5.8
+  },
+  "references": [
+   {
+    "file": "art/american-landscape-and-realism/met_11230_Evening_at_Medfield_Massachusetts.jpg",
+    "artist": "George Inness",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/11230"
+   },
+   {
+    "file": "art/old-masters/met_437191_Landscape_at_Sunset.jpg",
+    "artist": "Aert van der Neer",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/437191"
+   },
+   {
+    "file": "art/ukiyo-e/met_37319_Viewing_the_Sunset_over_Ry_goku_Bridge_from_the_Onmaya_Embankment_Onma.jpg",
+    "artist": "Katsushika Hokusai",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/37319"
+   }
+  ],
+  "board": "boards/golden-hour.jpg"
+ },
+ {
+  "slug": "lamplight",
+  "title": "Lamplight and letters",
+  "mood": "Intimacy at a distance: what people say when they have time to choose the words.",
+  "palette": [
+   {
+    "name": "Candle flame",
+    "hex": "#F6C56B"
+   },
+   {
+    "name": "Old parchment",
+    "hex": "#E8D8B4"
+   },
+   {
+    "name": "Wine",
+    "hex": "#6E1F2E"
+   },
+   {
+    "name": "Walnut",
+    "hex": "#3A261C"
+   },
+   {
+    "name": "Night ink",
+    "hex": "#14141C"
+   }
+  ],
+  "lighting": [
+   "A single low warm source (about 1900 K) close to the subject.",
+   "Fast falloff: let the room disappear.",
+   "A faint cool window edge separates a figure from the dark."
+  ],
+  "textures": "Deckled paper, wax seals, ink on fingers, pressed flowers, a ticking clock.",
+  "phrases": [
+   "written and rewritten by one small flame",
+   "I kept the envelope too",
+   "your handwriting leans toward me",
+   "read it once, then slowly",
+   "ink where courage failed",
+   "the postscript said everything",
+   "wax still warm",
+   "distance is only paper thick",
+   "I left the lamp on",
+   "yours, and I mean it"
+  ],
+  "scenes": [
+   {
+    "title": "Marginalia",
+    "concept": "Two readers of the same library book answer each other in pencil across several months.",
+    "visual": "Extreme close-up of pages; two different hands; one dried violet as a bookmark."
+   },
+   {
+    "title": "Unsent",
+    "concept": "Moving house, someone finds a drawer of their own unsent letters, and the person they were for is carrying boxes downstairs.",
+    "visual": "One lamp on the floor among cartons, paper catching the light."
+   },
+   {
+    "title": "The translator",
+    "concept": "Hired to translate old love letters, a translator and the family's archivist argue over one word for weeks.",
+    "visual": "Desk seen from above, overlapping pages, two cups, lamplight pooled in the centre."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#14141C",
+   "background": "#E8D8B4",
+   "contrast": 13.0
+  },
+  "references": [
+   {
+    "file": "art/old-masters/met_437880_Young_Woman_with_a_Lute.jpg",
+    "artist": "Johannes Vermeer",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/437880"
+   },
+   {
+    "file": "art/old-masters/met_436839_The_Penitent_Magdalen.jpg",
+    "artist": "Georges de La Tour",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/436839"
+   }
+  ],
+  "board": "boards/lamplight.jpg"
+ },
+ {
+  "slug": "water",
+  "title": "Summer on the water",
+  "mood": "Playful, easy company with room to drift.",
+  "palette": [
+   {
+    "name": "Lagoon",
+    "hex": "#2F9BA6"
+   },
+   {
+    "name": "Sail white",
+    "hex": "#F6F4EC"
+   },
+   {
+    "name": "Coral",
+    "hex": "#EE7D62"
+   },
+   {
+    "name": "Deck wood",
+    "hex": "#B98A5A"
+   },
+   {
+    "name": "Navy stripe",
+    "hex": "#1D3557"
+   }
+  ],
+  "lighting": [
+   "High open sun with strong reflected fill from the water.",
+   "Moving caustic patterns on faces and hulls.",
+   "Crisp edges, clean whites, a few hard sparkles."
+  ],
+  "textures": "Rope, striped canvas, salt on skin, straw hats, oars knocking.",
+  "phrases": [
+   "no map, good company",
+   "you row, I'll be charming",
+   "the shore can wait",
+   "sunburnt and unbothered",
+   "drifting counts as going",
+   "salt on your smile",
+   "we took the slow boat",
+   "lean, and the whole world tips",
+   "an afternoon with no edges",
+   "anchor here"
+  ],
+  "scenes": [
+   {
+    "title": "One oar",
+    "concept": "They lose an oar in the middle of the lake and discover how much there is to talk about.",
+    "visual": "High viewpoint, small boat, wide band of turquoise around it."
+   },
+   {
+    "title": "The rival boatmen",
+    "concept": "Two hire-boat owners on opposite banks compete for customers and meet, by agreement, in the middle every evening.",
+    "visual": "Mirrored jetties, contrasting paint colours, one shared lantern."
+   },
+   {
+    "title": "Postcard painter",
+    "concept": "A vendor paints tiny views on the quay; a daily visitor buys one each morning until the postcards assemble into a map of a walk.",
+    "visual": "Grid of small paintings that resolves into one wide scene."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#1D3557",
+   "background": "#F6F4EC",
+   "contrast": 11.2
+  },
+  "references": [
+   {
+    "file": "art/impressionism/met_436947_Boating.jpg",
+    "artist": "Edouard Manet",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/436947"
+   },
+   {
+    "file": "art/ukiyo-e/met_36517_Yodogawa.jpg",
+    "artist": "Utagawa Hiroshige",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/36517"
+   },
+   {
+    "file": "art/ukiyo-e/met_36515_Cherry_Blossoms_at_Arashiyama_from_the_series_Famous_Places_of_Ky_to.jpg",
+    "artist": "Utagawa Hiroshige",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/36515"
+   }
+  ],
+  "board": "boards/water.jpg"
+ },
+ {
+  "slug": "winter",
+  "title": "Winter warmth",
+  "mood": "Comfort against the cold: sharing gloves, soup and silence.",
+  "palette": [
+   {
+    "name": "Snow",
+    "hex": "#EEF2F6"
+   },
+   {
+    "name": "Blue shadow",
+    "hex": "#8FA8C4"
+   },
+   {
+    "name": "Pine",
+    "hex": "#264D45"
+   },
+   {
+    "name": "Scarf red",
+    "hex": "#B23A48"
+   },
+   {
+    "name": "Hearth",
+    "hex": "#E3944A"
+   }
+  ],
+  "lighting": [
+   "Soft white overcast outdoors with blue-leaning shadows.",
+   "Warm interior spill onto snow as the single accent.",
+   "Let falling snow catch the backlight."
+  ],
+  "textures": "Knit, steam, frosted glass, crunching paths, cold noses, mugs held in both hands.",
+  "phrases": [
+   "your hands, then the tea",
+   "snow hushes everything but this",
+   "one scarf, two necks",
+   "come in, you're freezing",
+   "footprints side by side",
+   "the kettle knows you're here",
+   "I saved you the warm side",
+   "winter is better borrowed",
+   "red cheeks, honest words",
+   "thaw me slowly"
+  ],
+  "scenes": [
+   {
+    "title": "Skate hire",
+    "concept": "The last two pairs of skates don't match. Neither wearer can stay upright alone.",
+    "visual": "Wide pond, many small figures, one wobbling pair in red."
+   },
+   {
+    "title": "Snowed in",
+    "concept": "A bakery closes early in a storm with the night baker and the morning delivery driver inside.",
+    "visual": "Fogged windows, oven glow, flour in the air."
+   },
+   {
+    "title": "Lantern walk",
+    "concept": "Each winter a village walks with paper lanterns. Someone trims theirs a particular way so it can be found.",
+    "visual": "String of warm dots across blue snow; one star-shaped."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#264D45",
+   "background": "#EEF2F6",
+   "contrast": 8.4
+  },
+  "references": [
+   {
+    "file": "christmas/winter-scenes/met_10590_Skating_on_the_Wissahickon.jpg",
+    "artist": "Johan Mengels Culverhouse",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/10590"
+   },
+   {
+    "file": "art/ukiyo-e/met_44981_Snow_on_the_Sumida_River_Sumida_from_the_series_Snow_Moon_and_Flowers_.jpg",
+    "artist": "Katsushika Hokusai",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/44981"
+   }
+  ],
+  "board": "boards/winter.jpg"
+ },
+ {
+  "slug": "longing",
+  "title": "Longing and distance",
+  "mood": "Bittersweet: absence, waiting, the hope of a return.",
+  "palette": [
+   {
+    "name": "Charcoal",
+    "hex": "#1B1D22"
+   },
+   {
+    "name": "Sea grey",
+    "hex": "#48535C"
+   },
+   {
+    "name": "Faded rose",
+    "hex": "#A8707A"
+   },
+   {
+    "name": "Pale moon",
+    "hex": "#D8D6C4"
+   },
+   {
+    "name": "Deep crimson",
+    "hex": "#7A1F2B"
+   }
+  ],
+  "lighting": [
+   "Low-key, mostly shadow; one distant light source.",
+   "Place the figure small, or leave their space empty.",
+   "Desaturate all but one remembered object."
+  ],
+  "textures": "Salt wind, an empty chair, folded ticket stubs, a coat still on its hook.",
+  "phrases": [
+   "I still set out two",
+   "the sea between is patient",
+   "your chair keeps its shape",
+   "some lights stay on for a reason",
+   "the song skips where you stood",
+   "not goodbye, just very far",
+   "I speak your name to the dark",
+   "waiting is a kind of loving",
+   "the tide returns; I have checked",
+   "come home by any road"
+  ],
+  "scenes": [
+   {
+    "title": "Harbour lamp",
+    "concept": "A lighthouse keeper's partner lights a second small lamp in the cottage window, visible only from the returning boat.",
+    "visual": "Vast dark sea, one tiny warm square."
+   },
+   {
+    "title": "Platform seven",
+    "concept": "Someone meets the same train every month. The station clock is slow and nobody fixes it, out of kindness.",
+    "visual": "Muted platform, steam, one crimson scarf."
+   },
+   {
+    "title": "Voice notes",
+    "concept": "Two people on opposite time zones leave messages the other hears at breakfast. One morning there is only the sound of a doorbell.",
+    "visual": "Kitchen in grey dawn light, phone screen glow, a door off-frame."
+   }
+  ],
+  "readable_text_pair": {
+   "text": "#1B1D22",
+   "background": "#D8D6C4",
+   "contrast": 11.5
+  },
+  "references": [
+   {
+    "file": "art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg",
+    "artist": "Winslow Homer",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/11127"
+   },
+   {
+    "file": "art/symbolism/si_saam_ld1_1643381040022_1643381054056_1_Moonlight.jpg",
+    "artist": "Albert Pinkham Ryder",
+    "license": "CC0 1.0",
+    "source": "https://americanart.si.edu/collections/search/artwork/?id=21453"
+   },
+   {
+    "file": "art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg",
+    "artist": "James McNeill Whistler",
+    "license": "CC0 1.0",
+    "source": "https://www.metmuseum.org/art/collection/search/337702"
+   }
+  ],
+  "board": "boards/longing.jpg"
+ }
+]

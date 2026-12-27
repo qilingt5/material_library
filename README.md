@@ -108,6 +108,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 - `assets/people/` — **mathematicians, scientists, writers and musicians**, one folder per person (`assets/people/<field>/<person>/`): portraits, busts, medals, prints and photographs, in `PEOPLE_GALLERY.md` ordered by lifetime from antiquity to the twentieth century
 - Not yet covered: a dedicated high-quality animal and grass set (current ones are citizen-science photos; see Status), Greek sites outside Athens, ancient Plato/Aristotle portraits
 
+**Romance theme kit:** moods, palettes, lighting, phrases, scene concepts and mood boards in `ROMANCE_KIT.md` and `assets/romance_kit/`.
+
 **Christmas:** historical artworks in `assets/christmas/`, original designs (elements, login backgrounds, cards, wrapping patterns, loops) in `assets/christmas_kit/`; see `CHRISTMAS_KIT.md`.
 
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
