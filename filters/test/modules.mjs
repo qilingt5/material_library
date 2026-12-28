@@ -1,12 +1,14 @@
 // Tests for the non-filter modules: compose, layout, cutout, motion, palette, timeline.
 import assert from 'node:assert/strict';
-import { createImage, parseColor } from '../utils.js';
+import { createImage, gaussianPlane, hslToRgb, parseColor, rgbToHsl } from '../utils.js';
 import { solid, gradient, blend, fillBackground, BLEND_MODES } from '../compose.js';
 import { scale, crop, saliency, smartCrop, fitCover, fitContain, fitExtend, textSafe, ensureContrast, contrastRatio, loginLayout } from '../layout.js';
 import { matte, apply as cutout } from '../cutout.js';
 import { ease, kenBurns, createParallax, lightSweep, breathe, sparkle, dust, transition, transitions } from '../motion.js';
 import { dominantColors } from '../palette.js';
 import { createTimeline } from '../timeline.js';
+import { applyFilter } from '../index.js';
+import { prominentHue } from '../colorPop.js';
 
 // subject (bright disc) on a dark gradient backdrop
 function scene(w = 160, h = 120) {
@@ -64,6 +66,37 @@ ok(`${transitions.length} transitions`);
 // palette
 const dc = dominantColors(src, 3); assert.ok(dc.length === 3 && Math.abs(dc.reduce((a, c) => a + c.share, 0) - 1) < 1e-6); ok('dominantColors');
 
+// gaussian blur
+for (const sigma of [0.8, 3, 11.9, 12.1, 25]) {                            // an impulse must spread to the requested width, both ways
+  const N = 241, c = 120, plane = new Float32Array(N * N); plane[c * N + c] = 1;
+  const b = gaussianPlane(plane, N, N, sigma); let sum = 0, vx = 0, vy = 0, worst = 0;
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const v = b[y * N + x], g = Math.exp(-((x - c) ** 2 + (y - c) ** 2) / (2 * sigma * sigma)) / (2 * Math.PI * sigma * sigma);
+    sum += v; vx += v * (x - c) ** 2; vy += v * (y - c) ** 2; worst = Math.max(worst, Math.abs(v - g) * 2 * Math.PI * sigma * sigma);
+  }
+  assert.ok(Math.abs(sum - 1) < 1e-3, `sigma ${sigma} keeps brightness: ${sum}`);
+  for (const v of [vx, vy]) assert.ok(Math.abs(Math.sqrt(v) / sigma - 1) < 0.03, `sigma ${sigma} measured ${Math.sqrt(v)}`);
+  if (sigma >= 3) assert.ok(worst < (sigma <= 12 ? 0.01 : 0.1), `sigma ${sigma} deviates ${worst} from a Gaussian`);   // of the peak; box passes (> 12) are a little flatter
+}
+assert.ok(same(applyFilter('gaussianBlur', src, { radius: 0 }), src) && same(applyFilter('gaussianBlur', src, { strength: 0 }), src));
+const flat = solid(30, 20, '#336699'); for (const radius of [4, 40]) assert.ok(same(applyFilter('gaussianBlur', flat, { radius }), flat), 'flat colour survives, also when the blur is larger than the image');
+const edge = createImage(40, 10); for (let i = 0; i < 400; i++) if (i % 40 < 20) { edge.data[i * 4] = 200; edge.data[i * 4 + 3] = 255; } else edge.data[i * 4 + 1] = 255;   // opaque red | transparent (hidden green)
+const eb = applyFilter('gaussianBlur', edge, { radius: 3 }), ej = (5 * 40 + 21) * 4;
+assert.ok(eb.data[ej + 3] > 20 && eb.data[ej + 3] < 235 && Math.abs(eb.data[ej] - 200) <= 1 && eb.data[ej + 1] === 0, 'no colour bleeds out of transparent pixels'); ok('gaussianBlur (width, brightness, identity, alpha)');
+
+// colour filters
+for (const c of [[255, 0, 0], [12, 200, 90], [30, 40, 250], [128, 128, 128], [0, 0, 0], [255, 255, 255], [250, 240, 10]]) assert.deepEqual(hslToRgb(...rgbToHsl(...c)).map(Math.round), c);
+const at = (img, k = 0) => [...img.data.slice(k * 4, k * 4 + 3)], px = (color, name, o) => at(applyFilter(name, solid(2, 2, color), o));
+assert.ok(same(applyFilter('hueShift', src, { hue: 0 }), src) && same(applyFilter('hueShift', src, { hue: 360 }), src)); assert.deepEqual(px('#ff0000', 'hueShift', { hue: 120 }), [0, 255, 0]); assert.deepEqual(px('#ff0000', 'hueShift', { hue: -120 }), [0, 0, 255]); ok('hueShift');
+assert.deepEqual(px('#64c8ff', 'solarize', { mode: 'negative' }), [155, 55, 0]); assert.deepEqual(px('#64c8ff', 'solarize'), [100, 55, 0]); assert.throws(() => px('#000000', 'solarize', { mode: 'nope' })); ok('solarize');
+const duo = blend(solid(20, 20, '#dc2814'), solid(10, 10, '#1e50d2'), { x: 5, y: 5 }), centre = 10 * 20 + 10;       // blue subject on a larger red backdrop
+const grey = ([r, g, b]) => Math.max(r, g, b) - Math.min(r, g, b) <= 1;
+assert.ok(Math.abs(prominentHue(duo) - 224) <= 10); const auto = applyFilter('colorPop', duo), red = applyFilter('colorPop', duo, { color: '#ff0000' });
+assert.ok(grey(at(auto, 0)) && !grey(at(auto, centre)) && !grey(at(red, 0)) && grey(at(red, centre))); ok('colorPop keeps the subject or the chosen colour');
+assert.ok(same(applyFilter('colorGrade', src, { strength: 0 }), src)); const dark = px('#303030', 'colorGrade'), light = px('#d0d0d0', 'colorGrade'); assert.ok(dark[2] > dark[0] && light[0] > light[2], 'teal shadows, orange highlights');
+assert.deepEqual(px('#d0d0d0', 'colorGrade', { toning: 0, contrast: 1 }), [208, 208, 208]); assert.throws(() => px('#000000', 'colorGrade', { style: 'nope' }), /Unknown colorGrade/); ok('colorGrade (split tone, overrides)');
+assert.deepEqual(px('#ffffff', 'falseColor', { autoTone: false, map: [[0, '#000000'], [1, '#ff0000']] }), [255, 0, 0]); assert.throws(() => px('#000000', 'falseColor', { map: 'nope' }), /Unknown falseColor/); ok('falseColor');
+
 // timeline
 const tl = createTimeline({ width: 64, height: 36, fps: 10, scenes: [
   { image: src, duration: 1.5, motion: { type: 'kenBurns' }, bake: ['sepia'], transition: { type: 'dissolve', duration: 0.5 } },
@@ -83,5 +116,6 @@ assert.ok(gl.some((g, i) => i && !same(g, gl[i - 1])), 'animated preset changes 
 assert.equal(recommend({ scenarios: 'risk-management;market-conditions', terrain_hazard: 'swamp' })[0].id.startsWith('tech') || recommend({ scenarios: 'risk-management' })[0].id.startsWith('risk'), true);
 assert.ok(recommend({ culture_values: 'heritage-and-tradition', login_screen_fit: 'primary', domain: 'greek' }, { limit: 3 }).length === 3);
 assert.throws(() => applyPreset('nope', src));
+assert.ok(!recommend({ culture_values: 'creativity-and-arts', login_screen_fit: 'primary', domain: 'art' }, { limit: 99 }).some((r) => r.id === 'cinematic'), 'hand-picked looks stay out of recommendations');
 ok('presets (all run, animated, recommend)');
 console.log(`${n} module checks passed`);

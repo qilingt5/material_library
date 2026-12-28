@@ -55,6 +55,9 @@ async function run() {
     ['halftone', { mode: 'cmyk' }], ['vasepainting', { mode: 'black-figure', border: true }], ['vasepainting', { border: true }],
     ['blueprint', { mode: 'neon' }], ['mosaic', { palette: 'roman' }], ['material', { material: 'bronze' }], ['material', { material: 'marble' }],
     ['material', { material: 'silver' }], ['engraving', { crosshatch: 0 }], ['recolor', { palette: ['#0b132b', '#1c7c54', '#f2e8cf'] }],
+    ['gaussianBlur', { radius: 18 }], ['gaussianBlur', { radius: 8, strength: 0.45 }],
+    ...['goldenHour', 'moonlight', 'vintageFilm', 'bleachBypass', 'crossProcess', 'pastel'].map((style) => ['colorGrade', { style }]),
+    ['hueShift', { hue: 180 }], ['solarize', { mode: 'negative' }], ...['nightVision', 'xray', 'spectrum'].map((map) => ['falseColor', { map }]),
     ['finish', { radius: 0.06, border: 6, shadow: 1 }],
   ];
   for (const [n, op] of variants) if (!names || names.includes(n)) add(`${n} ${JSON.stringify(op).slice(0, 40)}`, applyFilter(n, src, op));

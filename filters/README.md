@@ -13,10 +13,10 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 
 | Area | Files | What it gives you |
 |---|---|---|
-| **Looks** (image → image) | 28 filter modules, `index.js` registry | sketch, black-and-white, cyberpunk, parchment, halftone, glitch, oil paint, watercolour, engraving, mosaic, stained glass, low-poly, blueprint, Greek vase painting, gold/bronze/marble, and more (table below) |
+| **Looks** (image → image) | 34 filter modules, `index.js` registry | sketch, black-and-white, cyberpunk, parchment, halftone, glitch, oil paint, watercolour, engraving, mosaic, stained glass, low-poly, blueprint, Greek vase painting, gold/bronze/marble, Gaussian blur, film colour grades, and more (table below) |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
-| **Presets** | `presets.js` | 25 named recipes tied to the catalog's culture values, plus `recommend()` per asset |
+| **Presets** | `presets.js` | 33 named recipes, most tied to the catalog's culture values, plus `recommend()` per asset |
 | **Speed** | `gpu.js`, `worker.js`, `workerClient.js` | WebGL2 renderer for real-time frames; worker pool for the heavy CPU looks |
 | **Batch** | `cli/render.mjs` | render assets by folder or catalog query, with an attribution file next to every output |
 
@@ -52,12 +52,18 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 | `palette.js` | `recolor` | Maps tone through a brand palette; exports `dominantColors(img, k)` | `palette`, `blend`, `preserveLuma` |
 | `colorMatch.js` | `colorMatch` | Colour transfer so a set of assets shares one colour family (needs `reference`) | `reference`, `strength`, `luminance` |
 | `cutout.js` | `cutout` | Removes a plain/gradient backdrop, returns soft alpha; exports `matte()` | `tolerance`, `step`, `shrink`, `feather`, `keepLargest` |
+| `gaussianBlur.js` | `gaussianBlur` | Gaussian blur; `radius` is the standard deviation in pixels, like CSS `blur()`. `strength` below 1 gives a soft-focus glow. Safe on transparent cutouts | `radius`, `strength` |
+| `colorGrade.js` | `colorGrade` | Film grades with split toning: `tealOrange`, `goldenHour`, `moonlight`, `vintageFilm`, `bleachBypass`, `crossProcess`, `pastel`. Any setting of a style can be overridden | `style`, `strength`, `shadows`, `highlights`, `toning`, `contrast`, `saturation`, `gamma`, `fade` |
+| `hueShift.js` | `hueShift` | Rotates all hues; saturation, vibrance and lightness | `hue`, `saturation`, `vibrance`, `lightness` |
+| `colorPop.js` | `colorPop` | Keeps one colour, the rest goes black-and-white; guesses the subject's colour if `color` is not set | `color`, `tolerance`, `softness`, `minChroma`, `boost`, `background` |
+| `solarize.js` | `solarize` | Flips tones above a threshold; `mode: 'negative'` flips all | `mode`, `threshold`, `strength` |
+| `falseColor.js` | `falseColor` | Brightness as a colour scale: `thermal`, `nightVision`, `xray`, `spectrum`, or your own stops | `map`, `strength`, `autoTone` |
 
 Every module exports `name`, `description`, `defaults`, `apply(img, options)` and a default object with the same fields,
 so `import cyberpunk from './cyberpunk.js'` and `import { apply } from './cyberpunk.js'` both work.
 All options are optional; every filter also accepts `seed` where it uses randomness.
 
-**Tone normalisation.** `halftone`, `cyberpunk`, `parchment`, `posterize`, `comic`, `watercolor` and `mosaic` depend on tonal range, so they call
+**Tone normalisation.** `halftone`, `cyberpunk`, `parchment`, `posterize`, `comic`, `watercolor`, `mosaic` and `falseColor` depend on tonal range, so they call
 `autoTone()` (2nd–98th percentile stretch plus a mild gamma lift) first. Dark museum photos and paintings therefore
 come out readable. Turn it off with `autoTone: false` (`autoLevels: false` for halftone). `autoTone` is exported from
 `utils.js` if you want to apply it before the tone-preserving filters (`sepia`, `duotone`, `blackWhite`).
@@ -151,7 +157,7 @@ for (const frame of tl.frames()) draw(frame);       // or tl.renderFrame(n), tl.
 
 ## Presets and recommendations
 
-`presets.js` holds 25 named recipes (`heritage-parchment`, `premium-gold`, `craft-red-figure`, `innovation-neon`, `risk-signal`,
+`presets.js` holds 33 named recipes (`heritage-parchment`, `premium-gold`, `craft-red-figure`, `innovation-neon`, `risk-signal`,
 `brand-duotone`, ...). Run `node cli/render.mjs --list` for the full list with descriptions.
 
 ```js
@@ -165,6 +171,8 @@ recommend(catalogRow, { limit: 3 });                                    // [{ id
 `recommend()` reads the catalog columns: `culture_values`, `history_phase`, `login_screen_fit`, `scenarios`/`terrain_hazard` and the class path.
 Hazard-terrain assets (swamp, mire, desert) are steered to the `risk-*` and `tech-*` presets, matching their `risk-management` /
 `market-conditions` designation. Presets are suggestions, not approved brand guidance.
+The colour and blur presets (`blurred-backdrop`, `soft-focus`, `cinematic`, `golden-hour`, `moonlit-night`, `vintage-film`, `color-pop`,
+`thermal-camera`) carry no culture metadata, so `recommend()` never suggests them; apply them by name.
 
 ## GPU rendering (WebGL2)
 

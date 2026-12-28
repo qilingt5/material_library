@@ -38,6 +38,15 @@ export const presets = {
   'low-poly-future': { label: 'Low-poly future', description: 'Faceted low-poly rebuild — transformation and new directions.', steps: [V('lowpoly', {})], values: ['transformation-and-change', 'innovation-and-curiosity'], phases: [], tags: [], domains: ['plants', 'animals', 'greek'] },
   'brand-duotone': { label: 'Brand duotone', description: 'Two brand colours (ctx.brand = { shadow, highlight }); defaults to navy and gold.', steps: (ctx) => [V('duotone', { shadow: ctx.brand?.shadow || '#14213d', highlight: ctx.brand?.highlight || '#fca311' }), vig(0.45)], values: [], phases: [], tags: ['login', 'brand'], domains: ['greek', 'plants', 'animals', 'art'] },
   'brand-recolor': { label: 'Brand recolour', description: 'Maps tone through your brand palette (ctx.brand = { palette: [...] }).', steps: (ctx) => [V('recolor', { palette: ctx.brand?.palette || ['#0b132b', '#1c7c54', '#f2e8cf'] })], values: [], phases: [], tags: ['brand'], domains: ['greek', 'plants', 'animals', 'art'] },
+  // Colour and blur looks. Picked by hand: with no values/phases/tags/domains, recommend() never suggests them.
+  'blurred-backdrop': { label: 'Blurred backdrop', description: 'Strong Gaussian blur, slightly darkened — a quiet background for text or cards.', steps: [V('gaussianBlur', { radius: 18 }), V('adjust', { brightness: -18 }), vig(0.35)], values: [], phases: [], tags: [], domains: [] },
+  'soft-focus': { label: 'Soft focus', description: 'Gentle glow that keeps the detail — portraits and flowers.', steps: [V('gaussianBlur', { radius: 8, strength: 0.45 }), V('adjust', { contrast: 1.05 })], values: [], phases: [], tags: [], domains: [] },
+  'cinematic': { label: 'Cinematic', description: 'Teal shadows and warm highlights, as in film trailers.', steps: [V('colorGrade', { style: 'tealOrange' }), vig(0.45)], values: [], phases: [], tags: [], domains: [] },
+  'golden-hour': { label: 'Golden hour', description: 'Warm late-afternoon light.', steps: [V('colorGrade', { style: 'goldenHour' }), vig(0.3)], values: [], phases: [], tags: [], domains: [] },
+  'moonlit-night': { label: 'Moonlit night', description: 'Turns a daytime picture into a cool blue night scene.', steps: [V('colorGrade', { style: 'moonlight' }), vig(0.6)], values: [], phases: [], tags: [], domains: [] },
+  'vintage-film': { label: 'Vintage film', description: 'Faded colour print with lifted blacks.', steps: [V('colorGrade', { style: 'vintageFilm' }), vig(0.35)], values: [], phases: [], tags: [], domains: [] },
+  'color-pop': { label: 'Colour pop', description: 'Keeps the subject colour (a guess) and turns the rest black-and-white.', steps: [V('colorPop', {})], values: [], phases: [], tags: [], domains: [] },
+  'thermal-camera': { label: 'Thermal camera', description: 'Heat-map colours from dark violet to yellow.', steps: [V('falseColor', { map: 'thermal' })], values: [], phases: [], tags: [], domains: [] },
 };
 
 export function listPresets() {

@@ -58,6 +58,58 @@ export function blurPlane(src, w, h, radius) {
   return a;
 }
 
+/**
+ * Gaussian blur of a single-channel Float32Array; sigma is the standard deviation in pixels (edge pixels are extended outward).
+ * Uses the exact kernel up to sigma 12. Beyond that, four box passes sized to the same variance stand in for it:
+ * photos differ from the exact result by a few levels at most, and the cost barely grows with sigma.
+ */
+export function gaussianPlane(src, w, h, sigma) {
+  const out = Float32Array.from(src);
+  if (!(sigma > 0)) return out;
+  let pad, blurLine;                                                  // blurLine(line, tmp, n) -> the buffer with the result, starting at 0
+  if (sigma <= 12) {
+    pad = Math.ceil(sigma * 3);
+    const k = new Float32Array(pad + 1);
+    let sum = 0;
+    for (let i = 0; i <= pad; i++) { k[i] = Math.exp(-(i * i) / (2 * sigma * sigma)); sum += i ? 2 * k[i] : k[i]; }
+    for (let i = 0; i <= pad; i++) k[i] /= sum;
+    blurLine = (line, tmp, n) => {
+      for (let x = 0; x < n; x++) {
+        const c = x + pad; let v = k[0] * line[c];
+        for (let i = 1; i <= pad; i++) v += k[i] * (line[c - i] + line[c + i]);
+        tmp[x] = v;
+      }
+      return tmp;
+    };
+  } else {
+    const P = 4, target = 12 * sigma * sigma;
+    let lo = Math.floor(Math.sqrt(target / P + 1)); if (lo % 2 === 0) lo--;       // odd box widths: lo, then lo + 2
+    const nLo = Math.round((P * (lo + 2) ** 2 - P - target) / (4 * lo + 4));
+    const widths = Array.from({ length: P }, (_, i) => (i < nLo ? lo : lo + 2));
+    pad = widths.reduce((a, b) => a + (b - 1) / 2, 0);
+    blurLine = (line, tmp, n) => {
+      let a = line, b = tmp, len = n + 2 * pad;
+      for (const width of widths) {                                   // each pass uses up its share of the padding
+        let sum = 0; for (let i = 0; i < width; i++) sum += a[i];
+        len -= width - 1;
+        for (let x = 0; x < len; x++) { b[x] = sum / width; sum += a[x + width] - a[x]; }
+        [a, b] = [b, a];
+      }
+      return a;
+    };
+  }
+  const size = Math.max(w, h) + 2 * pad + 1, line = new Float64Array(size), tmp = new Float64Array(size);
+  const run = (start, step, n) => {
+    line.fill(out[start], 0, pad); line.fill(out[start + (n - 1) * step], pad + n, n + 2 * pad + 1);
+    for (let x = 0; x < n; x++) line[pad + x] = out[start + x * step];
+    const res = blurLine(line, tmp, n);
+    for (let x = 0; x < n; x++) out[start + x * step] = res[x];
+  };
+  for (let y = 0; y < h; y++) run(y * w, 1, w);
+  for (let x = 0; x < w; x++) run(x, w, h);
+  return out;
+}
+
 function boxH(src, dst, w, h, r) {
   const div = 2 * r + 1;
   for (let y = 0; y < h; y++) {
@@ -163,6 +215,21 @@ export function parseColor(c) {
   if (!m) throw new Error(`Bad colour: ${c}`);
   const n = parseInt(m[1], 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+
+/** RGB (0..255) -> [hue 0..360, saturation 0..1, lightness 0..1]. */
+export function rgbToHsl(r, g, b) {
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min, l = (max + min) / 510;
+  if (d === 0) return [0, 0, l];
+  const h = max === r ? (g - b) / d : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [(h * 60 + 360) % 360, d / 255 / (1 - Math.abs(2 * l - 1)), l];
+}
+
+/** [hue in degrees (any range), saturation 0..1, lightness 0..1] -> RGB (0..255). */
+export function hslToRgb(h, s, l) {
+  const a = s * Math.min(l, 1 - l), hh = (((h % 360) + 360) % 360) / 30;
+  const f = (n) => { const k = (n + hh) % 12; return 255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))); };
+  return [f(0), f(8), f(4)];
 }
 
 export function mix(a, b, t) { return a + (b - a) * t; }

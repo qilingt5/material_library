@@ -27,9 +27,16 @@ import * as finish from './finish.js';
 import * as colorMatch from './colorMatch.js';
 import * as recolor from './palette.js';
 import * as cutout from './cutout.js';
+import * as gaussianBlur from './gaussianBlur.js';
+import * as colorGrade from './colorGrade.js';
+import * as hueShift from './hueShift.js';
+import * as colorPop from './colorPop.js';
+import * as solarize from './solarize.js';
+import * as falseColor from './falseColor.js';
 
 export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
-  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout };
+  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout,
+  gaussianBlur, colorGrade, hueShift, colorPop, solarize, falseColor };
 
 /** [{ name, description, defaults }, ...] */
 export function listFilters() {

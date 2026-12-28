@@ -1,6 +1,8 @@
 // Runs every filter on a synthetic gradient image and checks shape, determinism and sanity.
 import assert from 'node:assert/strict';
 import { filters, applyFilter, listFilters } from '../index.js';
+import { styles as gradeStyles } from '../colorGrade.js';
+import { maps } from '../falseColor.js';
 
 function testImage(w = 96, h = 72) {
   const data = new Uint8ClampedArray(w * h * 4);
@@ -30,7 +32,8 @@ for (const { name } of listFilters()) {
   } catch (e) { failures++; console.error(`FAIL ${name}: ${e.message}`); }
 }
 // extra: option variants + chaining
-for (const [n, o] of [['halftone', { mode: 'cmyk', misregistration: 0.2 }], ['blackWhite', { mode: 'threshold' }], ['cyberpunk', { glitch: 0.8 }], ['sketch', { wobble: 0, hatching: 0 }]]) {
+for (const [n, o] of [['halftone', { mode: 'cmyk', misregistration: 0.2 }], ['blackWhite', { mode: 'threshold' }], ['cyberpunk', { glitch: 0.8 }], ['sketch', { wobble: 0, hatching: 0 }],
+  ...Object.keys(gradeStyles).map((style) => ['colorGrade', { style }]), ...Object.keys(maps).map((map) => ['falseColor', { map }]), ['solarize', { mode: 'negative' }]]) {
   try { applyFilter(n, src, o); console.log(`ok   ${n} ${JSON.stringify(o)}`); } catch (e) { failures++; console.error(`FAIL ${n}: ${e.message}`); }
 }
 try { applyFilter(['sepia', { name: 'vignette', options: { strength: 0.8 } }], src); console.log('ok   chain'); } catch (e) { failures++; console.error('FAIL chain', e.message); }
