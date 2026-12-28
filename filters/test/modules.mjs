@@ -118,5 +118,6 @@ assert.ok(recommend({ culture_values: 'heritage-and-tradition', login_screen_fit
 assert.throws(() => applyPreset('nope', src));
 assert.ok(!recommend({ culture_values: 'creativity-and-arts', login_screen_fit: 'primary', domain: 'art' }, { limit: 99 }).some((r) => r.id === 'cinematic'), 'hand-picked looks stay out of recommendations');
 assert.ok(recommend({ class_path: 'greek/vases/red-figure', domain: 'greek' })[0].id.startsWith('craft-'), 'vases get a vase-painting preset');
+assert.equal(recommend({})[0]?.id, 'login-hero', 'login-hero is the default when an asset has no metadata');
 ok('presets (all run, animated, recommend)');
 console.log(`${n} module checks passed`);
