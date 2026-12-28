@@ -84,7 +84,7 @@ export function recommend(row, { limit = 4, brand = false } = {}) {
     if (login === 'primary' && p.tags.includes('login')) { score += 3; why.push('works behind a login form (primary portrait)'); }
     else if (login === 'candidate' && p.tags.includes('login')) { score += 2; why.push('login candidate'); }
     if (p.domains.length && domain && p.domains.includes(domain)) score += 0.5;
-    if (/vase|red-figure|black-figure/.test(cls) && p.id.startsWith('craft-')) { score += 4; why.push('Greek vase'); }
+    if (/vase|red-figure|black-figure/.test(cls) && id.startsWith('craft-')) { score += 4; why.push('Greek vase'); }
     if (/portraits|sculpture/.test(cls) && ['wisdom-engraving', 'classic-marble', 'premium-gold'].includes(id)) { score += 1.5; why.push('portrait/sculpture'); }
     if (/^plants|^animals/.test(cls) && ['watercolor-soft', 'oil-classic', 'values-stained-glass'].includes(id)) { score += 1.5; why.push('nature subject'); }
     if (p.id === 'login-hero') score += 0.5;
