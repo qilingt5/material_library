@@ -379,7 +379,7 @@ def outline(cx,cy,R,seed=1,roll=0,n=40):
 def meander(x0,y,w,s,col,n=None,th=None):
     """Greek key band of height s, fitted to a whole number of units."""
     n=n or max(1,round(w/(s*1.25))); u=w/n; th=th or s*0.13; d=""
-    for i in range(n): x=x0+i*u; k=u/5; h=s/4; d+=f"M{f(x)} {f(y+s)}H{f(x+k*0.5)}V{f(y)}H{f(x+k*4.5)}V{f(y+h*3)}H{f(x+k*2)}V{f(y+h*1.6)}H{f(x+k*3)}M{f(x+k*0.5)} {f(y+s)}H{f(x+u)}" if False else f"M{f(x)} {f(y+s)}V{f(y)}H{f(x+k*4)}V{f(y+h*3)}H{f(x+k*1.6)}V{f(y+h*1.5)}H{f(x+k*2.8)}M{f(x+k*4)} {f(y+h*3)}M{f(x)} {f(y+s)}H{f(x+u)}"
+    for i in range(n): x=x0+i*u; k=u/5; h=s/4; d+=f"M{f(x)} {f(y+s)}V{f(y)}H{f(x+k*4)}V{f(y+h*3)}H{f(x+k*1.6)}V{f(y+h*1.5)}H{f(x+k*2.8)}M{f(x+k*4)} {f(y+h*3)}M{f(x)} {f(y+s)}H{f(x+u)}"
     return f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{f(th)}" stroke-linecap="square" stroke-linejoin="miter"/>'
 def tongues(x0,y,w,h,cols,n=None,line="#17110d"):
     n=n or round(w/(h*0.42)); u=w/n; return "".join(path(f"M{f(x0+i*u+u*0.08)} {f(y)}V{f(y+h*0.7)}Q{f(x0+i*u+u*0.5)} {f(y+h*1.12)} {f(x0+i*u+u*0.92)} {f(y+h*0.7)}V{f(y)}Z",cols[i%len(cols)],line,max(1,h*0.03)) for i in range(n))

@@ -199,8 +199,8 @@ def e_ring():
     for i in range(26): out+=g(meander(-46,-36,92,72,GLOSS,1,11),f"rotate({i*360/26:.2f} 500 500) translate(500 120)")
     return out
 def e_border(kind):
-    fn={"meander":lambda: rect(0,410,1000,14,GLOSS)+meander(10,440,980,110,GLOSS)+rect(0,576,1000,14,GLOSS),"palmette":lambda: palmettes(60,420,880,160,GLOSS,RED_,4)+rect(0,604,1000,12,GLOSS),
-        "tongue":lambda: rect(0,400,1000,12,GLOSS)+tongues(4,420,992,120,[GLOSS,RED_]),"wave":lambda: waves(0,1000,560,1000/11.2,GLOSS)}[kind]; return fn
+    fn={"meander":lambda: rect(0,410,1000,14,GLOSS)+meander(-125,440,1250,110,GLOSS,10)+rect(0,576,1000,14,GLOSS),"palmette":lambda: palmettes(60,420,880,160,GLOSS,RED_,4)+rect(0,604,1000,12,GLOSS),
+        "tongue":lambda: rect(0,400,1000,12,GLOSS)+tongues(0,420,1000,120,[GLOSS,RED_],20),"wave":lambda: waves(0,1000,560,1000/11.2,GLOSS)}[kind]; return fn
 def e_hill(): P=slope(60,880,30); return hillshape([(40,884),P(0),P(820),P(900,16),(960,560)],5,base=900,line=CLAY)
 def e_chain(): return chain([(60,420),(260,560),(500,620),(740,560),(940,420)],38,"#2a2420",CREAM)
 ELEMENTS=[
@@ -362,7 +362,7 @@ def P_once():
     b=clay(PW,PH,9); an=24; o=(330,1500); s=5.2; P=slope(*o,an); L=[(-40,1700)]+[P(u) for u in(-250,0,300,700,1100)]+[(PW+60,P(1400)[1])]
     b+=path(hillpath(L,PW,PH),GLOSS); rnd=random.Random(4)
     for _ in range(80): x=rnd.uniform(0,PW); y=rnd.uniform(1500,1960); k=rnd.uniform(40,90); top=o[1]-(x-o[0])*math.tan(math.radians(an)); b+=path(f"M{f(x)} {f(y)}Q{f(x+k*0.3)} {f(y-k*0.35)} {f(x+k)} {f(y-k*0.08)}",stroke=CLAY,w=3,op=0.8) if y>top+50 and y<1720 else ""
-    b+=on_slope(o,an,s,climber(ph=0.1,R=52,strain=0.8,ew=1.1) if False else figure(pusher(102,52,0.1,0.8),BLACK)+boulder(102,-52*0.93,52,1,"limestone",0,edge=GLOSS,ew=1.0))
+    b+=on_slope(o,an,s,figure(pusher(102,52,0.1,0.8),BLACK)+boulder(102,-52*0.93,52,1,"limestone",0,edge=GLOSS,ew=1.0))
     b+=rect(0,0,PW,60,GLOSS)+tongues(0,76,PW,110,[GLOSS,RED_])+rect(0,200,PW,12,GLOSS)
     b+=text("ONCE","caps",330,120,540,GLOSS,0.02,"start",860)
     return b+text("MORE","caps",300,PW-110,1960,CLAY,0.04,"end",1200)
@@ -405,7 +405,7 @@ POSTERS=[("once-more","'Once more', black-figure",P_once,(1500,2100)),("the-sham
 # =============== PATTERNS (800 x 800, seamless) ===============
 def T_meander():
     b=rect(0,0,800,800,CLAY)
-    for r_ in range(4): y=r_*200; b+=meander(0,y+18,800,70,GLOSS,8,10)+rect(0,y+4,800,5,GLOSS)+rect(0,y+100,800,5,GLOSS)+"".join(boulder(50+i*100,y+152,30,1+(i+r_*3)%7,"limestone" if (i+r_)%2 else "basalt",i*37,edge=GLOSS,ew=2.6,grain=False) for i in range(8))
+    for r_ in range(4): y=r_*200; b+=meander(-100,y+18,1000,70,GLOSS,10,10)+rect(0,y+4,800,5,GLOSS)+rect(0,y+100,800,5,GLOSS)+"".join(boulder(50+i*100,y+152,30,1+(i+r_*3)%7,"limestone" if (i+r_)%2 else "basalt",i*37,edge=GLOSS,ew=2.6,grain=False) for i in range(8))
     return b
 def T_climbers():
     b=rect(0,0,800,800,"#1c2a4a"); C=["#f2b27a","#e9ddc4","#d3573b","#8fb0c9"]
