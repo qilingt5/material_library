@@ -278,9 +278,10 @@ def culture(f):
     elif dom=="detective":
         tg=" ".join(a["tags"]); hist=("origins-and-foundations","company-history: early investigations and finding things out")
         for v in {"detectives-and-rogues":["wisdom-and-learning","integrity-and-ethics"],"notices-and-records":["integrity-and-ethics","dialogue-and-collaboration"],"tools-and-objects":["craftsmanship-and-quality","innovation-and-curiosity"],"london-streets":["heritage-and-tradition","craftsmanship-and-quality"],
-          "mystery-on-stage-and-screen":["creativity-and-arts","heritage-and-tradition"],"night-and-clues":["creativity-and-arts","innovation-and-curiosity"]}.get(cat,["heritage-and-tradition"]): add(v)
-        if has(tg,r"mugshot|wanted-poster"): note.append("shows a real person as a suspect or prisoner: use as history, not as a joke about anyone")
+          "mystery-on-stage-and-screen":["creativity-and-arts","heritage-and-tradition"],"night-and-clues":["creativity-and-arts","innovation-and-curiosity"],"holmes-and-doyle":["creativity-and-arts","wisdom-and-learning"]}.get(cat,["heritage-and-tradition"]): add(v)
+        if has(tg,r"mugshot|wanted-poster|bertillon|outlaw"): note.append("shows a real person as a suspect or prisoner: use as history, not as a joke about anyone")
         if has(tg,r"black-cinema"): note.append("the period advertising uses the wording of its time ('all-colored cast'): give the context when you show it")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (the Library's finding, not a CC0 dedication)")
         if has(tg,r"replica"): note.append("the museum describes this object as a novelty replica, not an original")
         if has(tg,r"noir") and a["score"]>=9 and w>=h: login="secondary"; note.append("works as a dark login-screen backdrop; not a portrait")
     elif dom=="finance":

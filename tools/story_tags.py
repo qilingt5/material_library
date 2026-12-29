@@ -20,7 +20,7 @@ def tags(f):
         role="backdrop" if cat in("winter-scenes","family-and-celebration") else ("character" if cat=="santa-and-folklore" or cat=="nativity-art" and f.rsplit("/",1)[-1] and "creche" in " ".join(a["tags"]) else "prop")
         return {"file":f,"story_world":DOMAIN_WORLD[dom],"story_role":role}
     if dom=="sisyphus": return {"file":f,"story_world":DOMAIN_WORLD[dom],"story_role":"character" if cat=="paintings" else "prop"}
-    if dom=="detective": return {"file":f,"story_world":"street-scene" if cat in("london-streets","night-and-clues","detectives-and-rogues") else "library","story_role":"character" if form.startswith("portrait") else "backdrop" if form in("painting","drawing") or "fog" in a["tags"] else "prop"}
+    if dom=="detective": return {"file":f,"story_world":"street-scene" if cat in("london-streets","night-and-clues","detectives-and-rogues") else "concert-hall" if "theatre" in a["tags"] else "library","story_role":"character" if form.startswith("portrait") else "backdrop" if form in("painting","drawing") or "fog" in a["tags"] else "prop"}
     if dom=="finance":
         role="character" if form.startswith("portrait") else ("backdrop" if form in("interior-print","painting","print","photograph") and orient=="landscape" and cat in("markets-and-exchanges","banking-and-saving","trade-and-industry") else "prop")
         return {"file":f,"story_world":"trading-floor","story_role":role}

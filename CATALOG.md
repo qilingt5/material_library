@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2795 annotated images** · mean score 7.43 · tiers A/B/C = 1302/1300/193
+**2839 annotated images** · mean score 7.44 · tiers A/B/C = 1342/1304/193
 
 ## Classification summary
 
@@ -189,18 +189,31 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | conflict | world-war-i | portrait | 1 | 7.5 |
 | conflict | world-war-i | poster | 3 | 6.5 |
 | conflict | world-war-ii | poster | 1 | 6.5 |
-| detective | detectives-and-rogues | photograph | 2 | 9.0 |
+| detective | detectives-and-rogues | painting | 1 | 9.0 |
+| detective | detectives-and-rogues | photograph | 3 | 8.8 |
 | detective | detectives-and-rogues | portrait-painting | 1 | 8.5 |
-| detective | detectives-and-rogues | portrait-photograph | 6 | 8.3 |
-| detective | london-streets | drawing | 2 | 8.2 |
+| detective | detectives-and-rogues | portrait-photograph | 12 | 8.3 |
+| detective | detectives-and-rogues | print | 1 | 8.0 |
+| detective | holmes-and-doyle | document | 1 | 8.0 |
+| detective | holmes-and-doyle | drawing | 1 | 8.0 |
+| detective | holmes-and-doyle | photograph | 1 | 8.0 |
+| detective | holmes-and-doyle | portrait-photograph | 1 | 9.0 |
+| detective | holmes-and-doyle | portrait-print | 1 | 9.0 |
+| detective | holmes-and-doyle | poster | 6 | 9.2 |
+| detective | london-streets | drawing | 4 | 8.5 |
 | detective | london-streets | object | 1 | 9.0 |
-| detective | mystery-on-stage-and-screen | poster | 3 | 8.7 |
+| detective | london-streets | print | 5 | 8.5 |
+| detective | mystery-on-stage-and-screen | poster | 4 | 8.8 |
 | detective | mystery-on-stage-and-screen | print | 3 | 8.2 |
 | detective | night-and-clues | painting | 2 | 9.5 |
 | detective | night-and-clues | photograph | 1 | 8.0 |
 | detective | night-and-clues | print | 3 | 8.0 |
-| detective | notices-and-records | document | 4 | 8.0 |
-| detective | tools-and-objects | object | 9 | 8.2 |
+| detective | notices-and-records | document | 5 | 7.9 |
+| detective | notices-and-records | photograph | 5 | 8.2 |
+| detective | tools-and-objects | object | 12 | 8.2 |
+| detective | tools-and-objects | painting | 1 | 9.0 |
+| detective | tools-and-objects | photograph | 1 | 9.0 |
+| detective | tools-and-objects | print | 4 | 8.8 |
 | detective | tools-and-objects | textile | 1 | 8.5 |
 | finance | accounting-and-measurement | document | 5 | 7.4 |
 | finance | accounting-and-measurement | object | 12 | 8.0 |
@@ -592,6 +605,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | scenes | library | interior-photograph | 27 | 7.1 |
 | scenes | library | interior-print | 2 | 7.0 |
 | sisyphus | paintings | painting | 3 | 9.2 |
+| sisyphus | prints-and-drawings | drawing | 1 | 8.5 |
 | sisyphus | prints-and-drawings | engraving | 1 | 7.5 |
 
 ## ai / automata
@@ -2517,12 +2531,19 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 ## detective / detectives-and-rogues
 
 
+### detective/detectives-and-rogues/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.2 | The Spy Zambur Brings Mahiya to the City of Tawariq, folio from a Hamzanama, Kesav Das, ca. 1570 | Mughal painting: spy, donkey and rider pass through a crowded tiled city | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_The_Spy_Zambur_Brings_Mahiya_to_the_City_of_Tawariq_folio_fr.jpg` |
+
 ### detective/detectives-and-rogues/photograph
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9 (A) | 6.5 | Abraham Lincoln, John McClernand, and Allan Pinkerton, Alexander Gardner, 1862 (printed c. 1890) | Pinkerton in a bowler-like hat stands left of Lincoln in front of a tent; worn red printed border | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Abraham_Lincoln_John_McClernand_and_Allan_Pinkerton.jpg` |
 | 9 (A) | 6.3 | Allan Pinkerton, Alexander Gardner, September 1862 | The detective in a dark hat on horseback in front of army tents; the printed mount calls him E. J. Allen, the name he used in the war | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Allan_Pinkerton.jpg` |
+| 8.5 (A) | 6.2 | William Allan Pinkerton at his desk, Gibson, c1904 | A detective agency office: roll-top desk, wall clock, lamps and walls full of portraits | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/loc_William_Allan_Pinkerton_at_his_desk.jpg` |
 
 ### detective/detectives-and-rogues/portrait-painting
 
@@ -2534,12 +2555,68 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 4.0 | William A. Pinkerton with railroad special agents Pat Connell and Sam Finley, Unidentified photographer, ca. 1880 | Three armed men in wide hats, Pinkerton seated in front; names written on the mount | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/loc_William_A_Pinkerton_with_railroad_special_agents_Pat_Connell.jpg` |
 | 9 (A) | 4.5 | Robert Le Roy Parker (Butch Cassidy), Unidentified photographer, 1894 | Police mug shot, facing the camera in a rough jacket, with a cut-out number 7647 pasted on | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Robert_Le_Roy_Parker_Butch_Cassidy.jpg` |
+| 8.5 (A) | 6.0 | Félix Fénéon, clerk of the Galerie Bernheim-Jeune, Alphonse Bertillon, 1894-95 | Police photograph of the art critic, who looks past the camera; number written on the negative | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_F_lix_F_n_on_clerk_of_the_Galerie_Bernheim_Jeune.jpg` |
+| 8.5 (A) | 4.9 | Rogues, a Study of Characters (album page), Samuel G. Szabó, ca. 1859 | Album page: oval portrait of a gaunt man in a top hat, with a handwritten caption that calls him a counterfeiter | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_Rogues_a_Study_of_Characters_album_page.jpg` |
 | 8.5 (A) | 5.1 | Laura Bullion, Unidentified photographer, c. 1901 | Police photograph of a member of the Wild Bunch, coat buttoned, dark bow tie | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Laura_Bullion.jpg` |
 | 8.5 (A) | 4.5 | Max Shinburn, Richie Studio, c. 1894 | Cabinet card of a grey-moustached safecracker in a bowler hat and neat suit | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Max_Shinburn.jpg` |
 | 8.5 (A) | 5.9 | Pauline Cushman, Abraham Bogardus, c. 1864 | Carte de visite of the actress who spied for the Union, in a uniform jacket with folded arms | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Pauline_Cushman.jpg` |
+| 8 (A) | 4.6 | Allan Pinkerton and Joan Carfrae Pinkerton, Unidentified photographer, between 1865 and 1880 | The founder of the agency and his wife seated side by side, on a worn cream mount | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/loc_Allan_Pinkerton_and_Joan_Carfrae_Pinkerton.jpg` |
+| 8 (A) | 4.5 | Five Members of the Wild Bunch?, Unidentified photographer, ca. 1892 | Dark tintype of five men in bowler hats; the museum itself puts a question mark after the title | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_Five_Members_of_the_Wild_Bunch.jpg` |
+| 8 (A) | 6.4 | Policeman Posing with Four "Collared" Thugs, Unidentified photographer, ca. 1875 | Tintype in an open velvet and gilt case: a policeman lays his hands on four seated men | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_Policeman_Posing_with_Four_Collared_Thugs.jpg` |
 | 8 (A) | 6.0 | Minnie Maddern Fiske, Arnold Genthe, c. 1920 | Actress in a period gown studying a letter with a small magnifying glass, soft focus | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Minnie_Maddern_Fiske.jpg` |
 | 7.5 (B) | 6.1 | Rose O'Neal Greenhow, Unidentified photographer, after Mathew Brady Studio, c. 1861-65 (after earlier photograph) | Small oval portrait of the Confederate spy in a gold-lined album page | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Rose_O_Neal_Greenhow.jpg` |
+
+### detective/detectives-and-rogues/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 7.9 | A well known spy (Una Spia famosa), Simon Guillain II, 1646 | Etching of a limping street figure who looks back over his shoulder, leaning on a stick | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/met_A_well_known_spy_Una_Spia_famosa.jpg` |
+
+## detective / holmes-and-doyle
+
+
+### detective/holmes-and-doyle/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.8 | Trademark registration for Sherlock Holmes brand card games, Parker Bros., Salem, Massachusetts, April 12, 1904 | Printed form with SHERLOCK HOLMES in block capitals, red numbers and three witness signatures | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_Trademark_registration_for_Sherlock_Holmes_brand_card_games.jpg` |
+
+### detective/holmes-and-doyle/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | Baltimore's Sherlock: we have our own Sherlock, Felix Mahony, between 1898 and 1915 | Newspaper cartoon: a moustached man in a loud check suit and cap sits like Gillette's Holmes; ruler strip cropped off | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_Baltimore_s_Sherlock_we_have_our_own_Sherlock.jpg` |
+
+### detective/holmes-and-doyle/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.2 | Dr. A. Conan Doyle in his tent at Bloemfontein, South Africa, Keystone View Company, 1900 | Stereo card: the author writes at a table in an army tent during the Boer War | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_Dr_A_Conan_Doyle_in_his_tent_at_Bloemfontein_South_Africa.jpg` |
+
+### detective/holmes-and-doyle/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.2 | Arthur Conan Doyle, Bain News Service, January 27, 1913 | Press photograph of the author in a straw boater and double-breasted coat, one fist raised to his chest | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_Arthur_Conan_Doyle.jpg` |
+
+### detective/holmes-and-doyle/portrait-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Men of the Day, No. 39: The Novelist who invented Sensation (Wilkie Collins), Adriano Cecioni, 1872 | Vanity Fair caricature of the author of The Moonstone, small on a bentwood chair with a very large beard | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/cma_Men_of_the_Day_No_39_The_Novelist_who_invented_Sensation_Wil.jpg` |
+
+### detective/holmes-and-doyle/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.2 | Sherlock Holmes: farewell appearances of William Gillette, 1929-1932, Frederic Dorr Steele, 1929 | Drawing for a poster: grey silhouette in deerstalker, with curved pipe and stick, on orange chalk | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_Sherlock_Holmes_farewell_appearances_of_William_Gillette_192.jpg` |
+| 10 (A) | 5.3 | William Gillette in Sherlock Holmes: the lamp and the armed chair, Metropolitan Printing Co., New York, 1900 | Colour theatre poster: Holmes in a brown suit sits with raised hands beside a table and a glowing oil lamp | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_the_lamp_and_the_armed_c.jpg` |
+| 9.5 (A) | 5.4 | William Gillette in Sherlock Holmes: Holmes in cape and boots, Metropolitan Printing Co., New York, 1900 | Colour theatre poster: Holmes, finger to his lips, rests a foot on a striped stool while a ragged page boy reports | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_Holmes_in_cape_and_boots.jpg` |
+| 9 (A) | 3.3 | William Gillette in Sherlock Holmes: the embrace, Strobridge & Co. Lith., Cincinnati and New York, 1900 | Dark red and blue theatre poster with a couple in close-up | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_the_embrace.jpg` |
+| 9 (A) | 5.4 | William Gillette in Sherlock Holmes: three in evening dress, Metropolitan Printing Co., New York, 1900 | Colour theatre poster: two men in tailcoats and a woman in a yellow gown, mid-argument | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_three_in_evening_dress.jpg` |
+| 8 (A) | 7.3 | The Exploits of Brigadier Gerard, a new book by A. Conan Doyle, D. Appleton & Company, New York, 1896 | Book poster in yellow, red and black: a hussar rides out of a dark wood | creativity-and-arts, wisdom-and-learning | `detective/holmes-and-doyle/loc_The_Exploits_of_Brigadier_Gerard_a_new_book_by_A_Conan_Doyle.jpg` |
 
 ## detective / london-streets
 
@@ -2548,6 +2625,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 5.2 | Hansom Cab #4129, Brewster & Co., New York, 1891 | Coach-builder's coloured drawing of a black hansom cab with green panel and yellow wheels, blank ground | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_Hansom_Cab_4129.jpg` |
+| 8.5 (A) | 5.0 | Hansom Cab #3904, Brewster & Co., New York, 1884 | Coach-builder's coloured drawing of a hansom cab on blue-green card | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_Hansom_Cab_3904.jpg` |
 | 8.5 (A) | 6.8 | St. James's Palace, Ernest Clifford Peixotto, 1899 | Wash drawing of the palace gatehouse at the end of a street with hansom cabs | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_St_James_s_Palace.jpg` |
 | 8 (A) | 8.2 | The Banqueting Hall, Whitehall, London, Ernest Clifford Peixotto, 1899 | Pen drawing of Whitehall with horse buses and hansom cabs, clock tower far off | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_The_Banqueting_Hall_Whitehall_London.jpg` |
 
@@ -2557,6 +2636,16 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9 (A) | 5.2 | Model of a Hansom Carriage, Unidentified maker, 1860-90 | Detailed model of a two-wheeled hansom cab with lamps and red wheels, white ground | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg` |
 
+### detective/london-streets/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.2 | Thames Police, James McNeill Whistler, 1859 | Etching of the river police station at Wapping, with moored boats, masts and wharves | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/cma_Thames_Police.jpg` |
+| 9 (A) | 8.1 | Bow Street Office, Thomas Rowlandson, March 1, 1808 | Coloured aquatint of a crowded magistrates' court, sky-light above, prisoners in the dock | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_Bow_Street_Office.jpg` |
+| 8.5 (A) | 7.5 | St. James's Street, June 1878, James McNeill Whistler, July 2, 1878 | Tall street view full of carriages and walkers, warm paper | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_St_James_s_Street_June_1878.jpg` |
+| 8 (A) | 7.9 | A Brace of Public Guardians, Thomas Rowlandson, July 10, 1800 | Two caricatures side by side: a sleepy judge and a night watchman with lantern and rattle | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_A_Brace_of_Public_Guardians.jpg` |
+| 8 (A) | 7.8 | Regent's Quadrant, James McNeill Whistler, 1880-81 | Quick etched lines: cabs and crowds seen past a lamp post | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/met_Regent_s_Quadrant.jpg` |
+
 ## detective / mystery-on-stage-and-screen
 
 
@@ -2564,6 +2653,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9 (A) | 6.7 | Arabia, the Equine Detective, Selig Polyscope Co., 1913 | Colour film poster for a horse who solves the case, with three humans to help | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/loc_Arabia_the_Equine_Detective.jpg` |
 | 9 (A) | 9.0 | Poster for The Crimson Skull, Norman Studios, 1922 | Painted poster for a baffling western mystery: two riders beside a white horse, dark woods | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Crimson_Skull.jpg` |
 | 9 (A) | 8.2 | Poster for The Flying Ace, Norman Studios, 1926 | Bright film poster for a drama about a railroad detective and wartime pilot, played by Laurence Criner; shown on its white mount | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg` |
 | 8 (A) | 6.1 | Poster for Dark Manhattan, Sack Amusement Enterprises, 1937 | Red and green poster in heavy slanted letters for a gangster drama with Ralph Cooper | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_Dark_Manhattan.jpg` |
@@ -2609,8 +2699,19 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9 (A) | 6.4 | Wanted poster for the DeAutremonts, Post Office Department, July 23, 1926 | Wide reward sheet, $15,900 Reward in Gold, with three portraits and columns of small print | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Wanted_poster_for_the_DeAutremonts.jpg` |
 | 8.5 (A) | 3.5 | Cipher Code handbook, Post Office Department, Chief Post Office Inspector, January 1, 1941 | Plain buff cover: Cipher Code, for the confidential use of Post Office Inspectors | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Cipher_Code_handbook.jpg` |
+| 7.5 (B) | 5.8 | Trademark registration for Scotland Yard brand card games, Parker Brothers, Salem, Massachusetts, October 18, 1904 | Printed form with SCOTLAND YARD in block capitals and signatures | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/loc_Trademark_registration_for_Scotland_Yard_brand_card_games.jpg` |
 | 7.5 (B) | 5.3 | Incident report for investigating the DeAutremonts, US Postal Inspection Service, 1923-1927 | Typed index card with a red letter D and rows of blue stamped numbers | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Incident_report_for_investigating_the_DeAutremonts.jpg` |
 | 7 (B) | 4.9 | Incident Report, US Postal Inspection Service, 1921 | Typed and printed crime record card, mostly blank, usable as a form reference | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Incident_Report.jpg` |
+
+### detective/notices-and-records/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.0 | Tableau synoptic des traits physionomiques: chart for the 'portrait parlé', Alphonse Bertillon, ca. 1909 | Hundreds of small photographs of ears, noses, eyes and foreheads in a labelled grid | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/met_Tableau_synoptic_des_traits_physionomiques_chart_for_the_por.jpg` |
+| 8.5 (A) | 3.9 | Measurement of Left Middle Finger, Alphonse Bertillon, ca. 1893 | Teaching photograph of a finger being measured with a caliper, with an oval close-up below | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/met_Measurement_of_Left_Middle_Finger.jpg` |
+| 8.5 (A) | 5.0 | Notation of Scars, Schematic Drawings, Alphonse Bertillon, ca. 1893 | Teaching photograph mounted above a body diagram: a clerk notes the marks on a man's chest | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/met_Notation_of_Scars_Schematic_Drawings.jpg` |
+| 7.5 (B) | 6.4 | New York City Police: Bertillon measurements, arm span, Bain News Service, ca. 1908 | A man stretches his arms along a wall scale while a policeman checks it; clock above | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/loc_New_York_City_Police_Bertillon_measurements_arm_span.jpg` |
+| 7.5 (B) | 7.1 | New York City Police: Bertillon measurements, ear, Bain News Service, ca. 1908 | A policeman holds a caliper to a seated man's ear | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/loc_New_York_City_Police_Bertillon_measurements_ear.jpg` |
 
 ## detective / tools-and-objects
 
@@ -2619,15 +2720,39 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 8.5 (A) | 2.0 | Netsuke of Monkey Looking at a Fly through a Magnifying Glass, Unidentified maker, Japan, 19th century | Small ivory monkey peering through a lens at a fly | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Netsuke_of_Monkey_Looking_at_a_Fly_through_a_Magnifying_Glas.jpg` |
 | 8.5 (A) | 5.4 | Locket with dictionary, Unidentified maker, 19th century | Tiny silver locket with a lens window over a red English dictionary | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Locket_with_dictionary.jpg` |
 | 8.5 (A) | 5.0 | Magnifying Glass, Unidentified maker, late 19th century | Silver magnifying glass lying on grey, handle worked with shells, cherubs and flowers | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Magnifying_Glass.jpg` |
 | 8.5 (A) | 4.9 | Multiplex typewriter, Hammond, 1919 | Typewriter with round glass keys on a wooden base, white ground | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Multiplex_typewriter.jpg` |
 | 8.5 (A) | 5.0 | Opera glasses and case owned by Mary Church Terrell, Lemaire, Paris, late 19th-mid 20th century | Mother-of-pearl opera glasses beside a worn green case, grey ground | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_nmaahc_Opera_glasses_and_case_owned_by_Mary_Church_Terrell.jpg` |
 | 8.5 (A) | 7.9 | Police badge for disguise, Unidentified maker, 1962 | Round metal Special Police badge, number 125, on black | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_Police_badge_for_disguise.jpg` |
+| 8 (A) | 5.9 | Violin, Unidentified maker, late 19th-early 20th century | Red-brown violin standing upright on grey | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Violin.jpg` |
 | 8 (A) | 6.0 | Pocket watch, Robert, Switzerland, 1850-53 | Gold watch with an enamel flower, its chain and a chamois pouch | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Pocket_watch.jpg` |
 | 8 (A) | 4.7 | Badge, "Pinkerton National Detective Agent, New York" (novelty replica), Unidentified maker, undated; replica of a 19th-century badge | Brass shield badge on white, New York in the cartouche; the museum describes it as a novelty replica | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_nmah_Badge_Pinkerton_National_Detective_Agent_New_York_novelty_re.jpg` |
 | 8 (A) | 1.3 | Lever pouch padlock, Unidentified maker, 1822 | Worn brass mail padlock with a large keyhole, on black | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_Lever_pouch_padlock.jpg` |
+| 7.5 (B) | 7.8 | Violin or Viol Case, Unidentified maker, late 18th century | Carved wooden instrument case, black and white photograph | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Violin_or_Viol_Case.jpg` |
 | 7.5 (B) | 4.0 | V-Mail magnifier in original box, Unidentified maker, 1942-1945 | Bar magnifier in its box; the instructions read through the glass | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_V_Mail_magnifier_in_original_box.jpg` |
+
+### detective/tools-and-objects/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.6 | Man with a Magnifying Glass, Rembrandt, early 1660s | Oil portrait out of deep darkness, a lens in the sitter's hand | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Man_with_a_Magnifying_Glass.jpg` |
+
+### detective/tools-and-objects/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Bearded Man with Magnifying Glass Examining a Manuscript, Antoine-Samuel Adam-Salomon, 1870s | Old scholar, hand in white hair, reads a manuscript through a lens | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Bearded_Man_with_Magnifying_Glass_Examining_a_Manuscript.jpg` |
+
+### detective/tools-and-objects/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.1 | Self-Portrait at the etching table, Henri Charles Guérard, ca. 1890 | The printmaker works under a lens on a stand, beside a large water flask and tools | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Self_Portrait_at_the_etching_table.jpg` |
+| 9 (A) | 7.8 | The Magnifying Glass, Toriyama Sekien, ca. 1775 | Woodblock print: a fortune-teller in a basket hat reads through a lens under a tree; grey scale cropped off | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_The_Magnifying_Glass.jpg` |
+| 8.5 (A) | 7.2 | Helluones librorum (Bookworms), Joshua Kirby Baldrey, November 10, 1786 | Brown aquatint: a man bent over papers in a bare lamplit room while a small animal pulls at the pages on the floor | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Helluones_librorum_Bookworms.jpg` |
+| 8.5 (A) | 8.2 | Man in a hat reading a book with a magnifying glass, after Piazzetta, Giovanni Cattini, 1743 | Etching: large head in a soft cap bends over a book with a small lens | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/met_Man_in_a_hat_reading_a_book_with_a_magnifying_glass_after_Pi.jpg` |
 
 ### detective/tools-and-objects/textile
 
@@ -6625,6 +6750,12 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 ## sisyphus / prints-and-drawings
 
+
+### sisyphus/prints-and-drawings/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.7 | Sisyphus and Tantalus, Anonymous, Italian, 16th century, 16th century | Quick pen drawing of two straining nude figures: one bent under a stone, one lying face down | resilience-and-endurance, heritage-and-tradition, creativity-and-arts | `sisyphus/prints-and-drawings/met_Sisyphus_and_Tantalus.jpg` |
 
 ### sisyphus/prints-and-drawings/engraving
 

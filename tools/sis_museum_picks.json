@@ -1,0 +1,29 @@
+[
+ {
+  "group": "sisyphus",
+  "stage": "met_342147",
+  "unit": "met",
+  "object_id": 342147,
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP801855.jpg",
+  "ow": 2933,
+  "oh": 3029,
+  "score": 8.5,
+  "cls": "prints-and-drawings/drawing",
+  "title": "Sisyphus and Tantalus",
+  "maker": "Anonymous, Italian, 16th century",
+  "date": "16th century",
+  "features": "Quick pen drawing of two straining nude figures: one bent under a stone, one lying face down",
+  "tags": [
+   "sisyphus",
+   "tantalus",
+   "pen-drawing",
+   "figure",
+   "nudity"
+  ],
+  "source_page": "https://www.metmuseum.org/art/collection/search/342147",
+  "credit": "Gift of Cornelius Vanderbilt, 1880",
+  "collection": "The Met, Drawings and Prints",
+  "source": "The Metropolitan Museum of Art Open Access",
+  "license": "CC0 1.0"
+ }
+]

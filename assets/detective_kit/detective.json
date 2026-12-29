@@ -117,6 +117,11 @@
    "source": "https://tsapps.nist.gov/trainingtool/FundamentalAFISSearching/PatternClassification.html"
   },
   {
+   "year": "1900",
+   "event": "William Gillette plays the lead in his four-act drama Sherlock Holmes. Four of its posters are in this collection.",
+   "source": "https://www.loc.gov/item/2014636693/"
+  },
+  {
    "year": "1901",
    "event": "Edward Henry founds the Metropolitan Police Fingerprint Bureau. His classification was developed with Azizul Haque and Hem Chandra Bose.",
    "source": "https://en.wikipedia.org/wiki/Henry_Classification_System"
@@ -135,18 +140,23 @@
  "book_or_later": [
   {
    "item": "The deerstalker",
-   "note": "Drawn by Sidney Paget for the Strand Magazine from 1891. The text only mentions a close-fitting cloth cap, and it is country wear: put him in a top hat for town.",
+   "note": "Drawn by Sidney Paget for the Strand Magazine from 1891. The text of \"The Boscombe Valley Mystery\" only says \"long grey travelling-cloak and close-fitting cloth cap\". It is country wear: put him in a top hat for town.",
    "source": "https://en.wikipedia.org/wiki/Sidney_Paget"
   },
   {
    "item": "The curved pipe",
-   "note": "Credited to the actor William Gillette's stage Holmes. The kit has the curved calabash, a long clay and a straight briar, so you can choose.",
+   "note": "Credited to the actor William Gillette's stage Holmes. His posters are [in this collection](#sherlock-holmes-and-his-author). The kit has the curved calabash, a long clay and a straight briar, so you can choose.",
    "source": "https://en.wikipedia.org/wiki/Sherlock_Holmes_(play)"
   },
   {
    "item": "\"Elementary, my dear Watson\"",
-   "note": "Not in any of Conan Doyle's stories, so it is not used here.",
+   "note": "Not in any of Conan Doyle's stories, so it is not used here. He does say \"Elementary\" on its own, in \"The Crooked Man\".",
    "source": "https://quoteinvestigator.com/2016/07/14/watson/"
+  },
+  {
+   "item": "The slipper, the jack-knife and the V.R.",
+   "note": "All in \"The Musgrave Ritual\": tobacco in the toe end of a Persian slipper, unanswered letters fixed to the mantelpiece with a jack-knife, and a patriotic V. R. shot into the wall.",
+   "source": "https://www.gutenberg.org/ebooks/834"
   },
   {
    "item": "The dancing men",
@@ -241,11 +251,11 @@
      "source": "https://americanart.si.edu/collections/search/artwork/?id=34199"
     },
     {
-     "file": "detective/london-streets/si_chndm_St_James_s_Palace.jpg",
-     "title": "St. James's Palace",
-     "artist": "Ernest Clifford Peixotto",
+     "file": "detective/london-streets/met_Hansom_Cab_4129.jpg",
+     "title": "Hansom Cab #4129",
+     "artist": "Brewster & Co., New York",
      "license": "CC0 1.0",
-     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/109207"
+     "source": "https://www.metmuseum.org/art/collection/search/379361"
     }
    ]
   },
@@ -323,18 +333,18 @@
      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/53841"
     },
     {
-     "file": "detective/night-and-clues/si_saam_Rack_Picture_for_William_Malcolm_Bunn.jpg",
-     "title": "Rack Picture for William Malcolm Bunn",
-     "artist": "John F. Peto",
-     "license": "CC0 1.0",
-     "source": "https://americanart.si.edu/collections/search/artwork/?id=19661"
+     "file": "detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_the_lamp_and_the_armed_c.jpg",
+     "title": "William Gillette in Sherlock Holmes: the lamp and the armed chair",
+     "artist": "Metropolitan Printing Co., New York",
+     "license": "No known restrictions (Library of Congress)",
+     "source": "https://www.loc.gov/item/2014636693/"
     },
     {
-     "file": "detective/tools-and-objects/si_chndm_Pocket_watch.jpg",
-     "title": "Pocket watch",
-     "artist": "Robert, Switzerland",
+     "file": "detective/tools-and-objects/met_Violin.jpg",
+     "title": "Violin",
+     "artist": "Unidentified maker",
      "license": "CC0 1.0",
-     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/148580"
+     "source": "https://www.metmuseum.org/art/collection/search/504618"
     }
    ]
   },
@@ -679,18 +689,18 @@
      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/115875"
     },
     {
-     "file": "detective/notices-and-records/si_npm_Cipher_Code_handbook.jpg",
-     "title": "Cipher Code handbook",
-     "artist": "Post Office Department, Chief Post Office Inspector",
+     "file": "detective/tools-and-objects/met_Self_Portrait_at_the_etching_table.jpg",
+     "title": "Self-Portrait at the etching table",
+     "artist": "Henri Charles Guérard",
      "license": "CC0 1.0",
-     "source": "https://postalmuseum.si.edu/object/npm_2006.2018.1"
+     "source": "https://www.metmuseum.org/art/collection/search/428637"
     },
     {
-     "file": "detective/tools-and-objects/si_npm_Lever_pouch_padlock.jpg",
-     "title": "Lever pouch padlock",
-     "artist": "Unidentified maker",
+     "file": "detective/notices-and-records/met_Tableau_synoptic_des_traits_physionomiques_chart_for_the_por.jpg",
+     "title": "Tableau synoptic des traits physionomiques: chart for the 'portrait parlé'",
+     "artist": "Alphonse Bertillon",
      "license": "CC0 1.0",
-     "source": "https://postalmuseum.si.edu/object/npm_1992.2002.829"
+     "source": "https://www.metmuseum.org/art/collection/search/289245"
     }
    ]
   },

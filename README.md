@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2795 images, 1022 MB.**
+**2839 images, 1039 MB.**
 
 ## Contents
 
@@ -42,12 +42,13 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | conflict | thirty-years-war | 10 |
 | conflict | world-war-i | 21 |
 | conflict | world-war-ii | 4 |
-| detective | detectives-and-rogues | 9 |
-| detective | london-streets | 3 |
-| detective | mystery-on-stage-and-screen | 6 |
+| detective | detectives-and-rogues | 18 |
+| detective | holmes-and-doyle | 11 |
+| detective | london-streets | 10 |
+| detective | mystery-on-stage-and-screen | 7 |
 | detective | night-and-clues | 6 |
-| detective | notices-and-records | 4 |
-| detective | tools-and-objects | 10 |
+| detective | notices-and-records | 10 |
+| detective | tools-and-objects | 19 |
 | finance | accounting-and-measurement | 17 |
 | finance | bank-note-art | 21 |
 | finance | banking-and-saving | 31 |
@@ -106,7 +107,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | scenes | laboratory | 33 |
 | scenes | library | 29 |
 | sisyphus | paintings | 3 |
-| sisyphus | prints-and-drawings | 1 |
+| sisyphus | prints-and-drawings | 2 |
 
 - `assets/plants/` — flowers (incl. roses), trees, forests, fruit, plus incidental insects; `assets/plants/grasses/` — grasses (Poaceae)
 - `assets/animals/` — `mammals/`, `birds/`, `reptiles/`, `amphibians/` (CC0 iNaturalist photos via GBIF)
@@ -122,7 +123,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Sisyphus:** historical artworks in `assets/sisyphus/`, and the whole myth as original artwork in `assets/sisyphus_kit/`: story panels, transparent figures and stones, login backgrounds, posters, patterns, animated loops, one picture in 24 art-historical looks and mood boards; see `SISYPHUS_KIT.md`.
 
-**Detectives and Sherlock Holmes:** historical images in `assets/detective/` (Pinkerton photographs, wanted notices, film posters, period tools), and original artwork in `assets/detective_kit/`: twelve casebook plates, characters, clues and evidence-board pieces, a stick-figure cipher, login backgrounds, posters, patterns, animated loops, one portrait in 24 art-historical looks and mood boards; see `DETECTIVE_KIT.md`.
+**Detectives and Sherlock Holmes:** historical images in `assets/detective/` (posters of the 1900 Sherlock Holmes play, Conan Doyle, Pinkerton photographs, Bertillon's police records, wanted notices, film posters, period tools, London streets), and original artwork in `assets/detective_kit/`: twelve casebook plates, characters, clues and evidence-board pieces, a stick-figure cipher, login backgrounds, posters, patterns, animated loops, one portrait in 24 art-historical looks and mood boards; see `DETECTIVE_KIT.md`.
 
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
@@ -144,8 +145,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2158
-- No known restrictions (Library of Congress): 277
+- CC0 1.0: 2185
+- No known restrictions (Library of Congress): 294
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50

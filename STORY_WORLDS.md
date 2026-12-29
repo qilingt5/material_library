@@ -16,15 +16,15 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 
 | World | character | creature | backdrop | prop | hazard | Total |
 |---|---|---|---|---|---|---|
-| Greek academy (`greek-academy`) | 79 | 0 | 63 | 420 | 0 | 562 |
+| Greek academy (`greek-academy`) | 79 | 0 | 63 | 421 | 0 | 563 |
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
 | Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
-| Library (`library`) | 110 | 0 | 31 | 29 | 0 | 170 |
-| Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
+| Library (`library`) | 112 | 0 | 33 | 47 | 0 | 192 |
+| Concert hall (`concert-hall`) | 46 | 0 | 15 | 7 | 0 | 68 |
 | Trading floor (`trading-floor`) | 55 | 0 | 28 | 221 | 0 | 304 |
-| Street scene (`street-scene`) | 7 | 0 | 94 | 68 | 0 | 169 |
+| Street scene (`street-scene`) | 13 | 0 | 97 | 75 | 0 | 185 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
@@ -56,7 +56,7 @@ Ancient Greek objects and sites, later works about its thinkers, and portraits o
 | [`met_814612_Acropolis_Athens_Greece.jpg`](assets/greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg) | The Parthenon from the northwest (albumen/salted print, early 1850s) | 9 |  |
 | [`met_814616_Acropolis_Athens_Greece.jpg`](assets/greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg) | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | 9 |  |
 
-**prop** (top 6 of 420)
+**prop** (top 6 of 421)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -224,38 +224,38 @@ Scientists and their apparatus.
 Writers and poets.
 
 
-**character** (top 6 of 110)
+**character** (top 6 of 112)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`cma_Men_of_the_Day_No_39_The_Novelist_wh`](assets/detective/holmes-and-doyle/cma_Men_of_the_Day_No_39_The_Novelist_who_invented_Sensation_Wil.jpg) | Men of the Day, No. 39: The Novelist who invented Sensation (Wilkie Collins), Adriano Cecioni, 1872 | 9 |  |
 | [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) | Victor Hugo by Rodin, bronze bust | 9 |  |
 | [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) | William Shakespeare, Droeshout-type engraving | 9 |  |
 | [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) | Oscar Wilde, fur-collared portrait by Sarony | 9 |  |
 | [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) | Walt Whitman, oil portrait with white beard | 9 |  |
 | [`met_205459_voltaire_fran_ois_marie_aroue`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) | Voltaire, marble head against blue | 9 |  |
-| [`si_hmsg_033_walt_whitman_in_camden_n_j.j`](assets/people/writers/walt_whitman/si_hmsg_033_walt_whitman_in_camden_n_j.jpg) | Walt Whitman in Camden, wide chair study (Eakins school) | 9 |  |
 
-**backdrop** (top 6 of 31)
+**backdrop** (top 6 of 33)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`met_Man_with_a_Magnifying_Glass.jpg`](assets/detective/tools-and-objects/met_Man_with_a_Magnifying_Glass.jpg) | Man with a Magnifying Glass, Rembrandt, early 1660s | 9 |  |
 | [`loc_2016812243_new_york_public_library_m`](assets/scenes/library/loc_2016812243_new_york_public_library_main_reading_room.jpg) | New York Public Library main reading room | 8.5 |  |
 | [`wellcome_rjuws5u3_wellcome_library_main_`](assets/scenes/library/wellcome_rjuws5u3_wellcome_library_main_hall_with_galleries.jpg) | Wellcome Library main hall with galleries | 8 |  |
 | [`loc_2016809263_library_of_congress_main_`](assets/scenes/library/loc_2016809263_library_of_congress_main_reading_room_with_do.jpg) | Library of Congress Main Reading Room with dome | 8 |  |
 | [`loc_1621_george_peabody_library_atrium_b`](assets/scenes/library/loc_1621_george_peabody_library_atrium_baltimore.jpg) | George Peabody Library atrium, Baltimore | 8 |  |
-| [`wellcome_dud9y9sr_quiet_study_corner_in_`](assets/scenes/library/wellcome_dud9y9sr_quiet_study_corner_in_the_wellcome_library.jpg) | Quiet study corner in the Wellcome Library | 7.5 |  |
-| [`wellcome_grat4brw_wellcome_library_hall_`](assets/scenes/library/wellcome_grat4brw_wellcome_library_hall_with_gallery_and_statue.jpg) | Wellcome Library hall with gallery and statue | 7.5 |  |
+| [`loc_Baltimore_s_Sherlock_we_have_our_own`](assets/detective/holmes-and-doyle/loc_Baltimore_s_Sherlock_we_have_our_own_Sherlock.jpg) | Baltimore's Sherlock: we have our own Sherlock, Felix Mahony, between 1898 and 1915 | 8 |  |
 
-**prop** (top 6 of 29)
+**prop** (top 6 of 47)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`si_nmaahc_Poster_for_The_Flying_Ace.jpg`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg) | Poster for The Flying Ace, Norman Studios, 1926 | 9 |  |
 | [`si_nmaahc_Poster_for_The_Crimson_Skull.j`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Crimson_Skull.jpg) | Poster for The Crimson Skull, Norman Studios, 1922 | 9 |  |
-| [`si_npm_Wanted_poster_for_the_DeAutremont`](assets/detective/notices-and-records/si_npm_Wanted_poster_for_the_DeAutremonts.jpg) | Wanted poster for the DeAutremonts, Post Office Department, July 23, 1926 | 9 |  |
-| [`si_nmaahc_Herald_for_The_Crimson_Skull.j`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Herald_for_The_Crimson_Skull.jpg) | Herald for The Crimson Skull, Norman Studios, 1922 | 8.5 |  |
-| [`si_nmaahc_Opera_glasses_and_case_owned_b`](assets/detective/tools-and-objects/si_nmaahc_Opera_glasses_and_case_owned_by_Mary_Church_Terrell.jpg) | Opera glasses and case owned by Mary Church Terrell, Lemaire, Paris, late 19th-mid 20th century | 8.5 |  |
-| [`si_chndm_Locket_with_dictionary.jpg`](assets/detective/tools-and-objects/si_chndm_Locket_with_dictionary.jpg) | Locket with dictionary, Unidentified maker, 19th century | 8.5 |  |
+| [`met_The_Magnifying_Glass.jpg`](assets/detective/tools-and-objects/met_The_Magnifying_Glass.jpg) | The Magnifying Glass, Toriyama Sekien, ca. 1775 | 9 |  |
+| [`met_Tableau_synoptic_des_traits_physiono`](assets/detective/notices-and-records/met_Tableau_synoptic_des_traits_physionomiques_chart_for_the_por.jpg) | Tableau synoptic des traits physionomiques: chart for the 'portrait parlé', Alphonse Bertillon, ca. 1909 | 9 |  |
+| [`met_Bearded_Man_with_Magnifying_Glass_Ex`](assets/detective/tools-and-objects/met_Bearded_Man_with_Magnifying_Glass_Examining_a_Manuscript.jpg) | Bearded Man with Magnifying Glass Examining a Manuscript, Antoine-Samuel Adam-Salomon, 1870s | 9 |  |
+| [`met_Self_Portrait_at_the_etching_table.j`](assets/detective/tools-and-objects/met_Self_Portrait_at_the_etching_table.jpg) | Self-Portrait at the etching table, Henri Charles Guérard, ca. 1890 | 9 |  |
 
 ## Concert hall
 
@@ -284,12 +284,16 @@ Composers and musicians.
 | [`loc_2023696972_eureka_opera_house_stage_`](assets/scenes/concert-hall/loc_2023696972_eureka_opera_house_stage_nevada.jpg) | Eureka Opera House stage, Nevada | 8 |  |
 | [`cma_167563_a_salon_concert_laura_deveria`](assets/scenes/concert-hall/cma_167563_a_salon_concert_laura_deveria_singing.jpg) | A salon concert: Laura Deveria singing | 7.5 |  |
 
-**prop** (top 2 of 2)
+**prop** (top 6 of 7)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`loc_Sherlock_Holmes_farewell_appearances`](assets/detective/holmes-and-doyle/loc_Sherlock_Holmes_farewell_appearances_of_William_Gillette_192.jpg) | Sherlock Holmes: farewell appearances of William Gillette, 1929-1932, Frederic Dorr Steele, 1929 | 10 |  |
+| [`loc_William_Gillette_in_Sherlock_Holmes_`](assets/detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_the_lamp_and_the_armed_c.jpg) | William Gillette in Sherlock Holmes: the lamp and the armed chair, Metropolitan Printing Co., New York, 1900 | 10 |  |
+| [`loc_William_Gillette_in_Sherlock_Holmes_`](assets/detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_Holmes_in_cape_and_boots.jpg) | William Gillette in Sherlock Holmes: Holmes in cape and boots, Metropolitan Printing Co., New York, 1900 | 9.5 |  |
+| [`loc_William_Gillette_in_Sherlock_Holmes_`](assets/detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_three_in_evening_dress.jpg) | William Gillette in Sherlock Holmes: three in evening dress, Metropolitan Printing Co., New York, 1900 | 9 |  |
+| [`loc_William_Gillette_in_Sherlock_Holmes_`](assets/detective/holmes-and-doyle/loc_William_Gillette_in_Sherlock_Holmes_the_embrace.jpg) | William Gillette in Sherlock Holmes: the embrace, Strobridge & Co. Lith., Cincinnati and New York, 1900 | 9 |  |
 | [`met_188458_gioachino_rossini_1792_1868_i`](assets/people/musicians/gioachino_rossini/met_188458_gioachino_rossini_1792_1868_italian_composer.jpg) | Gioachino Rossini, silver-grey profile medal | 7 |  |
-| [`met_207778_frantz_liszt_1811_1866.jpg`](assets/people/musicians/franz_liszt/met_207778_frantz_liszt_1811_1866.jpg) | Franz Liszt, dark bronze profile medal | 6 |  |
 
 ## Trading floor
 
@@ -334,38 +338,38 @@ Money, banks, exchanges, insurance and the people who ran them.
 Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the detective set: foggy streets, hansom cabs, night scenes and portraits of detectives and rogues.
 
 
-**character** (top 6 of 7)
+**character** (top 6 of 13)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`si_npg_Robert_Le_Roy_Parker_Butch_Cassid`](assets/detective/detectives-and-rogues/si_npg_Robert_Le_Roy_Parker_Butch_Cassidy.jpg) | Robert Le Roy Parker (Butch Cassidy), Unidentified photographer, 1894 | 9 |  |
+| [`loc_William_A_Pinkerton_with_railroad_sp`](assets/detective/detectives-and-rogues/loc_William_A_Pinkerton_with_railroad_special_agents_Pat_Connell.jpg) | William A. Pinkerton with railroad special agents Pat Connell and Sam Finley, Unidentified photographer, ca. 1880 | 9 |  |
 | [`si_npg_Laura_Bullion.jpg`](assets/detective/detectives-and-rogues/si_npg_Laura_Bullion.jpg) | Laura Bullion, Unidentified photographer, c. 1901 | 8.5 |  |
 | [`si_npg_Enoch_Crosby.jpg`](assets/detective/detectives-and-rogues/si_npg_Enoch_Crosby.jpg) | Enoch Crosby, Samuel Lovett Waldo and William Jewett, 1830 | 8.5 |  |
+| [`met_Rogues_a_Study_of_Characters_album_p`](assets/detective/detectives-and-rogues/met_Rogues_a_Study_of_Characters_album_page.jpg) | Rogues, a Study of Characters (album page), Samuel G. Szabó, ca. 1859 | 8.5 |  |
 | [`si_npg_Max_Shinburn.jpg`](assets/detective/detectives-and-rogues/si_npg_Max_Shinburn.jpg) | Max Shinburn, Richie Studio, c. 1894 | 8.5 |  |
-| [`si_npg_Pauline_Cushman.jpg`](assets/detective/detectives-and-rogues/si_npg_Pauline_Cushman.jpg) | Pauline Cushman, Abraham Bogardus, c. 1864 | 8.5 |  |
-| [`si_npg_Minnie_Maddern_Fiske.jpg`](assets/detective/detectives-and-rogues/si_npg_Minnie_Maddern_Fiske.jpg) | Minnie Maddern Fiske, Arnold Genthe, c. 1920 | 8 |  |
 
-**backdrop** (top 6 of 94)
+**backdrop** (top 6 of 97)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`si_saam_Rack_Picture_for_William_Malcolm`](assets/detective/night-and-clues/si_saam_Rack_Picture_for_William_Malcolm_Bunn.jpg) | Rack Picture for William Malcolm Bunn, John F. Peto, 1882 | 9.5 |  |
 | [`si_saam_Bright_Light_at_Russell_s_Corner`](assets/detective/night-and-clues/si_saam_Bright_Light_at_Russell_s_Corners.jpg) | Bright Light at Russell's Corners, George Ault, 1946 | 9.5 |  |
+| [`met_The_Spy_Zambur_Brings_Mahiya_to_the_`](assets/detective/detectives-and-rogues/met_The_Spy_Zambur_Brings_Mahiya_to_the_City_of_Tawariq_folio_fr.jpg) | The Spy Zambur Brings Mahiya to the City of Tawariq, folio from a Hamzanama, Kesav Das, ca. 1570 | 9 |  |
+| [`met_Hansom_Cab_4129.jpg`](assets/detective/london-streets/met_Hansom_Cab_4129.jpg) | Hansom Cab #4129, Brewster & Co., New York, 1891 | 9 |  |
 | [`loc_2020720711_geometric_portrait_of_a_g`](assets/hiphop/street-art/loc_2020720711_geometric_portrait_of_a_girl_wynwood.jpg) | Geometric portrait of a girl, Wynwood | 9 |  |
 | [`loc_2020720621_red_and_teal_mirrored_fac`](assets/hiphop/street-art/loc_2020720621_red_and_teal_mirrored_faces_mural.jpg) | Red and teal mirrored faces mural | 9 |  |
-| [`loc_2020720701_wall_of_painted_faces_in_`](assets/hiphop/street-art/loc_2020720701_wall_of_painted_faces_in_hats_and_shades.jpg) | Wall of painted faces in hats and shades | 9 |  |
-| [`loc_2020720710_twin_geometric_portrait_m`](assets/hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg) | Twin geometric portrait murals, Wynwood | 9 |  |
 
-**prop** (top 6 of 68)
+**prop** (top 6 of 75)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`si_npg_Abraham_Lincoln_John_McClernand_a`](assets/detective/detectives-and-rogues/si_npg_Abraham_Lincoln_John_McClernand_and_Allan_Pinkerton.jpg) | Abraham Lincoln, John McClernand, and Allan Pinkerton, Alexander Gardner, 1862 (printed c. 1890) | 9 |  |
+| [`cma_Thames_Police.jpg`](assets/detective/london-streets/cma_Thames_Police.jpg) | Thames Police, James McNeill Whistler, 1859 | 9 |  |
 | [`si_npg_Allan_Pinkerton.jpg`](assets/detective/detectives-and-rogues/si_npg_Allan_Pinkerton.jpg) | Allan Pinkerton, Alexander Gardner, September 1862 | 9 |  |
+| [`met_Bow_Street_Office.jpg`](assets/detective/london-streets/met_Bow_Street_Office.jpg) | Bow Street Office, Thomas Rowlandson, March 1, 1808 | 9 |  |
 | [`si_chndm_Model_of_a_Hansom_Carriage.jpg`](assets/detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg) | Model of a Hansom Carriage, Unidentified maker, 1860-90 | 9 |  |
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 9 |  |
-| [`si_98738600_1643398750083_1_grandmaster_`](assets/hiphop/sound-and-gear/si_98738600_1643398750083_1_grandmaster_theodore_s_twin_turntables.jpg) | Grandmaster Theodore's twin turntables | 9 |  |
-| [`si_chndm_Nissaka_The_Murder_Stone_in_The`](assets/detective/night-and-clues/si_chndm_Nissaka_The_Murder_Stone_in_The_Fifty_Three_Stations_of_the.jpg) | Nissaka, The Murder-Stone, in The Fifty-Three Stations of the Tokaido Road, Utagawa Hiroshige, ca. 1834 | 8.5 |  |
 
 ## Winter festival
 

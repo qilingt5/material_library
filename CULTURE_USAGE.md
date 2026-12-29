@@ -8,27 +8,27 @@ The tags are rule-generated from each image's class, subject, features and tags 
 
 | Scenario | Meaning | Assets |
 |---|---|---|
-| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2753 |
+| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2797 |
 | `risk-management;market-conditions` | Depicts hazardous terrain (mire, swamp, desert, precipitous cliff in fog, dangerous wetland wildlife): use for risk-management and market-condition scenes, such as risk dashboards, volatility reports and scenario planning | 17 |
 
 ## Culture values and where they apply
 
 | Value | Typical applications | Assets |
 |---|---|---|
-| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 781 |
-| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 183 |
-| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 340 |
+| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 801 |
+| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 198 |
+| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 346 |
 | `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 275 |
-| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 894 |
-| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 913 |
+| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 910 |
+| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 922 |
 | `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 509 |
 | `excellence-and-achievement` | awards-and-recognition, sales-kickoff, milestone-celebration | 202 |
 | `growth-and-renewal` | onboarding-welcome, new-year-message, sustainability-report, wellbeing-page | 278 |
-| `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 381 |
+| `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 382 |
 | `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 391 |
 | `transformation-and-change` | change-management-sequence, transformation-programme-intro | 59 |
-| `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 1124 |
-| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 542 |
+| `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 1137 |
+| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 551 |
 | `trade-and-value` | finance-and-value-slides, market-overview-slides, procurement-and-partnership-page | 325 |
 | `freedom-and-ambition` | careers-page, vision-statement-sequence, keynote-opener | 260 |
 | `risk-awareness-and-resilience` | risk-management-dashboard, scenario-planning-slides, crisis-simulation-training, market-volatility-report | 219 |
@@ -382,10 +382,10 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 ## Top assets per value
 
 
-**wisdom-and-learning**: Van Gogh, The Starry Night (10); Aristotle with a Bust of Homer (10); Marble head of Epikouros (10); The Death of Socrates (10); Vermeer, Young Woman with a Water Pitcher (9.5); Friedrich, Two Men Contemplating the Moon (9.5)
+**wisdom-and-learning**: Van Gogh, The Starry Night (10); Sherlock Holmes: farewell appearances of William (10); Aristotle with a Bust of Homer (10); Marble head of Epikouros (10); The Death of Socrates (10); William Gillette in Sherlock Holmes: the lamp an (10)
 
 
-**integrity-and-ethics**: The Death of Socrates (10); Abraham Lincoln, John McClernand, and Allan Pink (9); Allan Pinkerton, Alexander Gardner, September 18 (9); Robert Le Roy Parker (9); The Great Hall, Bank of England, from "Ackermann (9); The Mint, from "Ackermann's Repository" (9)
+**integrity-and-ethics**: The Death of Socrates (10); Abraham Lincoln, John McClernand, and Allan Pink (9); Allan Pinkerton, Alexander Gardner, September 18 (9); The Spy Zambur Brings Mahiya to the City of Tawa (9); Robert Le Roy Parker (9); Tableau synoptic des traits physionomiques: char (9)
 
 
 **dialogue-and-collaboration**: Stock Ticker (9.5); Cézanne, The Card Players (9.5); New York Stock Exchange Post #13, 1930 (9); The Stock Exchange (9); Kings of Wall Street (9); The School of Athens, after Raphael's fresco (9)
@@ -394,7 +394,7 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **leadership-and-vision**: Marble head of Epikouros (10); The Parthenon (10); Friedrich, Two Men Contemplating the Moon (9.5); Bearded vulture / lammergeier (9); Krater with octopus, Mycenaean (9); Glass alabastron perfume bottle (9)
 
 
-**craftsmanship-and-quality**: Bronze statue of Eros sleeping (10); Marble statue of a kouros (10); Early American coins with the Brasher Doubloon (9); Marble head of an athlete (9); Bridge-spouted jar, Kamares ware (9); Krater with octopus, Mycenaean (9)
+**craftsmanship-and-quality**: Bronze statue of Eros sleeping (10); Marble statue of a kouros (10); Early American coins with the Brasher Doubloon (9); Marble head of an athlete (9); Thames Police, James McNeill Whistler, 1859 (9); Bridge-spouted jar, Kamares ware (9)
 
 
 **heritage-and-tradition**: Aristotle with a Bust of Homer (10); Bronze statue of Eros sleeping (10); Marble head of Epikouros (10); Marble statue of a kouros (10); The Death of Socrates (10); The Parthenon (10)
@@ -418,7 +418,7 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **transformation-and-change**: High brown fritillary (9); Black-veined white (9); Robonaut 1A (9); Computer, Super, Cray-1, CPU (9); Red and white high-top sneakers (8.5); Shaq Attaq basketball sneaker (8.5)
 
 
-**creativity-and-arts**: Van Gogh, The Starry Night (10); Marble statue of a kouros (10); The Death of Socrates (10); Hokusai, The Great Wave (10); The Parthenon (10); Vermeer, Young Woman with a Water Pitcher (9.5)
+**creativity-and-arts**: Van Gogh, The Starry Night (10); Sherlock Holmes: farewell appearances of William (10); Marble statue of a kouros (10); The Death of Socrates (10); Hokusai, The Great Wave (10); The Parthenon (10)
 
 
 **innovation-and-curiosity**: Van Gogh, The Starry Night (10); Aristotle with a Bust of Homer (10); The Death of Socrates (10); Stock Ticker (9.5); Friedrich, Two Men Contemplating the Moon (9.5); Van Gogh, Wheat Field with Cypresses (9.5)
