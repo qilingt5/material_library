@@ -267,6 +267,14 @@ def culture(f):
         if has(T,r"civil-war"): note.append("shows an army camp; check before festive use")
         if has(T,r"suffrage"): note.append("carries a political campaign message")
         if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (not a CC0 dedication)")
+    elif dom=="sisyphus":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: perseverance, setbacks and starting again")
+        for v in ("resilience-and-endurance","heritage-and-tradition","creativity-and-arts"): add(v)
+        if cat in("ancient-vases","manuscripts-and-early-books"): add("wisdom-and-learning")
+        if has(T,r"engraving|woodcut|etching|lithograph|amphora"): add("craftsmanship-and-quality")
+        note.append("a myth of endless punishment: pair it with a message about persistence or rest, not about everyday workload")
+        if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
+        if has(tg,r"satire"): note.append("political satire of its time: check tone before use")
     elif dom=="finance":
         tg=" ".join(a["tags"]); hist=TOPIC_PHASE[dom].get(cat,("legacy-and-continuity","company-history: later influence"))
         sens=has(tg,r"sensitive-content")
