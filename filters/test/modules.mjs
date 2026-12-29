@@ -83,5 +83,10 @@ assert.ok(gl.some((g, i) => i && !same(g, gl[i - 1])), 'animated preset changes 
 assert.equal(recommend({ scenarios: 'risk-management;market-conditions', terrain_hazard: 'swamp' })[0].id.startsWith('tech') || recommend({ scenarios: 'risk-management' })[0].id.startsWith('risk'), true);
 assert.ok(recommend({ culture_values: 'heritage-and-tradition', login_screen_fit: 'primary', domain: 'greek' }, { limit: 3 }).length === 3);
 assert.throws(() => applyPreset('nope', src));
+for (const cls of ['greek/05_archaic/attic-black-figure', 'greek/06_classical/attic-red-figure', 'greek/07_hellenistic/vases']) {
+  const best = recommend({ class_path: cls, domain: 'greek' })[0];
+  assert.ok(best.id.startsWith('craft-') && best.why.includes('Greek vase'), `${cls} -> ${best.id}`);
+}
+assert.equal(recommend({})[0].id, 'login-hero', 'neutral default when nothing is known about the image');
 ok('presets (all run, animated, recommend)');
 console.log(`${n} module checks passed`);
