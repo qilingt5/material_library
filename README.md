@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2919 images, 1072 MB.**
+**3018 images, 1125 MB.**
 
 ## Contents
 
@@ -93,6 +93,17 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | mathematics | history-of-mathematics | 19 |
 | mathematics | measuring-and-drafting | 14 |
 | mathematics | perspective-and-geometry | 1 |
+| myths | charon | 6 |
+| myths | icarus | 9 |
+| myths | odysseus | 15 |
+| myths | oedipus | 7 |
+| myths | orestes | 10 |
+| myths | orpheus | 15 |
+| myths | penelope | 7 |
+| myths | prometheus | 8 |
+| myths | ship-of-theseus | 9 |
+| myths | tantalus | 4 |
+| myths | trojan-horse | 9 |
 | people | mathematicians | 32 |
 | people | musicians | 48 |
 | people | scientists | 104 |
@@ -133,6 +144,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Perspectives, management studies with economics and psychology:** one story of how the view of people at work has changed. Original artwork in `assets/perspectives_kit/` (twelve chapter plates, thirty-five idea cards, characters and objects, login backgrounds, posters, patterns and animated loops) and historical images in `assets/perspectives/` (early workshops, factories, safety posters, phrenology heads, market satires, thinkers and reformers); see `PERSPECTIVES_KIT.md`.
 
+**Twelve Greek myths:** Tantalus, Prometheus, Odysseus, Sisyphus, Icarus, Charon, Penelope, Orestes, the Trojan Horse, the ship of Theseus, Oedipus and Orpheus. Original artwork in `assets/myths_kit/` (framed plates, copperplate engravings, three-step panels in Greek vase technique, friezes, login backgrounds, transparent elements, posters, patterns, animated loops and mood boards) and historical works in `assets/myths/`; see `MYTHS_KIT.md`.
+
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.
@@ -153,12 +166,12 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2236
+- CC0 1.0: 2330
 - No known restrictions (Library of Congress): 322
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50
-- Public domain: 24
+- Public domain: 29
 - No known restrictions: 22
 - CC BY 3.0: 6
 - CC BY 4.0: 5

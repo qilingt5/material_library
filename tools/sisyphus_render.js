@@ -1,7 +1,7 @@
 // WebP exports of a kit folder that has a kit.json. usage: [KIT=detective_kit] node tools/sisyphus_render.js [name-filter]   (default kit: sisyphus_kit; stills run four at a time, loops need Python with Pillow: set PYTHON if it is not python3)
 const {chromium}=require('playwright'); const fs=require('fs'), path=require('path'), os=require('os'), {spawn}=require('child_process');
 const K=path.join(__dirname,'..','assets',process.env.KIT||'sisyphus_kit'), filt=process.argv[2]||'', FPS=12.5;
-const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],chapters:[1,0.88],cards:[0.9,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
+const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],chapters:[1,0.88],plates:[1,0.88],moments:[0.9,0.86],friezes:[0.6,0.86],cards:[0.9,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
 // Every frame is a key frame: with difference frames libwebp skips small changes, and slow fades in the sky turn into blocks.
 const ENCODE=`
 import sys,glob
@@ -10,7 +10,7 @@ d,out,ms,q=sys.argv[1:]; F=[Image.open(p) for p in sorted(glob.glob(d+"/*.png"))
 if F[0].mode=="RGBA" and F[0].getextrema()[3][0]==255: F=[f.convert("RGB") for f in F]
 F[0].save(out,save_all=True,append_images=F[1:],duration=int(float(ms)),loop=0,quality=int(q),method=4,kmin=0,kmax=1)
 `;
-(async()=>{ const index=JSON.parse(fs.readFileSync(path.join(K,'kit.json'))), b=await chromium.launch(); const jobs=index.filter(r=>r.file.includes(filt)); let n=0;
+(async()=>{ const index=JSON.parse(fs.readFileSync(path.join(K,'kit.json'))), b=await chromium.launch(); const jobs=index.filter(r=>r.file.endsWith('.svg')&&r.file.includes(filt)); let n=0;
  const stills=jobs.filter(r=>r.type!=='loops'), loops=jobs.filter(r=>r.type==='loops');
  await Promise.all([0,1,2,3].map(async()=>{ const p=await b.newPage(); await p.setContent('<canvas></canvas>');
   for(let r;(r=stills.shift());){ const [s,q]=SIZE[r.type], k=r.name==='the-story'?0.7:r.name==='three-threads-timeline'?1:s;

@@ -2,7 +2,7 @@
 import json, collections, os
 ROOT="/home/user/material_library"; A=ROOT+"/assets"
 rows=json.load(open(A+"/catalog.json"))
-WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, later works about its thinkers, and portraits of Greek figures."),
+WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, the Greek myths set, later works about its thinkers, and portraits of Greek figures."),
  ("courtroom","Courtroom","Justice figures, law-givers, courts, founding documents."),
  ("battlefield","Battlefield","Battle prints, war photographs, camps, medals and posters."),
  ("mathematics-maze","Mathematics maze","Instruments, calculating machines, geometric models and mathematicians."),

@@ -275,6 +275,14 @@ def culture(f):
         note.append("a myth of endless punishment: pair it with a message about persistence or rest, not about everyday workload")
         if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
         if has(tg,r"satire"): note.append("political satire of its time: check tone before use")
+    elif dom=="myths":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: old stories for choices that keep coming back")
+        for v in {"tantalus":["risk-awareness-and-resilience"],"prometheus":["innovation-and-curiosity","leadership-and-vision"],"odysseus":["leadership-and-vision","resilience-and-endurance"],"icarus":["risk-awareness-and-resilience","innovation-and-curiosity"],"charon":["transformation-and-change"],"penelope":["resilience-and-endurance","craftsmanship-and-quality"],
+          "orestes":["integrity-and-ethics","dialogue-and-collaboration"],"trojan-horse":["risk-awareness-and-resilience","leadership-and-vision"],"ship-of-theseus":["transformation-and-change","craftsmanship-and-quality"],"oedipus":["wisdom-and-learning","integrity-and-ethics"],"orpheus":["creativity-and-arts"]}[cat]+["heritage-and-tradition"]: add(v)
+        if has(tg,r"nudity"): note.append("contains nudity in the classical manner: check suitability before corporate use")
+        if has(tg,r"satire"): note.append("political satire of its time: check tone before use")
+        if cat in("charon","orpheus"): note.append("a story about death and grief: not for celebrations")
+        if a["class"].endswith("/painting") and w>=h and not has(tg,r"nudity") and a["score"]>=9: login="secondary"; note.append("works as a wide backdrop; keep the text away from the figures")
     elif dom=="perspectives":
         tg=" ".join(a["tags"]); hist=("origins-and-foundations","company-history: how ideas about work, money and the mind have changed")
         for v in {"work-before-the-factory":["craftsmanship-and-quality","heritage-and-tradition"],"factories-and-offices":["transformation-and-change","teamwork-and-community"],"safety-and-work-posters":["integrity-and-ethics","teamwork-and-community"],"minds-and-measurement":["innovation-and-curiosity","wisdom-and-learning"],

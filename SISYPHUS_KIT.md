@@ -238,6 +238,8 @@ Ovid's detail: when Orpheus sang, Sisyphus sat down on his rock. Rest, and perha
 
 ## Also worth looking up
 
+Tantalus, Charon, Orpheus and eight more stories are in [Twelve Greek myths](MYTHS_KIT.md).
+
 Not in the library: this set only takes public-domain and CC0 files, and the open photos of these three are share-alike (CC BY-SA).
 
 - **[Bucci Painter, Attic black-figure amphora, Munich](https://commons.wikimedia.org/wiki/File:Bucci_Painter_-_ABV_316_7_-_the_Danaids_and_Sisyphos_in_the_underworld_-_Herakles_and_Kerberos_-_M%C3%BCnchen_AS_1493_-_01.jpg)**. Danaids fill the leaking jar while Sisyphus pushes. Photos on Commons are CC BY-SA.

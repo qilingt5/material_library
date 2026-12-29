@@ -16,9 +16,9 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 
 | World | character | creature | backdrop | prop | hazard | Total |
 |---|---|---|---|---|---|---|
-| Greek academy (`greek-academy`) | 79 | 0 | 63 | 421 | 0 | 563 |
-| Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
-| Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
+| Greek academy (`greek-academy`) | 84 | 0 | 74 | 485 | 0 | 643 |
+| Courtroom (`courtroom`) | 27 | 0 | 50 | 31 | 0 | 108 |
+| Battlefield (`battlefield`) | 11 | 0 | 110 | 24 | 0 | 145 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
 | Laboratory (`laboratory`) | 91 | 0 | 48 | 47 | 0 | 186 |
 | Library (`library`) | 123 | 0 | 40 | 80 | 0 | 243 |
@@ -31,41 +31,41 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 
 ## Greek academy
 
-Ancient Greek objects and sites, later works about its thinkers, and portraits of Greek figures.
+Ancient Greek objects and sites, the Greek myths set, later works about its thinkers, and portraits of Greek figures.
 
 
-**character** (top 6 of 79)
+**character** (top 6 of 84)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`met_248475_Marble_head_of_Epikouros.jpg`](assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg) | Marble head of Epikouros (2nd c. CE, Roman copy of Hellenistic original, Pentelic) | 10 |  |
+| [`cma_Orpheus_Albert_Ernest_Carrier_Belleu`](assets/myths/orpheus/cma_Orpheus_Albert_Ernest_Carrier_Belleuse.jpg) | Orpheus (Albert-Ernest Carrier-Belleuse), Albert-Ernest Carrier-Belleuse, early 1860s | 10 |  |
 | [`commons_Titian_Sisyphus.jpg`](assets/sisyphus/paintings/commons_Titian_Sisyphus.jpg) | Sisyphus, Titian, 1548-49 | 9.5 |  |
 | [`met_248579_Marble_head_of_an_athlete.jpg`](assets/greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg) | Marble head of an athlete (ca. 138–192 CE, Roman) | 9 |  |
 | [`met_258079_Marble_head_of_a_woman_wearin`](assets/greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg) | Marble head of a woman wearing diadem and veil (425–400 BCE) | 9 |  |
 | [`met_252887_Marble_head_of_a_philosopher.`](assets/greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg) | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | 9 |  |
-| [`met_251493_Marble_head_of_a_Greek_genera`](assets/greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg) | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | 9 |  |
 
-**backdrop** (top 6 of 63)
+**backdrop** (top 6 of 74)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`met_437394_Aristotle_with_a_Bust_of_Home`](assets/greek/09_reception/paintings/met_437394_Aristotle_with_a_Bust_of_Homer.jpg) | Aristotle with a Bust of Homer (Rembrandt, 1653) | 10 |  |
+| [`met_Telemachus_and_the_Nymphs_of_Calypso`](assets/myths/odysseus/met_Telemachus_and_the_Nymphs_of_Calypso.jpg) | Telemachus and the Nymphs of Calypso, Angelica Kauffmann, 1782 | 10 |  |
 | [`met_436105_The_Death_of_Socrates.jpg`](assets/greek/09_reception/paintings/met_436105_The_Death_of_Socrates.jpg) | The Death of Socrates (Jacques-Louis David, 1787) | 10 |  |
-| [`met_10482_The_Parthenon.jpg`](assets/greek/09_reception/paintings/met_10482_The_Parthenon.jpg) | The Parthenon (Frederic Edwin Church, 1871) | 10 |  |
-| [`met_716834_The_School_of_Athens_after_th`](assets/greek/09_reception/prints_drawings/met_716834_The_School_of_Athens_after_the_fresco_by_Raphael_in_the_Stanza_della_S.jpg) | The School of Athens, after Raphael's fresco (engraving, ca. 1781) | 9 |  |
-| [`met_814612_Acropolis_Athens_Greece.jpg`](assets/greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg) | The Parthenon from the northwest (albumen/salted print, early 1850s) | 9 |  |
-| [`met_814616_Acropolis_Athens_Greece.jpg`](assets/greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg) | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | 9 |  |
+| [`met_River_Landscape_with_Daedalus_and_Ic`](assets/myths/icarus/met_River_Landscape_with_Daedalus_and_Icarus.jpg) | River Landscape with Daedalus and Icarus, Attributed to Simon Novellanus, ca. 1595 | 10 |  |
+| [`cma_Oedipus_at_Colonus.jpg`](assets/myths/oedipus/cma_Oedipus_at_Colonus.jpg) | Oedipus at Colonus, Fulchran Jean Harriet, 1798 | 10 |  |
+| [`cma_Orpheus_Odilon_Redon.jpg`](assets/myths/orpheus/cma_Orpheus_Odilon_Redon.jpg) | Orpheus (Odilon Redon), Odilon Redon, c. 1903–10 | 10 |  |
 
-**prop** (top 6 of 421)
+**prop** (top 6 of 485)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`met_Orpheus_returning_from_Hades_without`](assets/myths/orpheus/met_Orpheus_returning_from_Hades_without_Eurydice.jpg) | Orpheus, returning from Hades without Eurydice, Marie Alexandre Lucien Coudray, 1893–99, struck in the 20th century | 10 |  |
+| [`met_Papyrus_fragment_with_lines_from_Hom`](assets/myths/odysseus/met_Papyrus_fragment_with_lines_from_Homer_s_Odyssey.jpg) | Papyrus fragment with lines from Homer's Odyssey, Unidentified scribe, Ptolemaic Egypt, ca. 285–250 BCE | 10 |  |
+| [`met_Orpheus_charming_the_animals_embroid`](assets/myths/orpheus/met_Orpheus_charming_the_animals_embroidery.jpg) | Orpheus charming the animals (embroidery), Unidentified maker, early 17th century | 10 |  |
 | [`met_254502_Bronze_statue_of_Eros_sleepin`](assets/greek/07_hellenistic/bronze/met_254502_Bronze_statue_of_Eros_sleeping.jpg) | Bronze statue of Eros sleeping (3rd–2nd c. BCE) | 10 |  |
-| [`met_253370_Marble_statue_of_a_kouros_you`](assets/greek/05_archaic/sculpture/met_253370_Marble_statue_of_a_kouros_youth.jpg) | Marble statue of a kouros (youth), Attic/Naxian (c.590–580 BCE) | 10 |  |
-| [`met_248511_Terracotta_bridge_spouted_jar`](assets/greek/02_minoan/vases/met_248511_Terracotta_bridge_spouted_jar.jpg) | Bridge-spouted jar, Kamares ware (c.1900–1600 BCE) | 9 |  |
-| [`met_247176_Terracotta_krater.jpg`](assets/greek/03_mycenaean/vases/met_247176_Terracotta_krater.jpg) | Krater with octopus, Mycenaean (13th c. BCE) | 9 |  |
-| [`met_254645_Terracotta_neck_amphora_jar.j`](assets/greek/05_archaic/vases/met_254645_Terracotta_neck_amphora_jar.jpg) | Neck-amphora with horseman, Chalcidian (c.540–520 BCE) | 9 |  |
-| [`met_242807_Gold_spiral_with_double_lion_`](assets/greek/06_classical/gold_silver_ivory/met_242807_Gold_spiral_with_double_lion_griffin_head_terminal.jpg) | Gold spiral with double lion-griffin-head terminal (1st half 4th c. BCE) | 9 |  |
+| [`met_White_ground_lekythos_Charon_and_the`](assets/myths/charon/met_White_ground_lekythos_Charon_and_the_dead.jpg) | White-ground lekythos: Charon and the dead, Attributed to the Painter of Munich 2335, ca. 430 BCE | 10 |  |
+| [`met_Tantalus.jpg`](assets/myths/tantalus/met_Tantalus.jpg) | Tantalus, Giulio Sanuto, ca. 1557–70 | 10 |  |
 
 ## Courtroom
 
@@ -94,16 +94,16 @@ Justice figures, law-givers, courts, founding documents.
 | [`met_337768_Earth_Receiving_the_Code_of_R`](assets/legal/allegory-of-justice/met_337768_Earth_Receiving_the_Code_of_Roman_Law_fr.jpg) | Earth Receiving the Code of Roman Law from Emperors Hadrian and Justinian | 8 |  |
 | [`met_399858_Allegory_of_Justice_Sanctity_`](assets/legal/allegory-of-justice/met_399858_Allegory_of_Justice_Sanctity_of_the_Law_.jpg) | Allegory of Justice (Sanctity of the Law): Court Scene | 8 |  |
 
-**prop** (top 6 of 21)
+**prop** (top 6 of 31)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`gutenberg_Orestes_and_the_Furies.jpg`](assets/myths/orestes/gutenberg_Orestes_and_the_Furies.jpg) | Orestes and the Furies, After designs by John Flaxman and others, book illustration, late 19th century | 10 |  |
+| [`gutenberg_The_Furies_Departing.jpg`](assets/myths/orestes/gutenberg_The_Furies_Departing.jpg) | The Furies Departing, After designs by John Flaxman and others, book illustration, late 19th century | 10 |  |
+| [`cma_The_Meeting_of_Orestes_and_Hermione.`](assets/myths/orestes/cma_The_Meeting_of_Orestes_and_Hermione.jpg) | The Meeting of Orestes and Hermione, Anne-Louis Girodet de Roucy-Trioson, c. 1800 | 9 |  |
+| [`met_Iphigenia_recognises_Orestes.jpg`](assets/myths/orestes/met_Iphigenia_recognises_Orestes.jpg) | Iphigenia recognises Orestes, Giovanni David, 1776 | 9 |  |
 | [`met_436913_Moses.jpg`](assets/legal/law-givers-and-codes/met_436913_Moses.jpg) | Moses (c.1408-10, gold-ground panel) | 8.5 |  |
 | [`met_197057_Justice.jpg`](assets/legal/allegory-of-justice/met_197057_Justice.jpg) | Justice (bronze statuette) | 8 |  |
-| [`met_193343_Moses_presenting_the_tablets_`](assets/legal/law-givers-and-codes/met_193343_Moses_presenting_the_tablets_of_law.jpg) | Moses Presenting the Tablets of Law (1532) | 8 |  |
-| [`loc_2018756858_Magna_Carta.jpg`](assets/legal/founding-documents-and-constitutions/loc_2018756858_Magna_Carta.jpg) | Magna Carta (1894 facsimile, colour) | 8 |  |
-| [`met_697953_Moses_receiving_the_Tablets_o`](assets/legal/law-givers-and-codes/met_697953_Moses_receiving_the_Tablets_of_the_Law_f.jpg) | Moses Receiving the Tablets of the Law from God (engraving) | 7.5 |  |
-| [`met_202694_Moses_and_the_Tablets_of_the_`](assets/legal/law-givers-and-codes/met_202694_Moses_and_the_Tablets_of_the_Law.jpg) | Moses and the Tablets of the Law (maiolica plaque, c.1720) | 7.5 |  |
 
 ## Battlefield
 
@@ -132,16 +132,16 @@ Battle prints, war photographs, camps, medals and posters.
 | [`met_37947_Rama_Releases_the_Demon_Spies_`](assets/conflict/ancient-and-mythic-battles/met_37947_Rama_Releases_the_Demon_Spies_Shuka_and_.jpg) | Siege of Lanka: Rama Releases the Demon Spies | 8 |  |
 | [`met_436890_Battle_Scene.jpg`](assets/conflict/early-modern-warfare/met_436890_Battle_Scene.jpg) | Battle Scene (1671) | 8 |  |
 
-**prop** (top 6 of 15)
+**prop** (top 6 of 24)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`si_nmah_ld1_1643398986850_1643398996684_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398996684_0_Libertas_Americana_France_1782_3_Origina.jpg) | Libertas Americana (Franklin medal, 1782) | 8 |  |
-| [`si_nmah_ld1_1643398986850_1643399003640_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643399003640_0_Francois_Louis_Teissedre_de_Fleury_at_St.jpg) | Fleury at Stony Point (medal) | 8 |  |
-| [`si_nmah_ld1_1643399055209_1643399094326_`](assets/conflict/american-revolution/si_nmah_ld1_1643399055209_1643399094326_1_George_Washington_Before_Boston_United_S.jpg) | George Washington Before Boston (medal, obverse) | 8 |  |
-| [`si_nmah_ld1_1643399207586_1643399220849_`](assets/conflict/american-revolution/si_nmah_ld1_1643399207586_1643399220849_0_William_Washington_at_the_Cowpens_France.jpg) | William Washington at the Cowpens (medal) | 8 |  |
-| [`si_nmah_ld1_1643399414441_1643399455952_`](assets/conflict/american-revolution/si_nmah_ld1_1643399414441_1643399455952_0_Horatio_Gates_at_Saratoga_United_States_.jpg) | Horatio Gates at Saratoga (medal) | 8 |  |
-| [`si_nmah_ld1_1643398986850_1643398998800_`](assets/conflict/american-revolution/si_nmah_ld1_1643398986850_1643398998800_0_John_Stewart_at_Stony_Point_United_State.jpg) | John Stewart at Stony Point (medal) | 7.5 |  |
+| [`cma_Plaque_Depicting_the_Trojan_Horse_fr`](assets/myths/trojan-horse/cma_Plaque_Depicting_the_Trojan_Horse_from_the_Aeneid.jpg) | Plaque Depicting the Trojan Horse from the Aeneid, Master of the Aeneid Series, c. 1530–40 | 10 |  |
+| [`met_Dish_depicting_the_Trojan_Horse.jpg`](assets/myths/trojan-horse/met_Dish_depicting_the_Trojan_Horse.jpg) | Dish depicting the Trojan Horse, Unidentified maker, Italian, mid-16th century | 10 |  |
+| [`met_Laocoon_and_the_Trojan_Horse.jpg`](assets/myths/trojan-horse/met_Laocoon_and_the_Trojan_Horse.jpg) | Laocoon and the Trojan Horse, Simon Francis Ravenet, the elder, ca. 1753–56 | 9 |  |
+| [`met_The_Trojans_pulling_the_wooden_horse`](assets/myths/trojan-horse/met_The_Trojans_pulling_the_wooden_horse_into_the_city.jpg) | The Trojans pulling the wooden horse into the city, Giulio Bonasone, 1545 | 9 |  |
+| [`met_The_Fall_of_Troy_Aeneid_Book_II.jpg`](assets/myths/trojan-horse/met_The_Fall_of_Troy_Aeneid_Book_II.jpg) | The Fall of Troy (Aeneid, Book II), Master of the Aeneid, ca. 1530–35 | 9 |  |
+| [`met_Marble_relief_fragment_with_scenes_f`](assets/myths/trojan-horse/met_Marble_relief_fragment_with_scenes_from_the_Trojan_War.jpg) | Marble relief fragment with scenes from the Trojan War, Unidentified maker, Roman, 1st half of 1st century CE | 8 |  |
 
 ## Mathematics maze
 

@@ -1,0 +1,910 @@
+{
+ "stories": [
+  {
+   "number": 1,
+   "name": "Tantalus",
+   "theme": "The thing just out of reach",
+   "line": "The water that will not stay",
+   "read_in": "Odyssey, book 11",
+   "tale": "Odysseus sees him among the dead, in a lake that reaches his chin. When the old man stoops to drink, the ground is dry. When he stretches out his hand for a pear or a fig, the wind throws the branch up to the clouds.",
+   "what_the_texts_say": "Homer names no crime. Pindar mentions the story that he served his own son to the gods, calls it a lie, and hangs a stone over his head instead of fruit.",
+   "question": "What do we keep almost reaching?",
+   "quote": {
+    "text": "whenever the poor creature stooped to drink, it dried up and vanished, so that there was nothing but dry ground",
+    "source": "Homer, Odyssey 11, translated by Samuel Butler",
+    "link": "https://www.gutenberg.org/ebooks/1727"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/1727",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/5061/5379/15269"
+   ],
+   "plate": "plates/01-tantalus.svg",
+   "engraving": "engravings/01-tantalus.webp",
+   "panels": [
+    "moments/01-tantalus-1-stands.svg",
+    "moments/01-tantalus-2-bends.svg",
+    "moments/01-tantalus-3-reaches.svg"
+   ],
+   "frieze": "friezes/01-tantalus.svg",
+   "backgrounds": [
+    "scenes/tantalus--desktop.svg",
+    "scenes/tantalus--mobile.svg"
+   ],
+   "elements": [
+    "elements/fruit-bough.svg",
+    "elements/pomegranate.svg",
+    "elements/tantalus-in-the-lake.svg",
+    "elements/empty-cup.svg"
+   ],
+   "pictures": [
+    "myths/tantalus/met_Tantalus.jpg",
+    "myths/tantalus/met_Tantalus_from_The_Four_Disgracers.jpg",
+    "sisyphus/prints-and-drawings/met_Sisyphus_and_Tantalus.jpg"
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Prometheus",
+   "theme": "The gift that costs the giver",
+   "line": "The gift of fire, and its price",
+   "read_in": "Hesiod, Theogony and Works and Days; Aeschylus, Prometheus Bound",
+   "tale": "Zeus hides fire from people. Prometheus steals it back in a hollow fennel stalk. For this he is bound, and an eagle eats his liver by day, which grows again by night, until Heracles shoots the bird.",
+   "what_the_texts_say": "Hesiod names no mountain. The Caucasus comes in later writers. Hesiod adds that Zeus agreed to the rescue. Aeschylus's play about it is lost.",
+   "question": "Who paid for the thing we all use?",
+   "quote": {
+    "text": "stole the far-seen gleam of unwearying fire in a hollow fennel stalk",
+    "source": "Hesiod, Theogony, translated by H. G. Evelyn-White",
+    "link": "https://www.gutenberg.org/ebooks/348"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/348",
+    "https://theoi.com/Titan/TitanPrometheus.html"
+   ],
+   "plate": "plates/02-prometheus.svg",
+   "engraving": "engravings/02-prometheus.webp",
+   "panels": [
+    "moments/02-prometheus-1-theft.svg",
+    "moments/02-prometheus-2-bound.svg",
+    "moments/02-prometheus-3-released.svg"
+   ],
+   "frieze": "friezes/02-prometheus.svg",
+   "backgrounds": [
+    "scenes/prometheus--desktop.svg",
+    "scenes/prometheus--mobile.svg"
+   ],
+   "elements": [
+    "elements/fire-in-a-fennel-stalk.svg",
+    "elements/eagle.svg",
+    "elements/prometheus-bound.svg",
+    "elements/broken-chain.svg"
+   ],
+   "pictures": [
+    "myths/prometheus/met_Minerva_helping_Prometheus_to_climb_to_the_heavens.jpg",
+    "myths/prometheus/met_Prometheus_chained_to_a_rock_looking_up_at_an_eagle.jpg",
+    "myths/prometheus/met_France_Prometheus_and_the_Vulture.jpg"
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Odysseus",
+   "theme": "The long way home",
+   "line": "Ten years to get home",
+   "read_in": "Odyssey, all of it",
+   "tale": "Ten years pass between Troy and home. The Sirens sing, his men row past with wax in their ears, and he listens, tied to the mast. He tells the Cyclops that his name is Nobody. He spends seven of the ten years on Calypso's island, looking at the sea.",
+   "what_the_texts_say": "He is held in one place for more years than he sails. Greek Sirens are birds with women's heads, not mermaids, and ours are too.",
+   "question": "What would you ask to be tied to?",
+   "quote": {
+    "text": "stop your men’s ears with wax that none of them may hear; but if you like you can listen yourself",
+    "source": "Circe's advice, Odyssey 12, translated by Samuel Butler",
+    "link": "https://www.gutenberg.org/ebooks/1727"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/1727",
+    "https://clevelandart.org/art/1928.193"
+   ],
+   "plate": "plates/03-odysseus.svg",
+   "engraving": "engravings/03-odysseus.webp",
+   "panels": [
+    "moments/03-odysseus-1-calypso.svg",
+    "moments/03-odysseus-2-cyclops.svg",
+    "moments/03-odysseus-3-raft.svg"
+   ],
+   "frieze": "friezes/03-odysseus.svg",
+   "backgrounds": [
+    "scenes/odysseus--desktop.svg",
+    "scenes/odysseus--mobile.svg"
+   ],
+   "elements": [
+    "elements/bound-to-the-mast.svg",
+    "elements/siren.svg",
+    "elements/raft.svg",
+    "elements/cyclops.svg"
+   ],
+   "pictures": [
+    "myths/odysseus/cma_Siren_Shaped_Perfume_Flask.jpg",
+    "myths/odysseus/met_Ulysses_driving_a_burning_stake_into_Polyphemus_eye.jpg",
+    "myths/odysseus/cma_Hermes_Ordering_Calypso_to_Release_Odysseus.jpg"
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Sisyphus",
+   "theme": "The work that is never done",
+   "line": "The stone comes back",
+   "read_in": "Odyssey, book 11",
+   "tale": "Next to Tantalus, Odysseus sees a man rolling a huge stone uphill with hands and feet. Just before the top its weight turns, and it thunders back to the plain. He goes down and starts again.",
+   "what_the_texts_say": "Homer names no crime here either. This story has its own collection in the library, with 24 art styles and seven mood boards: the Sisyphus kit.",
+   "question": "What is worth starting again tomorrow?",
+   "quote": {
+    "text": "always, just before he could roll it over on to the other side, its weight would be too much for him",
+    "source": "Homer, Odyssey 11, translated by Samuel Butler",
+    "link": "https://www.gutenberg.org/ebooks/1727"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/1727"
+   ],
+   "plate": "plates/04-sisyphus.svg",
+   "engraving": "engravings/04-sisyphus.webp",
+   "panels": [
+    "moments/04-sisyphus-1-pushes.svg",
+    "moments/04-sisyphus-2-slips.svg",
+    "moments/04-sisyphus-3-follows.svg"
+   ],
+   "frieze": "friezes/04-sisyphus.svg",
+   "backgrounds": [
+    "scenes/sisyphus--desktop.svg",
+    "scenes/sisyphus--mobile.svg"
+   ],
+   "elements": [
+    "elements/man-and-stone.svg",
+    "elements/stone.svg"
+   ],
+   "pictures": [
+    "sisyphus/paintings/commons_Franz_von_Stuck_Sisyphus.jpg",
+    "sisyphus/paintings/commons_Titian_Sisyphus.jpg",
+    "sisyphus/paintings/commons_Giovanni_Battista_Langetti_Sisyphus.jpg"
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Icarus",
+   "theme": "The limit you were told about",
+   "line": "Between the sun and the sea",
+   "read_in": "Ovid, Metamorphoses, book 8",
+   "tale": "Daedalus is shut in on Crete, so he copies the birds: feathers in rows, held with thread and wax. He warns his son to fly between the sun and the sea. The boy climbs. The wax softens, and the water takes his name.",
+   "what_the_texts_say": "The father gives two warnings, not one. Too low is also dangerous: the sea makes the feathers heavy. Most retellings keep only the sun.",
+   "question": "Which of the two warnings are we ignoring?",
+   "quote": {
+    "text": "I recommend thee to keep the middle tract; lest, if thou shouldst go too low, the water should clog thy wings; if too high, the fire of the sun should scorch them",
+    "source": "Ovid, Metamorphoses 8, translated by H. T. Riley",
+    "link": "https://www.gutenberg.org/ebooks/26073"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/26073"
+   ],
+   "plate": "plates/05-icarus.svg",
+   "engraving": "engravings/05-icarus.webp",
+   "panels": [
+    "moments/05-icarus-1-workshop.svg",
+    "moments/05-icarus-2-flight.svg",
+    "moments/05-icarus-3-sea.svg"
+   ],
+   "frieze": "friezes/05-icarus.svg",
+   "backgrounds": [
+    "scenes/icarus--desktop.svg",
+    "scenes/icarus--mobile.svg"
+   ],
+   "elements": [
+    "elements/icarus-falling.svg",
+    "elements/wings.svg",
+    "elements/feather.svg",
+    "elements/sun.svg"
+   ],
+   "pictures": [
+    "myths/icarus/met_Icarus_from_The_Four_Disgracers.jpg",
+    "myths/icarus/met_Daedalus_Forming_the_Wings_of_Icarus_out_of_Wax.jpg",
+    "myths/icarus/met_River_Landscape_with_Daedalus_and_Icarus.jpg"
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Charon",
+   "theme": "The crossing and its price",
+   "line": "One coin to cross",
+   "read_in": "Virgil, Aeneid, book 6; Aristophanes, Frogs",
+   "tale": "An old man with a pole takes the dead over the dark river. The living put a small coin in the mouth of the dead to pay him. Those he refuses stay on the bank and watch the boat leave.",
+   "what_the_texts_say": "Virgil's Charon never mentions money: he refuses people who were not buried, and they wait a hundred years. The coin was a real custom, but not everywhere. In Aristophanes the fare is two obols, probably a joke about prices.",
+   "question": "Who is still waiting on the bank?",
+   "quote": {
+    "text": "Nor dares his transport vessel cross the waves With such whose bones are not compos’d in graves",
+    "source": "Virgil, Aeneid 6, translated by John Dryden",
+    "link": "https://www.gutenberg.org/ebooks/228"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/228",
+    "https://en.wikipedia.org/wiki/Charon%27s_obol",
+    "https://classics.mit.edu/Aristophanes/frogs.html"
+   ],
+   "plate": "plates/06-charon.svg",
+   "engraving": "engravings/06-charon.webp",
+   "panels": [
+    "moments/06-charon-1-fare.svg",
+    "moments/06-charon-2-crossing.svg",
+    "moments/06-charon-3-waiting.svg"
+   ],
+   "frieze": "friezes/06-charon.svg",
+   "backgrounds": [
+    "scenes/charon--desktop.svg",
+    "scenes/charon--mobile.svg"
+   ],
+   "elements": [
+    "elements/ferry.svg",
+    "elements/obol.svg",
+    "elements/soul.svg"
+   ],
+   "pictures": [
+    "myths/charon/met_White_ground_lekythos_Charon_in_his_boat.jpg",
+    "myths/charon/gutenberg_Charon_crossing_the_Acheron.jpg",
+    "myths/charon/met_Unhappy_Ghosts_Crossing_the_Styx.jpg"
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Penelope",
+   "theme": "The art of delay",
+   "line": "Woven by day, undone by night",
+   "read_in": "Odyssey, books 2, 19 and 24",
+   "tale": "The house is full of men who want to marry her. She will choose, she says, when the burial cloth for her father-in-law Laertes is ready. All day she weaves. At night, by torchlight, she takes it apart.",
+   "what_the_texts_say": "It works for three years. In the fourth a maid tells the suitors, and Penelope has to finish the cloth. The loom in our plate has hanging weights, as on an Athenian oil flask of about 550 to 530 BCE.",
+   "question": "When is it wise to be slow?",
+   "quote": {
+    "text": "we could see her working on her great web all day long, but at night she would unpick the stitches again by torchlight",
+    "source": "Homer, Odyssey 2, translated by Samuel Butler",
+    "link": "https://www.gutenberg.org/ebooks/1727"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/1727",
+    "https://www.metmuseum.org/art/collection/search/253348"
+   ],
+   "plate": "plates/07-penelope.svg",
+   "engraving": "engravings/07-penelope.webp",
+   "panels": [
+    "moments/07-penelope-1-day.svg",
+    "moments/07-penelope-2-night.svg",
+    "moments/07-penelope-3-found-out.svg"
+   ],
+   "frieze": "friezes/07-penelope.svg",
+   "backgrounds": [
+    "scenes/penelope--desktop.svg",
+    "scenes/penelope--mobile.svg"
+   ],
+   "elements": [
+    "elements/loom.svg",
+    "elements/penelope.svg",
+    "elements/yarn-basket.svg",
+    "elements/spindle.svg"
+   ],
+   "pictures": [
+    "myths/penelope/met_Terracotta_plaque_the_return_of_Odysseus.jpg",
+    "myths/penelope/met_Black_figure_lekythos_women_making_woollen_cloth.jpg",
+    "myths/penelope/met_Leuckart_Certificate_Penelope.jpg"
+   ]
+  },
+  {
+   "number": 8,
+   "name": "Orestes",
+   "theme": "When a court replaces revenge",
+   "line": "The vote that ended revenge",
+   "read_in": "Aeschylus, Eumenides, 458 BC",
+   "tale": "Orestes killed his mother because she killed his father. The Furies hunt him to Athens. Athena will not decide alone: she picks citizens, lets both sides speak, and has them vote. Half say guilty, half say not. He goes free, and the Furies are offered a home in the city.",
+   "what_the_texts_say": "Athena announces the rule before the count: equal votes acquit. The play gives no number of jurors, and scholars still argue whether her vote makes the tie or breaks it. Our twelve pebbles, six and six, are a choice for the picture.",
+   "question": "What did we settle by a rule that we used to settle by a fight?",
+   "quote": {
+    "text": "if the votes Equal do fall, Orestes shall prevail",
+    "source": "Aeschylus, Eumenides, translated by E. D. A. Morshead",
+    "link": "https://www.gutenberg.org/ebooks/8604"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/8604",
+    "https://ecommons.luc.edu/classicalstudies_facpubs/94"
+   ],
+   "plate": "plates/08-orestes.svg",
+   "engraving": "engravings/08-orestes.webp",
+   "panels": [
+    "moments/08-orestes-1-pursued.svg",
+    "moments/08-orestes-2-vote.svg",
+    "moments/08-orestes-3-kindly-ones.svg"
+   ],
+   "frieze": "friezes/08-orestes.svg",
+   "backgrounds": [
+    "scenes/orestes--desktop.svg",
+    "scenes/orestes--mobile.svg"
+   ],
+   "elements": [
+    "elements/athena.svg",
+    "elements/fury.svg",
+    "elements/orestes-suppliant.svg",
+    "elements/voting-urns.svg"
+   ],
+   "pictures": [
+    "myths/orestes/gutenberg_Orestes_and_the_Furies.jpg",
+    "myths/orestes/gutenberg_The_Furies_Departing.jpg",
+    "myths/orestes/cma_Sarcophagus_with_the_story_of_Orestes.jpg"
+   ]
+  },
+  {
+   "number": 9,
+   "name": "The Trojan Horse",
+   "theme": "The gift to look inside",
+   "line": "A gift with a door inside",
+   "read_in": "Odyssey, books 4 and 8; Virgil, Aeneid, book 2",
+   "tale": "The Greeks burn their camp, sail out of sight and leave a wooden horse with a dedication to Athena. Laocoön warns the city. The Trojans pull it in themselves. At night the men inside climb down and open the gates.",
+   "what_the_texts_say": "The Iliad ends before the horse. Ancient writers disagree about how many men were inside: Virgil names nine, others say 23, 30 or 50.",
+   "question": "Who asked what is inside?",
+   "quote": {
+    "text": "Trust not their presents, nor admit the horse",
+    "source": "Laocoön in Virgil, Aeneid 2, translated by John Dryden",
+    "link": "https://www.gutenberg.org/ebooks/228"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/228",
+    "https://fgh.perseids.org/read/greekLit/tlg0548/tlg002/perseus-eng2/5.15-5.17",
+    "https://en.wikipedia.org/wiki/Trojan_Horse"
+   ],
+   "plate": "plates/09-trojan-horse.svg",
+   "engraving": "engravings/09-trojan-horse.webp",
+   "panels": [
+    "moments/09-trojan-horse-1-offering.svg",
+    "moments/09-trojan-horse-2-hauled-in.svg",
+    "moments/09-trojan-horse-3-night.svg"
+   ],
+   "frieze": "friezes/09-trojan-horse.svg",
+   "backgrounds": [
+    "scenes/trojan-horse--desktop.svg",
+    "scenes/trojan-horse--mobile.svg"
+   ],
+   "elements": [
+    "elements/wooden-horse.svg",
+    "elements/horse-cut-open.svg",
+    "elements/open-gate.svg",
+    "elements/helmet.svg"
+   ],
+   "pictures": [
+    "myths/trojan-horse/met_The_Trojans_Bring_the_Wooden_Horse_into_Their_City.jpg",
+    "myths/trojan-horse/cma_Plaque_Depicting_the_Trojan_Horse_from_the_Aeneid.jpg",
+    "myths/trojan-horse/met_Dish_depicting_the_Trojan_Horse.jpg"
+   ]
+  },
+  {
+   "number": 10,
+   "name": "The Ship of Theseus",
+   "theme": "What stays when every part is changed",
+   "line": "Every plank is new. Is it the same ship?",
+   "read_in": "Plutarch, Life of Theseus, chapter 23",
+   "tale": "Athens keeps the ship that brought Theseus and the young people home from Crete. When a plank rots, a sound one goes in. After many years philosophers use it as an example: some say it is the same ship, and some say it is not.",
+   "what_the_texts_say": "The second question is much younger. In 1655 Thomas Hobbes asked what would happen if somebody kept every old plank and built them into a ship again. Which one is then the ship of Theseus?",
+   "question": "What must stay the same for it to be us?",
+   "quote": {
+    "text": "some argued that it remained the same, and others, that it did not remain the same",
+    "source": "Plutarch, Theseus 23, translated by Aubrey Stewart and George Long",
+    "link": "https://www.gutenberg.org/ebooks/14033"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/14033",
+    "https://rintintin.colorado.edu/~vancecd/phil1020/Hobbes3.pdf"
+   ],
+   "plate": "plates/10-ship-of-theseus.svg",
+   "engraving": "engravings/10-ship-of-theseus.webp",
+   "panels": [
+    "moments/10-ship-of-theseus-1-to-crete.svg",
+    "moments/10-ship-of-theseus-2-repair.svg",
+    "moments/10-ship-of-theseus-3-two-ships.svg"
+   ],
+   "frieze": "friezes/10-ship-of-theseus.svg",
+   "backgrounds": [
+    "scenes/ship-of-theseus--desktop.svg",
+    "scenes/ship-of-theseus--mobile.svg"
+   ],
+   "elements": [
+    "elements/ship-as-it-came-home.svg",
+    "elements/ship-half-replaced.svg",
+    "elements/ship-all-new.svg",
+    "elements/old-planks.svg",
+    "elements/shipwright.svg"
+   ],
+   "pictures": [
+    "myths/ship-of-theseus/cma_Black_Figure_Dinos_Warships_and_Heroic_Scenes.jpg",
+    "myths/ship-of-theseus/met_Theseus_and_Ariadne_from_Game_of_Mythology.jpg",
+    "myths/ship-of-theseus/met_Theseus_Slaying_the_Minotaur.jpg"
+   ]
+  },
+  {
+   "number": 11,
+   "name": "Oedipus",
+   "theme": "The truth you went looking for",
+   "line": "The gates close behind him",
+   "read_in": "Sophocles, Oedipus the King and Oedipus at Colonus",
+   "tale": "Thebes is sick because a murderer lives there. The king promises to find him, asks one question after another, and finds himself. He puts out his own eyes. Later he walks the roads, led by his daughter Antigone.",
+   "what_the_texts_say": "At the end of the first play he begs to be sent away, but Creon wants to ask the god first. The exile is told in Oedipus at Colonus. In Homer he goes on ruling Thebes.",
+   "question": "Would we still want to know?",
+   "quote": {
+    "text": "Henceforward quenched in darkness shall ye see Those ye should ne’er have seen",
+    "source": "Sophocles, Oedipus the King, translated by F. Storr",
+    "link": "https://www.gutenberg.org/ebooks/31"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/31",
+    "https://www-current.chs.harvard.edu/chapter/3-homers-oedipus-complex-form"
+   ],
+   "plate": "plates/11-oedipus.svg",
+   "engraving": "engravings/11-oedipus.webp",
+   "panels": [
+    "moments/11-oedipus-1-tiresias.svg",
+    "moments/11-oedipus-2-blind.svg",
+    "moments/11-oedipus-3-exile.svg"
+   ],
+   "frieze": "friezes/11-oedipus.svg",
+   "backgrounds": [
+    "scenes/oedipus--desktop.svg",
+    "scenes/oedipus--mobile.svg"
+   ],
+   "elements": [
+    "elements/oedipus-and-antigone.svg",
+    "elements/fallen-crown.svg",
+    "elements/closed-gate.svg"
+   ],
+   "pictures": [
+    "myths/oedipus/met_Oedipus_and_the_Sphinx.jpg",
+    "myths/oedipus/cma_Oedipus_at_Colonus.jpg",
+    "myths/oedipus/met_Oedipus_before_the_Temple_of_the_Furies_between_his_Daughter.jpg"
+   ]
+  },
+  {
+   "number": 12,
+   "name": "Orpheus",
+   "theme": "The last look",
+   "line": "Do not look back",
+   "read_in": "Virgil, Georgics, book 4; Ovid, Metamorphoses, book 10",
+   "tale": "His wife dies of a snake bite. He sings in the land of the dead, and even the Furies listen. She may follow him up, if he does not look back before they are out. At the edge of daylight he turns.",
+   "what_the_texts_say": "Virgil calls it a sudden madness. Ovid says he was afraid she might fail, and wanted to see her. A speaker in Plato is less kind: the gods showed him only a phantom, because he had not dared to die.",
+   "question": "What do we lose by checking?",
+   "quote": {
+    "text": "He stopped, turned, looked upon Eurydice His own once more. But even with the look, Poured out was all his labour",
+    "source": "Virgil, Georgics 4, translated by James Rhoades",
+    "link": "https://www.gutenberg.org/ebooks/232"
+   },
+   "sources": [
+    "https://www.gutenberg.org/ebooks/232",
+    "https://www.gutenberg.org/ebooks/26073",
+    "https://livingpoets.dur.ac.uk/w/index.php/Plato,_Symposium_179d"
+   ],
+   "plate": "plates/12-orpheus.svg",
+   "engraving": "engravings/12-orpheus.webp",
+   "panels": [
+    "moments/12-orpheus-1-song.svg",
+    "moments/12-orpheus-2-way-up.svg",
+    "moments/12-orpheus-3-look.svg"
+   ],
+   "frieze": "friezes/12-orpheus.svg",
+   "backgrounds": [
+    "scenes/orpheus--desktop.svg",
+    "scenes/orpheus--mobile.svg"
+   ],
+   "elements": [
+    "elements/lyre.svg",
+    "elements/orpheus-turning.svg",
+    "elements/eurydice-fading.svg"
+   ],
+   "pictures": [
+    "myths/orpheus/met_Orpheus_and_Eurydice_Auguste_Rodin.jpg",
+    "myths/orpheus/cma_Orpheus_Odilon_Redon.jpg",
+    "myths/orpheus/met_Orpheus_returning_from_Hades_without_Eurydice.jpg"
+   ]
+  }
+ ],
+ "often_told": [
+  {
+   "claim": "Tantalus suffers because he served his son to the gods",
+   "texts": "Homer gives the punishment and no reason. Pindar knows the dinner story and calls it a lie.",
+   "source": "https://grbs.library.duke.edu/index.php/grbs/article/download/5061/5379/15269"
+  },
+  {
+   "claim": "Prometheus was chained in the Caucasus from the start",
+   "texts": "Hesiod, our oldest source, has bonds and an eagle but no mountain range.",
+   "source": "https://www.gutenberg.org/ebooks/348"
+  },
+  {
+   "claim": "Odysseus sailed for ten years",
+   "texts": "He was kept on Calypso's island for seven of them and stayed one with Circe.",
+   "source": "https://www.gutenberg.org/ebooks/1727"
+  },
+  {
+   "claim": "The Sirens were mermaids",
+   "texts": "In Greek art they are birds with women's heads.",
+   "source": "https://clevelandart.org/art/1928.193"
+  },
+  {
+   "claim": "Icarus was told not to fly too high",
+   "texts": "He was also told not to fly too low.",
+   "source": "https://www.gutenberg.org/ebooks/26073"
+  },
+  {
+   "claim": "Without a coin nobody crossed",
+   "texts": "In Virgil what counts is burial. The coin was a custom, found in some places and not in others.",
+   "source": "https://en.wikipedia.org/wiki/Charon%27s_obol"
+  },
+  {
+   "claim": "The refused souls wait on the far bank",
+   "texts": "They wait on the near bank, the one they came from. Our pictures follow Virgil here.",
+   "source": "https://www.gutenberg.org/ebooks/228"
+  },
+  {
+   "claim": "Penelope never finished the cloth",
+   "texts": "She was found out in the fourth year and had to finish it.",
+   "source": "https://www.gutenberg.org/ebooks/1727"
+  },
+  {
+   "claim": "Athena broke a six to six tie",
+   "texts": "The play gives no number, and says beforehand what equal votes mean.",
+   "source": "https://ecommons.luc.edu/classicalstudies_facpubs/94"
+  },
+  {
+   "claim": "The Trojan Horse is in the Iliad",
+   "texts": "It is in the Odyssey, as a memory, and in Virgil's Aeneid.",
+   "source": "https://en.wikipedia.org/wiki/Trojan_Horse"
+  },
+  {
+   "claim": "Plutarch asked about two ships",
+   "texts": "He asked about one. Hobbes added the second, about 1,500 years later.",
+   "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+  },
+  {
+   "claim": "Oedipus was driven out as soon as the truth was known",
+   "texts": "In Sophocles he asks to go and is told to wait.",
+   "source": "https://www.gutenberg.org/ebooks/31"
+  },
+  {
+   "claim": "Orpheus looked back because he did not trust the gods",
+   "texts": "Ovid gives fear for her and longing to see her.",
+   "source": "https://www.gutenberg.org/ebooks/26073"
+  }
+ ],
+ "moods": [
+  {
+   "slug": "the-dark-river",
+   "title": "The dark river",
+   "mood": "Charon, Orpheus, Tantalus, Sisyphus. Still water, low light, and a rule nobody explains.",
+   "palette": [
+    {
+     "name": "Styx green",
+     "hex": "#24484A"
+    },
+    {
+     "name": "Shade blue",
+     "hex": "#A9BCC6"
+    },
+    {
+     "name": "Coin silver",
+     "hex": "#C9C4B0"
+    },
+    {
+     "name": "Lamp gold",
+     "hex": "#D9A441"
+    },
+    {
+     "name": "Cave black",
+     "hex": "#14110F"
+    }
+   ],
+   "lighting": [
+    "One small light, low and warm. Everything else is cold.",
+    "Let the far bank disappear.",
+    "Reflect the figure, but not its face."
+   ],
+   "textures": "Wet stone, worn silver, rope, breath on cold air.",
+   "phrases": [
+    "exact change, please",
+    "the boat is not full; that is not the problem",
+    "do not look back; tell me what you hear",
+    "he sang, and nobody rowed",
+    "there is no queue, only waiting",
+    "who keeps the coins?",
+    "the water knows when you bend",
+    "nearly is also a place"
+   ],
+   "scenes": [
+    {
+     "title": "Lost property",
+     "concept": "The ferryman empties his boat at the end of the day and finds a comb, a key and a child's shoe. He has nobody to give them to.",
+     "visual": "Small objects in a row on a wet bench, one lamp."
+    },
+    {
+     "title": "The second song",
+     "concept": "Orpheus comes back years later with a better song. The dog remembers him.",
+     "visual": "A lyre on a rock, three heads asleep in the dark."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#14110F",
+    "background": "#C9C4B0",
+    "contrast": 10.8
+   },
+   "board": "boards/the-dark-river.jpg",
+   "references": [
+    {
+     "file": "myths_kit/engravings/06-charon.webp",
+     "title": "Charon as a one-colour copperplate print",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "myths/charon/gutenberg_Charon_crossing_the_Acheron.jpg",
+     "title": "Charon crossing the Acheron",
+     "artist": "After Gustave Doré",
+     "license": "Public domain",
+     "source": "https://www.gutenberg.org/ebooks/8789"
+    },
+    {
+     "file": "myths/orpheus/met_Orpheus_returning_from_Hades_without_Eurydice.jpg",
+     "title": "Orpheus, returning from Hades without Eurydice",
+     "artist": "Marie Alexandre Lucien Coudray",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/825967"
+    }
+   ]
+  },
+  {
+   "slug": "the-open-sea",
+   "title": "The open sea",
+   "mood": "Odysseus, Icarus, the ship of Theseus. Too much sky, and a home that does not get any closer.",
+   "palette": [
+    {
+     "name": "Deep water",
+     "hex": "#1F5570"
+    },
+    {
+     "name": "Sail linen",
+     "hex": "#EFE3C4"
+    },
+    {
+     "name": "Sun wax",
+     "hex": "#E9A63A"
+    },
+    {
+     "name": "Pine tar",
+     "hex": "#4A2E20"
+    },
+    {
+     "name": "Foam",
+     "hex": "#CFE0DD"
+    }
+   ],
+   "lighting": [
+    "Hard sun from above, soft light back up from the water.",
+    "Keep the horizon low when somebody hopes, high when they do not.",
+    "Make the ship small. Then make it smaller."
+   ],
+   "textures": "Salt on wood, wet rope, candle wax, a sail that has been mended.",
+   "phrases": [
+    "which part of the ship is the ship?",
+    "tie me tighter",
+    "the map ends where the wind does",
+    "home is that way, says everyone",
+    "keep the old planks; somebody will ask",
+    "nobody did this to me",
+    "the sun was not even angry",
+    "ten years, and the dog still knew"
+   ],
+   "scenes": [
+    {
+     "title": "Spare parts",
+     "concept": "A ship's carpenter keeps every plank he removes. On his last day he has enough for a second ship and cannot say which one is his life's work.",
+     "visual": "Two identical ships in one dock, one pale, one grey."
+    },
+    {
+     "title": "What the oarsmen heard",
+     "concept": "The crew rows past the island with wax in their ears. For the rest of their lives they ask one man what it sounded like.",
+     "visual": "Row of backs bent over oars, one man at the mast with his mouth open."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#4A2E20",
+    "background": "#EFE3C4",
+    "contrast": 9.7
+   },
+   "board": "boards/the-open-sea.jpg",
+   "references": [
+    {
+     "file": "myths_kit/engravings/03-odysseus.webp",
+     "title": "Odysseus as a one-colour copperplate print",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "myths/icarus/met_Daedalus_and_Icarus_from_Game_of_Mythology.jpg",
+     "title": "Daedalus and Icarus, from Game of Mythology",
+     "artist": "Etched by Stefano della Bella",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/376761"
+    },
+    {
+     "file": "myths/odysseus/met_Ulysses_escaping_on_a_raft_with_the_aid_of_Leucothea.jpg",
+     "title": "Ulysses escaping on a raft with the aid of Leucothea",
+     "artist": "Bartolomeo Crivellari",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/818422"
+    }
+   ]
+  },
+  {
+   "slug": "the-city-gate",
+   "title": "The city gate",
+   "mood": "The Trojan Horse, Orestes, Oedipus. Walls keep people in, keep people out, and get opened by the wrong hand.",
+   "palette": [
+    {
+     "name": "Brick red",
+     "hex": "#A24B2C"
+    },
+    {
+     "name": "Limestone",
+     "hex": "#D9C9A8"
+    },
+    {
+     "name": "Night blue",
+     "hex": "#2A3A63"
+    },
+    {
+     "name": "Bronze",
+     "hex": "#A7772F"
+    },
+    {
+     "name": "Pitch",
+     "hex": "#1A1614"
+    }
+   ],
+   "lighting": [
+    "Torchlight from below, moonlight from above.",
+    "Show the gate from inside once, and from outside once.",
+    "The person who matters stands where the two lights meet."
+   ],
+   "textures": "Hot stone, bronze bolts, dust on sandals, pebbles in a jar.",
+   "phrases": [
+    "who signed for the horse?",
+    "count the votes, then count them out loud",
+    "the gate is open; that is the bad news",
+    "he solved the riddle and missed the question",
+    "the guards were told to be polite",
+    "six and six and a deep breath",
+    "the truth had been living here for years",
+    "revenge asked for a chair and was given one"
+   ],
+   "scenes": [
+    {
+     "title": "The clerk of the court",
+     "concept": "Somebody had to buy two urns before the first trial in the world. She also had to guess how many pebbles.",
+     "visual": "A plain table, two jars, a hand testing the weight of a pebble."
+    },
+    {
+     "title": "Delivery",
+     "concept": "The guards at Troy argue about where to put the horse. It blocks the bakery.",
+     "visual": "Enormous wooden legs in a narrow street, a baker with folded arms."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1A1614",
+    "background": "#D9C9A8",
+    "contrast": 11.0
+   },
+   "board": "boards/the-city-gate.jpg",
+   "references": [
+    {
+     "file": "myths_kit/engravings/09-trojan-horse.webp",
+     "title": "The Trojan Horse as a one-colour copperplate print",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "myths/orestes/gutenberg_The_Furies_Departing.jpg",
+     "title": "The Furies Departing",
+     "artist": "After designs by John Flaxman and others",
+     "license": "Public domain",
+     "source": "https://www.gutenberg.org/ebooks/14994"
+    },
+    {
+     "file": "myths/trojan-horse/cma_Plaque_Depicting_the_Trojan_Horse_from_the_Aeneid.jpg",
+     "title": "Plaque Depicting the Trojan Horse from the Aeneid",
+     "artist": "Master of the Aeneid Series",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1974.40"
+    }
+   ]
+  },
+  {
+   "slug": "the-work-of-hands",
+   "title": "The work of hands",
+   "mood": "Penelope, Daedalus, Prometheus and the shipwright. Somebody made the thing the story is about.",
+   "palette": [
+    {
+     "name": "Madder red",
+     "hex": "#8C2A3A"
+    },
+    {
+     "name": "Raw wool",
+     "hex": "#E9DFC8"
+    },
+    {
+     "name": "Beeswax",
+     "hex": "#E0B04A"
+    },
+    {
+     "name": "Olive wood",
+     "hex": "#8A6A3C"
+    },
+    {
+     "name": "Ember",
+     "hex": "#C8501E"
+    }
+   ],
+   "lighting": [
+    "Light on the hands first, the face second.",
+    "Leave one tool lying where it was put down.",
+    "Show the back of the cloth, with the knots."
+   ],
+   "textures": "Lanolin, sawdust, warm wax, a thumb smoothed by thread.",
+   "phrases": [
+    "measure twice, undo once",
+    "the wax held; the boy did not",
+    "fire is easy; keeping it is work",
+    "I said I would finish, not when",
+    "every knot was a decision",
+    "good glue, wrong weather",
+    "someone swept the workshop after the myth",
+    "made by hand, unmade by night"
+   ],
+   "scenes": [
+    {
+     "title": "The apprentice",
+     "concept": "The girl who sweeps up Penelope's threads knows exactly how much is undone every night. She starts a small cloth of her own.",
+     "visual": "A pile of red thread, a child's loom behind the big one."
+    },
+    {
+     "title": "Instructions for wings",
+     "concept": "Daedalus writes the manual after the accident. It has one page, and the page is about the father.",
+     "visual": "Feathers sorted by size on a table, one place empty."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#8C2A3A",
+    "background": "#E9DFC8",
+    "contrast": 6.3
+   },
+   "board": "boards/the-work-of-hands.jpg",
+   "references": [
+    {
+     "file": "myths_kit/engravings/07-penelope.webp",
+     "title": "Penelope as a one-colour copperplate print",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "myths/icarus/met_Daedalus_Forming_the_Wings_of_Icarus_out_of_Wax.jpg",
+     "title": "Daedalus Forming the Wings of Icarus out of Wax",
+     "artist": "Franz Xaver Wagenschön",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/371214"
+    },
+    {
+     "file": "myths/penelope/met_Black_figure_lekythos_women_making_woollen_cloth.jpg",
+     "title": "Black-figure lekythos: women making woollen cloth",
+     "artist": "Attributed to the Amasis Painter",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/253348"
+    }
+   ]
+  }
+ ]
+}

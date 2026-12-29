@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2919 annotated images** · mean score 7.49 · tiers A/B/C = 1421/1305/193
+**3018 annotated images** · mean score 7.55 · tiers A/B/C = 1520/1305/193
 
 ## Classification summary
 
@@ -437,6 +437,41 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | mathematics | history-of-mathematics | sculpture | 1 | 7.5 |
 | mathematics | measuring-and-drafting | object | 16 | 6.5 |
 | mathematics | perspective-and-geometry | print | 1 | 7.0 |
+| myths | charon | drawing | 1 | 9.0 |
+| myths | charon | object | 2 | 10.0 |
+| myths | charon | print | 3 | 9.3 |
+| myths | icarus | drawing | 3 | 10.0 |
+| myths | icarus | print | 6 | 9.3 |
+| myths | odysseus | document | 1 | 10.0 |
+| myths | odysseus | object | 2 | 9.5 |
+| myths | odysseus | painting | 2 | 10.0 |
+| myths | odysseus | print | 10 | 9.3 |
+| myths | oedipus | drawing | 3 | 9.3 |
+| myths | oedipus | painting | 2 | 10.0 |
+| myths | oedipus | print | 1 | 9.0 |
+| myths | oedipus | sculpture | 1 | 9.0 |
+| myths | orestes | drawing | 1 | 9.0 |
+| myths | orestes | object | 2 | 9.0 |
+| myths | orestes | print | 7 | 8.9 |
+| myths | orpheus | drawing | 2 | 9.0 |
+| myths | orpheus | object | 3 | 9.3 |
+| myths | orpheus | painting | 2 | 9.0 |
+| myths | orpheus | print | 4 | 9.2 |
+| myths | orpheus | sculpture | 3 | 9.3 |
+| myths | orpheus | textile | 1 | 10.0 |
+| myths | penelope | drawing | 1 | 9.0 |
+| myths | penelope | object | 2 | 10.0 |
+| myths | penelope | painting | 1 | 10.0 |
+| myths | penelope | print | 3 | 9.7 |
+| myths | prometheus | drawing | 2 | 8.5 |
+| myths | prometheus | print | 6 | 9.0 |
+| myths | ship-of-theseus | object | 3 | 9.3 |
+| myths | ship-of-theseus | painting | 2 | 8.5 |
+| myths | ship-of-theseus | print | 3 | 9.0 |
+| myths | ship-of-theseus | sculpture | 1 | 10.0 |
+| myths | tantalus | print | 4 | 9.2 |
+| myths | trojan-horse | object | 5 | 9.2 |
+| myths | trojan-horse | print | 4 | 9.2 |
 | people | mathematicians | portrait-bust | 2 | 7.5 |
 | people | mathematicians | portrait-painting | 2 | 8.5 |
 | people | mathematicians | portrait-print | 27 | 7.5 |
@@ -5257,6 +5292,313 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 7 (B) | 6.9 | Draughtsman Making a Perspective Drawing of a Reclining Woman (Durer woodcut) | Draughtsman at a screen drawing a reclining nude woman, window light; classic perspective-instrument woodcut, includes nudity | wisdom-and-learning, innovation-and-curiosity, craftsmanship-and-quality | `mathematics/perspective-and-geometry/met_366555_Draughtsman_Making_a_Perspective_Drawing.jpg` |
+
+## myths / charon
+
+
+### myths/charon/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.9 | Charon and the Souls of the Dead, Jean-Baptiste Carpeaux, c. 1858 | Tangled pen lines pile up bodies in and around a boat | transformation-and-change, heritage-and-tradition | `myths/charon/cma_Charon_and_the_Souls_of_the_Dead.jpg` |
+
+### myths/charon/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.6 | White-ground lekythos: Charon and the dead, Attributed to the Painter of Munich 2335, ca. 430 BCE | White oil flask with the ferryman in a red tunic and a small figure waiting | transformation-and-change, heritage-and-tradition | `myths/charon/met_White_ground_lekythos_Charon_and_the_dead.jpg` |
+| 10 (A) | 3.9 | White-ground lekythos: Charon in his boat, Attributed to the Sabouroff Painter, ca. 450 BCE | Tall white oil flask with the ferryman leaning on his pole, drawn in thin lines | transformation-and-change, heritage-and-tradition | `myths/charon/met_White_ground_lekythos_Charon_in_his_boat.jpg` |
+
+### myths/charon/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.5 | Charon crossing the Acheron, After Gustave Doré, designs first published 1861 | An old man with a long white beard drives his boat through heavy waves below black cliffs | transformation-and-change, heritage-and-tradition | `myths/charon/gutenberg_Charon_crossing_the_Acheron.jpg` |
+| 9 (A) | 7.3 | The gate of hell, After Gustave Doré, designs first published 1861 | Two small figures stand at a dark opening under huge cliffs | transformation-and-change, heritage-and-tradition | `myths/charon/gutenberg_The_gate_of_hell.jpg` |
+| 9 (A) | 5.7 | Unhappy Ghosts Crossing the Styx, John Doyle, December 11, 1834 | Politicians drawn as grey stone figures stand in a line in the ferry | transformation-and-change, heritage-and-tradition | `myths/charon/met_Unhappy_Ghosts_Crossing_the_Styx.jpg` |
+
+## myths / icarus
+
+
+### myths/icarus/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.1 | Copy after Giulio Romano's Fall of Icarus, After Giulio Romano, after 1536 | Daedalus and Icarus tumble past each other among torn wings and clouds, in brown ink | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/cma_Copy_after_Giulio_Romano_s_Fall_of_Icarus.jpg` |
+| 10 (A) | 5.9 | Daedalus Forming the Wings of Icarus out of Wax, Franz Xaver Wagenschön, 18th century | A workshop: the father melts wax over a brazier while the boy tries on a wing | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_Daedalus_Forming_the_Wings_of_Icarus_out_of_Wax.jpg` |
+| 10 (A) | 6.8 | The Fall of Icarus, Johann Caspar Hessius, 1692 | Round drawing on blue paper headed Medio Tutissimus: the middle way is safest | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_The_Fall_of_Icarus.jpg` |
+
+### myths/icarus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.2 | Daedalus and Icarus, from Game of Mythology, Etched by Stefano della Bella, 1644 | Icarus drops head first with ragged wings while his father looks back | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_Daedalus_and_Icarus_from_Game_of_Mythology.jpg` |
+| 10 (A) | 6.5 | Icarus, from The Four Disgracers, Hendrick Goltzius, 1588 | A huge man falls backwards towards the viewer inside a ring of Latin verse | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_Icarus_from_The_Four_Disgracers.jpg` |
+| 10 (A) | 7.8 | River Landscape with Daedalus and Icarus, Attributed to Simon Novellanus, ca. 1595 | A wide harbour with sailing boats; the fall is a tiny detail in the clouds | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_River_Landscape_with_Daedalus_and_Icarus.jpg` |
+| 9 (A) | 7.6 | Icarus and Daedalus, Giovanni David, 1775 | Daedalus ties on the wings under a ruined arch, with feathers and tools around them | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_Icarus_and_Daedalus.jpg` |
+| 9 (A) | 6.2 | The Fall of Icarus (political cartoon), John Doyle, November 29, 1834 | A man in a tailcoat falls head first from a sun with a face, shedding feathers | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/met_The_Fall_of_Icarus_political_cartoon.jpg` |
+| 8 (A) | 6.6 | The new Icarus, Honoré Daumier, 1850 | Winged men with broken feathers drop from a sun made of the words February 1848 | risk-awareness-and-resilience, innovation-and-curiosity, heritage-and-tradition | `myths/icarus/cma_The_new_Icarus.jpg` |
+
+## myths / odysseus
+
+
+### myths/odysseus/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.9 | Papyrus fragment with lines from Homer's Odyssey, Unidentified scribe, Ptolemaic Egypt, ca. 285–250 BCE | Torn strip of papyrus with small columns of Greek letters | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Papyrus_fragment_with_lines_from_Homer_s_Odyssey.jpg` |
+
+### myths/odysseus/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.5 | Siren-Shaped Perfume Flask, Unidentified maker, 600–480 BCE | Small clay flask: a bird's body with a calm woman's head | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/cma_Siren_Shaped_Perfume_Flask.jpg` |
+| 9 (A) | 4.5 | Black-Figure Band Skyphos: Sirens, Stags and Panthers, Attributed to Group of Rhodes 11941, c. 540 BCE | Black drinking cup with an orange band; a siren spreads her wings in the middle | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/cma_Black_Figure_Band_Skyphos_Sirens_Stags_and_Panthers.jpg` |
+
+### myths/odysseus/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.5 | Hermes Ordering Calypso to Release Odysseus, Gerard de Lairesse, c. 1670 | Crowded baroque scene: Hermes flies in from smoke and Calypso turns on her throne; Odysseus sits behind her | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/cma_Hermes_Ordering_Calypso_to_Release_Odysseus.jpg` |
+| 10 (A) | 4.7 | Telemachus and the Nymphs of Calypso, Angelica Kauffmann, 1782 | Nymphs offer garlands and fruit to the son of Odysseus on Calypso's shore | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Telemachus_and_the_Nymphs_of_Calypso.jpg` |
+
+### myths/odysseus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.6 | Circe Giving Drink to the Companions of Ulysses, Attributed to Antonio da Trento, after Parmigianino, 1540s | Oval print: Circe in blowing robes holds out a bowl, with beasts at her feet | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/cma_Circe_Giving_Drink_to_the_Companions_of_Ulysses.jpg` |
+| 10 (A) | 8.4 | Circe changing the companions of Ulysses into beasts, Giovanni Benedetto Castiglione (Il Grechetto), 1650–51 | Circe broods among ruins, books and empty armour, with animals looking on | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Circe_changing_the_companions_of_Ulysses_into_beasts.jpg` |
+| 10 (A) | 6.8 | Ulysses at the Table of Circe, After John Flaxman, 1805 | Outline drawing: he sits with his head in his hand and will not eat | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Ulysses_at_the_Table_of_Circe.jpg` |
+| 10 (A) | 8.5 | Ulysses driving a burning stake into Polyphemus' eye, Bartolomeo Crivellari, 1756 | The giant sleeps among bones while Odysseus climbs a rock with the stake | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Ulysses_driving_a_burning_stake_into_Polyphemus_eye.jpg` |
+| 9 (A) | 6.9 | Introduction of Ulysses to Nausica, Honoré Daumier, 1842 | A bedraggled, bearded Odysseus holds leaves around his waist and bows to laughing girls | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/cma_Introduction_of_Ulysses_to_Nausica.jpg` |
+| 9 (A) | 7.1 | Circe Changing Ulysses' Men into Swine, Antonio Tempesta, 1606 | A soldier takes the cup and already has a pig's head | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Circe_Changing_Ulysses_Men_into_Swine.jpg` |
+| 9 (A) | 7.3 | The blinded Polyphemus guarding his cavern, Bartolomeo Crivellari, 1756 | The blind giant sits over the cave mouth and men creep out under rams' fleeces | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_The_blinded_Polyphemus_guarding_his_cavern.jpg` |
+| 9 (A) | 8.3 | Ulysses escaping on a raft with the aid of Leucothea, Bartolomeo Crivellari, 1756 | Framed scene of a man flat on a raft while a sea goddess hands him a veil | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Ulysses_escaping_on_a_raft_with_the_aid_of_Leucothea.jpg` |
+| 9 (A) | 7.6 | Ulysses receiving the winds from Aeolus, Bartolomeo Crivellari, 1756 | A bearded king on a cloud, and a man bent under a great leather bag | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Ulysses_receiving_the_winds_from_Aeolus.jpg` |
+| 8 (A) | 7.0 | Polyphemus eating Ulysses' men, Antonio Tempesta, 1606 | The one-eyed giant sits on a rock beside his pipes and gnaws a bone | leadership-and-vision, resilience-and-endurance, heritage-and-tradition | `myths/odysseus/met_Polyphemus_eating_Ulysses_men.jpg` |
+
+## myths / oedipus
+
+
+### myths/oedipus/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.7 | Oedipus before the Temple of the Furies between his Daughters, Anton Raphael Mengs, ca. 1760–61 | Oval drawing: the blind king sits between two young women before a temple | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Oedipus_before_the_Temple_of_the_Furies_between_his_Daughter.jpg` |
+| 9 (A) | 6.7 | Antigone Gives Token Burial to the Body of Her Brother Polynices, Jules-Eugène Lenepveu, 1835–98 | A hooded woman kneels over a body and lets earth fall from her hand | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Antigone_Gives_Token_Burial_to_the_Body_of_Her_Brother_Polyn.jpg` |
+| 9 (A) | 6.2 | Oedipus at Colonus, Cursing his Son Polynices, Henry Fuseli, 1777 | Long arms reach across the page as the old man curses his kneeling son | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Oedipus_at_Colonus_Cursing_his_Son_Polynices.jpg` |
+
+### myths/oedipus/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.9 | Oedipus at Colonus, Fulchran Jean Harriet, 1798 | The blind old man in a red cloak holds his exhausted daughter beside a wall | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/cma_Oedipus_at_Colonus.jpg` |
+| 10 (A) | 4.0 | Oedipus and the Sphinx, Gustave Moreau, 1864 | The winged sphinx clings to the young man's chest and they stare at each other | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Oedipus_and_the_Sphinx.jpg` |
+
+### myths/oedipus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.8 | Oedipus and the Sphinx, after Ingres, Claude-Ferdinand Gaillard, 1867 | A man leans on his knee to answer the sphinx at the mouth of a cave | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Oedipus_and_the_Sphinx_after_Ingres.jpg` |
+
+### myths/oedipus/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.1 | Antigone Pouring a Libation over the Corpse of Her Brother Polynices, William Henry Rinehart, 1867–70; carved 1870 | White marble woman lifts a jug high above her head | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `myths/oedipus/met_Antigone_Pouring_a_Libation_over_the_Corpse_of_Her_Brother_P.jpg` |
+
+## myths / orestes
+
+
+### myths/orestes/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.4 | The Meeting of Orestes and Hermione, Anne-Louis Girodet de Roucy-Trioson, c. 1800 | Moonlit hall: Orestes steps towards a pale, still woman | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/cma_The_Meeting_of_Orestes_and_Hermione.jpg` |
+
+### myths/orestes/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.5 | Sarcophagus with the story of Orestes, Unidentified maker, Roman, c. 100–125 CE | Long marble chest: Orestes appears three times with a short sword, and three Furies rest at the left | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/cma_Sarcophagus_with_the_story_of_Orestes.jpg` |
+| 8 (A) | 5.7 | Fragmentary marble sarcophagus with scenes from the Oresteia, Unidentified maker, Roman, mid-2nd century CE | Broken relief completed with drawn outlines on the wall | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/met_Fragmentary_marble_sarcophagus_with_scenes_from_the_Oresteia.jpg` |
+
+### myths/orestes/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.1 | Orestes and the Furies, After designs by John Flaxman and others, book illustration, late 19th century | Two running women with snakes and a torch close in on Orestes, black, cream and orange | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/gutenberg_Orestes_and_the_Furies.jpg` |
+| 10 (A) | 6.0 | The Furies Departing, After designs by John Flaxman and others, book illustration, late 19th century | Athena sends a line of torch-bearing Furies away from the court | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/gutenberg_The_Furies_Departing.jpg` |
+| 9 (A) | 7.3 | Iphigenia recognises Orestes, Giovanni David, 1776 | A priestess embraces her brother beside a smoking altar while his friend covers his face | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/met_Iphigenia_recognises_Orestes.jpg` |
+| 9 (A) | 7.3 | Pluto and three Furies in the underworld, Pietro Santi Bartoli, ca. 1680 | A chariot charges out of a rock arch while snake-haired Furies raise their arms | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/met_Pluto_and_three_Furies_in_the_underworld.jpg` |
+| 8 (A) | 8.6 | Orestes and Pylades brought to Iphigenia for Sacrifice, Agostino Veneziano, 1514/1536 | Two bound men are led before a priestess at a small fire | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/cma_Orestes_and_Pylades_brought_to_Iphigenia_for_Sacrifice.jpg` |
+| 8 (A) | 7.1 | Orestes, suppliant to Apollo, After designs by John Flaxman and others, book illustration, late 19th century | Orestes in a wreath kneels at the feet of Apollo; sleeping figures lie at the left and a sword on the step | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/gutenberg_Orestes_suppliant_to_Apollo.jpg` |
+| 8 (A) | 8.2 | Pylades and Orestes, James Gillray, April 1, 1797 | Two politicians in tall hats, one stout and one thin, walk close together | integrity-and-ethics, dialogue-and-collaboration, heritage-and-tradition | `myths/orestes/met_Pylades_and_Orestes.jpg` |
+
+## myths / orpheus
+
+
+### myths/orpheus/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Orpheus and Eurydice (Jean-Honoré Fragonard), Jean-Honoré Fragonard, c. 1761 | Fast chalk sketch of a striding man among falling bodies | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_and_Eurydice_Jean_Honor_Fragonard.jpg` |
+| 9 (A) | 8.0 | Orpheus Charming the Nymphs, Dryads, and Animals, Charles Joseph Natoire, 1757 | Soft coloured drawing of a lyre player among nymphs and beasts by a stream | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_Charming_the_Nymphs_Dryads_and_Animals.jpg` |
+
+### myths/orpheus/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.3 | Orpheus, returning from Hades without Eurydice, Marie Alexandre Lucien Coudray, 1893–99, struck in the 20th century | Dark round relief of a young man's grieving face, with a lyre | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_returning_from_Hades_without_Eurydice.jpg` |
+| 9 (A) | 4.4 | Orpheus at the Entrance to the Underworld, medal for Loïe Fuller, Marie Alexandre Lucien Coudray, 1900 | Bronze medal with a young man's face, leaves in his hair and a hand on the lyre | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_at_the_Entrance_to_the_Underworld_medal_for_Lo_e_Ful.jpg` |
+| 9 (A) | 6.1 | Orpheus Playing to the Animals, Orpheus Master, early 16th century | Round bronze plaque: a man plays a fiddle in a tree full of birds | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_Playing_to_the_Animals.jpg` |
+
+### myths/orpheus/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.9 | Orpheus (Odilon Redon), Odilon Redon, c. 1903–10 | A dreaming head and a lyre lie at the foot of a violet mountain | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_Odilon_Redon.jpg` |
+| 8 (A) | 3.9 | Orpheus and Eurydice, in the style of Poussin, Style of Nicolas Poussin, third quarter 17th century | Dark green landscape with small bright figures and a smoking castle | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_and_Eurydice_in_the_style_of_Poussin.jpg` |
+
+### myths/orpheus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.5 | Orpheus and Eurydice (Marcantonio Raimondi), Marcantonio Raimondi, ca. 1500–1506 | He plays a fiddle and she follows with one hand on his arm | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_and_Eurydice_Marcantonio_Raimondi.jpg` |
+| 9 (A) | 9.2 | Orpheus Charming the Animals (Marcantonio Raimondi), Marcantonio Raimondi, c. 1505 | A long-haired man in a robe plays a fiddle to a bear and a dog | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_Charming_the_Animals_Marcantonio_Raimondi.jpg` |
+| 9 (A) | 8.8 | Orpheus Charming the Animals (Nicolaes de Bruyn), Nicolaes de Bruyn, 1594 | Harp player in a ring of deer, lion, horse and boar on a black ground | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_Charming_the_Animals_Nicolaes_de_Bruyn.jpg` |
+| 9 (A) | 7.1 | The Death of Orpheus, Antonio Tempesta, 1606 | Women run at him with raised sticks while he lifts one hand | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_The_Death_of_Orpheus.jpg` |
+
+### myths/orpheus/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.5 | Orpheus (Albert-Ernest Carrier-Belleuse), Albert-Ernest Carrier-Belleuse, early 1860s | Bronze of a seated man lost in thought, his arm around his lyre | creativity-and-arts, heritage-and-tradition | `myths/orpheus/cma_Orpheus_Albert_Ernest_Carrier_Belleuse.jpg` |
+| 10 (A) | 6.3 | Orpheus and Eurydice (Auguste Rodin), Auguste Rodin, modeled ca. 1887, carved 1893 | Two marble figures step out of a rough block; he covers his eyes | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_and_Eurydice_Auguste_Rodin.jpg` |
+| 8 (A) | 5.5 | Orpheus (Cristoforo Stati), Cristoforo Stati (Cristofano da Bracciano), 1600–1601 | White marble youth playing a fiddle and looking up | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_Cristoforo_Stati.jpg` |
+
+### myths/orpheus/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.4 | Orpheus charming the animals (embroidery), Unidentified maker, early 17th century | Bright stitched meadow full of beasts, with a small musician in blue | creativity-and-arts, heritage-and-tradition | `myths/orpheus/met_Orpheus_charming_the_animals_embroidery.jpg` |
+
+## myths / penelope
+
+
+### myths/penelope/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | Study for Penelope, Anicet Charles Gabriel Lemonnier, c. 1806 | Chalk study of a woman in a high-waisted dress with one arm over her brow | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/cma_Study_for_Penelope.jpg` |
+
+### myths/penelope/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.0 | Black-figure lekythos: women making woollen cloth, Attributed to the Amasis Painter, ca. 550–530 BCE | Oil flask with two women working at an upright loom, others spinning and folding | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Black_figure_lekythos_women_making_woollen_cloth.jpg` |
+| 10 (A) | 5.0 | Terracotta plaque: the return of Odysseus, Unidentified maker, Greek, Melian, ca. 460–450 BCE | Clay relief: a tired woman sits with her head in her hand while a bearded man takes her arm | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Terracotta_plaque_the_return_of_Odysseus.jpg` |
+
+### myths/penelope/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.0 | Penelope, Charles-François Marchal, ca. 1868 | A woman in a grey-blue dress of the 1860s stands at her needlework | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Penelope.jpg` |
+
+### myths/penelope/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.3 | Leuckart Certificate (Penelope), Max Klinger, undated | She leans back at her loom, beside a wide green cloth with figures | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Leuckart_Certificate_Penelope.jpg` |
+| 10 (A) | 5.3 | Penelope and Odysseus, Ugo da Carpi, ca. 1520–27 | Blue-toned woodcut: she sits and looks up, he stands in a traveller's hat | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Penelope_and_Odysseus.jpg` |
+| 9 (A) | 8.2 | Modern Penelope: one gun after another, Honoré Daumier, August 6, 1868 | A hooded woman labelled Europe sits among piles of rifles | resilience-and-endurance, craftsmanship-and-quality, heritage-and-tradition | `myths/penelope/met_Modern_Penelope_one_gun_after_another.jpg` |
+
+## myths / prometheus
+
+
+### myths/prometheus/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.2 | Study for a Prometheus Bound, Salvator Rosa, 1615–73 | Pen sketch of a man twisting with one arm flung up, on stained paper | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_Study_for_a_Prometheus_Bound.jpg` |
+| 8 (A) | 6.8 | The Release of Prometheus, Max Klinger, late 19th–early 20th century | Long pen drawing of two small scenes: the bird at the cliff, and two people sitting on a hill | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_The_Release_of_Prometheus.jpg` |
+
+### myths/prometheus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.7 | France, Prometheus and the Vulture, Honoré Daumier, February 13, 1871 | A woman lies bound to a cliff while a black vulture lands on her; a cartoon about France in 1871 | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_France_Prometheus_and_the_Vulture.jpg` |
+| 10 (A) | 7.0 | Minerva helping Prometheus to climb to the heavens, Bartolomeo Crivellari, 1756 | Prometheus holds a torch to the blazing sun while Minerva carries him up through the clouds | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_Minerva_helping_Prometheus_to_climb_to_the_heavens.jpg` |
+| 9 (A) | 8.3 | Prometheus, Sebastiano de' Valentinis, 1558 | A bearded man strides past rocks with the eagle at his side | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_Prometheus.jpg` |
+| 9 (A) | 4.0 | Prometheus chained to a rock, looking up at an eagle, Francesco Bartolozzi, 1795 | Red chalk-style print: the Titan lies back along a rock under spread wings | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_Prometheus_chained_to_a_rock_looking_up_at_an_eagle.jpg` |
+| 8 (A) | 6.3 | Prometheus (Pierre Roche), Pierre Roche, c. early 1900s | Pale embossed-looking print of a figure stretched on a cliff above reeds and water | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/cma_Prometheus_Pierre_Roche.jpg` |
+| 8 (A) | 7.9 | Torture of Prometheus set within a cornice, Cherubino Alberti (Zaccaria Mattia), 1580 | Triangular painted vault with the bound Titan and the eagle | innovation-and-curiosity, leadership-and-vision, heritage-and-tradition | `myths/prometheus/met_Torture_of_Prometheus_set_within_a_cornice.jpg` |
+
+## myths / ship-of-theseus
+
+
+### myths/ship-of-theseus/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.5 | Black-Figure Dinos: Warships and Heroic Scenes, Circle of Antimenes Painter, c. 520–515 BCE | Big black mixing bowl; long ships with oars and sails run around the inside of the rim | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/cma_Black_Figure_Dinos_Warships_and_Heroic_Scenes.jpg` |
+| 9 (A) | 7.5 | Black-Figure Hydria: Chariot, with Theseus and the Minotaur on the Shoulder, Attributed to Antimenes Painter, c. 520 BCE | Orange and black water jar with a four-horse chariot seen from the front | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/cma_Black_Figure_Hydria_Chariot_with_Theseus_and_the_Minotaur_on.jpg` |
+| 9 (A) | 7.6 | Marble sarcophagus with the myth of Theseus and Ariadne, Unidentified maker, Roman, ca. 130–150 CE | Long marble chest with cupids carrying garlands and small scenes above them | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Marble_sarcophagus_with_the_myth_of_Theseus_and_Ariadne.jpg` |
+
+### myths/ship-of-theseus/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Ariadne, George Frederic Watts, 1894 | A red-haired woman in orange sits on a rock and stares out to sea | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Ariadne.jpg` |
+| 8 (A) | 3.9 | Bacchus and Ariadne, Giovanni Antonio Pellegrini, 1720s | A young god in red bends towards a woman who points out to sea | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Bacchus_and_Ariadne.jpg` |
+
+### myths/ship-of-theseus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.6 | Theseus and Ariadne, from Game of Mythology, Etched by Stefano della Bella, 1644 | Ariadne sits on a rock and waves after a ship that is already far out | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Theseus_and_Ariadne_from_Game_of_Mythology.jpg` |
+| 9 (A) | 7.3 | The Abandonment of Ariadne, Honoré Daumier, 1842 | Ariadne sits on the beach with untidy hair while a tiny ship sails away | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/cma_The_Abandonment_of_Ariadne.jpg` |
+| 8 (A) | 9.2 | Theseus and the Minotaur, from Ovid's Metamorphoses, Antonio Tempesta, Published after 1606 | A soldier with a shield meets a bull-bodied man swinging a club | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Theseus_and_the_Minotaur_from_Ovid_s_Metamorphoses.jpg` |
+
+### myths/ship-of-theseus/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.3 | Theseus Slaying the Minotaur, Antoine-Louis Barye, modeled ca. 1857 | Dark bronze: the hero braces against the bull-headed man and raises a short sword | transformation-and-change, craftsmanship-and-quality, heritage-and-tradition | `myths/ship-of-theseus/met_Theseus_Slaying_the_Minotaur.jpg` |
+
+## myths / tantalus
+
+
+### myths/tantalus/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.7 | Tantalus, Giulio Sanuto, ca. 1557–70 | Tantalus lies on the bank under a heavy fruit tree and stretches one arm up to it | risk-awareness-and-resilience, heritage-and-tradition | `myths/tantalus/met_Tantalus.jpg` |
+| 10 (A) | 7.2 | Tantalus, from The Four Disgracers, Hendrick Goltzius, 1588 | A huge man tumbles head first through smoke, inside a ring of Latin verse | risk-awareness-and-resilience, heritage-and-tradition | `myths/tantalus/met_Tantalus_from_The_Four_Disgracers.jpg` |
+| 9 (A) | 7.5 | Tantalus speaking to Diana, from Loves, Rages and Jealousies of Juno, Giulio Bonasone, 1531–76 | Tantalus sits in the water under a fruit tree and speaks to a goddess, in a wide ornamental frame | risk-awareness-and-resilience, heritage-and-tradition | `myths/tantalus/met_Tantalus_speaking_to_Diana_from_Loves_Rages_and_Jealousies_o.jpg` |
+| 8 (A) | 7.6 | The torments of Tantalus, water included, Honoré Daumier, November 23, 1870 | A soldier with a pack bends over his rifle in heavy rain | risk-awareness-and-resilience, heritage-and-tradition | `myths/tantalus/met_The_torments_of_Tantalus_water_included.jpg` |
+
+## myths / trojan-horse
+
+
+### myths/trojan-horse/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.8 | Plaque Depicting the Trojan Horse from the Aeneid, Master of the Aeneid Series, c. 1530–40 | Deep blue enamel with a gleaming white horse in a crowd before the walls | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/cma_Plaque_Depicting_the_Trojan_Horse_from_the_Aeneid.jpg` |
+| 10 (A) | 4.8 | Dish depicting the Trojan Horse, Unidentified maker, Italian, mid-16th century | Round painted dish: a white horse in blue cloth among soldiers before a town of towers | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_Dish_depicting_the_Trojan_Horse.jpg` |
+| 9 (A) | 6.5 | Laocoon and the Trojan Horse, Simon Francis Ravenet, the elder, ca. 1753–56 | Small bright enamel: a priest in blue points at the pale horse | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_Laocoon_and_the_Trojan_Horse.jpg` |
+| 9 (A) | 6.9 | The Fall of Troy (Aeneid, Book II), Master of the Aeneid, ca. 1530–35 | Enamel in blue, brown and white: burning towers, a crowded boat and a goddess on the shore | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_The_Fall_of_Troy_Aeneid_Book_II.jpg` |
+| 8 (A) | 8.1 | Marble relief fragment with scenes from the Trojan War, Unidentified maker, Roman, 1st half of 1st century CE | Small stone tablet carved with rows of tiny battle scenes and city walls | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_Marble_relief_fragment_with_scenes_from_the_Trojan_War.jpg` |
+
+### myths/trojan-horse/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.3 | The Trojans Bring the Wooden Horse into Their City, Jean Mignon, 1535–55 | An enormous horse fills the left side while a crowd drags it on ropes to the gate | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_The_Trojans_Bring_the_Wooden_Horse_into_Their_City.jpg` |
+| 9 (A) | 8.8 | Laocoön and his sons being attacked by serpents, Marco Dente, ca. 1515–27 | The ancient statue group shown on a plinth before a ruined wall | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_Laoco_n_and_his_sons_being_attacked_by_serpents.jpg` |
+| 9 (A) | 9.4 | The Fall of Troy and Escape of Aeneas, Giorgio Ghisi, mid-1540's | Night battle on ladders and stairs, bodies and horses everywhere | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_The_Fall_of_Troy_and_Escape_of_Aeneas.jpg` |
+| 9 (A) | 8.9 | The Trojans pulling the wooden horse into the city, Giulio Bonasone, 1545 | A struggling crowd of men and riders, the horse on the hill behind | risk-awareness-and-resilience, leadership-and-vision, heritage-and-tradition | `myths/trojan-horse/met_The_Trojans_pulling_the_wooden_horse_into_the_city.jpg` |
 
 ## people / mathematicians
 
