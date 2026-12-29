@@ -2,6 +2,7 @@
 // Batch-renders library assets through filter presets, writing an attribution file next to every output.
 //
 //   node filters/cli/render.mjs --list
+//   node filters/cli/render.mjs --list-filters modern
 //   node filters/cli/render.mjs assets/greek/08_roman_greece --preset heritage-parchment --out out/
 //   node filters/cli/render.mjs --where login_screen_fit=primary --recommend --login 1920x1080 --out out/login
 //   node filters/cli/render.mjs some.jpg --preset innovation-glitch --frames 48 --out out/glitch
@@ -11,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyPreset, listPresets, recommend } from '../presets.js';
-import { applyFilter } from '../index.js';
+import { applyFilter, listFilters, groups } from '../index.js';
 import { limitSize, loginLayout } from '../layout.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.resolve(here, '..', '..');
@@ -41,11 +42,19 @@ if (flags.help || flags.h) {
   --max N           limit the long side in pixels (default 1600)
   --format jpg|png  output format (default png)   --quality N  jpeg quality (default 90)
   --limit N         process at most N images      --out <dir>  output folder (default out/filtered)
-  --list            list presets`);
+  --list            list presets
+  --list-filters [group]  list single filters by movement, optionally one group (${Object.keys(groups).join(', ')})`);
   process.exit(0);
 }
 if (flags.list) {
   for (const p of listPresets()) console.log(`${p.id.padEnd(22)} ${p.animated ? '[animated] ' : ''}${p.tags.length ? '[' + p.tags.join(',') + '] ' : ''}${p.description}`);
+  process.exit(0);
+}
+
+if (flags['list-filters']) {
+  const g = flags['list-filters'];
+  if (g !== true && !groups[g]) { console.error(`Unknown group "${g}". Use ${Object.keys(groups).join(', ')}`); process.exit(1); }
+  for (const [id, label] of Object.entries(groups)) if (g === true || g === id) { console.log(`\n${label} [${id}]`); for (const f of listFilters({ group: id, sort: 'year' })) console.log(`  ${f.name.padEnd(22)} ${f.movement}${f.period ? `, ${f.period}` : ''}`); }
   process.exit(0);
 }
 

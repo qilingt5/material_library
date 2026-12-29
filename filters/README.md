@@ -1,6 +1,8 @@
 # filters — image toolkit for the asset library
 
-Filters, layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
+100 filters from cave painting to pixel sorting, plus layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
+
+**[See every filter in the gallery](GALLERY.md).**
 
 Dependency-free ES modules (no build step, no packages). They run in the browser (canvas) and in Node 18+.
 Each filter takes an image and returns a **new** image; the input is never modified. Output is deterministic
@@ -13,14 +15,15 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 
 | Area | Files | What it gives you |
 |---|---|---|
-| **Looks** (image → image) | 28 filter modules, `index.js` registry | sketch, black-and-white, cyberpunk, parchment, halftone, glitch, oil paint, watercolour, engraving, mosaic, stained glass, low-poly, blueprint, Greek vase painting, gold/bronze/marble, and more (table below) |
+| **Looks** (image → image) | 100 filters: 28 core modules here, 72 art-movement modules in `movements/`, `index.js` registry | 92 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
+| **Catalog** | `catalog.js` | group, movement, period and approximate year of every filter, for pickers and timelines |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
 | **Presets** | `presets.js` | 25 named recipes tied to the catalog's culture values, plus `recommend()` per asset |
 | **Speed** | `gpu.js`, `worker.js`, `workerClient.js` | WebGL2 renderer for real-time frames; worker pool for the heavy CPU looks |
 | **Batch** | `cli/render.mjs` | render assets by folder or catalog query, with an attribution file next to every output |
 
-## Filters
+## Core filters
 
 | Module | Name | Look | Main options (defaults) |
 |---|---|---|---|
@@ -61,6 +64,168 @@ All options are optional; every filter also accepts `seed` where it uses randomn
 `autoTone()` (2nd–98th percentile stretch plus a mild gamma lift) first. Dark museum photos and paintings therefore
 come out readable. Turn it off with `autoTone: false` (`autoLevels: false` for halftone). `autoTone` is exported from
 `utils.js` if you want to apply it before the tone-preserving filters (`sepia`, `duotone`, `blackWhite`).
+
+## Art-movement filters
+
+These 72 filters live in `movements/`, one module each, and work exactly like the core ones: `applyFilter('cubism', img, { facets: 200 })`.
+They share the drawing and painting tools in `artkit.js` (strokes, contours, flow fields, flat shapes, patterns, relief lighting).
+
+- **Any source works.** They set their own tonal range, so dark museum photos and black-and-white sources do not need preparing. Transparent areas are placed on white and the result is always opaque.
+- **Sizes follow the picture.** Stroke, tile and line widths scale with the short side, so a preview and a large render look alike. Below about 400 px fine patterns start to merge.
+- **Backdrops.** Looks that replace the setting (gold ground, sunburst, bare wall, desert) find a plain or softly blurred backdrop by themselves. On busy scenes without one they keep the whole picture.
+- **Amounts are strengths.** 0 switches a feature off and higher values exaggerate it. Unknown modes and materials throw an error that lists the valid ones.
+- **They are interpretations.** Each look is inspired by a movement or technique and does not copy particular works. Motifs from living traditions (kente, batik, Andean weaving, girih and others) are simplified and carry none of their specific meanings, so describe results as "inspired by".
+
+### Ancient and prehistoric
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `cavePainting` | Palaeolithic cave painting, c. 36,000 to 10,000 BCE | Ochre and manganese pigment blown and rubbed onto an uneven limestone wall, with smudged charcoal contours. The wall stays bare around the subject. | `pigment` 1, `contour` 1, `relief` 1, `spray` 0.6 |
+| `cuneiform` | Mesopotamian clay tablets, c. 3200 BCE to 100 CE | The picture written in rows of wedge marks pressed into damp clay. Darker areas get bigger, deeper wedges; wedges turn with the form. | `rows` 54, `depth` 1, `rules` true, `clay` '#b98d62' |
+| `egyptianRelief` | Egyptian painted relief, c. 2600 to 30 BCE | Flat zones of Egyptian blue, malachite, ochre and gypsum white cut into sandstone with sunk contours, framed by the coloured block border of temple walls. Paint is worn. | `wear` 0.45, `relief` 1, `simplify` 1, `border` true |
+| `basRelief` | Assyrian and Achaemenid low relief, 9th to 5th century BCE | Form becomes real depth under raking light. material: limestone, alabaster, basalt, or board-marked concrete for a Brutalist wall. | `material` 'limestone', `depth` 1, `angle` 225, `chips` 0.5 |
+| `fresco` | Wall painting in fresco, Bronze Age to Renaissance | Earth and mineral pigments soaked into the wall, chalky highlights, hairline cracks and patches where the painted layer has fallen away. | `fade` 0.4, `damage` 0.4, `cracks` 0.6, `relief` 1, `plaster` '#e6dac2' |
+
+Also in this group, from the table above: `vasepainting`, `material`, `mosaic`.
+
+### Medieval
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `byzantineIcon` | Byzantine icon painting, 6th to 15th century | Burnished gold-leaf ground with a tooled halo around the subject, egg-tempera modelling built from dark olive up to light, fine dark contours, and gold striations (chrysography) on the highlights. | `halo` true, `striations` 0.6, `craquelure` 0.4, `frame` true |
+| `celticInterlace` | Insular illumination, 7th to 9th century | The picture woven from over-and-under knotwork ribbons. Ribbon width and colour follow the image; broken crossings turn the plait into knots. | `cells` 34, `knots` 0.3, `ribbon` 1, `ground` '#1c1512' |
+| `embroidery` | Romanesque embroidery, 11th century | Each shape filled with laid threads in its own direction, tied down by couching stitches, and edged with a dark stem stitch. The backdrop stays as bare linen. | `thread` 1, `simplify` 1, `couching` true, `bareLinen` true |
+| `illuminatedManuscript` | Gothic illumination, 12th to 15th century | Lapis, vermilion and malachite body colour with pen outlines and white heightening on vellum, inside a gilded bar frame and a margin of scrolling vine. | `border` 0.115, `outline` 1, `gold` true |
+| `tapestry` | Woven tapestry, 14th to 18th century | A limited range of plant-dyed yarns on visible warp ribs, with toothed hatching (hachures) where one colour passes into the next. | `ribs` 170, `hachure` 1, `fade` 0.2 |
+
+Also in this group, from the table above: `parchment`, `stainedglass`.
+
+### World traditions
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `andeanTextile` | Andean tapestry weave, c. 500 BCE to 1532 CE | The picture resolved into stepped blocks of cochineal red, ochre, indigo and natural camelid fibre, every colour change outlined in dark yarn, between bands of stepped-fret motifs. | `columns` 74, `outline` 1, `bands` true |
+| `inkWash` | East Asian ink painting, from the Tang dynasty | Graded ink washes that bleed into absorbent paper, dry-brush streaks in the darks, few decisive contours, open paper instead of a background, and a red seal. | `bleed` 1, `dry` 0.6, `contour` 1, `emptiness` 0.85, `tint` 0, `seal` true |
+| `makie` | Japanese maki-e lacquer, from the Heian period | Gold and silver powder sprinkled onto deep black urushi, denser where the picture is lighter, with raised gold lines and mother-of-pearl (raden) inlay in the brightest passages. | `density` 1, `inlay` 0.35, `lines` 1, `gloss` 1, `lacquer` '#0d0908' |
+| `girih` | Islamic geometric tilework, 11th to 17th century | Eight-pointed stars and crosses in turquoise, cobalt, saffron and white glaze, locked together by pale strapwork. Each star has its own inner rosette. | `tiles` 19, `strap` 1, `gloss` 0.6, `strapColor` '#f3ead2' |
+| `papercut` | Folk papercut, China and Poland, from about the 6th century | The subject cut from one sheet of coloured paper, with sawtooth edges and crescent, dot and leaf openings snipped into the solid areas, lifted slightly off a pale mount. | `paper` '#c3202a', `mount` '#f6efe0', `openings` 1, `teeth` 1, `frame` true, `shadow` 1 |
+| `persianMiniature` | Persian and Mughal miniature, 14th to 17th century | Jewel-bright opaque colour without cast shadows, hair-fine contours, a gold or lilac ground strewn with flowering plants, ruled coloured borders and a gold-flecked margin. | `ground` 'gold', `margin` 0.1, `flowers` 1, `outline` 1 |
+| `kintsugi` | Japanese kintsugi repair, from about the 15th century | The picture fired into glazed ceramic, broken into shards that no longer line up perfectly, and mended with raised seams of gold lacquer. glaze: celadon, white, tenmoku, cobalt, or none to keep the colours. | `shards` 14, `shift` 1, `seam` 1, `glaze` 'celadon', `keepColour` 0.35, `crazing` 0.5 |
+| `azulejo` | Tin-glazed tile and blue-and-white ware, 16th to 18th century | Cobalt brushed in watery layers over white glaze, set tile by tile with small shade differences and an ornamental border. mode "porcelain" drops the tile grid for a Ming-style glazed vessel surface. | `mode` 'tiles', `tiles` 9, `border` true, `warmth` 0, `cobalt` '#1d3f94' |
+| `kente` | Inspired by Asante and Ewe strip weaving, from about the 17th century | Narrow strips sewn edge to edge, alternating blocks of stepped, chequered, zigzag and barred weave in gold, green, crimson, blue and black silk. The motifs themselves dither the picture. | `strips` 9, `picks` 20, `mix` 1 |
+| `batik` | Javanese wax-resist batik, documented from the 17th century | Indigo and soga-brown dye baths on cream cotton, outlines drawn in wax (left pale), rows of wax dots, kawung and parang filling motifs, and fine dye veins where the wax cracked. | `motif` 1, `crackle` 0.6, `outline` 1, `dyes` list of colours |
+| `ukiyoe` | Ukiyo-e woodblock print, 17th to 19th century | Flat Prussian blue, indigo, ochre, rose and grey-green blocks, a dark key-block outline, bokashi shading wiped across the top, and wood grain printing through. | `outline` 1, `bokashi` 0.85, `grain` 0.5, `registration` 0.4, `simplify` 1 |
+
+### Renaissance to Rococo
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `silverpoint` | Renaissance silverpoint drawing, 15th to 16th century | Fine even hatching for the shadows, white heightening for the lights, and the toned ground left to do the middle values. ground: blue, rose, buff, green or a colour. | `ground` 'blue', `hatch` 1, `heightening` 1, `contour` 1 |
+| `sfumato` | High Renaissance sfumato, c. 1480 to 1520 | Edges melt into smoke, umber shadows flow together, light falls softly on the subject, distance turns blue-green, all under aged amber varnish with fine craquelure. | `smoke` 1, `varnish` 0.6, `distance` 0.6, `craquelure` 0.5 |
+| `woodcut` | Northern Renaissance woodcut, c. 1490 to 1550 | Black relief lines that swell and taper as they wrap around form, open whites, solid blacks and a firm outline. tones: 1 adds the coloured block of a chiaroscuro woodcut, with highlights cut out of it. | `spacing` 1, `tones` 0, `block` '#b99a5e', `outline` 1, `contrast` 1.15, `ink` '#1a1613', `paper` '#efe4cb' |
+| `mannerism` | Mannerism, c. 1520 to 1610 | Figures drawn out upwards and twisted into a serpentine line, cold acid colours, flickering flame-like strokes and storm-dark surroundings. | `stretch` 1, `twist` 1, `acid` 0.7, `flicker` 1 |
+| `tenebrism` | Baroque tenebrism, c. 1600 to 1650 | One hard shaft of warm light on the subject, everything else swallowed by brown-black shadow. | `angle` 215, `reach` 1, `darkness` 1, `warmth` 0.7, `texture` 0.5 |
+| `etching` | Painterly etching, 17th to 19th century | Thousands of free needle strokes building up shadow in crossing layers, a film of plate tone, and the bevelled plate mark pressed into the sheet. aquatint > 0 adds Goya-like grained tone. | `density` 1, `freedom` 1, `plateTone` 0.5, `aquatint` 0, `plateMark` true, `ink` '#231a14', `paper` '#ece0c6' |
+| `pastel` | Pastel painting, 18th to 19th century | Chalk dragged over the tooth of tinted paper in hatched, broken strokes, with powdery lights, rubbed-in darks and the sheet showing through. | `sheet` '#8d8478', `pressure` 1, `strokes` 1, `brightness` 1 |
+
+Also in this group, from the table above: `engraving`, `oilpaint`, `sketch`.
+
+### Nineteenth century
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `romanticism` | Romanticism, c. 1800 to 1850 | Light bursts from the brightest part of the scene and turns the air into a golden vortex; forms dissolve into mist, spray and violet-brown shadow. | `vortex` 1, `glow` 1, `mist` 0.6, `scumble` 1 |
+| `artsAndCrafts` | Arts and Crafts, c. 1860 to 1910 | Scrolling acanthus, stems and blooms fill the backdrop and creep into the shadows, printed in indigo, madder, weld and sage with a drawn outline. | `pattern` 1, `scale` 1, `spread` 0.6, `outline` 1 |
+| `impressionism` | Impressionism, c. 1867 to 1886 | Short, separate dabs of clean colour laid side by side, sunlit and high in key, with shadows in blue and violet instead of black and the primed canvas glinting between strokes. | `stroke` 1, `broken` 1, `light` 1, `relief` 1 |
+| `pointillism` | Neo-Impressionism, c. 1884 to 1910 | Small dots of pure pigment on white ground that mix in the eye. Each dot is one of a fixed set of unmixed colours, and complementary dots are scattered through to make the surface vibrate. | `dot` 1, `layers` 3, `complement` 0.12, `vivid` 1 |
+| `postImpressionism` | Post-Impressionism, c. 1886 to 1905 | Long ropes of thick paint that follow every form and coil through empty skies, heightened yellow against blue, dark drawn contours and raking light on the impasto. | `stroke` 1, `swirl` 1, `colour` 1, `impasto` 1, `contour` 0.8 |
+| `artNouveau` | Art Nouveau, c. 1890 to 1910 | Muted lithographic flats, fine inner lines inside one heavy whiplash outline, a mosaic halo disc behind the subject and an arched ornamental frame. | `outline` 1, `halo` true, `frame` true, `simplify` 1, `gold` 0.6 |
+| `viennaSecession` | Vienna Secession, 1897 to c. 1914 | The setting and dark clothing turn into gold and silver leaf packed with spirals, eyes, triangles, chequers and mosaic discs, while the lit parts of the subject stay softly painted. | `ornament` 1, `gold` 1, `scale` 1 |
+
+Also in this group, from the table above: `watercolor`.
+
+### Photography and print
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `daguerreotype` | Daguerreotype, 1839 to c. 1860 | A cool image on polished silver with soft mirror sheen, blue solarised highlights, wipe scratches, rainbow tarnish creeping in from the edges and an oval brass mat. | `tarnish` 0.7, `scratches` 0.6, `mat` true, `sheen` 1 |
+| `cyanotype` | Cyanotype, from 1842 | A continuous-tone Prussian-blue print on brushed-on emulsion, with ragged coating edges and watercolour-paper texture. photogram: true inverts it to a white shadow on blue. | `photogram` false, `brushEdge` true, `contrast` 1.1, `texture` 1 |
+| `autochrome` | Autochrome colour plate, 1907 to the 1930s | A mosaic of orange, green and violet starch grains lit from behind, soft focus, deep glowing colour and a darkened plate edge. | `grain` 1, `softness` 1, `saturation` 1.15, `plate` true |
+| `solarization` | Surrealist darkroom solarisation, from 1929 | The print is re-exposed during development, so light tones fold back into dark, a pale Mackie line runs along every contour and the surface turns metallic. | `fold` 0.62, `line` 1, `depth` 0.8, `toning` 'silver', `grain` 0.4 |
+| `aerochrome` | False-colour infrared film, from the 1940s | Living green turns crimson and candy pink, skies go deep teal, reds shift to yellow-green. Black-and-white sources get the palette by tone. | `strength` 1, `hue` 0.94, `glow` 0.5, `grain` 0.35 |
+
+Also in this group, from the table above: `blueprint`, `sepia`, `halftone`, `blackWhite`, `duotone`.
+
+### Modernism, 1900 to 1945
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `fauvism` | Fauvism, c. 1905 to 1908 | Colour cut loose from nature. Greens and blues for shadow, orange, rose and lemon for light, slapped on in broad patches with bare canvas showing and blue or red drawing on top. | `wildness` 1, `stroke` 1, `contour` 1, `bare` 0.5 |
+| `expressionism` | Expressionism, c. 1893 to 1930 | The scene sways in long waves, colours turn feverish (blood orange, sulphur, bottle green, midnight blue) and thick dark contours tremble around everything. | `sway` 1, `fever` 1, `contour` 1, `stroke` 1 |
+| `cubism` | Cubism, c. 1907 to 1920 | The picture shattered into tilted planes, each showing the subject from a slightly shifted viewpoint, shaded from one edge, in umber, ochre and grey. palette "synthetic" keeps strong colour. | `facets` 130, `shift` 1, `palette` 'analytic', `edges` 1, `shading` 1 |
+| `futurism` | Futurism, 1909 to c. 1920 | The subject repeats along its path of motion with trailing outlines, while straight lines of force slice the air into bright divided wedges. angle sets the direction of travel. | `angle` 8, `speed` 1, `echoes` 6, `force` 1, `colour` 1 |
+| `linocut` | Linocut, from the 1900s | Two or three bold inks overprinted from one block, angular gouge marks fanning through the half-tones and stray ridges left standing in the cleared areas. | `inks` list of colours, `paper` '#f3ead6', `gouge` 1, `chatter` 0.6, `registration` 0.5 |
+| `orphism` | Orphism, c. 1912 to 1914 | Overlapping colour discs, their rings broken into quarter arcs of contrasting spectrum hues that carry the light and dark of the picture. | `discs` 9, `rings` 1, `legibility` 0.55, `vivid` 1 |
+| `suprematism` | Suprematism, 1915 to c. 1925 | The image reduced to a limited number of floating bars, tilted squares, discs and wedges on white, in black, red, yellow, blue and a few greys, all leaning along two shared diagonals. | `shapes` 130, `tilt` -24, `ground` 'auto' |
+| `dada` | Dada, 1916 to c. 1924 | The picture cut up with scissors, pieces turned, enlarged and pasted back slightly wrong as press photographs, over newsprint, coloured paper and loose letters. Every seed gives a new collage. | `pieces` 15, `chaos` 1, `letters` 1, `colour` 0.35, `word` 'DADA' |
+| `deStijl` | De Stijl, 1917 to 1931 | The picture divided by black horizontals and verticals where its content changes most, and filled with red, yellow, blue, white, grey and black. Set diagonal: true for van Doesburg's tilted Elementarism. | `cells` 150, `line` 1, `diagonal` false, `white` 0.3 |
+| `bauhaus` | Bauhaus, 1919 to 1933 | The picture rebuilt on a strict grid from circles, quarter-circles, half-squares and triangles, choosing for each cell the shape and two colours that fit best. | `cells` 24, `gap` 0, `colours` list of colours |
+| `constructivism` | Constructivism, c. 1915 to 1935 | A hard black line-screen photograph on raw stock, driven by a red disc, diagonal beams and bars behind and across the subject. | `red` '#c9281c', `ink` '#17130f', `paper` '#ecdfc3', `second` '#8f8a7c', `angle` -32, `geometry` true, `screen` 1 |
+| `surrealism` | Surrealism, from 1924 | The subject softens and drips like warm wax onto an endless plain under a glassy gradient sky, throwing a long evening shadow. | `melt` 1, `dream` 1, `shadow` 1, `horizon` 0.66 |
+| `artDeco` | Art Deco, c. 1920 to 1940 | The subject simplified into airbrushed metallic planes, each shaded from dark to light, before a stepped sunburst, inside fine gold double rules with fanned corners. | `planes` 6, `rays` 26, `frame` true, `scheme` 'midnight', `gold` 1 |
+
+### Post-war, 1945 to 1975
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `actionPainting` | Abstract Expressionism: action painting, c. 1947 to 1956 | Thin enamel flung over raw canvas in looping skeins, pools and splashes. Black, cream, silver and a few source colours build up exactly where the picture needs them. | `density` 1, `splatter` 1, `colour` 1, `canvas` '#c9b48c' |
+| `paletteKnife` | Tachisme and heavy impasto, c. 1945 to 1960 | Thick slabs of paint pressed on with a blade, flat and smeared in the middle with sharp ridges where the knife lifted, larger in calm areas and small around detail. | `size` 1, `thickness` 1, `colour` 1.35, `mix` 0.6 |
+| `gouacheCutout` | Matisse's cut-outs, c. 1943 to 1954 | Scissors-smooth shapes in hand-painted paper, pinned over bright blocks of colour, with visible brush marks, thin paper shadows and drifting seaweed leaves around the subject. | `smooth` 1, `leaves` 1, `colours` list of colours |
+| `colorField` | Colour field painting, c. 1949 to 1970 | The picture distilled into a few hovering, feather-edged blocks of its own colour, glazed in thin breathing layers. trace leaves a faint memory of the source. | `blocks` 3, `glow` 1, `saturation` 1.35, `trace` 0.16 |
+| `popArt` | Pop Art, c. 1955 to 1970 | The picture repeated in a grid, each panel in its own acid colourway of flat, slightly misregistered fields under a grainy black photographic screen. panels sets the grid, e.g. 1, 2 or 3. | `panels` 2, `register` 1, `screen` 1 |
+| `artBrut` | Art Brut, from 1945 | The image dissolves into an endless jigsaw of wobbling cells outlined in black, left white, filled solid or scribbled with red and blue ballpoint hatching. | `cell` 1, `line` 1, `colours` list of colours |
+| `opArt` | Op Art, c. 1960 to 1970 | Hard-edged black and white bands whose bending and thickness alone model the subject, so it swells out of a flat field and hums. mode: waves, rings or discs. | `mode` 'waves', `bands` 62, `bulge` 1, `angle` 90, `ink` '#0f0f12', `paper` '#f6f4ee' |
+| `psychedelic` | Psychedelic poster, c. 1965 to 1971 | Melting contour bands ripple out from the subject in vibrating complementary colours, with the image itself held in a few swimming flat inks. | `bands` 1, `ripple` 1, `scheme` 'fillmore' |
+| `wallDrawing` | Minimal and Conceptual art, from 1968 | The picture carried out by instruction. Straight lines in four directions, one colour each, are added module by module as the tone gets darker, on a white plaster wall. | `modules` 40, `colours` list of colours, `line` 1 |
+
+Also in this group, from the table above: `comic`, `posterize`.
+
+### Contemporary
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `videoArt` | Video art, from the 1960s | The image spread over a stack of cathode-ray monitors with bulging glass, phosphor stripes and rolling sync, each set drifting off in its own hue. | `screens` 3, `drift` 1, `bulge` 1, `phosphor` 0.7 |
+| `memphis` | Memphis Group design, 1981 to 1987 | Flat candy colours and black outlines, areas filled with squiggle, terrazzo, stripe and dot laminates, hard offset shadows and floating confetti geometry. | `patterns` true, `confetti` 1, `outline` 1, `colours` list of colours |
+| `streetStencil` | Street art stencil, from the 1980s | Two or three spray layers through cut card onto a weathered concrete or brick wall, with soft overspray, drips from the heaviest areas and one red accent. | `wall` 'concrete', `accent` '#c8231c', `layers` 3, `drips` 1, `wear` 0.5 |
+| `risograph` | Risograph print, from 1986 | The image separated into two or three translucent spot inks (fluorescent pink, blue, yellow or your own), each a grainy screen on uncoated stock, slightly out of register with roller streaks. | `inks` list of colours, `paper` '#f6f1e4', `register` 1, `grain` 1, `texture` 'grain' |
+| `vaporwave` | Vaporwave, from about 2010 | The subject cast in pink-to-cyan plastic light before a sliced sunset and a neon perspective grid, with RGB split, tracking glitches and scan lines. | `sun` true, `grid` true, `split` 1, `scanlines` 0.6, `glitch` 1 |
+
+Also in this group, from the table above: `cyberpunk`.
+
+### Digital and generative
+
+| Name | Refers to | Look | Options (defaults) |
+|---|---|---|---|
+| `plotter` | Early computer art, from the 1960s | One continuous pen line per row whose wobble grows with darkness. mode: waves, spiral (a single line from the centre) or zigzag. | `mode` 'waves', `rows` 74, `ink` '#14213a', `paper` '#f7f5ee', `amplitude` 1 |
+| `asciiArt` | Text-mode art, from the 1960s | Every cell of the picture is typed as the character whose shape and weight fit it best. mode: terminal (glowing phosphor), ansi (coloured) or typewriter (inked ribbon with overstrikes on paper). | `mode` 'terminal', `columns` 96, `tint` '#7dffa0', `glow` 1 |
+| `dither` | Early computer graphics, 1980s | The picture at the resolution and palette of an old machine. palette: mac, gameboy, cga, c64, ega or a list of colours; pattern: bayer, atkinson or floyd error diffusion. | `palette` 'c64', `pattern` 'bayer', `width` 240 |
+| `stippling` | Algorithmic stippling, from 2002, after 18th-century stipple | Thousands of evenly spread ink dots packed tighter and drawn larger as tone deepens, from 18th-century stipple plates and scientific illustration to today's algorithmic prints. | `dot` 1, `density` 1, `ink` '#191716', `paper` '#f5f0e2', `outline` 0.5 |
+| `pixelSort` | Pixel sorting, from 2010 | Runs of pixels between two tone thresholds are sorted by brightness, so parts of the image melt into streaks. angle 0 sorts rows, 90 sorts columns. | `angle` 90, `low` 0.34, `high` 0.86, `length` 0.55, `spread` 1 |
+
+Also in this group, from the table above: `pixelate`, `lowpoly`, `glitch`.
+
+### Finding filters by movement or period
+
+```js
+import { listFilters, groups } from './filters/index.js';
+
+listFilters({ group: 'modern' });       // [{ name, description, defaults, group, movement, period, year }, ...]
+listFilters({ sort: 'year' });          // the whole catalog in rough chronological order, tools last
+Object.entries(groups);                 // [['ancient', 'Ancient and prehistoric'], ...] for section headings
+```
+
+`year` is an approximate start, meant for sorting only. To add a filter, put a module in `movements/`, export it from `movements/index.js`,
+add a row to `catalog.js`, describe it here and run `npm test`, which checks all of that, then `npm run gallery -- --only yourFilter`.
 
 ## Glitch (animation-ready)
 
@@ -208,7 +373,9 @@ main-thread output. Pass `{ transfer: true }` to move rather than copy the pixel
 
 ```bash
 cd filters && npm install                     # jpeg-js and pngjs (pure JavaScript, optional)
-node cli/render.mjs --list
+node cli/render.mjs --list                    # presets
+node cli/render.mjs --list-filters modern     # single filters, by movement
+node cli/render.mjs some.jpg --filter ukiyoe --opts '{"bokashi":0.5}' --out ../out/prints
 node cli/render.mjs --where login_screen_fit=primary --recommend --login 1920x1080 --out ../out/login
 node cli/render.mjs ../assets/greek/05_archaic/vases --preset craft-black-figure --format jpg --out ../out/vases
 node cli/render.mjs some.jpg --preset innovation-glitch --frames 48 --seed 7 --out ../out/glitch
@@ -230,13 +397,14 @@ author, licence and whether attribution or share-alike is required, plus a line 
 </script>
 ```
 
-`loadImageData(urlOrElement, maxSide)` downsizes large photos before filtering (the filters are CPU-bound; around
-100–150 ms for a 640 px image, and cost grows with pixel count). Serve over http — browsers block module imports from `file://`.
+`loadImageData(urlOrElement, maxSide)` downsizes large photos before filtering (the filters are CPU-bound: around
+100–150 ms for most core filters on a 640 px image, 0.1–2.5 s for the art-movement ones and up to about 10 s for the painterly ones at 1600 px).
+`index.js` loads all 100 modules. A page that needs one or two looks can import them directly, for example `import { apply } from './filters/movements/ukiyoe.js'`. Serve over http — browsers block module imports from `file://`.
 
 Chain filters by passing an array: `applyFilter(['sepia', { name: 'vignette', options: { strength: 0.8 } }], img)`.
 
-`applyToCanvas(canvas, name, options)` filters a canvas in place. `listFilters()` returns
-`[{ name, description, defaults }]`, handy for building a picker UI.
+`applyToCanvas(canvas, name, options)` filters a canvas in place. `listFilters()` returns name, description, defaults and
+catalog data for every filter, handy for building a picker UI.
 
 ## Use in Node
 
@@ -257,13 +425,14 @@ Serve the repository root (`python3 -m http.server 8765`) and open, under `/filt
 
 | Page | Shows |
 |---|---|
-| `demo.html?img=../assets/...jpg[&only=a,b]` | every filter on one image |
+| `demo.html?img=../assets/...jpg[&group=modern][&only=a,b]` | every filter, or one group, on one image |
 | `glitch-demo.html` | live glitch with a slider per parameter and random seeds |
 | `layout-demo.html?img=a.jpg\|b.jpg` | cutout, login layouts with sample text and contrast result, crops |
 | `motion-demo.html?img=a.jpg\|b.jpg\|c.jpg` | Ken Burns, parallax, loop effects, every transition, a 3-scene timeline |
 | `gpu-demo.html?img=a.jpg\|b.jpg` | GPU vs CPU side by side, timings, worker pool |
 
-Tests: `npm test` (Node: every filter, then layout/cutout/motion/timeline/presets) and `npm run test:browser` (headless Chromium via Playwright:
+Tests: `npm test` (Node, run side by side: every filter, layout/cutout/motion/timeline/presets, and the catalog checks: metadata, documentation,
+every numeric or on/off option of the art-movement filters, tiny, flat, transparent and black-and-white inputs) and `npm run test:browser` (headless Chromium via Playwright:
 GPU-vs-CPU parity, GPU glitch determinism, worker-vs-main-thread equality). The browser test needs WebGL2; in headless Linux it runs on a
 software renderer, so its timings only show relative cost — a real GPU is far faster.
 

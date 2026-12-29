@@ -7,7 +7,7 @@
   body { margin: 0; font: 14px system-ui, sans-serif; background: #15171c; color: #e8e8ec; }
   header { padding: 12px 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
   input[type=text] { flex: 1 1 360px; padding: 6px 8px; background: #20232b; color: inherit; border: 1px solid #3a3f4b; border-radius: 4px; }
-  button { padding: 6px 12px; }
+  button, select { padding: 6px 12px; }
   #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0 16px 16px; }
   figure { margin: 0; background: #20232b; border-radius: 6px; overflow: hidden; }
   figcaption { padding: 6px 10px; font-size: 12px; color: #aab; }
@@ -17,21 +17,28 @@
 <body>
 <header>
   <label>Image URL <input id="url" type="text" value="../assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg"></label>
-  <button id="go">Apply all filters</button>
+  <label>Group <select id="group"><option value="">all groups</option></select></label>
+  <button id="go">Apply filters</button>
   <span id="status"></span>
 </header>
 <div id="grid"></div>
 <script type="module">
-import { listFilters, applyFilter, loadImageData, drawToCanvas } from './index.js';
+import { listFilters, applyFilter, loadImageData, drawToCanvas, groups } from './index.js';
 
 const grid = document.getElementById('grid');
 const status = document.getElementById('status');
+const groupSel = document.getElementById('group');
+for (const [id, label] of Object.entries(groups)) groupSel.append(new Option(label, id));
+groupSel.value = new URLSearchParams(location.search).get('group') || '';
+let runId = 0;                                          // a new run cancels the one still in progress
 
 async function run() {
-  const url = new URLSearchParams(location.search).get('img') || document.getElementById('url').value;
-  document.getElementById('url').value = url;
+  const id = ++runId;
+  status.textContent = 'rendering...';
+  const url = document.getElementById('url').value;
   grid.textContent = '';
   const src = await loadImageData(url, 640);
+  if (id !== runId) return;
   const add = (label, img) => {
     const fig = document.createElement('figure');
     const c = document.createElement('canvas');
@@ -44,11 +51,12 @@ async function run() {
   add('original', src);
   const only = new URLSearchParams(location.search).get('only');
   const names = only ? only.split(',') : null;
-  const list = listFilters().filter((f) => !names || names.includes(f.name));
+  const list = listFilters({ group: groupSel.value || null, sort: 'year' }).filter((f) => !names || names.includes(f.name));
   for (const f of list) {
+    if (id !== runId) return;
     const t = performance.now();
     const res = applyFilter(f.name, src);
-    add(`${f.name} (${Math.round(performance.now() - t)} ms)`, res);
+    add(`${f.name} · ${f.movement} (${Math.round(performance.now() - t)} ms)`, res);
     await new Promise((r) => setTimeout(r));
   }
   const variants = [
@@ -57,12 +65,17 @@ async function run() {
     ['material', { material: 'silver' }], ['engraving', { crosshatch: 0 }], ['recolor', { palette: ['#0b132b', '#1c7c54', '#f2e8cf'] }],
     ['finish', { radius: 0.06, border: 6, shadow: 1 }],
   ];
-  for (const [n, op] of variants) if (!names || names.includes(n)) add(`${n} ${JSON.stringify(op).slice(0, 40)}`, applyFilter(n, src, op));
+  const shown = new Set(list.map((f) => f.name));
+  for (const [n, op] of variants) if (shown.has(n)) add(`${n} ${JSON.stringify(op).slice(0, 40)}`, applyFilter(n, src, op));
   status.textContent = 'done';
   window.__done = true;
 }
-document.getElementById('go').onclick = run;
-run().catch((e) => { status.textContent = String(e); window.__error = String(e); });
+const start = () => run().catch((e) => { status.textContent = String(e); window.__error = String(e); });
+const fromUrl = new URLSearchParams(location.search).get('img');
+if (fromUrl) document.getElementById('url').value = fromUrl;
+document.getElementById('go').onclick = start;
+groupSel.onchange = start;
+start();
 </script>
 </body>
 </html>

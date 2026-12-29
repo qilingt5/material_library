@@ -1,0 +1,34 @@
+import { clamp, rng, parseColor, makeNoise } from '../utils.js';
+import { flatten, fromBuf, newBuf, over, tone, crispen, sampleBuf, fillPoly, text, gauss, paperGrain, backdrop, sstep, lumaAt, GLYPHS } from '../artkit.js';
+
+export const name = 'dada';
+export const description = 'Dada photomontage (Höch, Hausmann, Schwitters): the picture cut up with scissors, pieces turned, enlarged and pasted back slightly wrong as press photographs, over newsprint, coloured paper and loose letters. Every seed gives a new collage.';
+export const defaults = { pieces: 15, chaos: 1, letters: 1, colour: 0.35, word: 'DADA', seed: 55 };
+
+const PAPERS = ['#d8432b', '#e9b949', '#2f6f8f', '#1d1b1a', '#d9cdb0', '#7c9a7a'];
+
+export function apply(img, options = {}) {
+  const o = { ...defaults, ...options };
+  img = flatten(img);
+  const { width: w, height: h } = img, short = Math.min(w, h), n = w * h, rand = rng(o.seed), noise = makeNoise(o.seed, 256), bg = backdrop(img), t = crispen(tone(img, { median: 0.52 }), w, h, short / 8, 0.8), photo = new Float32Array(n * 3), src = img.data, b = newBuf(w, h, [222, 208, 176]), grain = paperGrain(w, h, o.seed, 1.3), P = Math.max(2.4, short / 210);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {                              // newspaper reproduction of the source
+    const i = y * w + x, u = (x + y) * 0.7071 / P, v = (x - y) * 0.7071 / P, dot = (Math.cos(u * 6.283) + Math.cos(v * 6.283)) * 0.25 + 0.5, l = clamp(sstep(-0.3, 0.3, t[i] - 0.5 + (dot - 0.5) * 0.62) * 0.8 + t[i] * 0.2, 0, 1); for (let c = 0; c < 3; c++) { const m = [30, 26, 24][c] + ([236, 226, 202][c] - [30, 26, 24][c]) * l; photo[i * 3 + c] = m + (src[i * 4 + c] * (0.4 + 0.7 * l) - m) * o.colour; }
+  }
+  const paste = (pts, fill, border) => {                                                 // paper scrap with a soft shadow and a white cut edge
+    const m = new Float32Array(n); fillPoly(w, h, pts, (i) => { m[i] = 1; }); let x0 = w, x1 = 0, y0 = h, y1 = 0; for (const p of pts) { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); } const pad = Math.ceil(short / 45), off = Math.max(1, Math.round(short / 210)), X0 = Math.max(0, Math.floor(x0) - pad), X1 = Math.min(w, Math.ceil(x1) + pad), Y0 = Math.max(0, Math.floor(y0) - pad), Y1 = Math.min(h, Math.ceil(y1) + pad), W = X1 - X0, H = Y1 - Y0; if (W < 2 || H < 2) return;
+    const loc = new Float32Array(W * H); for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) loc[y * W + x] = m[(y + Y0) * w + x + X0]; const sh = gauss(loc, W, H, short / 110), rim = gauss(loc, W, H, Math.max(0.8, border));
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = (y + Y0) * w + x + X0, q = Math.max(0, y - off) * W + Math.max(0, x - off); if (!loc[y * W + x]) { over(b, i, [30, 22, 18], sh[q] * 0.55); continue; } const c = fill(x + X0, y + Y0, i); over(b, i, c, 1); if (border && rim[y * W + x] < 0.82) over(b, i, [244, 236, 218], sstep(0.84, 0.72, rim[y * W + x]) === 0 ? 0 : 1 - sstep(0.7, 0.82, rim[y * W + x])); }
+  };
+  const quad = (cx, cy, rx, ry, a, j) => [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([u, v]) => { const x = u * rx * (1 + (rand() - 0.5) * j), y = v * ry * (1 + (rand() - 0.5) * j); return [cx + x * Math.cos(a) - y * Math.sin(a), cy + x * Math.sin(a) + y * Math.cos(a)]; });
+  const news = (ang, size) => (x, y, i) => { const u = x * Math.cos(ang) + y * Math.sin(ang), v = -x * Math.sin(ang) + y * Math.cos(ang), row = Math.floor(v / size), col = Math.floor(u / (size * 34)), f = v / size - row, g = u / (size * 34) - col, ink = f > 0.28 && f < 0.74 && g > 0.05 && noise(u / (size * 0.32), row * 7.7) > 0.4 && noise(u / (size * 1.6), row * 3.1 + 9) > 0.24 ? 0.72 : 0, q = 214 + grain[i] * 26; return [q - ink * 160, q * 0.94 - ink * 150, q * 0.8 - ink * 124]; };
+  // underlay: newsprint and coloured papers around the edges
+  for (let k = 0; k < 9; k++) { const a = rand() * 6.28, d = 0.32 + rand() * 0.24, cx = w * (0.5 + Math.cos(a) * d), cy = h * (0.5 + Math.sin(a) * d), c = parseColor(PAPERS[Math.floor(rand() * PAPERS.length)]); paste(quad(cx, cy, short * (0.12 + rand() * 0.2), short * (0.08 + rand() * 0.16), rand() * 3, 0.35), k % 3 < 2 ? news(rand() * 0.8 - 0.4, short / 62) : (x, y, i) => c.map((v) => v + (grain[i] - 0.5) * 26), 0); }
+  const whole = (dx, dy, a, z) => (x, y) => { const px = x - bg.cx * w, py = y - bg.cy * h; return sampleBuf(photo, w, h, bg.cx * w + (px * Math.cos(a) - py * Math.sin(a)) / z + dx, bg.cy * h + (px * Math.sin(a) + py * Math.cos(a)) / z + dy); };
+  const pts = []; for (let k = 0; k < 13; k++) { const a = k / 13 * 6.283; pts.push([w * (0.5 + Math.cos(a) * (0.41 + (rand() - 0.5) * 0.12)), h * (0.5 + Math.sin(a) * (0.42 + (rand() - 0.5) * 0.12))]); } paste(pts, whole(0, 0, 0, 1), short / 260);
+  for (let k = 0; k < o.pieces; k++) { const a = rand() * 6.283, d = Math.sqrt(rand()) * 0.36, cx = w * (bg.cx + Math.cos(a) * d), cy = h * (bg.cy + Math.sin(a) * d), r = short * (0.055 + rand() * 0.11), ang = (rand() - 0.5) * 0.55 * o.chaos, z = 1 + (rand() - 0.25) * 0.75 * o.chaos, dx = (rand() - 0.5) * r * 0.9 * o.chaos, dy = (rand() - 0.5) * r * 0.9 * o.chaos; paste(quad(cx, cy, r * (0.7 + rand() * 0.9), r * (0.6 + rand() * 0.8), rand() * 1.2 - 0.6, 0.5), (x, y) => sampleBuf(photo, w, h, cx + ((x - cx) * Math.cos(ang) - (y - cy) * Math.sin(ang)) / z + dx, cy + ((x - cx) * Math.sin(ang) + (y - cy) * Math.cos(ang)) / z + dy), short / 230); }
+  if (o.letters > 0) { const word = String(o.word).toUpperCase().split('').filter((c) => GLYPHS.includes(c)), total = Math.round((word.length + 5) * o.letters); for (let k = 0; k < total; k++) { const ch = k < word.length ? word[k] : 'ABCDEFGHKMNRSTXZ!?&27'[Math.floor(rand() * 21)], size = short * (0.05 + rand() * 0.075), a = (rand() - 0.5) * 0.7, side = rand() < 0.5, cx = k < word.length ? w * (0.14 + 0.72 * (k + 0.5) / word.length) : side ? (rand() < 0.5 ? w * (0.06 + rand() * 0.1) : w * (0.84 + rand() * 0.1)) : w * rand(), cy = k < word.length ? h * (0.87 + (rand() - 0.5) * 0.07) : side ? h * rand() : h * (0.05 + rand() * 0.1), dark = rand() < 0.45, c = dark ? [28, 24, 22] : rand() < 0.4 ? parseColor(PAPERS[Math.floor(rand() * 3)]) : [240, 230, 208], fg = lumaAt(c, 0) < 110 ? [242, 234, 214] : [26, 22, 20]; paste(quad(cx, cy, size * 0.62, size * 0.8, a, 0.18), (x, y, i) => c.map((v) => v + (grain[i] - 0.5) * 24), 0); const px = -size / 3, py = -size / 2; text(w, h, ch, cx + px * Math.cos(a) - py * Math.sin(a), cy + px * Math.sin(a) + py * Math.cos(a), size, size * (0.1 + rand() * 0.12), (i, al) => over(b, i, fg, al), { angle: a }); } }
+  for (let i = 0; i < n; i++) { const g = (grain[i] - 0.5) * 12; b[i * 3] += g; b[i * 3 + 1] += g; b[i * 3 + 2] += g - 4; }
+  return fromBuf(b, w, h);
+}
+
+export default { name, description, defaults, apply };

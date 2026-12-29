@@ -27,13 +27,19 @@ import * as finish from './finish.js';
 import * as colorMatch from './colorMatch.js';
 import * as recolor from './palette.js';
 import * as cutout from './cutout.js';
+import * as movements from './movements/index.js';
+import { catalog } from './catalog.js';
 
 export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
-  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout };
+  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout, ...movements };
 
-/** [{ name, description, defaults }, ...] */
-export function listFilters() {
-  return Object.values(filters).map(({ name, description, defaults }) => ({ name, description, defaults }));
+/**
+ * [{ name, description, defaults, group, movement, period, year }, ...]
+ * Pass a group id (see `groups` in catalog.js) to list only that part of the catalog, or { sort: 'year' } for chronological order.
+ */
+export function listFilters({ group = null, sort = null } = {}) {
+  const list = Object.values(filters).map(({ name, description, defaults }) => ({ name, description, defaults, ...catalog[name] })).filter((f) => !group || f.group === group);
+  return sort === 'year' ? list.sort((a, b) => (a.year ?? Infinity) - (b.year ?? Infinity)) : list;
 }
 
 /**
@@ -98,6 +104,7 @@ export function applyToCanvas(canvas, name, options = {}) {
   return drawToCanvas(canvas, out);
 }
 
+export { catalog, groups } from './catalog.js';
 export { presets, listPresets, applyPreset, presetSteps, recommend } from './presets.js';
 
 export default filters;
