@@ -112,6 +112,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Christmas:** historical artworks in `assets/christmas/`, original designs (elements, login backgrounds, cards, wrapping patterns, loops) in `assets/christmas_kit/`; see `CHRISTMAS_KIT.md`.
 
+**Sisyphus:** the whole myth as original artwork in `assets/sisyphus_kit/`: story panels, transparent figures and stones, login backgrounds, posters, patterns, animated loops, one picture in 24 art-historical looks and mood boards; see `SISYPHUS_KIT.md`.
+
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.

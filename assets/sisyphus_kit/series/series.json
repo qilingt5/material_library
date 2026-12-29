@@ -1,0 +1,242 @@
+[
+ {
+  "file": "01-cavePainting.webp",
+  "filter": "cavePainting",
+  "movement": "Palaeolithic cave painting",
+  "period": "c. 36,000 to 10,000 BCE",
+  "year": -36000,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "02-egyptianRelief.webp",
+  "filter": "egyptianRelief",
+  "movement": "Egyptian painted relief",
+  "period": "c. 2600 to 30 BCE",
+  "year": -2600,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "03-fresco.webp",
+  "filter": "fresco",
+  "movement": "Wall painting in fresco",
+  "period": "Bronze Age to Renaissance",
+  "year": -100,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "04-byzantineIcon.webp",
+  "filter": "byzantineIcon",
+  "movement": "Byzantine icon painting",
+  "period": "6th to 15th century",
+  "year": 550,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "05-inkWash.webp",
+  "filter": "inkWash",
+  "movement": "East Asian ink painting",
+  "period": "from the Tang dynasty",
+  "year": 750,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "06-illuminatedManuscript.webp",
+  "filter": "illuminatedManuscript",
+  "movement": "Gothic illumination",
+  "period": "12th to 15th century",
+  "year": 1250,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "07-papercut.webp",
+  "filter": "papercut",
+  "movement": "Folk papercut, China and Poland",
+  "period": "from about the 6th century",
+  "year": 1300,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "08-persianMiniature.webp",
+  "filter": "persianMiniature",
+  "movement": "Persian and Mughal miniature",
+  "period": "14th to 17th century",
+  "year": 1400,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "09-woodcut.webp",
+  "filter": "woodcut",
+  "movement": "Northern Renaissance woodcut",
+  "period": "c. 1490 to 1550",
+  "year": 1498,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "10-tenebrism.webp",
+  "filter": "tenebrism",
+  "movement": "Baroque tenebrism",
+  "period": "c. 1600 to 1650",
+  "year": 1600,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "11-etching.webp",
+  "filter": "etching",
+  "movement": "Painterly etching",
+  "period": "17th to 19th century",
+  "year": 1640,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "12-ukiyoe.webp",
+  "filter": "ukiyoe",
+  "movement": "Ukiyo-e woodblock print",
+  "period": "17th to 19th century",
+  "year": 1765,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "13-cyanotype.webp",
+  "filter": "cyanotype",
+  "movement": "Cyanotype",
+  "period": "from 1842",
+  "year": 1842,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "14-impressionism.webp",
+  "filter": "impressionism",
+  "movement": "Impressionism",
+  "period": "c. 1867 to 1886",
+  "year": 1872,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "15-postImpressionism.webp",
+  "filter": "postImpressionism",
+  "movement": "Post-Impressionism",
+  "period": "c. 1886 to 1905",
+  "year": 1888,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "16-artNouveau.webp",
+  "filter": "artNouveau",
+  "movement": "Art Nouveau",
+  "period": "c. 1890 to 1910",
+  "year": 1894,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "17-expressionism.webp",
+  "filter": "expressionism",
+  "movement": "Expressionism",
+  "period": "c. 1893 to 1930",
+  "year": 1906,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "18-cubism.webp",
+  "filter": "cubism",
+  "movement": "Cubism",
+  "period": "c. 1907 to 1920",
+  "year": 1908,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "19-constructivism.webp",
+  "filter": "constructivism",
+  "movement": "Constructivism",
+  "period": "c. 1915 to 1935",
+  "year": 1921,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "20-artDeco.webp",
+  "filter": "artDeco",
+  "movement": "Art Deco",
+  "period": "c. 1920 to 1940",
+  "year": 1925,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "21-gouacheCutout.webp",
+  "filter": "gouacheCutout",
+  "movement": "Matisse's cut-outs",
+  "period": "c. 1943 to 1954",
+  "year": 1950,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "22-popArt.webp",
+  "filter": "popArt",
+  "movement": "Pop Art",
+  "period": "c. 1955 to 1970",
+  "year": 1962,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "23-opArt.webp",
+  "filter": "opArt",
+  "movement": "Op Art",
+  "period": "c. 1960 to 1970",
+  "year": 1964,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ },
+ {
+  "file": "24-vaporwave.webp",
+  "filter": "vaporwave",
+  "movement": "Vaporwave",
+  "period": "from about 2010",
+  "year": 2011,
+  "options": {},
+  "width": 1000,
+  "height": 1000
+ }
+]

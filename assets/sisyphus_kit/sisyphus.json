@@ -1,0 +1,1032 @@
+{
+ "story": [
+  {
+   "panel": "story/01-the-king.svg",
+   "title": "The cleverest man in Greece",
+   "text": "Sisyphus, son of Aeolus, founds Ephyra, the city later called Corinth. He grows rich on two harbours and one narrow strip of land. Homer calls him the craftiest of men, and does not quite mean it as praise.",
+   "ancient_source": "Homer, Iliad 6.153-155; Apollodorus 1.9.3"
+  },
+  {
+   "panel": "story/02-the-witness.svg",
+   "title": "What he saw",
+   "text": "One day a god passes with a girl who does not want to go. The god is Zeus. The girl is Aegina, daughter of the river Asopus. From his high rock Sisyphus sees everything.",
+   "ancient_source": "Pherecydes fr. 119; Apollodorus 3.12.6"
+  },
+  {
+   "panel": "story/03-the-spring.svg",
+   "title": "A price in water",
+   "text": "The river god comes looking for his daughter. Sisyphus knows who took her, and names his price: a spring for his dry citadel. The rock splits, the water runs, and he tells. Zeus will not forget it.",
+   "ancient_source": "Pausanias 2.5.1"
+  },
+  {
+   "panel": "story/04-death-in-chains.svg",
+   "title": "Death in chains",
+   "text": "Zeus sends Thanatos, Death himself, to collect him. Sisyphus is ready. When Death leaves, he is not leaving: he is sitting on a block, wearing the chains he brought.",
+   "ancient_source": "Pherecydes fr. 119"
+  },
+  {
+   "panel": "story/05-nobody-dies.svg",
+   "title": "Nobody dies",
+   "text": "With Death locked up, no one can die. The old grow older. The wounded get up again. At the river, the ferryman waits for passengers, and a spider moves into his boat.",
+   "ancient_source": "Pherecydes fr. 119; the idle ferryman is our addition"
+  },
+  {
+   "panel": "story/06-ares.svg",
+   "title": "The god of war complains",
+   "text": "A world without death is no use to Ares. He breaks the chains, sets Thanatos free, and hands Sisyphus over to him.",
+   "ancient_source": "Pherecydes fr. 119"
+  },
+  {
+   "panel": "story/07-merope.svg",
+   "title": "One last instruction",
+   "text": "Sisyphus has already spoken to Merope, his wife. No funeral, he told her. No offerings. No coin. She thinks this is strange, and does as he asks.",
+   "ancient_source": "Pherecydes fr. 119"
+  },
+  {
+   "panel": "story/08-the-complaint.svg",
+   "title": "A complaint to the queen",
+   "text": "Below, he is indignant. Look how my wife has treated me! Let me go up, only to scold her, and I will come straight back. The rulers of the dead find this reasonable.",
+   "ancient_source": "Theognis 702-712; Pherecydes fr. 119"
+  },
+  {
+   "panel": "story/09-hermes.svg",
+   "title": "Back in the sun, for a while",
+   "text": "He does not come straight back. He lives for years, until he is old and his beard is white. In the end Hermes takes him by the wrist.",
+   "ancient_source": "Pherecydes fr. 119; Hermes as escort is a later version"
+  },
+  {
+   "panel": "story/10-the-stone.svg",
+   "title": "The stone",
+   "text": "This time they give him work, so that he cannot think of leaving. One hill. One stone. When the stone rests at the top, he will be done.",
+   "ancient_source": "Homer, Odyssey 11.593-596"
+  },
+  {
+   "panel": "story/11-the-shameless-stone.svg",
+   "title": "The shameless stone",
+   "text": "Just as it is about to tip over the crest, the weight turns it back, and down to the plain it rolls again, the shameless stone.",
+   "ancient_source": "Homer, Odyssey 11.596-598"
+  },
+  {
+   "panel": "story/12-the-walk-down.svg",
+   "title": "The walk down",
+   "text": "So he goes back down for it. The hill is quiet. His hands are free. For as long as the walk lasts, nothing is asked of him, and the view is very good.",
+   "ancient_source": "After an idea in Albert Camus, The Myth of Sisyphus (1942)"
+  }
+ ],
+ "ancient_sources": [
+  {
+   "work": "Homer, Iliad 6.153",
+   "says": "Names Sisyphus of Ephyra, son of Aeolus, craftiest of men. Homer gives no crime.",
+   "link": "https://www.perseus.tufts.edu/hopper/text?doc=Hom.+Il.+6.153"
+  },
+  {
+   "work": "Homer, Odyssey 11.593-600",
+   "says": "The oldest description of the punishment: Odysseus sees him push, sees the stone turn back at the crest, sees sweat and dust.",
+   "link": "https://www.greek-language.gr/digitalResources/ancient_greek/library/browse.html?page=87&text_id=133"
+  },
+  {
+   "work": "Theognis 702-712",
+   "says": "Sisyphus came back from Hades by cleverness, winning over Persephone with words.",
+   "link": ""
+  },
+  {
+   "work": "Pherecydes, fragment 119",
+   "says": "The fullest early version: he tells Asopus who took Aegina; Zeus sends Death; he binds Death; Ares frees Death; he tells Merope to skip the rites, returns to scold her, stays, and dies old.",
+   "link": ""
+  },
+  {
+   "work": "Ovid, Metamorphoses 10.44",
+   "says": "While Orpheus sings in the underworld, Sisyphus sits on his stone.",
+   "link": "https://cal.byu.edu/macfarlane/OGCMA/SisyphusANCIENT_Ovid.htm"
+  },
+  {
+   "work": "Lucretius 3.995-1002",
+   "says": "Reads the myth as a picture of political ambition: always seeking office, always beaten back.",
+   "link": "https://cal.byu.edu/macfarlane/OGCMA/SisyphusANCIENT_Lucretius.htm"
+  },
+  {
+   "work": "Apollodorus, Library 1.9.3",
+   "says": "Short handbook version: punished for telling Asopus about Aegina.",
+   "link": "https://www.perseus.tufts.edu/hopper/text?doc=Apollod.+1.9.3"
+  },
+  {
+   "work": "Pausanias 2.5.1",
+   "says": "The spring on Acrocorinth was the river god's payment for the information.",
+   "link": "https://www.perseus.tufts.edu/hopper/text?doc=Paus.+2.5.1"
+  }
+ ],
+ "readings": [
+  {
+   "theme": "Persistence",
+   "meaning": "Doing the work again tomorrow. The usual reading on posters; use it for training, craft, recovery and maintenance.",
+   "use": "the-climb, once-more, endless-slope"
+  },
+  {
+   "theme": "Futility",
+   "meaning": "Work that undoes itself. Good for satire about meetings, inboxes and paperwork.",
+   "use": "blueprint, net-work-zero, visit-the-hill"
+  },
+  {
+   "theme": "Defiance",
+   "meaning": "Albert Camus' 1942 essay Le Mythe de Sisyphe turns to the walk back down, when Sisyphus knows his fate and is stronger than it, and closes by asking us to picture him happy.",
+   "use": "the-walk-down, the-walk-down-is-yours"
+  },
+  {
+   "theme": "Cunning and its price",
+   "meaning": "The first half of the story, usually left out: a clever king who cheated Death twice.",
+   "use": "story panels 1-9, the-trickster"
+  },
+  {
+   "theme": "Ambition",
+   "meaning": "Lucretius' reading: chasing power that never stays won.",
+   "use": "red-wedge, again"
+  },
+  {
+   "theme": "Rest",
+   "meaning": "Ovid's pause: music stops the stone.",
+   "use": "orpheus-pause, for-one-song, the-seat"
+  }
+ ],
+ "landmark_artworks": [
+  {
+   "work": "Archaic Greek vases, 6th c. BCE",
+   "note": "Several Attic black-figure vases, including amphorae in Munich, show him pushing while Persephone or Hades looks on."
+  },
+  {
+   "work": "Metope from Foce del Sele, Paestum, mid-6th c. BCE",
+   "note": "Stone relief: a winged demon hangs on his back as he pushes."
+  },
+  {
+   "work": "Titian, Sisyphus, 1548-49, Museo del Prado",
+   "note": "Carries the stone on his shoulders, up a burning slope, instead of rolling it."
+  },
+  {
+   "work": "Antonio Zanchi, Sisyphus, about 1660-65, Mauritshuis",
+   "note": "Baroque muscle and darkness."
+  },
+  {
+   "work": "Franz von Stuck, Sisyphus, 1920",
+   "note": "Heavy, close, lit in red; the best known modern image."
+  }
+ ],
+ "moods": [
+  {
+   "slug": "the-climb",
+   "title": "The climb",
+   "mood": "Plain effort. No audience, no finish line in view, one good step after another.",
+   "palette": [
+    {
+     "name": "Limestone",
+     "hex": "#E9DFC4"
+    },
+    {
+     "name": "Dry clay",
+     "hex": "#C98A5C"
+    },
+    {
+     "name": "Pine shade",
+     "hex": "#4F6B4A"
+    },
+    {
+     "name": "Mountain blue",
+     "hex": "#6F93A8"
+    },
+    {
+     "name": "Boot leather",
+     "hex": "#3E2A1E"
+    }
+   ],
+   "lighting": [
+    "Hard side light, mid-morning, so every ridge and tendon has an edge.",
+    "Keep the summit slightly brighter than the figure; the eye should climb.",
+    "Dust in the air catches light behind the stone."
+   ],
+   "textures": "Grit under the palm, chalk, rope burn, dry grass, sweat drying in wind.",
+   "phrases": [
+    "one more, then one more",
+    "the hill has no opinion of me",
+    "shoulder first, thinking later",
+    "today's stone, today's weather",
+    "I know this gradient by heart",
+    "slow is a speed",
+    "lean in",
+    "further than yesterday looks the same as yesterday"
+   ],
+   "scenes": [
+    {
+     "title": "Night class",
+     "concept": "A cleaner studies one page a night in the stairwell of the university they clean. The stairs are numbered in pencil.",
+     "visual": "Stairwell seen from below, one lit landing far up, small figure with a book."
+    },
+    {
+     "title": "The surveyor",
+     "concept": "Someone is paid to measure the hill every year. It is growing, by exactly one stone's width.",
+     "visual": "Tripod, chalk marks, long slope, tiny pusher in the distance."
+    },
+    {
+     "title": "Allotment",
+     "concept": "A gardener clears the same bed of stones each spring. Frost brings up new ones each winter. The wall they build with them is now very fine.",
+     "visual": "Dry-stone wall in low sun, wheelbarrow, one round stone set apart."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#3E2A1E",
+    "background": "#E9DFC4",
+    "contrast": 10.2
+   },
+   "board": "boards/the-climb.jpg",
+   "references": [
+    {
+     "file": "art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg",
+     "title": "",
+     "artist": "Albert Bierstadt",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/10154"
+    },
+    {
+     "file": "art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg",
+     "title": "",
+     "artist": "Paul Cézanne",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/435878"
+    },
+    {
+     "file": "art/post-impressionism/met_459116_The_Mower.jpg",
+     "title": "",
+     "artist": "Georges Seurat",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/459116"
+    }
+   ]
+  },
+  {
+   "slug": "almost-there",
+   "title": "Almost there",
+   "mood": "The last three steps before the top, every time as if it were the first.",
+   "palette": [
+    {
+     "name": "Summit gold",
+     "hex": "#F4C65A"
+    },
+    {
+     "name": "First light",
+     "hex": "#F7DFC0"
+    },
+    {
+     "name": "Red slope",
+     "hex": "#A8432A"
+    },
+    {
+     "name": "High sky",
+     "hex": "#2F6F9F"
+    },
+    {
+     "name": "Cloud",
+     "hex": "#F4F1E6"
+    }
+   ],
+   "lighting": [
+    "Sun just behind the crest: rim light on stone and forearms.",
+    "Let the peak burn out slightly; hope overexposes.",
+    "Shadow stays cool and blue below the waist."
+   ],
+   "textures": "Thin air, warm rock on the sunny side, frost on the other, a pulse in the ears.",
+   "phrases": [
+    "close enough to see over",
+    "don't look at it, look at the ground",
+    "this is the one",
+    "the top is smaller than I remembered",
+    "hold still, world",
+    "nearly is a place; I have lived there",
+    "breathe in at the edge",
+    "the view, for half a second"
+   ],
+   "scenes": [
+    {
+     "title": "Draft nineteen",
+     "concept": "A novelist finishes the last sentence at dawn, reads page one, and picks up a pencil.",
+     "visual": "Desk by a window, stack of paper rim-lit, sunrise the same colour as the lamp."
+    },
+    {
+     "title": "World record",
+     "concept": "A domino builder has one tile left to place. The cat has entered the room.",
+     "visual": "Low camera along a curving line of tiles; soft paw shape at the frame edge."
+    },
+    {
+     "title": "The view",
+     "concept": "For half a second at the top he sees the sea. Every day he collects one more detail of it.",
+     "visual": "Over-the-shoulder crest, thin bright line of water beyond."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#A8432A",
+    "background": "#F4F1E6",
+    "contrast": 5.3
+   },
+   "board": "boards/almost-there.jpg",
+   "references": [
+    {
+     "file": "art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg",
+     "title": "",
+     "artist": "Albert Bierstadt",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/10158"
+    },
+    {
+     "file": "art/ukiyo-e/met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg",
+     "title": "",
+     "artist": "Katsushika Hokusai",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/36490"
+    }
+   ]
+  },
+  {
+   "slug": "the-shameless-stone",
+   "title": "The shameless stone",
+   "mood": "The slip. Loud, fast, a little comic, and completely indifferent to you.",
+   "palette": [
+    {
+     "name": "Lava",
+     "hex": "#D8431F"
+    },
+    {
+     "name": "Ash",
+     "hex": "#5B5550"
+    },
+    {
+     "name": "Foam",
+     "hex": "#EFEDE4"
+    },
+    {
+     "name": "Prussian blue",
+     "hex": "#1E4A73"
+    },
+    {
+     "name": "Basalt",
+     "hex": "#1D1D21"
+    }
+   ],
+   "lighting": [
+    "Backlit debris; freeze it sharp and let the stone blur.",
+    "Flash of hot colour low in the frame, darkness above.",
+    "Tilt the horizon a few degrees with the fall."
+   ],
+   "textures": "Gravel skitter, torn turf, a boom you feel in the ribs, then birdsong.",
+   "phrases": [
+    "there it goes",
+    "gravity sends its regards",
+    "the stone was never on my side",
+    "all that way, all at once",
+    "it rolls like it's late for something",
+    "well. that's that. again.",
+    "listen to it enjoy itself",
+    "down is also a direction"
+   ],
+   "scenes": [
+    {
+     "title": "Deploy on Friday",
+     "concept": "A small team ships at 4:58 pm. At 4:59 the graph starts to slope.",
+     "visual": "Dark office, one monitor glow, a line chart shaped like the hill."
+    },
+    {
+     "title": "The potter",
+     "concept": "A shelf gives way. Forty bowls, one unbroken. She drinks her tea from it.",
+     "visual": "Shards in window light, single whole bowl, steam."
+    },
+    {
+     "title": "From the stone's side",
+     "concept": "The stone narrates. It has always loved the way down and has never understood the man.",
+     "visual": "Rolling point of view: sky, grass, sky, grass."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1D1D21",
+    "background": "#EFEDE4",
+    "contrast": 14.3
+   },
+   "board": "boards/the-shameless-stone.jpg",
+   "references": [
+    {
+     "file": "art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg",
+     "title": "",
+     "artist": "Katsushika Hokusai",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/39799"
+    },
+    {
+     "file": "art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg",
+     "title": "",
+     "artist": "Johan Christian Dahl",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/438159"
+    },
+    {
+     "file": "art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg",
+     "title": "",
+     "artist": "Katsushika Hokusai",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/36493"
+    }
+   ]
+  },
+  {
+   "slug": "the-walk-down",
+   "title": "The walk down",
+   "mood": "The work is over for now. Empty hands, evening light, time to notice things.",
+   "palette": [
+    {
+     "name": "Wheat",
+     "hex": "#E3B65B"
+    },
+    {
+     "name": "Dusk rose",
+     "hex": "#C98FA0"
+    },
+    {
+     "name": "Lilac hill",
+     "hex": "#7C6C97"
+    },
+    {
+     "name": "Worn leather",
+     "hex": "#7A5236"
+    },
+    {
+     "name": "Evening cream",
+     "hex": "#F6E3B8"
+    }
+   ],
+   "lighting": [
+    "Sun low and in front of the walker, long shadow uphill behind.",
+    "Lower contrast than the climb; let the edges soften.",
+    "One warm highlight on the hands."
+   ],
+   "textures": "Loose shoelaces, crickets, warm stubble, a jacket over one shoulder.",
+   "phrases": [
+    "hands free",
+    "the stone can wait; it's good at it",
+    "this part is mine",
+    "notice the thyme",
+    "nobody timed the walk",
+    "I've named every bend",
+    "lighter than I went up",
+    "home by the long side of the hill"
+   ],
+   "scenes": [
+    {
+     "title": "Last bus",
+     "concept": "A night nurse walks two stops further than needed, every morning, to have them.",
+     "visual": "Empty street, pink sky, uniform under a big coat."
+    },
+    {
+     "title": "Field guide",
+     "concept": "Over ten thousand descents he has catalogued the plants of the underworld. There are nine. He is fond of six.",
+     "visual": "Pressed grasses on a flat stone, charcoal labels."
+    },
+    {
+     "title": "Shift change",
+     "concept": "Two pushers on neighbouring hills meet halfway down each evening and never mention the stones.",
+     "visual": "Two silhouettes, a low wall, one shared orange."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#7A5236",
+    "background": "#F6E3B8",
+    "contrast": 5.4
+   },
+   "board": "boards/the-walk-down.jpg",
+   "references": [
+    {
+     "file": "art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg",
+     "title": "",
+     "artist": "Winslow Homer",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/11145"
+    },
+    {
+     "file": "art/realism/met_437097_Haystacks_Autumn.jpg",
+     "title": "",
+     "artist": "Jean-François Millet",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/437097"
+    },
+    {
+     "file": "art/post-impressionism/met_436533_Shoes.jpg",
+     "title": "",
+     "artist": "Vincent van Gogh",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/436533"
+    }
+   ]
+  },
+  {
+   "slug": "the-night-shift",
+   "title": "The night shift",
+   "mood": "Below the world: still water, old rules, one lamp. Not frightening, just very quiet.",
+   "palette": [
+    {
+     "name": "Styx",
+     "hex": "#10182E"
+    },
+    {
+     "name": "Moonwater",
+     "hex": "#4C6A8F"
+    },
+    {
+     "name": "Bone",
+     "hex": "#E4DAC2"
+    },
+    {
+     "name": "Lamp oil",
+     "hex": "#D9973B"
+    },
+    {
+     "name": "Asphodel",
+     "hex": "#A7A6C4"
+    }
+   ],
+   "lighting": [
+    "Moon or a single lamp, never both at full strength.",
+    "Reflections do half the lighting.",
+    "Keep faces readable against black by rimming them in cool blue."
+   ],
+   "textures": "Damp stone, oar drip, cold iron, wax, pale flowers that do not smell.",
+   "phrases": [
+    "the ferryman knows my name",
+    "no clocks down here, only the hill",
+    "even the dead look up at the noise",
+    "a lamp, a stone, a long account",
+    "the queen has heard this one before",
+    "rust on the chain, none on the memory",
+    "somewhere above it is spring",
+    "quiet enough to hear moss"
+   ],
+   "scenes": [
+    {
+     "title": "The clerk",
+     "concept": "The office of the dead has one form for people who come back. It has been used once and is kept framed.",
+     "visual": "Ledger, lamp, endless pigeonholes, a gap where one file is missing."
+    },
+    {
+     "title": "Ferry strike",
+     "concept": "For as long as Death sits in chains, the ferryman has nothing to do. He learns to fish.",
+     "visual": "Still black river, boat, line in the water, cobweb on the oar."
+    },
+    {
+     "title": "Persephone's commute",
+     "concept": "Twice a year she passes the hill. They exchange one word each time. It is becoming a conversation.",
+     "visual": "Torch-lit path, pale robe, the pusher pausing, seen from behind."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#10182E",
+    "background": "#E4DAC2",
+    "contrast": 12.7
+   },
+   "board": "boards/the-night-shift.jpg",
+   "references": [
+    {
+     "file": "art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg",
+     "title": "",
+     "artist": "Winslow Homer",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/11127"
+    },
+    {
+     "file": "art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg",
+     "title": "",
+     "artist": "Joseph Wright (Wright of Derby)",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/441769"
+    },
+    {
+     "file": "greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg",
+     "title": "",
+     "artist": "Group R",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/254179"
+    }
+   ]
+  },
+  {
+   "slug": "the-trickster",
+   "title": "The trickster",
+   "mood": "The man before the stone: quick, charming, sure he can talk his way out of anything.",
+   "palette": [
+    {
+     "name": "Gloss black",
+     "hex": "#17110D"
+    },
+    {
+     "name": "Attic clay",
+     "hex": "#D9824A"
+    },
+    {
+     "name": "Wine red",
+     "hex": "#8A241C"
+    },
+    {
+     "name": "Bronze",
+     "hex": "#8C6A34"
+    },
+    {
+     "name": "Silver coin",
+     "hex": "#C9CCD0"
+    }
+   ],
+   "lighting": [
+    "Warm firelight from below: conspiracies are lit from the table.",
+    "Glints on metal and eyes; keep the rest matte.",
+    "Let one hand stay in shadow."
+   ],
+   "textures": "Coin edges, wax seals, bronze gone green, olive oil, a smile held a second too long.",
+   "phrases": [
+    "ask me what I saw",
+    "everything has a price; mine is water",
+    "after you, Death",
+    "a loophole with good manners",
+    "I only need one day",
+    "never bet against the king of Corinth",
+    "the trick is to sound offended",
+    "I'll come straight back"
+   ],
+   "scenes": [
+    {
+     "title": "The escape room",
+     "concept": "A designer of unbeatable locks is asked to demonstrate one, and talks the examiner into trying it first.",
+     "visual": "Workbench, brass mechanism, two chairs, one now occupied."
+    },
+    {
+     "title": "Terms and conditions",
+     "concept": "A con artist wins eternal life in a contract and reads the footnotes a century later.",
+     "visual": "Endless scroll of tiny print across a marble floor."
+    },
+    {
+     "title": "Spring water",
+     "concept": "A dry hill town gets its fountain overnight. Only the mayor knows what was traded, and the fountain murmurs.",
+     "visual": "Fresh water over old stone at noon, everyone celebrating, one face turned away."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#17110D",
+    "background": "#C9CCD0",
+    "contrast": 11.6
+   },
+   "board": "boards/the-trickster.jpg",
+   "references": [
+    {
+     "file": "greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg",
+     "title": "",
+     "artist": "Greek (maker unknown)",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/254824"
+    },
+    {
+     "file": "greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg",
+     "title": "",
+     "artist": "Nearchos",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/255098"
+    },
+    {
+     "file": "greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg",
+     "title": "",
+     "artist": "Greek, Macedon (maker unknown)",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/330165"
+    }
+   ]
+  },
+  {
+   "slug": "the-seat",
+   "title": "The stone as a seat",
+   "mood": "Ovid's detail: when Orpheus sang, Sisyphus sat down on his rock. Rest, and perhaps more than rest.",
+   "palette": [
+    {
+     "name": "Warm marble",
+     "hex": "#EFE7DA"
+    },
+    {
+     "name": "Old bronze",
+     "hex": "#6E5A3A"
+    },
+    {
+     "name": "Olive leaf",
+     "hex": "#7F8C55"
+    },
+    {
+     "name": "Night blue",
+     "hex": "#22345F"
+    },
+    {
+     "name": "Lyre gold",
+     "hex": "#D9A441"
+    }
+   ],
+   "lighting": [
+    "Soft, frontal, almost flat: nothing needs proving.",
+    "A warm source near the music, cool night around it.",
+    "Give the resting figure the still centre of the frame."
+   ],
+   "textures": "Sun-warm stone, plucked strings, slack hands, a held breath let go.",
+   "phrases": [
+    "sit; it isn't going anywhere",
+    "for one song, no hill",
+    "it makes a decent chair",
+    "I have a rock and an afternoon",
+    "rest is not the opposite of the work",
+    "play the slow one again",
+    "maybe this was always a bench",
+    "content, which surprised everyone"
+   ],
+   "scenes": [
+    {
+     "title": "Bench dedication",
+     "concept": "The city replaces a boulder with a bench. People keep asking for the boulder back.",
+     "visual": "Park at noon, round pale mark on the grass where the stone was."
+    },
+    {
+     "title": "Encore",
+     "concept": "A busker plays on the corner of the worst hill in town. Cyclists begin to plan their rest there.",
+     "visual": "Steep street, bicycles leaned in a row, one open violin case."
+    },
+    {
+     "title": "The interview",
+     "concept": "A journalist finally asks him whether he is unhappy. He thinks about it all the way down, and answers at the bottom.",
+     "visual": "Two people sitting on one large stone, notebook closed."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#22345F",
+    "background": "#EFE7DA",
+    "contrast": 9.9
+   },
+   "board": "boards/the-seat.jpg",
+   "references": [
+    {
+     "file": "greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg",
+     "title": "",
+     "artist": "Roman (maker unknown)",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/250955"
+    },
+    {
+     "file": "greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg",
+     "title": "",
+     "artist": "Roman (maker unknown)",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/248473"
+    },
+    {
+     "file": "greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg",
+     "title": "",
+     "artist": "Ugo da Carpi",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/354611"
+    }
+   ]
+  }
+ ],
+ "same_hill": [
+  {
+   "file": "01-cavePainting.webp",
+   "filter": "cavePainting",
+   "movement": "Palaeolithic cave painting",
+   "period": "c. 36,000 to 10,000 BCE",
+   "year": -36000,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "02-egyptianRelief.webp",
+   "filter": "egyptianRelief",
+   "movement": "Egyptian painted relief",
+   "period": "c. 2600 to 30 BCE",
+   "year": -2600,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "03-fresco.webp",
+   "filter": "fresco",
+   "movement": "Wall painting in fresco",
+   "period": "Bronze Age to Renaissance",
+   "year": -100,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "04-byzantineIcon.webp",
+   "filter": "byzantineIcon",
+   "movement": "Byzantine icon painting",
+   "period": "6th to 15th century",
+   "year": 550,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "05-inkWash.webp",
+   "filter": "inkWash",
+   "movement": "East Asian ink painting",
+   "period": "from the Tang dynasty",
+   "year": 750,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "06-illuminatedManuscript.webp",
+   "filter": "illuminatedManuscript",
+   "movement": "Gothic illumination",
+   "period": "12th to 15th century",
+   "year": 1250,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "07-papercut.webp",
+   "filter": "papercut",
+   "movement": "Folk papercut, China and Poland",
+   "period": "from about the 6th century",
+   "year": 1300,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "08-persianMiniature.webp",
+   "filter": "persianMiniature",
+   "movement": "Persian and Mughal miniature",
+   "period": "14th to 17th century",
+   "year": 1400,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "09-woodcut.webp",
+   "filter": "woodcut",
+   "movement": "Northern Renaissance woodcut",
+   "period": "c. 1490 to 1550",
+   "year": 1498,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "10-tenebrism.webp",
+   "filter": "tenebrism",
+   "movement": "Baroque tenebrism",
+   "period": "c. 1600 to 1650",
+   "year": 1600,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "11-etching.webp",
+   "filter": "etching",
+   "movement": "Painterly etching",
+   "period": "17th to 19th century",
+   "year": 1640,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "12-ukiyoe.webp",
+   "filter": "ukiyoe",
+   "movement": "Ukiyo-e woodblock print",
+   "period": "17th to 19th century",
+   "year": 1765,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "13-cyanotype.webp",
+   "filter": "cyanotype",
+   "movement": "Cyanotype",
+   "period": "from 1842",
+   "year": 1842,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "14-impressionism.webp",
+   "filter": "impressionism",
+   "movement": "Impressionism",
+   "period": "c. 1867 to 1886",
+   "year": 1872,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "15-postImpressionism.webp",
+   "filter": "postImpressionism",
+   "movement": "Post-Impressionism",
+   "period": "c. 1886 to 1905",
+   "year": 1888,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "16-artNouveau.webp",
+   "filter": "artNouveau",
+   "movement": "Art Nouveau",
+   "period": "c. 1890 to 1910",
+   "year": 1894,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "17-expressionism.webp",
+   "filter": "expressionism",
+   "movement": "Expressionism",
+   "period": "c. 1893 to 1930",
+   "year": 1906,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "18-cubism.webp",
+   "filter": "cubism",
+   "movement": "Cubism",
+   "period": "c. 1907 to 1920",
+   "year": 1908,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "19-constructivism.webp",
+   "filter": "constructivism",
+   "movement": "Constructivism",
+   "period": "c. 1915 to 1935",
+   "year": 1921,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "20-artDeco.webp",
+   "filter": "artDeco",
+   "movement": "Art Deco",
+   "period": "c. 1920 to 1940",
+   "year": 1925,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "21-gouacheCutout.webp",
+   "filter": "gouacheCutout",
+   "movement": "Matisse's cut-outs",
+   "period": "c. 1943 to 1954",
+   "year": 1950,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "22-popArt.webp",
+   "filter": "popArt",
+   "movement": "Pop Art",
+   "period": "c. 1955 to 1970",
+   "year": 1962,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "23-opArt.webp",
+   "filter": "opArt",
+   "movement": "Op Art",
+   "period": "c. 1960 to 1970",
+   "year": 1964,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "24-vaporwave.webp",
+   "filter": "vaporwave",
+   "movement": "Vaporwave",
+   "period": "from about 2010",
+   "year": 2011,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  }
+ ]
+}
