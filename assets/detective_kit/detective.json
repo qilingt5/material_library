@@ -1,0 +1,1029 @@
+{
+ "casebook": [
+  {
+   "plate": "casebook/01-a-study-in-scarlet.svg",
+   "title": "A Study in Scarlet",
+   "first_published": "1887",
+   "caption": "A word on the wall, a ring on the floor",
+   "note": "First appearance of Holmes and Watson, Beeton's Christmas Annual."
+  },
+  {
+   "plate": "casebook/02-the-sign-of-the-four.svg",
+   "title": "The Sign of the Four",
+   "first_published": "1890",
+   "caption": "A steam launch chase down the Thames by searchlight",
+   "note": "The second novel; the Agra treasure goes down the river."
+  },
+  {
+   "plate": "casebook/03-a-scandal-in-bohemia.svg",
+   "title": "A Scandal in Bohemia",
+   "first_published": "1891",
+   "caption": "A cabinet portrait, a king's mask and a letter",
+   "note": "Irene Adler outwits him; he keeps her photograph."
+  },
+  {
+   "plate": "casebook/04-the-red-headed-league.svg",
+   "title": "The Red-Headed League",
+   "first_published": "1891",
+   "caption": "Red-headed men crowd the street under a closed notice",
+   "note": "A bogus vacancy hides a tunnel into a bank."
+  },
+  {
+   "plate": "casebook/05-the-five-orange-pips.svg",
+   "title": "The Five Orange Pips",
+   "first_published": "1891",
+   "caption": "Five seeds, an envelope and a storm outside",
+   "note": "A warning arrives by post; a ship is lost in the gales."
+  },
+  {
+   "plate": "casebook/06-the-blue-carbuncle.svg",
+   "title": "The Blue Carbuncle",
+   "first_published": "1892",
+   "caption": "A Christmas goose, a battered hat and a blue stone",
+   "note": "The Christmas case, ending in forgiveness."
+  },
+  {
+   "plate": "casebook/07-the-speckled-band.svg",
+   "title": "The Speckled Band",
+   "first_published": "1892",
+   "caption": "The bell-rope that rings no bell",
+   "note": "A locked room, a ventilator and a bed bolted to the floor."
+  },
+  {
+   "plate": "casebook/08-silver-blaze.svg",
+   "title": "Silver Blaze",
+   "first_published": "1892",
+   "caption": "The racehorse at the stable door and the dog that did nothing",
+   "note": "The clue is a silence."
+  },
+  {
+   "plate": "casebook/09-the-final-problem.svg",
+   "title": "The Final Problem",
+   "first_published": "1893",
+   "caption": "Two men on the ledge above the Reichenbach Falls",
+   "note": "Moriarty and Holmes; readers mourned."
+  },
+  {
+   "plate": "casebook/10-the-hound-of-the-baskervilles.svg",
+   "title": "The Hound of the Baskervilles",
+   "first_published": "1901-02",
+   "caption": "The hound above the fog on Dartmoor",
+   "note": "Serialised August 1901 to April 1902."
+  },
+  {
+   "plate": "casebook/11-the-empty-house.svg",
+   "title": "The Empty House",
+   "first_published": "1903",
+   "caption": "A bust in the lit window, a rifle in the dark house opposite",
+   "note": "Holmes returns, with a wax decoy."
+  },
+  {
+   "plate": "casebook/12-the-dancing-men.svg",
+   "title": "The Dancing Men",
+   "first_published": "1903",
+   "caption": "Chalk figures on the tool-house door",
+   "note": "A cipher solved by counting letters. The figures here use this kit's own alphabet, not the one in the story."
+  }
+ ],
+ "timeline": [
+  {
+   "year": "1841",
+   "event": "Edgar Allan Poe publishes \"The Murders in the Rue Morgue\" in Graham's Magazine, generally called the first modern detective story.",
+   "source": "https://www.nps.gov/articles/poe-detectivefiction.htm"
+  },
+  {
+   "year": "1856",
+   "event": "Kate Warne joins Allan Pinkerton's agency in Chicago; she is widely described as the first female detective in the United States.",
+   "source": "https://www.nps.gov/foth/learn/historyculture/kate-warne-private-detective.htm"
+  },
+  {
+   "year": "1868",
+   "event": "Wilkie Collins publishes The Moonstone.",
+   "source": "https://en.wikipedia.org/wiki/The_Moonstone"
+  },
+  {
+   "year": "1880s",
+   "event": "Alphonse Bertillon's measuring system and standard front-and-profile photographs are taken up by the Paris police (sources give 1882 or 1883).",
+   "source": "https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/biographies/bertillon.html"
+  },
+  {
+   "year": "1887",
+   "event": "Sherlock Holmes and Dr Watson first appear, in A Study in Scarlet.",
+   "source": "https://en.wikipedia.org/wiki/A_Study_in_Scarlet"
+  },
+  {
+   "year": "1892",
+   "event": "Francis Galton's Finger Prints sorts patterns into arches, loops and whorls.",
+   "source": "https://tsapps.nist.gov/trainingtool/FundamentalAFISSearching/PatternClassification.html"
+  },
+  {
+   "year": "1901",
+   "event": "Edward Henry founds the Metropolitan Police Fingerprint Bureau. His classification was developed with Azizul Haque and Hem Chandra Bose.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Classification_System"
+  },
+  {
+   "year": "1926",
+   "event": "Norman Studios releases The Flying Ace, with an all-Black cast and a railroad detective as its hero. The poster, a lobby card and a handbill are in this collection.",
+   "source": "https://nmaahc.si.edu/object/nmaahc_2013.118.33"
+  },
+  {
+   "year": "2023",
+   "event": "The last Holmes stories enter the public domain in the United States on 1 January.",
+   "source": "https://en.wikipedia.org/wiki/The_Case-Book_of_Sherlock_Holmes"
+  }
+ ],
+ "book_or_later": [
+  {
+   "item": "The deerstalker",
+   "note": "Drawn by Sidney Paget for the Strand Magazine from 1891. The text only mentions a close-fitting cloth cap, and it is country wear: put him in a top hat for town.",
+   "source": "https://en.wikipedia.org/wiki/Sidney_Paget"
+  },
+  {
+   "item": "The curved pipe",
+   "note": "Credited to the actor William Gillette's stage Holmes. The kit has the curved calabash, a long clay and a straight briar, so you can choose.",
+   "source": "https://en.wikipedia.org/wiki/Sherlock_Holmes_(play)"
+  },
+  {
+   "item": "\"Elementary, my dear Watson\"",
+   "note": "Not in any of Conan Doyle's stories, so it is not used here.",
+   "source": "https://quoteinvestigator.com/2016/07/14/watson/"
+  },
+  {
+   "item": "The dancing men",
+   "note": "Conan Doyle's cipher story uses flags to mark the ends of words, and only 18 symbols appear in it. This kit's 26-letter alphabet is our own drawing and will not decode the story.",
+   "source": "https://en.wikipedia.org/wiki/The_Adventure_of_the_Dancing_Men"
+  },
+  {
+   "item": "The falls",
+   "note": "Holmes and Moriarty at the Reichenbach Falls, \"The Final Problem\", 1893. He returned in \"The Empty House\", 1903.",
+   "source": "https://en.wikipedia.org/wiki/The_Final_Problem"
+  }
+ ],
+ "moods": [
+  {
+   "slug": "gaslight-and-fog",
+   "title": "Gaslight and fog",
+   "mood": "The city holds its breath. Every lamp is a small room with no walls.",
+   "palette": [
+    {
+     "name": "Lamp yellow",
+     "hex": "#F4BB4E"
+    },
+    {
+     "name": "Sulphur fog",
+     "hex": "#B9AB74"
+    },
+    {
+     "name": "Wet slate",
+     "hex": "#4A5560"
+    },
+    {
+     "name": "Coal smoke",
+     "hex": "#2A2F33"
+    },
+    {
+     "name": "Iron black",
+     "hex": "#12161F"
+    }
+   ],
+   "lighting": [
+    "One warm lamp per frame. Everything beyond it is a guess.",
+    "Fog lifts the shadows: nothing distant is fully black.",
+    "Wet stones carry the light to the bottom edge."
+   ],
+   "textures": "Damp wool, horse breath, coal dust, brass worn smooth by gloves.",
+   "phrases": [
+    "somebody has been standing here",
+    "footsteps, then none",
+    "the fog kept his secret until nine",
+    "a cab with no number",
+    "the lamp saw everything",
+    "mind the third step",
+    "quiet for a Tuesday",
+    "follow the warm light home"
+   ],
+   "scenes": [
+    {
+     "title": "The lamplighter",
+     "concept": "Every evening the lamplighter counts the lamps. Tonight there is one more than yesterday.",
+     "visual": "Long street of small yellow halos, the last one slightly too tall."
+    },
+    {
+     "title": "Wrong cab",
+     "concept": "Two strangers wave for the same cab, give the same address, and stop talking.",
+     "visual": "Cab interior, two gloved hands on one door handle, fog at the glass."
+    },
+    {
+     "title": "Night bus, same street",
+     "concept": "The old street today. A courier's phone lights the fog exactly as the gas once did.",
+     "visual": "Blue phone glow against sodium yellow, modern coat, Victorian railings."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#12161F",
+    "background": "#F4BB4E",
+    "contrast": 10.4
+   },
+   "board": "boards/gaslight-and-fog.jpg",
+   "references": [
+    {
+     "file": "art/impressionism/met_337702_Nocturne_Nocturne_The_Thames_at_Battersea.jpg",
+     "title": "Nocturne (Nocturne: The Thames at Battersea)",
+     "artist": "James McNeill Whistler",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/337702"
+    },
+    {
+     "file": "detective/night-and-clues/si_saam_Pond_in_the_Fog.jpg",
+     "title": "Pond in the Fog",
+     "artist": "John Chislett",
+     "license": "CC0 1.0",
+     "source": "https://americanart.si.edu/collections/search/artwork/?id=34199"
+    },
+    {
+     "file": "detective/london-streets/si_chndm_St_James_s_Palace.jpg",
+     "title": "St. James's Palace",
+     "artist": "Ernest Clifford Peixotto",
+     "license": "CC0 1.0",
+     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/109207"
+    }
+   ]
+  },
+  {
+   "slug": "the-sitting-room",
+   "title": "The sitting room",
+   "mood": "Clutter with a system. A fire, a problem, and nobody in a hurry.",
+   "palette": [
+    {
+     "name": "Ember",
+     "hex": "#D9683A"
+    },
+    {
+     "name": "Tobacco",
+     "hex": "#6E4524"
+    },
+    {
+     "name": "Oxblood",
+     "hex": "#5A1F1C"
+    },
+    {
+     "name": "Old paper",
+     "hex": "#EFE3C6"
+    },
+    {
+     "name": "Bottle green",
+     "hex": "#22382F"
+    }
+   ],
+   "lighting": [
+    "Firelight from low on one side; the far wall falls away into red-brown.",
+    "A second, cooler light at the window tells the hour.",
+    "Let glass, brass and spectacles catch the only highlights."
+   ],
+   "textures": "Velvet rubbed bald, pipe ash, violin rosin, a stack of newspapers used as a table.",
+   "phrases": [
+    "do sit down, you've walked from the station",
+    "the chair already knows you",
+    "tea first, then the impossible",
+    "don't move the papers; that is the filing system",
+    "begin at the beginning, then tell me what you left out",
+    "the violin means he's close",
+    "three pipes and a window",
+    "leave the door; she's coming back"
+   ],
+   "scenes": [
+    {
+     "title": "The client chair",
+     "concept": "The room is told from the chair's point of view. It can judge a liar by weight.",
+     "visual": "Low camera, worn arms of the chair, a nervous hand, blurred fire."
+    },
+    {
+     "title": "Flatmate wanted",
+     "concept": "Two strangers share rent. One keeps odd hours. The other starts keeping notes.",
+     "visual": "Two mugs, one table, a wall of pinned receipts, morning light."
+    },
+    {
+     "title": "The landlady solves it",
+     "concept": "She has carried the tea up through eleven cases. This one she solves on the stairs.",
+     "visual": "Staircase from below, tray in hand, a raised eyebrow."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#5A1F1C",
+    "background": "#EFE3C6",
+    "contrast": 10.0
+   },
+   "board": "boards/the-sitting-room.jpg",
+   "references": [
+    {
+     "file": "detective/tools-and-objects/si_chndm_Strawberry_Thief.jpg",
+     "title": "Strawberry Thief",
+     "artist": "Morris & Co., London",
+     "license": "CC0 1.0",
+     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/53841"
+    },
+    {
+     "file": "detective/night-and-clues/si_saam_Rack_Picture_for_William_Malcolm_Bunn.jpg",
+     "title": "Rack Picture for William Malcolm Bunn",
+     "artist": "John F. Peto",
+     "license": "CC0 1.0",
+     "source": "https://americanart.si.edu/collections/search/artwork/?id=19661"
+    },
+    {
+     "file": "detective/tools-and-objects/si_chndm_Pocket_watch.jpg",
+     "title": "Pocket watch",
+     "artist": "Robert, Switzerland",
+     "license": "CC0 1.0",
+     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/148580"
+    }
+   ]
+  },
+  {
+   "slug": "the-moor",
+   "title": "The moor",
+   "mood": "Too much sky, one bad path, and something that is not the wind.",
+   "palette": [
+    {
+     "name": "Moon milk",
+     "hex": "#DDE3D6"
+    },
+    {
+     "name": "Peat",
+     "hex": "#2B2620"
+    },
+    {
+     "name": "Heather dusk",
+     "hex": "#6F5A78"
+    },
+    {
+     "name": "Bog green",
+     "hex": "#4C5A3E"
+    },
+    {
+     "name": "Marsh light",
+     "hex": "#9FD8B0"
+    }
+   ],
+   "lighting": [
+    "Moon behind cloud: broad, weak, from above and behind.",
+    "Put the lantern far away and very small.",
+    "Silhouettes first; give away a detail only when someone steps closer."
+   ],
+   "textures": "Wet granite, bracken, boots pulled out of mud, a rope going slack.",
+   "phrases": [
+    "stay on the path",
+    "that was not a dog",
+    "the light on the hill has moved",
+    "we count the ponies at night",
+    "the ground is not all ground",
+    "it only howls when it's happy",
+    "keep the lantern low",
+    "somebody is living up there"
+   ],
+   "scenes": [
+    {
+     "title": "The surveyor's dog",
+     "concept": "A map office finds a path on the moor that only one dog has ever walked. They send the dog.",
+     "visual": "Aerial line of paw prints across an unmarked map."
+    },
+    {
+     "title": "Signal",
+     "concept": "For a week someone answers the lighthouse from the wrong side of the moor.",
+     "visual": "Two tiny lights at opposite edges of a very wide dark frame."
+    },
+    {
+     "title": "The hound's day off",
+     "concept": "Out of costume, the terrible hound sleeps in front of a baker's oven.",
+     "visual": "Huge black dog, flour, a cat using it as a sofa."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#2B2620",
+    "background": "#DDE3D6",
+    "contrast": 11.4
+   },
+   "board": "boards/the-moor.jpg",
+   "references": [
+    {
+     "file": "art/romanticism/met_438417_Two_Men_Contemplating_the_Moon.jpg",
+     "title": "Two Men Contemplating the Moon",
+     "artist": "Caspar David Friedrich",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/438417"
+    },
+    {
+     "file": "art/old-masters/met_437190_The_Farrier.jpg",
+     "title": "The Farrier",
+     "artist": "Aert van der Neer",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/437190"
+    },
+    {
+     "file": "detective/night-and-clues/si_saam_Brooding_Mystery.jpg",
+     "title": "Brooding Mystery",
+     "artist": "C. Jac Young",
+     "license": "CC0 1.0",
+     "source": "https://americanart.si.edu/collections/search/artwork/?id=28311"
+    }
+   ]
+  },
+  {
+   "slug": "the-country-house",
+   "title": "The country house",
+   "mood": "Everyone was at dinner. Everyone is charming. Somebody has moved the clock.",
+   "palette": [
+    {
+     "name": "Champagne",
+     "hex": "#EBD9A8"
+    },
+    {
+     "name": "Peacock",
+     "hex": "#1F6A6B"
+    },
+    {
+     "name": "Lipstick",
+     "hex": "#A32638"
+    },
+    {
+     "name": "Ivory",
+     "hex": "#F6EFE0"
+    },
+    {
+     "name": "Black tie",
+     "hex": "#17171C"
+    }
+   ],
+   "lighting": [
+    "Even, flattering, expensive light, with one lamp switched off.",
+    "Mirrors and doorways: show who can see whom.",
+    "Bright garden outside, cool hall inside."
+   ],
+   "textures": "Piano lacquer, cut crystal, gravel under tyres, gloves with one button gone.",
+   "phrases": [
+    "nobody leaves before breakfast",
+    "the soup was perfectly ordinary",
+    "I heard it at ten past, or I was told I did",
+    "what a lovely room to lie in",
+    "the butler is insulted",
+    "count the spoons, then the guests",
+    "she only plays the piano when nervous",
+    "there were nine at the table"
+   ],
+   "scenes": [
+    {
+     "title": "Eleven alibis",
+     "concept": "Eleven guests give eleven perfect alibis. The twelfth has none and is therefore trusted.",
+     "visual": "Long table seen from above, twelve plates, one untouched."
+    },
+    {
+     "title": "Escape weekend",
+     "concept": "An office team books a murder-mystery weekend. The actor playing the victim does not turn up. The team is delighted.",
+     "visual": "Bright drawing room, name badges, one empty chalk outline."
+    },
+    {
+     "title": "The understudy",
+     "concept": "The famous detective is ill, so their young assistant puts on the hat and hopes.",
+     "visual": "Hat slightly too large, very good posture, hall mirror."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#17171C",
+    "background": "#F6EFE0",
+    "contrast": 15.6
+   },
+   "board": "boards/the-country-house.jpg",
+   "references": [
+    {
+     "file": "detective/detectives-and-rogues/si_npg_Minnie_Maddern_Fiske.jpg",
+     "title": "Minnie Maddern Fiske",
+     "artist": "Arnold Genthe",
+     "license": "CC0 1.0",
+     "source": "https://npg.si.edu/object/npg_NPG.78.241"
+    },
+    {
+     "file": "detective/tools-and-objects/si_nmaahc_Opera_glasses_and_case_owned_by_Mary_Church_Terrell.jpg",
+     "title": "Opera glasses and case owned by Mary Church Terrell",
+     "artist": "Lemaire, Paris",
+     "license": "CC0 1.0",
+     "source": "https://nmaahc.si.edu/object/nmaahc_A2017.13.1.16ab"
+    },
+    {
+     "file": "detective/tools-and-objects/si_chndm_Multiplex_typewriter.jpg",
+     "title": "Multiplex typewriter",
+     "artist": "Hammond",
+     "license": "CC0 1.0",
+     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/199572"
+    }
+   ]
+  },
+  {
+   "slug": "after-midnight",
+   "title": "After midnight",
+   "mood": "The private eye's hours: rain, blinds, one lamp, a story with a hole in it.",
+   "palette": [
+    {
+     "name": "Neon red",
+     "hex": "#E5484D"
+    },
+    {
+     "name": "Lamp green",
+     "hex": "#1F6B4A"
+    },
+    {
+     "name": "Rain blue",
+     "hex": "#33506E"
+    },
+    {
+     "name": "Cigarette paper",
+     "hex": "#E9E2D0"
+    },
+    {
+     "name": "Ink",
+     "hex": "#0D1119"
+    }
+   ],
+   "lighting": [
+    "Hard light through slats. Faces get half of it.",
+    "One colour of neon per scene.",
+    "Let black fill at least half the frame."
+   ],
+   "textures": "Rain on glass, carbon paper, cold coffee, a hat brim still dripping.",
+   "phrases": [
+    "she paid in advance; that was the first clue",
+    "the rain knew my name",
+    "the lift stopped at a floor we don't have",
+    "two sugars, no witnesses",
+    "I closed the case; it opened again",
+    "every clock in town told a different story",
+    "the neon had one letter left",
+    "I don't do divorces, or Mondays"
+   ],
+   "scenes": [
+    {
+     "title": "Lost property",
+     "concept": "The private eye only takes cases about lost umbrellas. It is always about more than the umbrella.",
+     "visual": "A hundred umbrellas hanging in green lamplight, one still wet."
+    },
+    {
+     "title": "Night desk",
+     "concept": "A hotel night porter keeps a ledger of what guests say in lifts.",
+     "visual": "Red carpet, brass lift gate, open ledger, a pencil on a string."
+    },
+    {
+     "title": "The last honest neon",
+     "concept": "A sign repairer notices that the broken letters in town spell something.",
+     "visual": "Row of dark signs, a few red letters lit, figure on a ladder."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#0D1119",
+    "background": "#E9E2D0",
+    "contrast": 14.6
+   },
+   "board": "boards/after-midnight.jpg",
+   "references": [
+    {
+     "file": "detective/night-and-clues/si_saam_Bright_Light_at_Russell_s_Corners.jpg",
+     "title": "Bright Light at Russell's Corners",
+     "artist": "George Ault",
+     "license": "CC0 1.0",
+     "source": "https://americanart.si.edu/collections/search/artwork/?id=679"
+    },
+    {
+     "file": "detective/night-and-clues/si_saam_Lower_New_York_in_a_Mist.jpg",
+     "title": "Lower New York in a Mist",
+     "artist": "Henry Wolf",
+     "license": "CC0 1.0",
+     "source": "https://americanart.si.edu/collections/search/artwork/?id=28034"
+    },
+    {
+     "file": "detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_Dark_Manhattan.jpg",
+     "title": "Poster for Dark Manhattan",
+     "artist": "Sack Amusement Enterprises",
+     "license": "CC0 1.0",
+     "source": "https://nmaahc.si.edu/object/nmaahc_2013.118.27"
+    }
+   ]
+  },
+  {
+   "slug": "the-evidence-table",
+   "title": "The evidence table",
+   "mood": "Cool, clean, patient. Nothing is a clue until it has a label.",
+   "palette": [
+    {
+     "name": "Bench white",
+     "hex": "#F1F3EE"
+    },
+    {
+     "name": "Glass blue",
+     "hex": "#A9C9D6"
+    },
+    {
+     "name": "Brass",
+     "hex": "#B98A3A"
+    },
+    {
+     "name": "Reagent violet",
+     "hex": "#7B4B8C"
+    },
+    {
+     "name": "Slide ink",
+     "hex": "#20242E"
+    }
+   ],
+   "lighting": [
+    "Flat daylight from a north window.",
+    "Shoot straight down, with space around every object.",
+    "One coloured liquid is enough."
+   ],
+   "textures": "Glass, brass, blotting paper, thread, a label tied on with string.",
+   "phrases": [
+    "observe, then guess",
+    "left boot only",
+    "label it before you love it",
+    "the dust disagrees",
+    "exhibit seven is still warm",
+    "measure it again",
+    "nothing is ordinary under a lens",
+    "write down what isn't there"
+   ],
+   "scenes": [
+    {
+     "title": "Exhibit A to Z",
+     "concept": "A museum of solved cases shows only the smallest object from each one.",
+     "visual": "Grid of tiny things on white, long shadows, neat labels."
+    },
+    {
+     "title": "Kitchen forensics",
+     "concept": "Two children investigate the missing cake with flour, tape and great seriousness.",
+     "visual": "Counter seen from above, tiny footprints, magnifying glass, crumbs."
+    },
+    {
+     "title": "The wrong fingerprint",
+     "concept": "A perfect print turns up at three scenes. It belongs to the person who makes the ink pads.",
+     "visual": "Ink pad, five black ovals, a sixth in red."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#20242E",
+    "background": "#F1F3EE",
+    "contrast": 13.9
+   },
+   "board": "boards/the-evidence-table.jpg",
+   "references": [
+    {
+     "file": "detective/tools-and-objects/si_chndm_Magnifying_Glass.jpg",
+     "title": "Magnifying Glass",
+     "artist": "Unidentified maker",
+     "license": "CC0 1.0",
+     "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/115875"
+    },
+    {
+     "file": "detective/notices-and-records/si_npm_Cipher_Code_handbook.jpg",
+     "title": "Cipher Code handbook",
+     "artist": "Post Office Department, Chief Post Office Inspector",
+     "license": "CC0 1.0",
+     "source": "https://postalmuseum.si.edu/object/npm_2006.2018.1"
+    },
+    {
+     "file": "detective/tools-and-objects/si_npm_Lever_pouch_padlock.jpg",
+     "title": "Lever pouch padlock",
+     "artist": "Unidentified maker",
+     "license": "CC0 1.0",
+     "source": "https://postalmuseum.si.edu/object/npm_1992.2002.829"
+    }
+   ]
+  },
+  {
+   "slug": "the-agency",
+   "title": "The agency",
+   "mood": "Real detectives, real paperwork: badges, card files, train timetables and a good pair of boots.",
+   "palette": [
+    {
+     "name": "Sepia",
+     "hex": "#A9825A"
+    },
+    {
+     "name": "Card stock",
+     "hex": "#E8D9B5"
+    },
+    {
+     "name": "Telegraph blue",
+     "hex": "#36546E"
+    },
+    {
+     "name": "Stamp red",
+     "hex": "#B23A2E"
+    },
+    {
+     "name": "Boot black",
+     "hex": "#1C1916"
+    }
+   ],
+   "lighting": [
+    "Studio window light, plain backdrop, eyes sharp.",
+    "Daylight on paper: even, honest, slightly yellow.",
+    "Keep period photographs in their mounts; the mount is part of the story."
+   ],
+   "textures": "Card index, rubber stamps, tent canvas, train smoke, a brass badge pinned inside a coat.",
+   "phrases": [
+    "file it under unlikely",
+    "travelling as a salesman of combs",
+    "the reward is in gold",
+    "he sat for his photograph; that was the mistake",
+    "keep the ticket stub",
+    "one eye open",
+    "she was the best shadow in Chicago",
+    "write it down before dinner"
+   ],
+   "scenes": [
+    {
+     "title": "Card 57883",
+     "concept": "A clerk who has never left the filing room solves a train robbery by index card.",
+     "visual": "Endless drawers, one pulled out, a single lamp."
+    },
+    {
+     "title": "The disguise trunk",
+     "concept": "An agent opens a trunk of disguises and cannot remember which one is their own coat.",
+     "visual": "Open trunk, moustaches on a card, mirror, three hats."
+    },
+    {
+     "title": "Ace",
+     "concept": "A pilot comes home and takes a job finding stolen payrolls. The clue is easiest to see from the air.",
+     "visual": "Biplane shadow crossing a railway line."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1C1916",
+    "background": "#E8D9B5",
+    "contrast": 12.5
+   },
+   "board": "boards/the-agency.jpg",
+   "references": [
+    {
+     "file": "detective/detectives-and-rogues/si_npg_Allan_Pinkerton.jpg",
+     "title": "Allan Pinkerton",
+     "artist": "Alexander Gardner",
+     "license": "CC0 1.0",
+     "source": "https://npg.si.edu/object/npg_NPG.78.276"
+    },
+    {
+     "file": "detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg",
+     "title": "Poster for The Flying Ace",
+     "artist": "Norman Studios",
+     "license": "CC0 1.0",
+     "source": "https://nmaahc.si.edu/object/nmaahc_2013.118.33"
+    },
+    {
+     "file": "detective/notices-and-records/si_npm_Wanted_poster_for_the_DeAutremonts.jpg",
+     "title": "Wanted poster for the DeAutremonts",
+     "artist": "Post Office Department",
+     "license": "CC0 1.0",
+     "source": "https://postalmuseum.si.edu/object/npm_1990.0563.3"
+    }
+   ]
+  }
+ ],
+ "one_detective": [
+  {
+   "file": "01-cavePainting.webp",
+   "filter": "cavePainting",
+   "movement": "Palaeolithic cave painting",
+   "period": "c. 36,000 to 10,000 BCE",
+   "year": -36000,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "02-egyptianRelief.webp",
+   "filter": "egyptianRelief",
+   "movement": "Egyptian painted relief",
+   "period": "c. 2600 to 30 BCE",
+   "year": -2600,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "03-fresco.webp",
+   "filter": "fresco",
+   "movement": "Wall painting in fresco",
+   "period": "Bronze Age to Renaissance",
+   "year": -100,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "04-byzantineIcon.webp",
+   "filter": "byzantineIcon",
+   "movement": "Byzantine icon painting",
+   "period": "6th to 15th century",
+   "year": 550,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "05-inkWash.webp",
+   "filter": "inkWash",
+   "movement": "East Asian ink painting",
+   "period": "from the Tang dynasty",
+   "year": 750,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "06-illuminatedManuscript.webp",
+   "filter": "illuminatedManuscript",
+   "movement": "Gothic illumination",
+   "period": "12th to 15th century",
+   "year": 1250,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "07-papercut.webp",
+   "filter": "papercut",
+   "movement": "Folk papercut, China and Poland",
+   "period": "from about the 6th century",
+   "year": 1300,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "08-persianMiniature.webp",
+   "filter": "persianMiniature",
+   "movement": "Persian and Mughal miniature",
+   "period": "14th to 17th century",
+   "year": 1400,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "09-woodcut.webp",
+   "filter": "woodcut",
+   "movement": "Northern Renaissance woodcut",
+   "period": "c. 1490 to 1550",
+   "year": 1498,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "10-tenebrism.webp",
+   "filter": "tenebrism",
+   "movement": "Baroque tenebrism",
+   "period": "c. 1600 to 1650",
+   "year": 1600,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "11-etching.webp",
+   "filter": "etching",
+   "movement": "Painterly etching",
+   "period": "17th to 19th century",
+   "year": 1640,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "12-ukiyoe.webp",
+   "filter": "ukiyoe",
+   "movement": "Ukiyo-e woodblock print",
+   "period": "17th to 19th century",
+   "year": 1765,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "13-cyanotype.webp",
+   "filter": "cyanotype",
+   "movement": "Cyanotype",
+   "period": "from 1842",
+   "year": 1842,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "14-impressionism.webp",
+   "filter": "impressionism",
+   "movement": "Impressionism",
+   "period": "c. 1867 to 1886",
+   "year": 1872,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "15-postImpressionism.webp",
+   "filter": "postImpressionism",
+   "movement": "Post-Impressionism",
+   "period": "c. 1886 to 1905",
+   "year": 1888,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "16-artNouveau.webp",
+   "filter": "artNouveau",
+   "movement": "Art Nouveau",
+   "period": "c. 1890 to 1910",
+   "year": 1894,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "17-expressionism.webp",
+   "filter": "expressionism",
+   "movement": "Expressionism",
+   "period": "c. 1893 to 1930",
+   "year": 1906,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "18-cubism.webp",
+   "filter": "cubism",
+   "movement": "Cubism",
+   "period": "c. 1907 to 1920",
+   "year": 1908,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "19-constructivism.webp",
+   "filter": "constructivism",
+   "movement": "Constructivism",
+   "period": "c. 1915 to 1935",
+   "year": 1921,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "20-artDeco.webp",
+   "filter": "artDeco",
+   "movement": "Art Deco",
+   "period": "c. 1920 to 1940",
+   "year": 1925,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "21-gouacheCutout.webp",
+   "filter": "gouacheCutout",
+   "movement": "Matisse's cut-outs",
+   "period": "c. 1943 to 1954",
+   "year": 1950,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "22-popArt.webp",
+   "filter": "popArt",
+   "movement": "Pop Art",
+   "period": "c. 1955 to 1970",
+   "year": 1962,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "23-opArt.webp",
+   "filter": "opArt",
+   "movement": "Op Art",
+   "period": "c. 1960 to 1970",
+   "year": 1964,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "file": "24-vaporwave.webp",
+   "filter": "vaporwave",
+   "movement": "Vaporwave",
+   "period": "from about 2010",
+   "year": 2011,
+   "options": {},
+   "width": 1000,
+   "height": 1000
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "note": "Our own alphabet. The idea of a dancing-men cipher is Conan Doyle's (1903); these figures and this key are not the ones in the story.",
+ "rule": "Write without spaces. The last letter of each word carries a flag; the last word of a message has none.",
+ "letters": {
+  "A": {
+   "letter": "cipher/a.svg",
+   "end_of_word": "cipher/a-end.svg"
+  },
+  "B": {
+   "letter": "cipher/b.svg",
+   "end_of_word": "cipher/b-end.svg"
+  },
+  "C": {
+   "letter": "cipher/c.svg",
+   "end_of_word": "cipher/c-end.svg"
+  },
+  "D": {
+   "letter": "cipher/d.svg",
+   "end_of_word": "cipher/d-end.svg"
+  },
+  "E": {
+   "letter": "cipher/e.svg",
+   "end_of_word": "cipher/e-end.svg"
+  },
+  "F": {
+   "letter": "cipher/f.svg",
+   "end_of_word": "cipher/f-end.svg"
+  },
+  "G": {
+   "letter": "cipher/g.svg",
+   "end_of_word": "cipher/g-end.svg"
+  },
+  "H": {
+   "letter": "cipher/h.svg",
+   "end_of_word": "cipher/h-end.svg"
+  },
+  "I": {
+   "letter": "cipher/i.svg",
+   "end_of_word": "cipher/i-end.svg"
+  },
+  "J": {
+   "letter": "cipher/j.svg",
+   "end_of_word": "cipher/j-end.svg"
+  },
+  "K": {
+   "letter": "cipher/k.svg",
+   "end_of_word": "cipher/k-end.svg"
+  },
+  "L": {
+   "letter": "cipher/l.svg",
+   "end_of_word": "cipher/l-end.svg"
+  },
+  "M": {
+   "letter": "cipher/m.svg",
+   "end_of_word": "cipher/m-end.svg"
+  },
+  "N": {
+   "letter": "cipher/n.svg",
+   "end_of_word": "cipher/n-end.svg"
+  },
+  "O": {
+   "letter": "cipher/o.svg",
+   "end_of_word": "cipher/o-end.svg"
+  },
+  "P": {
+   "letter": "cipher/p.svg",
+   "end_of_word": "cipher/p-end.svg"
+  },
+  "Q": {
+   "letter": "cipher/q.svg",
+   "end_of_word": "cipher/q-end.svg"
+  },
+  "R": {
+   "letter": "cipher/r.svg",
+   "end_of_word": "cipher/r-end.svg"
+  },
+  "S": {
+   "letter": "cipher/s.svg",
+   "end_of_word": "cipher/s-end.svg"
+  },
+  "T": {
+   "letter": "cipher/t.svg",
+   "end_of_word": "cipher/t-end.svg"
+  },
+  "U": {
+   "letter": "cipher/u.svg",
+   "end_of_word": "cipher/u-end.svg"
+  },
+  "V": {
+   "letter": "cipher/v.svg",
+   "end_of_word": "cipher/v-end.svg"
+  },
+  "W": {
+   "letter": "cipher/w.svg",
+   "end_of_word": "cipher/w-end.svg"
+  },
+  "X": {
+   "letter": "cipher/x.svg",
+   "end_of_word": "cipher/x-end.svg"
+  },
+  "Y": {
+   "letter": "cipher/y.svg",
+   "end_of_word": "cipher/y-end.svg"
+  },
+  "Z": {
+   "letter": "cipher/z.svg",
+   "end_of_word": "cipher/z-end.svg"
+  }
+ }
+}

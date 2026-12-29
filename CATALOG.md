@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2753 annotated images** · mean score 7.41 · tiers A/B/C = 1266/1294/193
+**2795 annotated images** · mean score 7.43 · tiers A/B/C = 1302/1300/193
 
 ## Classification summary
 
@@ -189,6 +189,19 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | conflict | world-war-i | portrait | 1 | 7.5 |
 | conflict | world-war-i | poster | 3 | 6.5 |
 | conflict | world-war-ii | poster | 1 | 6.5 |
+| detective | detectives-and-rogues | photograph | 2 | 9.0 |
+| detective | detectives-and-rogues | portrait-painting | 1 | 8.5 |
+| detective | detectives-and-rogues | portrait-photograph | 6 | 8.3 |
+| detective | london-streets | drawing | 2 | 8.2 |
+| detective | london-streets | object | 1 | 9.0 |
+| detective | mystery-on-stage-and-screen | poster | 3 | 8.7 |
+| detective | mystery-on-stage-and-screen | print | 3 | 8.2 |
+| detective | night-and-clues | painting | 2 | 9.5 |
+| detective | night-and-clues | photograph | 1 | 8.0 |
+| detective | night-and-clues | print | 3 | 8.0 |
+| detective | notices-and-records | document | 4 | 8.0 |
+| detective | tools-and-objects | object | 9 | 8.2 |
+| detective | tools-and-objects | textile | 1 | 8.5 |
 | finance | accounting-and-measurement | document | 5 | 7.4 |
 | finance | accounting-and-measurement | object | 12 | 8.0 |
 | finance | bank-note-art | drawing | 14 | 7.9 |
@@ -578,6 +591,8 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | scenes | laboratory | interior-print | 11 | 7.2 |
 | scenes | library | interior-photograph | 27 | 7.1 |
 | scenes | library | interior-print | 2 | 7.0 |
+| sisyphus | paintings | painting | 3 | 9.2 |
+| sisyphus | prints-and-drawings | engraving | 1 | 7.5 |
 
 ## ai / automata
 
@@ -2498,6 +2513,127 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 6.5 (B) | 5.8 | United We Are Strong, United We Will Win (1943) | Allied-flag artillery shells in orange-lit sky, bold slogan; photographed with border and colour bars | risk-awareness-and-resilience, resilience-and-endurance, excellence-and-achievement | `conflict/world-war-ii/loc_2005680330_United_we_are_strong_united_we_will_win.jpg` |
+
+## detective / detectives-and-rogues
+
+
+### detective/detectives-and-rogues/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.5 | Abraham Lincoln, John McClernand, and Allan Pinkerton, Alexander Gardner, 1862 (printed c. 1890) | Pinkerton in a bowler-like hat stands left of Lincoln in front of a tent; worn red printed border | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Abraham_Lincoln_John_McClernand_and_Allan_Pinkerton.jpg` |
+| 9 (A) | 6.3 | Allan Pinkerton, Alexander Gardner, September 1862 | The detective in a dark hat on horseback in front of army tents; the printed mount calls him E. J. Allen, the name he used in the war | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Allan_Pinkerton.jpg` |
+
+### detective/detectives-and-rogues/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.1 | Enoch Crosby, Samuel Lovett Waldo and William Jewett, 1830 | Old man with a steady look and folded hands, dark coat, brown ground; he spied for the American side in the Revolution | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Enoch_Crosby.jpg` |
+
+### detective/detectives-and-rogues/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.5 | Robert Le Roy Parker (Butch Cassidy), Unidentified photographer, 1894 | Police mug shot, facing the camera in a rough jacket, with a cut-out number 7647 pasted on | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Robert_Le_Roy_Parker_Butch_Cassidy.jpg` |
+| 8.5 (A) | 5.1 | Laura Bullion, Unidentified photographer, c. 1901 | Police photograph of a member of the Wild Bunch, coat buttoned, dark bow tie | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Laura_Bullion.jpg` |
+| 8.5 (A) | 4.5 | Max Shinburn, Richie Studio, c. 1894 | Cabinet card of a grey-moustached safecracker in a bowler hat and neat suit | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Max_Shinburn.jpg` |
+| 8.5 (A) | 5.9 | Pauline Cushman, Abraham Bogardus, c. 1864 | Carte de visite of the actress who spied for the Union, in a uniform jacket with folded arms | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Pauline_Cushman.jpg` |
+| 8 (A) | 6.0 | Minnie Maddern Fiske, Arnold Genthe, c. 1920 | Actress in a period gown studying a letter with a small magnifying glass, soft focus | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Minnie_Maddern_Fiske.jpg` |
+| 7.5 (B) | 6.1 | Rose O'Neal Greenhow, Unidentified photographer, after Mathew Brady Studio, c. 1861-65 (after earlier photograph) | Small oval portrait of the Confederate spy in a gold-lined album page | wisdom-and-learning, integrity-and-ethics | `detective/detectives-and-rogues/si_npg_Rose_O_Neal_Greenhow.jpg` |
+
+## detective / london-streets
+
+
+### detective/london-streets/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.8 | St. James's Palace, Ernest Clifford Peixotto, 1899 | Wash drawing of the palace gatehouse at the end of a street with hansom cabs | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_St_James_s_Palace.jpg` |
+| 8 (A) | 8.2 | The Banqueting Hall, Whitehall, London, Ernest Clifford Peixotto, 1899 | Pen drawing of Whitehall with horse buses and hansom cabs, clock tower far off | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_The_Banqueting_Hall_Whitehall_London.jpg` |
+
+### detective/london-streets/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Model of a Hansom Carriage, Unidentified maker, 1860-90 | Detailed model of a two-wheeled hansom cab with lamps and red wheels, white ground | heritage-and-tradition, craftsmanship-and-quality | `detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg` |
+
+## detective / mystery-on-stage-and-screen
+
+
+### detective/mystery-on-stage-and-screen/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.0 | Poster for The Crimson Skull, Norman Studios, 1922 | Painted poster for a baffling western mystery: two riders beside a white horse, dark woods | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Crimson_Skull.jpg` |
+| 9 (A) | 8.2 | Poster for The Flying Ace, Norman Studios, 1926 | Bright film poster for a drama about a railroad detective and wartime pilot, played by Laurence Criner; shown on its white mount | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg` |
+| 8 (A) | 6.1 | Poster for Dark Manhattan, Sack Amusement Enterprises, 1937 | Red and green poster in heavy slanted letters for a gangster drama with Ralph Cooper | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_Dark_Manhattan.jpg` |
+
+### detective/mystery-on-stage-and-screen/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.8 | Herald for The Crimson Skull, Norman Studios, 1922 | Yellow handbill with a red skull in the title and two captives guarded by a gang member in a skeleton costume | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Herald_for_The_Crimson_Skull.jpg` |
+| 8 (A) | 8.2 | Herald for The Flying Ace, Norman Studios, 1926 | Blue and orange cinema handbill, open flat, with stills and advertising copy | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Herald_for_The_Flying_Ace.jpg` |
+| 8 (A) | 8.2 | Lobby card for The Flying Ace, Norman Studios, 1926 | Sepia lobby card with two heart-shaped photographs and hand lettering | creativity-and-arts, heritage-and-tradition | `detective/mystery-on-stage-and-screen/si_nmaahc_Lobby_card_for_The_Flying_Ace.jpg` |
+
+## detective / night-and-clues
+
+
+### detective/night-and-clues/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 3.9 | Bright Light at Russell's Corners, George Ault, 1946 | One street lamp lights a red barn and a white house at an empty crossroads, everything else black | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_saam_Bright_Light_at_Russell_s_Corners.jpg` |
+| 9.5 (A) | 6.5 | Rack Picture for William Malcolm Bunn, John F. Peto, 1882 | Painted letter rack: a photograph, envelopes and clippings held to boards by crossed red tape, like an early evidence board | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_saam_Rack_Picture_for_William_Malcolm_Bunn.jpg` |
+
+### detective/night-and-clues/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 2.8 | Pond in the Fog, John Chislett, ca. 1900 | Soft brown photograph of a pond edge vanishing into fog | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_saam_Pond_in_the_Fog.jpg` |
+
+### detective/night-and-clues/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 7.4 | Nissaka, The Murder-Stone, in The Fifty-Three Stations of the Tokaido Road, Utagawa Hiroshige, ca. 1834 | Travellers stop on a steep mountain road to look at the boulder of a murder legend | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_chndm_Nissaka_The_Murder_Stone_in_The_Fifty_Three_Stations_of_the.jpg` |
+| 8 (A) | 4.0 | Lower New York in a Mist, Henry Wolf, 1910 | Towers in mist across the water, fine grey tones | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_saam_Lower_New_York_in_a_Mist.jpg` |
+| 7.5 (B) | 7.6 | Brooding Mystery, C. Jac Young, 1933 | Etching of a dark tangle of bare trees round a snowy stream | creativity-and-arts, innovation-and-curiosity | `detective/night-and-clues/si_saam_Brooding_Mystery.jpg` |
+
+## detective / notices-and-records
+
+
+### detective/notices-and-records/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.4 | Wanted poster for the DeAutremonts, Post Office Department, July 23, 1926 | Wide reward sheet, $15,900 Reward in Gold, with three portraits and columns of small print | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Wanted_poster_for_the_DeAutremonts.jpg` |
+| 8.5 (A) | 3.5 | Cipher Code handbook, Post Office Department, Chief Post Office Inspector, January 1, 1941 | Plain buff cover: Cipher Code, for the confidential use of Post Office Inspectors | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Cipher_Code_handbook.jpg` |
+| 7.5 (B) | 5.3 | Incident report for investigating the DeAutremonts, US Postal Inspection Service, 1923-1927 | Typed index card with a red letter D and rows of blue stamped numbers | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Incident_report_for_investigating_the_DeAutremonts.jpg` |
+| 7 (B) | 4.9 | Incident Report, US Postal Inspection Service, 1921 | Typed and printed crime record card, mostly blank, usable as a form reference | integrity-and-ethics, dialogue-and-collaboration | `detective/notices-and-records/si_npm_Incident_Report.jpg` |
+
+## detective / tools-and-objects
+
+
+### detective/tools-and-objects/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.4 | Locket with dictionary, Unidentified maker, 19th century | Tiny silver locket with a lens window over a red English dictionary | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Locket_with_dictionary.jpg` |
+| 8.5 (A) | 5.0 | Magnifying Glass, Unidentified maker, late 19th century | Silver magnifying glass lying on grey, handle worked with shells, cherubs and flowers | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Magnifying_Glass.jpg` |
+| 8.5 (A) | 4.9 | Multiplex typewriter, Hammond, 1919 | Typewriter with round glass keys on a wooden base, white ground | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Multiplex_typewriter.jpg` |
+| 8.5 (A) | 5.0 | Opera glasses and case owned by Mary Church Terrell, Lemaire, Paris, late 19th-mid 20th century | Mother-of-pearl opera glasses beside a worn green case, grey ground | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_nmaahc_Opera_glasses_and_case_owned_by_Mary_Church_Terrell.jpg` |
+| 8.5 (A) | 7.9 | Police badge for disguise, Unidentified maker, 1962 | Round metal Special Police badge, number 125, on black | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_Police_badge_for_disguise.jpg` |
+| 8 (A) | 6.0 | Pocket watch, Robert, Switzerland, 1850-53 | Gold watch with an enamel flower, its chain and a chamois pouch | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Pocket_watch.jpg` |
+| 8 (A) | 4.7 | Badge, "Pinkerton National Detective Agent, New York" (novelty replica), Unidentified maker, undated; replica of a 19th-century badge | Brass shield badge on white, New York in the cartouche; the museum describes it as a novelty replica | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_nmah_Badge_Pinkerton_National_Detective_Agent_New_York_novelty_re.jpg` |
+| 8 (A) | 1.3 | Lever pouch padlock, Unidentified maker, 1822 | Worn brass mail padlock with a large keyhole, on black | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_Lever_pouch_padlock.jpg` |
+| 7.5 (B) | 4.0 | V-Mail magnifier in original box, Unidentified maker, 1942-1945 | Bar magnifier in its box; the instructions read through the glass | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_npm_V_Mail_magnifier_in_original_box.jpg` |
+
+### detective/tools-and-objects/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 8.5 | Strawberry Thief, Morris & Co., London, designed 1883, printed ca. 1934 | Printed cotton with pairs of birds, strawberries and flowers on dark blue; a ready-made Victorian sitting-room wall | craftsmanship-and-quality, innovation-and-curiosity | `detective/tools-and-objects/si_chndm_Strawberry_Thief.jpg` |
 
 ## finance / accounting-and-measurement
 
@@ -6475,3 +6611,23 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 7 (B) | 7.3 | Bodleian Library interior (Loggan engraving) | Two panoramic engraved views of long galleried halls | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_dm4vncd8_bodleian_library_interior_loggan_engraving.jpg` |
 | 7 (B) | 7.5 | Scholar in a library (engraving) | Large covered table with globes before walls of books | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_wfkx3dq6_scholar_in_a_library_engraving.jpg` |
+
+## sisyphus / paintings
+
+
+### sisyphus/paintings/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 2.6 | Sisyphus, Titian, 1548-49 | Titian's muscular Sisyphus, loincloth and bare feet, carries the stone on his shoulders up a dark slope with fire and monsters below | resilience-and-endurance, heritage-and-tradition, creativity-and-arts | `sisyphus/paintings/commons_Titian_Sisyphus.jpg` |
+| 9 (A) | 2.8 | Sisyphus, Franz von Stuck, 1920 | Pale naked figure seen from behind, pressing a black boulder against a red sky; dark green rock | resilience-and-endurance, heritage-and-tradition, creativity-and-arts | `sisyphus/paintings/commons_Franz_von_Stuck_Sisyphus.jpg` |
+| 9 (A) | 2.2 | Sisyphus, Giovanni Battista Langetti, 1660 | Close, harshly lit figure braced under the stone, face in shadow, white cloth at the hip | resilience-and-endurance, heritage-and-tradition, creativity-and-arts | `sisyphus/paintings/commons_Giovanni_Battista_Langetti_Sisyphus.jpg` |
+
+## sisyphus / prints-and-drawings
+
+
+### sisyphus/prints-and-drawings/engraving
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 6.7 | Sisyphus Pushing His Stone up a Mountain, Bernard Picart, 1731 | Engraving: figure seen from behind against the stone, a demon with a trident above, serpents and flames; small file | resilience-and-endurance, heritage-and-tradition, creativity-and-arts | `sisyphus/prints-and-drawings/commons_Bernard_Picart_Sisyphus_Pushing_His_Stone_up_a_Mountain.jpg` |

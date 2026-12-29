@@ -16,15 +16,15 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 
 | World | character | creature | backdrop | prop | hazard | Total |
 |---|---|---|---|---|---|---|
-| Greek academy (`greek-academy`) | 76 | 0 | 63 | 419 | 0 | 558 |
+| Greek academy (`greek-academy`) | 79 | 0 | 63 | 420 | 0 | 562 |
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
 | Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
-| Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
+| Library (`library`) | 110 | 0 | 31 | 29 | 0 | 170 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
 | Trading floor (`trading-floor`) | 55 | 0 | 28 | 221 | 0 | 304 |
-| Street scene (`street-scene`) | 0 | 0 | 88 | 63 | 0 | 151 |
+| Street scene (`street-scene`) | 7 | 0 | 94 | 68 | 0 | 169 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
@@ -34,16 +34,16 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 Ancient Greek objects and sites, later works about its thinkers, and portraits of Greek figures.
 
 
-**character** (top 6 of 76)
+**character** (top 6 of 79)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`met_248475_Marble_head_of_Epikouros.jpg`](assets/greek/08_roman_greece/sculpture/met_248475_Marble_head_of_Epikouros.jpg) | Marble head of Epikouros (2nd c. CE, Roman copy of Hellenistic original, Pentelic) | 10 |  |
+| [`commons_Titian_Sisyphus.jpg`](assets/sisyphus/paintings/commons_Titian_Sisyphus.jpg) | Sisyphus, Titian, 1548-49 | 9.5 |  |
 | [`met_248579_Marble_head_of_an_athlete.jpg`](assets/greek/08_roman_greece/sculpture/met_248579_Marble_head_of_an_athlete.jpg) | Marble head of an athlete (ca. 138–192 CE, Roman) | 9 |  |
 | [`met_258079_Marble_head_of_a_woman_wearin`](assets/greek/06_classical/sculpture/met_258079_Marble_head_of_a_woman_wearing_diadem_and_veil.jpg) | Marble head of a woman wearing diadem and veil (425–400 BCE) | 9 |  |
 | [`met_252887_Marble_head_of_a_philosopher.`](assets/greek/06_classical/portraits_thinkers/met_252887_Marble_head_of_a_philosopher.jpg) | Marble head of a philosopher (Roman copy, 1st–2nd c. CE) | 9 |  |
 | [`met_251493_Marble_head_of_a_Greek_genera`](assets/greek/06_classical/portraits_thinkers/met_251493_Marble_head_of_a_Greek_general.jpg) | Marble head of a Greek general in Corinthian helmet (Roman copy, 1st–2nd c. CE) | 9 |  |
-| [`met_258540_Marble_portrait_bust_of_Sever`](assets/greek/08_roman_greece/portrait/met_258540_Marble_portrait_bust_of_Severus_Alexander.jpg) | Marble portrait bust of Severus Alexander (ca. 230–235 CE, Roman) | 9 |  |
 
 **backdrop** (top 6 of 63)
 
@@ -56,7 +56,7 @@ Ancient Greek objects and sites, later works about its thinkers, and portraits o
 | [`met_814612_Acropolis_Athens_Greece.jpg`](assets/greek/06_classical/sites_photographs/met_814612_Acropolis_Athens_Greece.jpg) | The Parthenon from the northwest (albumen/salted print, early 1850s) | 9 |  |
 | [`met_814616_Acropolis_Athens_Greece.jpg`](assets/greek/08_roman_greece/site-photograph/met_814616_Acropolis_Athens_Greece.jpg) | Temple of Olympian Zeus (Olympieion), Athens (salted paper print, early 1850s) | 9 |  |
 
-**prop** (top 6 of 419)
+**prop** (top 6 of 420)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -246,16 +246,16 @@ Writers and poets.
 | [`wellcome_dud9y9sr_quiet_study_corner_in_`](assets/scenes/library/wellcome_dud9y9sr_quiet_study_corner_in_the_wellcome_library.jpg) | Quiet study corner in the Wellcome Library | 7.5 |  |
 | [`wellcome_grat4brw_wellcome_library_hall_`](assets/scenes/library/wellcome_grat4brw_wellcome_library_hall_with_gallery_and_statue.jpg) | Wellcome Library hall with gallery and statue | 7.5 |  |
 
-**prop** (top 6 of 9)
+**prop** (top 6 of 29)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`met_855149_dante_alighieri_1265_1321_flo`](assets/people/writers/dante_alighieri/met_855149_dante_alighieri_1265_1321_florentine_poet.jpg) | Dante, Florentine bronze portrait medal | 8 |  |
-| [`met_239523_victor_hugo_1802_1885.jpg`](assets/people/writers/victor_hugo/met_239523_victor_hugo_1802_1885.jpg) | Victor Hugo, large bronze plaque medal | 8 |  |
-| [`met_187545_in_honor_of_victor_hugo_novel`](assets/people/writers/victor_hugo/met_187545_in_honor_of_victor_hugo_novelist.jpg) | Victor Hugo, large bronze medal 1885 | 8 |  |
-| [`met_202438_dante_alighieri_1265_1321.jpg`](assets/people/writers/dante_alighieri/met_202438_dante_alighieri_1265_1321.jpg) | Dante Alighieri, large cast bronze profile medallion | 7 |  |
-| [`si_chndm_012_tile.jpg`](assets/people/writers/walt_whitman/si_chndm_012_tile.jpg) | Walt Whitman, glazed relief tile | 7 |  |
-| [`met_202439_petrarch_1304_1374.jpg`](assets/people/writers/petrarch/met_202439_petrarch_1304_1374.jpg) | Petrarch, bronze portrait medal | 6 |  |
+| [`si_nmaahc_Poster_for_The_Flying_Ace.jpg`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg) | Poster for The Flying Ace, Norman Studios, 1926 | 9 |  |
+| [`si_nmaahc_Poster_for_The_Crimson_Skull.j`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Crimson_Skull.jpg) | Poster for The Crimson Skull, Norman Studios, 1922 | 9 |  |
+| [`si_npm_Wanted_poster_for_the_DeAutremont`](assets/detective/notices-and-records/si_npm_Wanted_poster_for_the_DeAutremonts.jpg) | Wanted poster for the DeAutremonts, Post Office Department, July 23, 1926 | 9 |  |
+| [`si_nmaahc_Herald_for_The_Crimson_Skull.j`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Herald_for_The_Crimson_Skull.jpg) | Herald for The Crimson Skull, Norman Studios, 1922 | 8.5 |  |
+| [`si_nmaahc_Opera_glasses_and_case_owned_b`](assets/detective/tools-and-objects/si_nmaahc_Opera_glasses_and_case_owned_by_Mary_Church_Terrell.jpg) | Opera glasses and case owned by Mary Church Terrell, Lemaire, Paris, late 19th-mid 20th century | 8.5 |  |
+| [`si_chndm_Locket_with_dictionary.jpg`](assets/detective/tools-and-objects/si_chndm_Locket_with_dictionary.jpg) | Locket with dictionary, Unidentified maker, 19th century | 8.5 |  |
 
 ## Concert hall
 
@@ -331,30 +331,41 @@ Money, banks, exchanges, insurance and the people who ran them.
 
 ## Street scene
 
-Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion.
+Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the detective set: foggy streets, hansom cabs, night scenes and portraits of detectives and rogues.
 
 
-**backdrop** (top 6 of 88)
+**character** (top 6 of 7)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`si_npg_Robert_Le_Roy_Parker_Butch_Cassid`](assets/detective/detectives-and-rogues/si_npg_Robert_Le_Roy_Parker_Butch_Cassidy.jpg) | Robert Le Roy Parker (Butch Cassidy), Unidentified photographer, 1894 | 9 |  |
+| [`si_npg_Laura_Bullion.jpg`](assets/detective/detectives-and-rogues/si_npg_Laura_Bullion.jpg) | Laura Bullion, Unidentified photographer, c. 1901 | 8.5 |  |
+| [`si_npg_Enoch_Crosby.jpg`](assets/detective/detectives-and-rogues/si_npg_Enoch_Crosby.jpg) | Enoch Crosby, Samuel Lovett Waldo and William Jewett, 1830 | 8.5 |  |
+| [`si_npg_Max_Shinburn.jpg`](assets/detective/detectives-and-rogues/si_npg_Max_Shinburn.jpg) | Max Shinburn, Richie Studio, c. 1894 | 8.5 |  |
+| [`si_npg_Pauline_Cushman.jpg`](assets/detective/detectives-and-rogues/si_npg_Pauline_Cushman.jpg) | Pauline Cushman, Abraham Bogardus, c. 1864 | 8.5 |  |
+| [`si_npg_Minnie_Maddern_Fiske.jpg`](assets/detective/detectives-and-rogues/si_npg_Minnie_Maddern_Fiske.jpg) | Minnie Maddern Fiske, Arnold Genthe, c. 1920 | 8 |  |
+
+**backdrop** (top 6 of 94)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_saam_Rack_Picture_for_William_Malcolm`](assets/detective/night-and-clues/si_saam_Rack_Picture_for_William_Malcolm_Bunn.jpg) | Rack Picture for William Malcolm Bunn, John F. Peto, 1882 | 9.5 |  |
+| [`si_saam_Bright_Light_at_Russell_s_Corner`](assets/detective/night-and-clues/si_saam_Bright_Light_at_Russell_s_Corners.jpg) | Bright Light at Russell's Corners, George Ault, 1946 | 9.5 |  |
 | [`loc_2020720711_geometric_portrait_of_a_g`](assets/hiphop/street-art/loc_2020720711_geometric_portrait_of_a_girl_wynwood.jpg) | Geometric portrait of a girl, Wynwood | 9 |  |
 | [`loc_2020720621_red_and_teal_mirrored_fac`](assets/hiphop/street-art/loc_2020720621_red_and_teal_mirrored_faces_mural.jpg) | Red and teal mirrored faces mural | 9 |  |
 | [`loc_2020720701_wall_of_painted_faces_in_`](assets/hiphop/street-art/loc_2020720701_wall_of_painted_faces_in_hats_and_shades.jpg) | Wall of painted faces in hats and shades | 9 |  |
 | [`loc_2020720710_twin_geometric_portrait_m`](assets/hiphop/street-art/loc_2020720710_twin_geometric_portrait_murals_wynwood.jpg) | Twin geometric portrait murals, Wynwood | 9 |  |
-| [`loc_2018663084_sunset_portrait_mural_on_`](assets/hiphop/street-art/loc_2018663084_sunset_portrait_mural_on_a_warehouse.jpg) | Sunset portrait mural on a warehouse | 8.5 |  |
-| [`loc_2021755536_love_lettering_storefront`](assets/hiphop/street-art/loc_2021755536_love_lettering_storefront.jpg) | Love lettering storefront | 8.5 |  |
 
-**prop** (top 6 of 63)
+**prop** (top 6 of 68)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`si_npg_Abraham_Lincoln_John_McClernand_a`](assets/detective/detectives-and-rogues/si_npg_Abraham_Lincoln_John_McClernand_and_Allan_Pinkerton.jpg) | Abraham Lincoln, John McClernand, and Allan Pinkerton, Alexander Gardner, 1862 (printed c. 1890) | 9 |  |
+| [`si_npg_Allan_Pinkerton.jpg`](assets/detective/detectives-and-rogues/si_npg_Allan_Pinkerton.jpg) | Allan Pinkerton, Alexander Gardner, September 1862 | 9 |  |
+| [`si_chndm_Model_of_a_Hansom_Carriage.jpg`](assets/detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg) | Model of a Hansom Carriage, Unidentified maker, 1860-90 | 9 |  |
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 9 |  |
 | [`si_98738600_1643398750083_1_grandmaster_`](assets/hiphop/sound-and-gear/si_98738600_1643398750083_1_grandmaster_theodore_s_twin_turntables.jpg) | Grandmaster Theodore's twin turntables | 9 |  |
-| [`si_04146812_1774604162803_0_red_and_whit`](assets/hiphop/fashion/si_04146812_1774604162803_0_red_and_white_high_top_sneakers.jpg) | Red and white high-top sneakers | 8.5 |  |
-| [`si_98738600_1643398750659_0_rakim_s_cord`](assets/hiphop/sound-and-gear/si_98738600_1643398750659_0_rakim_s_cordless_microphone.jpg) | Rakim's cordless microphone | 8.5 |  |
-| [`si_98738600_1643398749051_0_shaq_attaq_b`](assets/hiphop/fashion/si_98738600_1643398749051_0_shaq_attaq_basketball_sneaker.jpg) | Shaq Attaq basketball sneaker | 8.5 |  |
-| [`si_98738600_1643398752415_0_club_paradis`](assets/hiphop/flyers-and-posters/si_98738600_1643398752415_0_club_paradise_rap_session_poster.jpg) | Club Paradise rap session poster | 8.5 |  |
+| [`si_chndm_Nissaka_The_Murder_Stone_in_The`](assets/detective/night-and-clues/si_chndm_Nissaka_The_Murder_Stone_in_The_Fifty_Three_Stations_of_the.jpg) | Nissaka, The Murder-Stone, in The Fifty-Three Stations of the Tokaido Road, Utagawa Hiroshige, ca. 1834 | 8.5 |  |
 
 ## Winter festival
 

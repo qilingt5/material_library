@@ -10,7 +10,7 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, later
  ("library","Library","Writers and poets."),
  ("concert-hall","Concert hall","Composers and musicians."),
  ("trading-floor","Trading floor","Money, banks, exchanges, insurance and the people who ran them."),
- ("street-scene","Street scene","Hip-hop culture: graffiti and murals, DJ gear, event flyers and fashion."),
+ ("street-scene","Street scene","Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the detective set: foggy streets, hansom cabs, night scenes and portraits of detectives and rogues."),
  ("winter-festival","Winter festival","Christmas artworks: nativity scenes, Santa, cards, winter landscapes and celebrations."),
  ("painted-world","Painted world","Paintings, prints and drawings to step into."),
  ("wilderness","Wilderness","Plants, landscapes and animals.")]

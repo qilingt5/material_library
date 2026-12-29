@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2753 images, 1006 MB.**
+**2795 images, 1022 MB.**
 
 ## Contents
 
@@ -42,6 +42,12 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | conflict | thirty-years-war | 10 |
 | conflict | world-war-i | 21 |
 | conflict | world-war-ii | 4 |
+| detective | detectives-and-rogues | 9 |
+| detective | london-streets | 3 |
+| detective | mystery-on-stage-and-screen | 6 |
+| detective | night-and-clues | 6 |
+| detective | notices-and-records | 4 |
+| detective | tools-and-objects | 10 |
 | finance | accounting-and-measurement | 17 |
 | finance | bank-note-art | 21 |
 | finance | banking-and-saving | 31 |
@@ -99,6 +105,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | scenes | concert-hall | 15 |
 | scenes | laboratory | 33 |
 | scenes | library | 29 |
+| sisyphus | paintings | 3 |
+| sisyphus | prints-and-drawings | 1 |
 
 - `assets/plants/` — flowers (incl. roses), trees, forests, fruit, plus incidental insects; `assets/plants/grasses/` — grasses (Poaceae)
 - `assets/animals/` — `mammals/`, `birds/`, `reptiles/`, `amphibians/` (CC0 iNaturalist photos via GBIF)
@@ -112,7 +120,9 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Christmas:** historical artworks in `assets/christmas/`, original designs (elements, login backgrounds, cards, wrapping patterns, loops) in `assets/christmas_kit/`; see `CHRISTMAS_KIT.md`.
 
-**Sisyphus:** the whole myth as original artwork in `assets/sisyphus_kit/`: story panels, transparent figures and stones, login backgrounds, posters, patterns, animated loops, one picture in 24 art-historical looks and mood boards; see `SISYPHUS_KIT.md`.
+**Sisyphus:** historical artworks in `assets/sisyphus/`, and the whole myth as original artwork in `assets/sisyphus_kit/`: story panels, transparent figures and stones, login backgrounds, posters, patterns, animated loops, one picture in 24 art-historical looks and mood boards; see `SISYPHUS_KIT.md`.
+
+**Detectives and Sherlock Holmes:** historical images in `assets/detective/` (Pinkerton photographs, wanted notices, film posters, period tools), and original artwork in `assets/detective_kit/`: twelve casebook plates, characters, clues and evidence-board pieces, a stick-figure cipher, login backgrounds, posters, patterns, animated loops, one portrait in 24 art-historical looks and mood boards; see `DETECTIVE_KIT.md`.
 
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
@@ -134,13 +144,13 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2120
+- CC0 1.0: 2158
 - No known restrictions (Library of Congress): 277
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50
+- Public domain: 23
 - No known restrictions: 22
-- Public domain: 19
 - CC BY 3.0: 6
 - CC BY 4.0: 5
 - CC BY 2.5: 5
@@ -154,7 +164,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Status
 
-Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 122 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). The GBIF/iNaturalist photos are citizen-science snapshots with uneven quality (animals below score 6 were discarded). The better animal and bird shots are Commons Quality-image photos released as CC0 (files prefixed `cc0_`). **Artworks:** 494 public-domain paintings, prints and drawings (Met Open Access CC0 plus two Commons files); Monet is missing because the Met API returns no open-access image for his works. **Conflict, mathematics and legal topics:** 321 images from the Met, Smithsonian and Library of Congress (see `TOPICS_GALLERY.md`; Library of Congress items carry a no-known-restrictions rights statement, graphic casualty images are flagged `sensitive-content`). **Plants/insects and Commons CC0 animals:** 278 Wikimedia Commons images. **Not yet done:** more CC0 mammals, reptiles, amphibians and grasses (the Commons harvest was stopped early because of rate limiting), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
+Still a partial library. **Greek set:** 495 CC0 objects, photographs, drawings and paintings from The Met Open Access in nine chronological groups (ancient periods 01–08, later reception 09), plus 7 older Commons items; see `GREEK_TIMELINE.md` for the ordered list and gaps (Athens-only site coverage; no ancient Plato/Aristotle portrait). **Animals and grasses:** 122 CC0 iNaturalist photos via GBIF (birds, mammals, reptiles, amphibians, grasses). The GBIF/iNaturalist photos are citizen-science snapshots with uneven quality (animals below score 6 were discarded). The better animal and bird shots are Commons Quality-image photos released as CC0 (files prefixed `cc0_`). **Artworks:** 494 public-domain paintings, prints and drawings (Met Open Access CC0 plus two Commons files); Monet is missing because the Met API returns no open-access image for his works. **Conflict, mathematics and legal topics:** 321 images from the Met, Smithsonian and Library of Congress (see `TOPICS_GALLERY.md`; Library of Congress items carry a no-known-restrictions rights statement, graphic casualty images are flagged `sensitive-content`). **Plants/insects and Commons CC0 animals:** 282 Wikimedia Commons images. **Not yet done:** more CC0 mammals, reptiles, amphibians and grasses (the Commons harvest was stopped early because of rate limiting), and Greek sites beyond Athens. Wikimedia throttles this session's IP, so `python3 tools/harvest.py tools/sources.json` is slow but resumable. New images are annotated with `tools/sheet.py` + `tools/ann.py`, then rebuilt with `tools/build_catalog.py`, `tools/build_timeline.py` and `tools/build_docs.py`.
 
 ## Quality scores and classes
 

@@ -100,30 +100,32 @@ LANDMARKS=[
 ]
 rows={r["file"]:r for r in json.load(open(A+"/catalog.json"))}
 def find(prefix): hit=sorted(k for k in rows if k.startswith(prefix)); assert len(hit)==1,(prefix,hit); return rows[hit[0]]
+BG,ACCENT="#17110D","#D9824A"
+name_of=lambda r: r.get("commons_title") or r.get("subject") or os.path.basename(r["file"])
 def lum(h): c=[int(h[i:i+2],16)/255 for i in(1,3,5)]; c=[x/12.92 if x<=0.03928 else ((x+0.055)/1.055)**2.4 for x in c]; return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2]
 def ratio(a,b): x,y=sorted((lum(a),lum(b)),reverse=True); return (x+0.05)/(y+0.05)
 def board(m,refs):
-    W,H,P=1600,1000,24; S=Image.new("RGB",(W,H),"#17110D"); d=ImageDraw.Draw(S); d.text((P,18),m["title"].upper(),font=caps(46),fill="#D9824A"); d.text((P,84),m["mood"],font=body(29),fill="#E4DAC2")
+    W,H,P=1600,1000,24; S=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(S); d.text((P,18),m["title"].upper(),font=caps(46),fill=ACCENT); d.text((P,84),m["mood"],font=body(29),fill="#E4DAC2")
     ims=[Image.open(f"{A}/{r['file']}").convert("RGB") for r in refs]; asp=[i.width/i.height for i in ims]; top,bh=140,660; h=min(bh,int((W-P*(len(ims)+1))/sum(asp))); x=(W-(sum(int(h*a) for a in asp)+P*(len(ims)-1)))//2
     for im,a in zip(ims,asp): w=int(h*a); S.paste(im.resize((w,h),Image.LANCZOS),(x,top+(bh-h)//2)); x+=w+P
     cw=(W-2*P)//5
     for i,c in enumerate(m["palette"]): x=P+i*cw; d.rectangle([x,830,x+cw-8,940],fill=c["hex"],outline="#4a3c30"); d.text((x,948),f"{c['name']}  {c['hex']}",font=body(25),fill="#E4DAC2")
     S.save(f"{OUT}/boards/{m['slug']}.jpg",quality=84,optimize=True)
-def sheet(ser):
-    C,T,P=6,372,20; R=-(-len(ser)//C); W=C*(T+P)+P; H=190+R*(T+74)+20; S=Image.new("RGB",(W,H),"#17110D"); d=ImageDraw.Draw(S); d.text((W/2,92),"THE SAME HILL",font=caps(92),fill="#D9824A",anchor="mm")
+def sheet(ser,title="THE SAME HILL",out="the-same-hill"):
+    C,T,P=6,372,20; R=-(-len(ser)//C); W=C*(T+P)+P; H=190+R*(T+74)+20; S=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(S); d.text((W/2,92),title,font=caps(92),fill=ACCENT,anchor="mm")
     for i,r in enumerate(ser):
         x,y=P+i%C*(T+P),180+i//C*(T+74); S.paste(Image.open(f"{OUT}/series/{r['file']}").convert("RGB").resize((T,T),Image.LANCZOS),(x,y)); s=23
         while d.textlength(r["movement"],font=body(s))>T: s-=1
         d.text((x,y+T+4),r["movement"],font=body(s),fill="#F1E4CB"); s=20
         while d.textlength(r["period"],font=body(s))>T: s-=1
-        d.text((x,y+T+33),r["period"],font=body(s),fill="#D9824A")
-    S.save(f"{OUT}/series/the-same-hill.webp",quality=86,method=6)
+        d.text((x,y+T+33),r["period"],font=body(s),fill=ACCENT)
+    S.save(f"{OUT}/series/{out}.webp",quality=86,method=6)
 def main():
     kit=json.load(open(OUT+"/kit.json")); ser=json.load(open(OUT+"/series/series.json")); sheet(ser); K="assets/sisyphus_kit/"; by=collections.defaultdict(list); [by[r["type"]].append(r) for r in kit]
     for m in MOODS:
         refs=[find(p) for p in m.pop("refs")]; assert all(r["license"] in("CC0 1.0","Public domain") for r in refs); board(m,refs)
         best=max(((a["hex"],b["hex"]) for a in m["palette"] for b in m["palette"]),key=lambda p:(ratio(*p),lum(p[0])<lum(p[1]))); m["readable_text_pair"]=dict(text=best[0],background=best[1],contrast=round(ratio(*best),1)); m["board"]=f"boards/{m['slug']}.jpg"
-        m["references"]=[dict(file=r["file"],title=r.get("title",""),artist=r.get("artist") or r.get("author") or "",license=r["license"],source=r.get("source_page","")) for r in refs]
+        m["references"]=[dict(file=r["file"],title=name_of(r),artist=r.get("artist") or r.get("author") or "",license=r["license"],source=r.get("source_page","")) for r in refs]
     art=[r for r in rows.values() if r["file"].startswith("sisyphus/")]
     strip=lambda s: s.replace("*","")
     json.dump(dict(story=[dict(panel=r["file"],title=r["description"],text=r["text"],ancient_source=r["ancient_source"]) for r in by["story"]],ancient_sources=[dict(work=strip(a),says=b,link=c) for a,b,c in ANCIENT],readings=[dict(theme=a,meaning=strip(b),use=c) for a,b,c in READINGS],landmark_artworks=[dict(work=strip(a),note=b,link=c) for a,b,c in LANDMARKS],moods=MOODS,same_hill=ser),open(OUT+"/sisyphus.json","w"),indent=1,ensure_ascii=False)
@@ -140,7 +142,7 @@ def main():
      "## Posters\n",webp("posters",200,4),"## The same hill\n",f"One picture ([`00-base.svg`]({K}series/00-base.svg)) passed through {len(ser)} of this library's own [filters](filters/README.md). These are looks made by code, not historical works. Single images are in [`series/`]({K}series).\n",f"![The same hill in {len(ser)} looks]({K}series/the-same-hill.webp)\n",
      "## Elements\n","Transparent, 1000 x 1000. Black-figure pieces suit light grounds; use `sisyphus-push-red-figure` on dark ones.\n",webp("elements",130,6),"## Patterns\n",webp("patterns",200,3)]
     if art:
-        md+=["## Historical artworks\n","Open-licence images of Sisyphus from museums and archives. Source, date and licence for each are in the [catalog](CATALOG.md) and [`ATTRIBUTION.md`](assets/ATTRIBUTION.md).\n",g([("assets/"+r["file"],esc(r["title"]),f"<b>{esc(r['title'])}</b><br>{esc(r.get('artist') or r.get('author') or 'Unknown maker')}, {esc(r.get('date_text') or r.get('date') or 'undated')}<br><a href=\"{r['source_page']}\">source</a>, {r['license']}") for r in sorted(art,key=lambda r:r["file"])],3,260)]
+        md+=["## Historical artworks\n","Open-licence images of Sisyphus from museums and archives. Source, date and licence for each are in the [catalog](CATALOG.md) and [`ATTRIBUTION.md`](assets/ATTRIBUTION.md).\n",g([("assets/"+r["file"],esc(name_of(r)),f"<b>{esc(name_of(r))}</b><br>{esc(r.get('artist') or r.get('author') or 'Unknown maker')}, {esc(r.get('date_text') or r.get('date') or 'undated')}<br><a href=\"{r['source_page']}\">source</a>, {r['license']}") for r in sorted(art,key=lambda r:r["file"])],3,260)]
     md+=["## Mood boards\n","| Mood | Feel |\n|---|---|"]+[f"| [{m['title']}](#{re.sub('[^a-z -]','',m['title'].lower()).replace(' ','-')}) | {m['mood']} |" for m in MOODS]
     for m in MOODS:
         q=m["readable_text_pair"]; md+=[f"\n### {m['title']}\n",m["mood"]+"\n",f"![{m['title']} mood board]({K}{m['board']})\n","**Palette:** "+", ".join(f"{c['name']} `{c['hex']}`" for c in m["palette"])+f". Most readable text pair: `{q['text']}` on `{q['background']}` ({q['contrast']}:1).\n","**Light:** "+" ".join(m["lighting"])+"\n",f"**Textures:** {m['textures']}\n","**Phrases:** "+" / ".join(m["phrases"])+"\n"]+[f"- **{s['title']}.** {s['concept']} *Visual:* {s['visual']}" for s in m["scenes"]]+["\n**Pictured:** "+"; ".join(f"[{r['title'] or os.path.basename(r['file'])}](assets/{r['file']}) ({r['artist']})" for r in m["references"])]
@@ -150,4 +152,4 @@ def main():
     md+=["\n## Facts and invention\n","- **Our additions:** the idle ferryman in panel 5, the blueprint, the travel poster, the constellation (there is no such constellation), and all captions, phrases and scene ideas.","- **Variants:** some later versions have Hermes bring Sisyphus back by force (panel 9), or say Hades gave him leave to go. The English of Homer's lines is our own translation.","- **Camus:** *Le Mythe de Sisyphe* (1942) is still in copyright in the EU and elsewhere. This kit describes the essay and does not quote it; get permission before printing passages.",
      "\n## Rebuild\n","```bash\npython3 tools/sisyphus_kit.py fonts/\nnode tools/sisyphus_render.js\npython3 tools/sisyphus_kit.py fonts/ base > base.svg && node tools/sisyphus_series.mjs base.svg assets/sisyphus_kit/series 1000\npython3 tools/sisyphus_moods.py fonts/\n```\n","`fonts/` is any folder for the font cache. Lettering is converted to outlines from Cinzel, EB Garamond, GFS Neohellenic, JetBrains Mono and Oswald (SIL Open Font License). Needs Python with fontTools, Pillow and requests, and Node with Playwright."]
     open(ROOT+"/SISYPHUS_KIT.md","w",encoding="utf-8").write("\n".join(md)+"\n"); print(len(MOODS),"moods",sum(len(m["phrases"]) for m in MOODS),"phrases",len(ser),"looks",len(art),"artworks")
-main()
+if __name__=="__main__": main()

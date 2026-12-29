@@ -1,6 +1,6 @@
 # Sisyphus collection
 
-The king who tricked Death, and the stone that will not stay up. This collection tells the whole story, not just the hill: 12 story panels, 39 transparent elements, 11 backgrounds (desktop and mobile), 8 posters, 5 seamless patterns, 4 animated loops, one picture in 24 art-historical looks, and 7 mood boards with palettes, phrases and scene ideas.
+The king who tricked Death, and the stone that will not stay up. This collection tells the whole story, not just the hill: 12 story panels, 39 transparent elements, 11 backgrounds (desktop and mobile), 8 posters, 5 seamless patterns, 4 animated loops, one picture in 24 art-historical looks, and 7 mood boards with palettes, phrases and scene ideas, plus 4 sourced historical artworks.
 
 Everything in [`assets/sisyphus_kit/`](assets/sisyphus_kit/) is original artwork made for this library. Every design is an SVG with a WebP export beside it. [`kit.json`](assets/sisyphus_kit/kit.json) lists every file; [`sisyphus.json`](assets/sisyphus_kit/sisyphus.json) holds the story, sources and moods as data.
 
@@ -54,6 +54,12 @@ Transparent, 1000 x 1000. Black-figure pieces suit light grounds; use `sisyphus-
 
 <table><tr><td align="center" width="33%"><img src="assets/sisyphus_kit/patterns/meander-and-stones.webp" width="200" alt="Greek key rows with rolling stones"><br><sub>Greek key rows with rolling stones</sub></td><td align="center" width="33%"><img src="assets/sisyphus_kit/patterns/climbers.webp" width="200" alt="Rows of climbers on zigzag hills"><br><sub>Rows of climbers on zigzag hills</sub></td><td align="center" width="33%"><img src="assets/sisyphus_kit/patterns/stones.webp" width="200" alt="Scattered stones"><br><sub>Scattered stones</sub></td></tr><tr><td align="center" width="33%"><img src="assets/sisyphus_kit/patterns/palmettes.webp" width="200" alt="Red-figure palmette bands"><br><sub>Red-figure palmette bands</sub></td><td align="center" width="33%"><img src="assets/sisyphus_kit/patterns/tumbling-blocks.webp" width="200" alt="Tumbling-block steps with small boulders"><br><sub>Tumbling-block steps with small boulders</sub></td></tr></table>
 
+## Historical artworks
+
+Open-licence images of Sisyphus from museums and archives. Source, date and licence for each are in the [catalog](CATALOG.md) and [`ATTRIBUTION.md`](assets/ATTRIBUTION.md).
+
+<table><tr><td align="center" width="33%"><img src="assets/sisyphus/paintings/commons_Franz_von_Stuck_Sisyphus.jpg" width="260" alt="Sisyphus"><br><sub><b>Sisyphus</b><br>Franz von Stuck, 1920<br><a href="https://commons.wikimedia.org/wiki/File:Sisyphus_by_von_Stuck.jpg">source</a>, Public domain</sub></td><td align="center" width="33%"><img src="assets/sisyphus/paintings/commons_Giovanni_Battista_Langetti_Sisyphus.jpg" width="260" alt="Sisyphus"><br><sub><b>Sisyphus</b><br>Giovanni Battista Langetti, 1660<br><a href="https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Langetti_-_Sisyphus_-_79.9_-_Detroit_Institute_of_Arts.jpg">source</a>, Public domain</sub></td><td align="center" width="33%"><img src="assets/sisyphus/paintings/commons_Titian_Sisyphus.jpg" width="260" alt="Sisyphus"><br><sub><b>Sisyphus</b><br>Titian, 1548-49<br><a href="https://commons.wikimedia.org/wiki/File:Titian_-_Sisyphus_-_Madrid_-_Prado.jpg">source</a>, Public domain</sub></td></tr><tr><td align="center" width="33%"><img src="assets/sisyphus/prints-and-drawings/commons_Bernard_Picart_Sisyphus_Pushing_His_Stone_up_a_Mountain.jpg" width="260" alt="Sisyphus Pushing His Stone up a Mountain"><br><sub><b>Sisyphus Pushing His Stone up a Mountain</b><br>Bernard Picart, 1731<br><a href="https://commons.wikimedia.org/wiki/File:Sisyphus_Pushing_His_Stone_up_a_Mountain_(486x640).jpg">source</a>, Public domain</sub></td></tr></table>
+
 ## Mood boards
 
 | Mood | Feel |
@@ -84,7 +90,7 @@ Plain effort. No audience, no finish line in view, one good step after another.
 - **The surveyor.** Someone is paid to measure the hill every year. It is growing, by exactly one stone's width. *Visual:* Tripod, chalk marks, long slope, tiny pusher in the distance.
 - **Allotment.** A gardener clears the same bed of stones each spring. Frost brings up new ones each winter. The wall they build with them is now very fine. *Visual:* Dry-stone wall in low sun, wheelbarrow, one round stone set apart.
 
-**Pictured:** [met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg](assets/art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg) (Albert Bierstadt); [met_435878_Mont_Sainte_Victoire.jpg](assets/art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg) (Paul Cézanne); [met_459116_The_Mower.jpg](assets/art/post-impressionism/met_459116_The_Mower.jpg) (Georges Seurat)
+**Pictured:** [The Rocky Mountains, Lander's Peak](assets/art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg) (Albert Bierstadt); [Mont Sainte-Victoire](assets/art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg) (Paul Cézanne); [The Mower](assets/art/post-impressionism/met_459116_The_Mower.jpg) (Georges Seurat)
 
 ### Almost there
 
@@ -104,7 +110,7 @@ The last three steps before the top, every time as if it were the first.
 - **World record.** A domino builder has one tile left to place. The cat has entered the room. *Visual:* Low camera along a curving line of tiles; soft paw shape at the frame edge.
 - **The view.** For half a second at the top he sees the sea. Every day he collects one more detail of it. *Visual:* Over-the-shoulder crest, thin bright line of water beyond.
 
-**Pictured:** [met_10158_Sunrise_on_the_Matterhorn.jpg](assets/art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg) (Albert Bierstadt); [met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg](assets/art/ukiyo-e/met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg) (Katsushika Hokusai)
+**Pictured:** [Sunrise on the Matterhorn](assets/art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg) (Albert Bierstadt); [South Wind, Clear Sky (Gaifū kaisei), also known as Red Fuji, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)](assets/art/ukiyo-e/met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg) (Katsushika Hokusai)
 
 ### The shameless stone
 
@@ -124,7 +130,7 @@ The slip. Loud, fast, a little comic, and completely indifferent to you.
 - **The potter.** A shelf gives way. Forty bowls, one unbroken. She drinks her tea from it. *Visual:* Shards in window light, single whole bowl, steam.
 - **From the stone's side.** The stone narrates. It has always loved the way down and has never understood the man. *Visual:* Rolling point of view: sky, grass, sky, grass.
 
-**Pictured:** [met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg](assets/art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg) (Katsushika Hokusai); [met_438159_An_Eruption_of_Vesuvius.jpg](assets/art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg) (Johan Christian Dahl); [met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg](assets/art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg) (Katsushika Hokusai)
+**Pictured:** [Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)](assets/art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg) (Katsushika Hokusai); [An Eruption of Vesuvius](assets/art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg) (Johan Christian Dahl); [Ejiri in Suruga Province (Sunshū Ejiri), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)](assets/art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg) (Katsushika Hokusai)
 
 ### The walk down
 
@@ -144,7 +150,7 @@ The work is over for now. Empty hands, evening light, time to notice things.
 - **Field guide.** Over ten thousand descents he has catalogued the plants of the underworld. There are nine. He is fond of six. *Visual:* Pressed grasses on a flat stone, charcoal labels.
 - **Shift change.** Two pushers on neighbouring hills meet halfway down each evening and never mention the stones. *Visual:* Two silhouettes, a low wall, one shared orange.
 
-**Pictured:** [met_11145_The_Veteran_in_a_New_Field.jpg](assets/art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg) (Winslow Homer); [met_437097_Haystacks_Autumn.jpg](assets/art/realism/met_437097_Haystacks_Autumn.jpg) (Jean-François Millet); [met_436533_Shoes.jpg](assets/art/post-impressionism/met_436533_Shoes.jpg) (Vincent van Gogh)
+**Pictured:** [The Veteran in a New Field](assets/art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg) (Winslow Homer); [Haystacks: Autumn](assets/art/realism/met_437097_Haystacks_Autumn.jpg) (Jean-François Millet); [Shoes](assets/art/post-impressionism/met_436533_Shoes.jpg) (Vincent van Gogh)
 
 ### The night shift
 
@@ -164,7 +170,7 @@ Below the world: still water, old rules, one lamp. Not frightening, just very qu
 - **Ferry strike.** For as long as Death sits in chains, the ferryman has nothing to do. He learns to fish. *Visual:* Still black river, boat, line in the water, cobweb on the oar.
 - **Persephone's commute.** Twice a year she passes the hill. They exchange one word each time. It is becoming a conversation. *Visual:* Torch-lit path, pale robe, the pusher pausing, seen from behind.
 
-**Pictured:** [met_11127_Moonlight_Wood_Island_Light.jpg](assets/art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg) (Winslow Homer); [met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg](assets/art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg) (Joseph Wright (Wright of Derby)); [met_254179_Terracotta_lekythos_oil_flask.jpg](assets/greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg) (Group R)
+**Pictured:** [Moonlight, Wood Island Light](assets/art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg) (Winslow Homer); [Virgil's Tomb by Moonlight, with Silius Italicus Declaiming](assets/art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg) (Joseph Wright (Wright of Derby)); [Terracotta lekythos (oil flask)](assets/greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg) (Group R)
 
 ### The trickster
 
@@ -184,7 +190,7 @@ The man before the stone: quick, charming, sure he can talk his way out of anyth
 - **Terms and conditions.** A con artist wins eternal life in a contract and reads the footnotes a century later. *Visual:* Endless scroll of tiny print across a marble floor.
 - **Spring water.** A dry hill town gets its fountain overnight. Only the mayor knows what was traded, and the fountain murmurs. *Visual:* Fresh water over old stone at noon, everyone celebrating, one face turned away.
 
-**Pictured:** [met_254824_Bronze_helmet_of_Corinthian_type.jpg](assets/greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg) (Greek (maker unknown)); [met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg](assets/greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg) (Nearchos); [met_330165_Silver_Tetradrachm_of_Philip_II.jpg](assets/greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg) (Greek, Macedon (maker unknown))
+**Pictured:** [Bronze helmet of Corinthian type](assets/greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg) (Greek (maker unknown)); [Terracotta kylix: lip-cup (drinking cup)](assets/greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg) (Nearchos); [Silver Tetradrachm of Philip II](assets/greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg) (Greek, Macedon (maker unknown))
 
 ### The stone as a seat
 
@@ -204,7 +210,7 @@ Ovid's detail: when Orpheus sang, Sisyphus sat down on his rock. Rest, and perha
 - **Encore.** A busker plays on the corner of the worst hill in town. Cyclists begin to plan their rest there. *Visual:* Steep street, bicycles leaned in a row, one open violin case.
 - **The interview.** A journalist finally asks him whether he is unhappy. He thinks about it all the way down, and answers at the bottom. *Visual:* Two people sitting on one large stone, notebook closed.
 
-**Pictured:** [met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg](assets/greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg) (Roman (maker unknown)); [met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg](assets/greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg) (Roman (maker unknown)); [met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg](assets/greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg) (Ugo da Carpi)
+**Pictured:** [Bronze statuette of Hermes seated on a rock](assets/greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg) (Roman (maker unknown)); [Marble statue of Herakles seated on a rock](assets/greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg) (Roman (maker unknown)); [Diogenes, seated before his barrel, reading from a book, a plucked hen standing behind him at right](assets/greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg) (Ugo da Carpi)
 
 ## What the story can mean
 
@@ -230,15 +236,13 @@ Ovid's detail: when Orpheus sang, Sisyphus sat down on his rock. Rest, and perha
 | [Apollodorus, *Library* 1.9.3](https://www.perseus.tufts.edu/hopper/text?doc=Apollod.+1.9.3) | Short handbook version: punished for telling Asopus about Aegina. |
 | [Pausanias 2.5.1](https://www.perseus.tufts.edu/hopper/text?doc=Paus.+2.5.1) | The spring on Acrocorinth was the river god's payment for the information. |
 
-## Famous images to look up
+## Also worth looking up
 
-Reference only: these files are not in the library unless they appear under Historical artworks.
+Not in the library: this set only takes public-domain and CC0 files, and the open photos of these three are share-alike (CC BY-SA).
 
-- **Archaic Greek vases, 6th c. BCE.** Several Attic black-figure vases, including amphorae in Munich, show him pushing while Persephone or Hades looks on.
-- **Metope from Foce del Sele, Paestum, mid-6th c. BCE.** Stone relief: a winged demon hangs on his back as he pushes.
-- **Titian, *Sisyphus*, 1548-49, Museo del Prado.** Carries the stone on his shoulders, up a burning slope, instead of rolling it.
-- **Antonio Zanchi, *Sisyphus*, about 1660-65, Mauritshuis.** Baroque muscle and darkness.
-- **Franz von Stuck, *Sisyphus*, 1920.** Heavy, close, lit in red; the best known modern image.
+- **[Bucci Painter, Attic black-figure amphora, Munich](https://commons.wikimedia.org/wiki/File:Bucci_Painter_-_ABV_316_7_-_the_Danaids_and_Sisyphos_in_the_underworld_-_Herakles_and_Kerberos_-_M%C3%BCnchen_AS_1493_-_01.jpg)**. Danaids fill the leaking jar while Sisyphus pushes. Photos on Commons are CC BY-SA.
+- **[Acheloos Painter, Attic black-figure amphora, Munich](https://commons.wikimedia.org/wiki/File:Acheloos_Painter_-_ABV_383_12_-_Sisyphos_with_Persephone_and_Hades_-_M%C3%BCnchen_AS_1549_-_01.jpg)**. Sisyphus between Persephone and Hades. Photos on Commons are CC BY-SA.
+- **[Metope from Foce del Sele, Paestum, mid-6th c. BCE](https://commons.wikimedia.org/wiki/File:Metopa_Paestum_02.JPG)**. Stone relief: a winged demon hangs on his back as he pushes. Photos on Commons are CC BY-SA.
 
 ## Facts and invention
 

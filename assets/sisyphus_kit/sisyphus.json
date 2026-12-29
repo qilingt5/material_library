@@ -149,24 +149,19 @@
  ],
  "landmark_artworks": [
   {
-   "work": "Archaic Greek vases, 6th c. BCE",
-   "note": "Several Attic black-figure vases, including amphorae in Munich, show him pushing while Persephone or Hades looks on."
+   "work": "Bucci Painter, Attic black-figure amphora, Munich",
+   "note": "Danaids fill the leaking jar while Sisyphus pushes. Photos on Commons are CC BY-SA.",
+   "link": "https://commons.wikimedia.org/wiki/File:Bucci_Painter_-_ABV_316_7_-_the_Danaids_and_Sisyphos_in_the_underworld_-_Herakles_and_Kerberos_-_M%C3%BCnchen_AS_1493_-_01.jpg"
+  },
+  {
+   "work": "Acheloos Painter, Attic black-figure amphora, Munich",
+   "note": "Sisyphus between Persephone and Hades. Photos on Commons are CC BY-SA.",
+   "link": "https://commons.wikimedia.org/wiki/File:Acheloos_Painter_-_ABV_383_12_-_Sisyphos_with_Persephone_and_Hades_-_M%C3%BCnchen_AS_1549_-_01.jpg"
   },
   {
    "work": "Metope from Foce del Sele, Paestum, mid-6th c. BCE",
-   "note": "Stone relief: a winged demon hangs on his back as he pushes."
-  },
-  {
-   "work": "Titian, Sisyphus, 1548-49, Museo del Prado",
-   "note": "Carries the stone on his shoulders, up a burning slope, instead of rolling it."
-  },
-  {
-   "work": "Antonio Zanchi, Sisyphus, about 1660-65, Mauritshuis",
-   "note": "Baroque muscle and darkness."
-  },
-  {
-   "work": "Franz von Stuck, Sisyphus, 1920",
-   "note": "Heavy, close, lit in red; the best known modern image."
+   "note": "Stone relief: a winged demon hangs on his back as he pushes. Photos on Commons are CC BY-SA.",
+   "link": "https://commons.wikimedia.org/wiki/File:Metopa_Paestum_02.JPG"
   }
  ],
  "moods": [
@@ -238,21 +233,21 @@
    "references": [
     {
      "file": "art/american-landscape-and-realism/met_10154_The_Rocky_Mountains_Lander_s_Peak.jpg",
-     "title": "",
+     "title": "The Rocky Mountains, Lander's Peak",
      "artist": "Albert Bierstadt",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/10154"
     },
     {
      "file": "art/post-impressionism/met_435878_Mont_Sainte_Victoire.jpg",
-     "title": "",
+     "title": "Mont Sainte-Victoire",
      "artist": "Paul Cézanne",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/435878"
     },
     {
      "file": "art/post-impressionism/met_459116_The_Mower.jpg",
-     "title": "",
+     "title": "The Mower",
      "artist": "Georges Seurat",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/459116"
@@ -327,14 +322,14 @@
    "references": [
     {
      "file": "art/american-landscape-and-realism/met_10158_Sunrise_on_the_Matterhorn.jpg",
-     "title": "",
+     "title": "Sunrise on the Matterhorn",
      "artist": "Albert Bierstadt",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/10158"
     },
     {
      "file": "art/ukiyo-e/met_36490_South_Wind_Clear_Sky_Gaif_kaisei_also_known_as_Red_Fuji_from_the_serie.jpg",
-     "title": "",
+     "title": "South Wind, Clear Sky (Gaifū kaisei), also known as Red Fuji, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
      "artist": "Katsushika Hokusai",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/36490"
@@ -409,21 +404,21 @@
    "references": [
     {
      "file": "art/ukiyo-e/met_39799_Under_the_Wave_off_Kanagawa_Kanagawa_oki_nami_ura_or_The_Great_Wave_fr.jpg",
-     "title": "",
+     "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
      "artist": "Katsushika Hokusai",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/39799"
     },
     {
      "file": "art/romanticism/met_438159_An_Eruption_of_Vesuvius.jpg",
-     "title": "",
+     "title": "An Eruption of Vesuvius",
      "artist": "Johan Christian Dahl",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/438159"
     },
     {
      "file": "art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg",
-     "title": "",
+     "title": "Ejiri in Suruga Province (Sunshū Ejiri), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
      "artist": "Katsushika Hokusai",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/36493"
@@ -498,21 +493,21 @@
    "references": [
     {
      "file": "art/american-landscape-and-realism/met_11145_The_Veteran_in_a_New_Field.jpg",
-     "title": "",
+     "title": "The Veteran in a New Field",
      "artist": "Winslow Homer",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/11145"
     },
     {
      "file": "art/realism/met_437097_Haystacks_Autumn.jpg",
-     "title": "",
+     "title": "Haystacks: Autumn",
      "artist": "Jean-François Millet",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/437097"
     },
     {
      "file": "art/post-impressionism/met_436533_Shoes.jpg",
-     "title": "",
+     "title": "Shoes",
      "artist": "Vincent van Gogh",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/436533"
@@ -587,21 +582,21 @@
    "references": [
     {
      "file": "art/american-landscape-and-realism/met_11127_Moonlight_Wood_Island_Light.jpg",
-     "title": "",
+     "title": "Moonlight, Wood Island Light",
      "artist": "Winslow Homer",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/11127"
     },
     {
      "file": "art/romanticism/met_441769_Virgil_s_Tomb_by_Moonlight_with_Silius_Italicus_Declaiming.jpg",
-     "title": "",
+     "title": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",
      "artist": "Joseph Wright (Wright of Derby)",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/441769"
     },
     {
      "file": "greek/06_classical/vases/met_254179_Terracotta_lekythos_oil_flask.jpg",
-     "title": "",
+     "title": "Terracotta lekythos (oil flask)",
      "artist": "Group R",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/254179"
@@ -676,21 +671,21 @@
    "references": [
     {
      "file": "greek/05_archaic/bronze/met_254824_Bronze_helmet_of_Corinthian_type.jpg",
-     "title": "",
+     "title": "Bronze helmet of Corinthian type",
      "artist": "Greek (maker unknown)",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/254824"
     },
     {
      "file": "greek/05_archaic/vases/met_255098_Terracotta_kylix_lip_cup_drinking_cup.jpg",
-     "title": "",
+     "title": "Terracotta kylix: lip-cup (drinking cup)",
      "artist": "Nearchos",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/255098"
     },
     {
      "file": "greek/06_classical/coins/met_330165_Silver_Tetradrachm_of_Philip_II.jpg",
-     "title": "",
+     "title": "Silver Tetradrachm of Philip II",
      "artist": "Greek, Macedon (maker unknown)",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/330165"
@@ -765,21 +760,21 @@
    "references": [
     {
      "file": "greek/08_roman_greece/bronze/met_250955_Bronze_statuette_of_Hermes_seated_on_a_rock.jpg",
-     "title": "",
+     "title": "Bronze statuette of Hermes seated on a rock",
      "artist": "Roman (maker unknown)",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/250955"
     },
     {
      "file": "greek/08_roman_greece/sculpture/met_248473_Marble_statue_of_Herakles_seated_on_a_rock.jpg",
-     "title": "",
+     "title": "Marble statue of Herakles seated on a rock",
      "artist": "Roman (maker unknown)",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/248473"
     },
     {
      "file": "greek/09_reception/prints_drawings/met_354611_Diogenes_seated_before_his_barrel_reading_from_a_book_a_plucked_hen_st.jpg",
-     "title": "",
+     "title": "Diogenes, seated before his barrel, reading from a book, a plucked hen standing behind him at right",
      "artist": "Ugo da Carpi",
      "license": "CC0 1.0",
      "source": "https://www.metmuseum.org/art/collection/search/354611"

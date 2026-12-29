@@ -1,0 +1,5 @@
+# stage number | score | category/form | title | maker | date | holder | features | tags
+26|9.5|paintings/painting|Sisyphus|Titian|1548-49|Museo Nacional del Prado, Madrid (P000426)|Titian's muscular Sisyphus, loincloth and bare feet, carries the stone on his shoulders up a dark slope with fire and monsters below|titian,sisyphus,oil,underworld,fire,figure
+5|9.0|paintings/painting|Sisyphus|Giovanni Battista Langetti|1660|Detroit Institute of Arts (79.9)|Close, harshly lit figure braced under the stone, face in shadow, white cloth at the hip|langetti,sisyphus,oil,chiaroscuro,figure
+17|9.0|paintings/painting|Sisyphus|Franz von Stuck|1920|Holder not named on the file page|Pale naked figure seen from behind, pressing a black boulder against a red sky; dark green rock|stuck,sisyphus,symbolism,red-sky,figure,nudity
+13|7.5|prints-and-drawings/engraving|Sisyphus Pushing His Stone up a Mountain|Bernard Picart|1731|Holder not named on the file page|Engraving: figure seen from behind against the stone, a demon with a trident above, serpents and flames; small file|picart,sisyphus,engraving,demon,underworld,nudity
