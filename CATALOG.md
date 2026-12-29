@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2839 annotated images** · mean score 7.44 · tiers A/B/C = 1342/1304/193
+**2919 annotated images** · mean score 7.49 · tiers A/B/C = 1421/1305/193
 
 ## Classification summary
 
@@ -469,6 +469,30 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | people | writers | portrait-painting | 9 | 7.2 |
 | people | writers | portrait-photograph | 23 | 7.3 |
 | people | writers | portrait-print | 56 | 7.0 |
+| perspectives | factories-and-offices | drawing | 1 | 8.0 |
+| perspectives | factories-and-offices | object | 5 | 9.0 |
+| perspectives | factories-and-offices | painting | 1 | 10.0 |
+| perspectives | factories-and-offices | photograph | 9 | 9.2 |
+| perspectives | factories-and-offices | print | 1 | 9.0 |
+| perspectives | markets-and-money | painting | 1 | 10.0 |
+| perspectives | markets-and-money | photograph | 2 | 9.0 |
+| perspectives | markets-and-money | print | 7 | 9.6 |
+| perspectives | minds-and-measurement | document | 2 | 9.0 |
+| perspectives | minds-and-measurement | drawing | 1 | 9.0 |
+| perspectives | minds-and-measurement | object | 2 | 10.0 |
+| perspectives | minds-and-measurement | photograph | 3 | 8.7 |
+| perspectives | minds-and-measurement | portrait-photograph | 2 | 9.0 |
+| perspectives | minds-and-measurement | print | 9 | 9.7 |
+| perspectives | safety-and-work-posters | poster | 11 | 9.5 |
+| perspectives | thinkers-and-reformers | object | 1 | 10.0 |
+| perspectives | thinkers-and-reformers | portrait-drawing | 3 | 10.0 |
+| perspectives | thinkers-and-reformers | portrait-painting | 1 | 10.0 |
+| perspectives | thinkers-and-reformers | portrait-photograph | 4 | 8.8 |
+| perspectives | thinkers-and-reformers | portrait-print | 3 | 9.3 |
+| perspectives | work-before-the-factory | document | 1 | 9.0 |
+| perspectives | work-before-the-factory | drawing | 1 | 8.0 |
+| perspectives | work-before-the-factory | object | 3 | 8.7 |
+| perspectives | work-before-the-factory | print | 6 | 9.2 |
 | plants | flowers | acanthus | 1 | 7.0 |
 | plants | flowers | agapanthus | 1 | 7.0 |
 | plants | flowers | allium | 2 | 9.0 |
@@ -5718,6 +5742,224 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 5 (C) | 4.2 | William Shakespeare, small engraving on mount | Tiny Droeshout-type face on wide mount; mostly blank paper | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708350_william_shakespeare.jpg` |
 | 5 (C) | 4.1 | William Shakespeare, framed small engraving | Small head with ruff in a boxed frame with caption; pale | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/william_shakespeare/met_708351_william_shakespeare.jpg` |
 | 4 (C) | 7.5 | Virgil frontispiece, allegorical engraving | Two allegorical figures with wreath and winged cherub; no portrait of Virgil | wisdom-and-learning, creativity-and-arts, dialogue-and-collaboration | `people/writers/virgil/met_393738_frontispiece_virgil_publii_virgilii_maronis_opera.jpg` |
+
+## perspectives / factories-and-offices
+
+
+### perspectives/factories-and-offices/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 8.4 | Assembling Locomotives at St. Nazaire, J. Andre Smith, 1918 | Charcoal and pastel sketch of men working on two locomotives in a tall shed | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmah_Assembling_Locomotives_at_St_Nazaire.jpg` |
+
+### perspectives/factories-and-offices/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.9 | Time clock from the R. H. Boyd Publishing Corporation, International Time Recording Company, ca. 1912 | Oak cabinet clock with a big iron ring of worker numbers to swing and punch | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmaahc_Time_clock_from_the_R_H_Boyd_Publishing_Corporation.jpg` |
+| 9 (A) | 7.8 | Punch marks of the railroad conductors of the world, Collected by Homer N. Lockwood, before 1914 | Four small cards crowded with differently shaped ticket-punch holes and their leather wallet | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmah_Punch_marks_of_the_railroad_conductors_of_the_world.jpg` |
+| 9 (A) | 4.5 | Sholes, Glidden and Soule typewriter patent model, C. Latham Sholes, Carlos Glidden and Samuel W. Soule, 1868 | Wooden typewriter model with a keyboard of light and dark keys | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmah_Sholes_Glidden_and_Soule_typewriter_patent_model.jpg` |
+| 9 (A) | 5.2 | Typewriter patent model with piano keys, Samuel Ward Francis, 1857 | Wooden box typewriter with piano keys and a brass carriage | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmah_Typewriter_patent_model_with_piano_keys.jpg` |
+| 8 (A) | 5.9 | Remington Rand typewriter used by B. C. Franklin, Remington Rand, 1947 | Heavy black office typewriter seen from the front | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/si_nmaahc_Remington_Rand_typewriter_used_by_B_C_Franklin.jpg` |
+
+### perspectives/factories-and-offices/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.0 | The Factory Village, Julian Alden Weir, 1897 | Bright landscape: a great tree, white houses and a red-brick mill with its smoking chimney | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/met_The_Factory_Village.jpg` |
+
+### perspectives/factories-and-offices/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.3 | A little spinner in the Mollahan Mills, Newberry, South Carolina, Lewis Hine, 1908 | A small girl stands far down an aisle between long spinning frames | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_A_little_spinner_in_the_Mollahan_Mills_Newberry_South_Caroli.jpg` |
+| 10 (A) | 6.1 | Addie Card, 12 years, spinner in a Vermont cotton mill, Lewis Hine, 1910 | A barefoot girl in a stained smock stands beside a spinning frame | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_Addie_Card_12_years_spinner_in_a_Vermont_cotton_mill.jpg` |
+| 10 (A) | 4.1 | Assembly line at the Ford Motor Company's Highland Park plant, Unidentified photographer, ca. 1913 | Rows of chassis on wheels move along a track beneath factory columns | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_Assembly_line_at_the_Ford_Motor_Company_s_Highland_Park_plan.jpg` |
+| 10 (A) | 9.3 | Factory interior, Louis Lafon, ca. 1880 | Long machine hall under a glazed roof, cranes and machines fading into the distance | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/met_Factory_interior.jpg` |
+| 9 (A) | 4.0 | Telephone operator at work, J. F. Anderson, ca. 1922 | A young woman turns from her switchboard toward the camera | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_Telephone_operator_at_work.jpg` |
+| 9 (A) | 4.0 | Telephone operators, New Quotation Room, New York Stock Exchange, New York Stock Exchange, 1928 | Three women with headsets sit at a tall wooden switchboard | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_Telephone_operators_New_Quotation_Room_New_York_Stock_Exchan.jpg` |
+| 9 (A) | 8.4 | French Machinery, Paris Universal Exhibition, Charles Thurston Thompson, 1855 | Locomotives and engines lined up under an arched iron-and-glass roof | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/met_French_Machinery_Paris_Universal_Exhibition.jpg` |
+| 8 (A) | 4.0 | A shipyard worker looks at the time clock from outside the yard, Arthur S. Siegel, 1943 | A worker in a hard hat leans on a post and looks off toward the yard | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_A_shipyard_worker_looks_at_the_time_clock_from_outside_the_y.jpg` |
+| 8 (A) | 6.4 | Long distance telephone switchboard, Sears, Roebuck and Company, 1900-1910 | Stereo card: operators seated in a row at a long switchboard | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/loc_Long_distance_telephone_switchboard.jpg` |
+
+### perspectives/factories-and-offices/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Novelty Iron Works, foot of 12th Street, New York, John Penniman, 1842-55 | Coloured lithograph of an ironworks by the river with ships and smoking chimneys | transformation-and-change, teamwork-and-community | `perspectives/factories-and-offices/met_Novelty_Iron_Works_foot_of_12th_Street_New_York.jpg` |
+
+## perspectives / markets-and-money
+
+
+### perspectives/markets-and-money/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.1 | Portraits at the Stock Exchange, Edgar Degas, ca. 1878-79 | Pastel in deep blue: men in top hats lean close to share a piece of news | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_Portraits_at_the_Stock_Exchange.jpg` |
+
+### perspectives/markets-and-money/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.6 | Migrant Mother: destitute pea pickers in California, Dorothea Lange, 1936 | A worried mother rests her chin on her hand as two children hide their faces | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/loc_Migrant_Mother_destitute_pea_pickers_in_California.jpg` |
+| 8 (A) | 6.6 | Coxey's Army of the Unemployed, stereograph views, J. F. Jarvis, 1894 | Stereo card of marching men with banners in a street | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_Coxey_s_Army_of_the_Unemployed_stereograph_views.jpg` |
+
+### perspectives/markets-and-money/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.6 | The Bubblers Mirrour, or England's Folly, Unidentified printmaker, 1720 | A mourning investor with an empty purse, ringed by verses on failed companies | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/loc_The_Bubblers_Mirrour_or_England_s_Folly.jpg` |
+| 10 (A) | 8.3 | Big Fish Eat Little Fish, Pieter van der Heyden, after Pieter Bruegel the Elder, 1557 | A huge beached fish spills smaller fish that spill smaller ones again | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_Big_Fish_Eat_Little_Fish.jpg` |
+| 10 (A) | 7.4 | The Battle about Money, Pieter van der Heyden, after Pieter Bruegel the Elder, after 1570 | Money chests, piggy banks and barrels in armour fight a furious battle | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_The_Battle_about_Money.jpg` |
+| 10 (A) | 9.1 | The South Sea Scheme, William Hogarth, 1722 | A merry-go-round of investors turns above a greedy crowd in the City of London | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_The_South_Sea_Scheme.jpg` |
+| 9 (A) | 8.0 | Banknote vignette with a blacksmith and forge, Asher Brown Durand, ca. 1824-37 | Small oval engraving of a smith at his anvil, a proof for a banknote | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_Banknote_vignette_with_a_blacksmith_and_forge.jpg` |
+| 9 (A) | 7.7 | Money Lenders, Thomas Rowlandson, 1784 | A young man lounges while two older men study his papers | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_Money_Lenders.jpg` |
+| 9 (A) | 6.2 | The Tax Collectors, Jean Honoré Fragonard, 1778 | Loose etched lines show a ragged man facing two clerks at a table | risk-awareness-and-resilience, integrity-and-ethics | `perspectives/markets-and-money/met_The_Tax_Collectors.jpg` |
+
+## perspectives / minds-and-measurement
+
+
+### perspectives/minds-and-measurement/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | Trademark for forty-three phrenological remedies, John H. Patty, Chicago, 1892 | Registration form with a head divided into numbered compartments | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_Trademark_for_forty_three_phrenological_remedies.jpg` |
+| 9 (A) | 7.8 | Essay on Physiognomy, open volume, Johann Caspar Lavater, 1783 | Open book with a grid of small faces on one page and a profile on the other | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Essay_on_Physiognomy_open_volume.jpg` |
+
+### perspectives/minds-and-measurement/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.1 | Micrographic design in the shape of a labyrinth, Unidentified artist, early 17th century | Square-and-spiral labyrinth drawn entirely in tiny handwriting | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Micrographic_design_in_the_shape_of_a_labyrinth.jpg` |
+
+### perspectives/minds-and-measurement/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.1 | A Hypocrite and a Slanderer, Franz Xaver Messerschmidt, ca. 1770-83 | Bald metal head pulled down into folded chins with a tight mouth | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_A_Hypocrite_and_a_Slanderer.jpg` |
+| 10 (A) | 3.5 | Teaching machine used at Harvard, B. F. Skinner, 1957 | Wooden box with a hinged metal lid and a fan of paper question discs | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/si_nmah_Teaching_machine_used_at_Harvard.jpg` |
+
+### perspectives/minds-and-measurement/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.5 | The psychograph, a phrenology machine, at an industrial exhibition, Harris & Ewing, 1931 | A smiling woman sits under a wired metal helmet on a stand | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_The_psychograph_a_phrenology_machine_at_an_industrial_exhibi.jpg` |
+| 8 (A) | 6.8 | Woman descending a stairway and turning, from Animal Locomotion, Eadweard Muybridge, ca. 1887 | Grid of small frames follows a figure in a long dress down a step | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/si_saam_Woman_descending_a_stairway_and_turning_from_Animal_Locomoti.jpg` |
+| 8 (A) | 6.1 | Woman lifting and carrying a child, from Animal Locomotion, Eadweard Muybridge, ca. 1887 | Grid of small frames follows a dressed figure step by step | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/si_saam_Woman_lifting_and_carrying_a_child_from_Animal_Locomotion.jpg` |
+
+### perspectives/minds-and-measurement/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.3 | Mental concentration (figure 15), Guillaume-Benjamin-Amand Duchenne de Boulogne, 1854-56, printed 1862 | Oval portrait of a man with a moustache and strongly knitted brow | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Mental_concentration_figure_15.jpg` |
+| 9 (A) | 5.6 | The face of an old man photographed in repose (figure 3), Guillaume-Benjamin-Amand Duchenne de Boulogne, 1854-56, printed 1862 | Oval portrait of a thin older man looking at the camera without expression | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_The_face_of_an_old_man_photographed_in_repose_figure_3.jpg` |
+
+### perspectives/minds-and-measurement/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.0 | Dr. Spurzheim: divisions of the organs of phrenology, Pendleton's Lithography, Boston, ca. 1834 | Classical head in profile with numbered regions on the skull, dark ground | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_Dr_Spurzheim_divisions_of_the_organs_of_phrenology.jpg` |
+| 10 (A) | 5.8 | The Symbolical Head, Fowler and Strachan, ca. 1842 | Profile whose skull is packed with tiny scenes, one for each supposed faculty | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_The_Symbolical_Head.jpg` |
+| 10 (A) | 6.3 | Anger (La Colère), from Characters of the Passions, Sébastien Le Clerc the Younger, after Charles Le Brun, 1695-1720 | Three outlined heads show anger rising from frown to wild hair | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Anger_La_Col_re_from_Characters_of_the_Passions.jpg` |
+| 10 (A) | 7.8 | Attention (Le Brun Travested, or Caricatures of the Passions), Thomas Rowlandson, 1800 | Two men with popping eyes bend over a newspaper by candlelight | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Attention_Le_Brun_Travested_or_Caricatures_of_the_Passions.jpg` |
+| 10 (A) | 8.8 | Melencolia I, Albrecht Dürer, 1514 | A winged figure sits brooding among tools, an hourglass, a scale and a magic square | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_Melencolia_I.jpg` |
+| 10 (A) | 7.4 | The Sleep of Reason Produces Monsters (Los Caprichos, plate 43), Francisco de Goya, 1799 | A man sleeps at his desk while owls and bats crowd up behind him | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_The_Sleep_of_Reason_Produces_Monsters_Los_Caprichos_plate_43.jpg` |
+| 9 (A) | 5.5 | Phrenological chart, Unidentified artist, ca. 1862 | Profile bust with the brain exposed and labelled, large curved title above | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_Phrenological_chart.jpg` |
+| 9 (A) | 4.6 | The Candidate of Many Parties: a phrenological examination, H. R. Robinson, New York, 1848 | A phrenologist feels a candidate's head to find his politics, busts on the shelf behind | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/loc_The_Candidate_of_Many_Parties_a_phrenological_examination.jpg` |
+| 9 (A) | 7.7 | The Cage of Fools, Sebastiano di Re, 1557-63 | Rows of small figures act out follies around a globe with a cage on top | innovation-and-curiosity, wisdom-and-learning | `perspectives/minds-and-measurement/met_The_Cage_of_Fools.jpg` |
+
+## perspectives / safety-and-work-posters
+
+
+### perspectives/safety-and-work-posters/poster
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.8 | Occupations related to industrial arts, Blanche L. Anish, 1936 | A dark hand whose palm holds six small pictures of trades | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Occupations_related_to_industrial_arts.jpg` |
+| 10 (A) | 6.1 | Protect your hands! You work with them, Robert Muchley, 1936 | Two orange hands grip a bar on a black and olive ground | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Protect_your_hands_You_work_with_them.jpg` |
+| 10 (A) | 3.5 | Safety comes first, Allan Nase, 1936-37 | White lettering over a dark machine wheel seen in close-up | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Safety_comes_first.jpg` |
+| 10 (A) | 3.7 | Work with care, Nathan Sherman, 1936 | Tumbling letters over a masked face and spray in blue, red and white | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Work_with_care.jpg` |
+| 10 (A) | 5.9 | Work with care (the driller), Robert Muchley, 1936-37 | Green stylised worker bent behind a power drill | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Work_with_care_the_driller.jpg` |
+| 9 (A) | 3.4 | Be careful near machinery, Robert Lachenmann, 1936-41 | A worker's face beside great wheels, the word CAREFUL slanting across | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Be_careful_near_machinery.jpg` |
+| 9 (A) | 3.1 | Failure here may mean death below, Allan Nase, 1936-37 | A steel girder hangs from a hook in a black frame | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Failure_here_may_mean_death_below.jpg` |
+| 9 (A) | 3.3 | Safety for you, for all, Works Progress Administration, Illinois, 1936 | The word SAFETY runs down a red bar between black and cream wedges | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Safety_for_you_for_all.jpg` |
+| 9 (A) | 4.0 | Save your eyes, use your goggles, Works Progress Administration, Illinois, 1936-37 | A worker in a cap and shining goggles against a yellow sky | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Save_your_eyes_use_your_goggles.jpg` |
+| 9 (A) | 3.5 | To-day is another day. Make it safe!, Works Progress Administration, Illinois, 1936-37 | Silhouettes of workers walk in line under red lettering | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_To_day_is_another_day_Make_it_safe.jpg` |
+| 9 (A) | 6.8 | Work pays America! Prosperity, Vera Bock, 1936-41 | A farmer and a labourer shake hands before a gear and a wheat ear | integrity-and-ethics, teamwork-and-community | `perspectives/safety-and-work-posters/loc_Work_pays_America_Prosperity.jpg` |
+
+## perspectives / thinkers-and-reformers
+
+
+### perspectives/thinkers-and-reformers/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 2.1 | Adam Smith, political economist: medal, François-Joseph-Hubert Ponscarme, 1876 | Large medal with Smith in a rolled wig, facing left, and a line for The Wealth of Nations, 1776 | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/met_Adam_Smith_political_economist_medal.jpg` |
+
+### perspectives/thinkers-and-reformers/portrait-drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.0 | Frances Perkins, Secretary of Labor, Samuel Johnson Woolf, 1933 | Charcoal portrait of a woman in a close dark hat | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Frances_Perkins_Secretary_of_Labor.jpg` |
+| 10 (A) | 9.4 | Henry Ford before his factory, Samuel Johnson Woolf, 1935 | Brown chalk drawing of a lean man beside pipes and chimneys | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Henry_Ford_before_his_factory.jpg` |
+| 10 (A) | 6.0 | John Dewey, philosopher and psychologist, Samuel Johnson Woolf, 1932 | Chalk drawing of a grey-haired man with round glasses and moustache | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_John_Dewey_philosopher_and_psychologist.jpg` |
+
+### perspectives/thinkers-and-reformers/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.2 | Charlotte Perkins Gilman, author of Women and Economics, Ellen Day Hale, before 1880 | Dark, warm oil sketch of a young woman resting her head on her hand | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Charlotte_Perkins_Gilman_author_of_Women_and_Economics.jpg` |
+
+### perspectives/thinkers-and-reformers/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.8 | William James, psychologist and philosopher, Pach Brothers Studio, ca. 1880 | Cabinet-card portrait of a bearded man in a buttoned jacket | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_William_James_psychologist_and_philosopher.jpg` |
+| 9 (A) | 4.2 | Samuel Gompers, labour leader, Fred Hartsook, ca. 1920 | A heavy-set man in a hat, spectacles and bow tie, soft brown print | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Samuel_Gompers_labour_leader.jpg` |
+| 8 (A) | 6.0 | Henry C. Carey, economist, Mathew Brady Studio, ca. 1860-70 | An older man sits sideways in a carved armchair on a patterned carpet | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Henry_C_Carey_economist.jpg` |
+| 8 (A) | 4.6 | Richard Cobden, free-trade campaigner, Mathew Brady Studio, ca. 1860-70 | A man in a heavy coat sits holding his hat, scratched glass negative | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/si_npg_Richard_Cobden_free_trade_campaigner.jpg` |
+
+### perspectives/thinkers-and-reformers/portrait-print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.8 | Karl Marx, Unidentified engraver, 19th century | Engraved half-length portrait of a man with a great grey beard, hand on a table | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/loc_Karl_Marx.jpg` |
+| 9 (A) | 2.4 | David Ricardo, William Holl, after Thomas Phillips, printed 1888 | Engraved half-length portrait of a man in a dark coat and white cravat | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/loc_David_Ricardo.jpg` |
+| 9 (A) | 3.0 | John Stuart Mill, Unidentified engraver, 1884 | Head-and-shoulders portrait of an older man with side whiskers and a loose bow tie | wisdom-and-learning, leadership-and-vision | `perspectives/thinkers-and-reformers/loc_John_Stuart_Mill.jpg` |
+
+## perspectives / work-before-the-factory
+
+
+### perspectives/work-before-the-factory/document
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.7 | Meketre papyrus, Unidentified scribe, Egypt, ca. 1981-1975 BCE | Columns of quick black ink writing on a torn brown papyrus | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Meketre_papyrus.jpg` |
+
+### perspectives/work-before-the-factory/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.1 | Design for the Ancient Order of Foresters: Unity, Benevolence and Concord, Unidentified British artist, 19th century | Pen and watercolour sketch of a figure with a banner above a mutual-aid motto | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Design_for_the_Ancient_Order_of_Foresters_Unity_Benevolence.jpg` |
+
+### perspectives/work-before-the-factory/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.8 | Bronze statuette of an artisan with silver eyes, Unidentified maker, Greek, ca. mid-1st century BCE | Small bronze man in a short tunic, frowning in thought with one arm folded | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Bronze_statuette_of_an_artisan_with_silver_eyes.jpg` |
+| 9 (A) | 7.9 | Writing board of an apprentice scribe, Unidentified scribe, Egypt, ca. 2030 BCE | Narrow whitewashed wooden board with a pupil's ink writing | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Writing_board_of_an_apprentice_scribe.jpg` |
+| 7 (B) | 2.3 | Guild tankard, Unidentified maker, 17th century | Tall pewter guild tankard with a handle and three small feet, black-and-white photograph | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Guild_tankard.jpg` |
+
+### perspectives/work-before-the-factory/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.6 | The Fellow 'Prentices at their Looms (Industry and Idleness, plate 1), William Hogarth, 1747 | Two apprentices at big looms: one works, one sleeps while the master looks in with a stick | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_The_Fellow_Prentices_at_their_Looms_Industry_and_Idleness_pl.jpg` |
+| 9 (A) | 7.9 | A Woman Spinning Flax, François Bonvin, 1861 | Seated woman in a white cap spins flax on a wheel against a dark ground | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_A_Woman_Spinning_Flax.jpg` |
+| 9 (A) | 8.2 | Forty-eight scenes from the life of an apprentice shoemaker, Antonio Bosch, ca. 1860-70 | Broadside grid of small wood-engraved scenes with verses, headed Vida del nuevo aprendiz zapatero | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Forty_eight_scenes_from_the_life_of_an_apprentice_shoemaker.jpg` |
+| 9 (A) | 8.5 | Nova Reperta: the invention of the windmill, Jan Collaert I, after Jan van der Straet, ca. 1600 | Men and loaded horses bring grain to two windmills | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Nova_Reperta_the_invention_of_the_windmill.jpg` |
+| 9 (A) | 8.6 | The Industrious 'Prentice a Favorite, and Entrusted by his Master (plate 4), William Hogarth, 1747 | Master leans on the apprentice's shoulder in a counting office above a row of looms | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_The_Industrious_Prentice_a_Favorite_and_Entrusted_by_his_Mas.jpg` |
+| 9 (A) | 6.4 | Women spinning, weaving and sewing, Master FG, mid-16th century | Long frieze-like engraving of women at looms, spindles and needlework | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Women_spinning_weaving_and_sewing.jpg` |
 
 ## plants / flowers
 

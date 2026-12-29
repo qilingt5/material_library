@@ -6,7 +6,7 @@ def load(n): return {r["file"]:r for r in map(json.loads,open(f"{A}/{n}"))}
 man=load("manifest.jsonl"); ann=load("annotations.jsonl"); cul=load("culture_tags.jsonl")
 GREEK_PEOPLE={"Pythagoras","Euclid","Archimedes","Homer","Hippocrates","Aristotle","Plato","Socrates","Sappho","Aeschylus","Sophocles","Euripides","Aristophanes","Herodotus","Thucydides","Hypatia","Ptolemy (astronomer)"}
 FIELD_WORLD={"mathematicians":"mathematics-maze","scientists":"laboratory","writers":"library","musicians":"concert-hall"}
-DOMAIN_WORLD={"greek":"greek-academy","legal":"courtroom","conflict":"battlefield","mathematics":"mathematics-maze","geometry":"mathematics-maze","ai":"laboratory","finance":"trading-floor","art":"painted-world","christmas":"winter-festival","sisyphus":"greek-academy","detective":"street-scene","plants":"wilderness","animals":"wilderness"}
+DOMAIN_WORLD={"greek":"greek-academy","legal":"courtroom","conflict":"battlefield","mathematics":"mathematics-maze","geometry":"mathematics-maze","ai":"laboratory","finance":"trading-floor","art":"painted-world","christmas":"winter-festival","sisyphus":"greek-academy","detective":"street-scene","perspectives":"library","plants":"wilderness","animals":"wilderness"}
 SCENERY=re.compile(r"^(forest|woodland|swamp|park|avenue|mountain|sunset|mist|winter-forest|winter-trees|winter-landscape|panorama|tunnel|orchard|wetland-park|lone-tree|meadow-grass|reeds|pine-forest|architecture|birch|oak|pine|acacia|rain-tree|autumn|bare-tree|dead-tree|frost)$")
 TEXT=re.compile(r"facsimile|broadside|document|title-page|title page|frontispiece|text-heavy|\bmap\b|tablet|magazine|cover")
 PERSON=re.compile(r"\b(portrait|woman|man|girl|boy|child|lady|justice|moses|philosopher|warrior|soldier|officer|figure)\b")
@@ -20,6 +20,7 @@ def tags(f):
         role="backdrop" if cat in("winter-scenes","family-and-celebration") else ("character" if cat=="santa-and-folklore" or cat=="nativity-art" and f.rsplit("/",1)[-1] and "creche" in " ".join(a["tags"]) else "prop")
         return {"file":f,"story_world":DOMAIN_WORLD[dom],"story_role":role}
     if dom=="sisyphus": return {"file":f,"story_world":DOMAIN_WORLD[dom],"story_role":"character" if cat=="paintings" else "prop"}
+    if dom=="perspectives": return {"file":f,"story_world":{"minds-and-measurement":"laboratory","markets-and-money":"trading-floor"}.get(cat,"library"),"story_role":"character" if form.startswith("portrait") else "backdrop" if form in("painting","photograph") and orient=="landscape" else "prop"}
     if dom=="detective": return {"file":f,"story_world":"street-scene" if cat in("london-streets","night-and-clues","detectives-and-rogues") else "concert-hall" if "theatre" in a["tags"] else "library","story_role":"character" if form.startswith("portrait") else "backdrop" if form in("painting","drawing") or "fog" in a["tags"] else "prop"}
     if dom=="finance":
         role="character" if form.startswith("portrait") else ("backdrop" if form in("interior-print","painting","print","photograph") and orient=="landscape" and cat in("markets-and-exchanges","banking-and-saving","trade-and-industry") else "prop")

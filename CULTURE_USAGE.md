@@ -8,30 +8,30 @@ The tags are rule-generated from each image's class, subject, features and tags 
 
 | Scenario | Meaning | Assets |
 |---|---|---|
-| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2797 |
+| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2877 |
 | `risk-management;market-conditions` | Depicts hazardous terrain (mire, swamp, desert, precipitous cliff in fog, dangerous wetland wildlife): use for risk-management and market-condition scenes, such as risk dashboards, volatility reports and scenario planning | 17 |
 
 ## Culture values and where they apply
 
 | Value | Typical applications | Assets |
 |---|---|---|
-| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 801 |
-| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 198 |
+| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 832 |
+| `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 219 |
 | `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 346 |
-| `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 275 |
-| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 910 |
-| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 922 |
+| `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 287 |
+| `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 921 |
+| `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 933 |
 | `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 509 |
 | `excellence-and-achievement` | awards-and-recognition, sales-kickoff, milestone-celebration | 202 |
 | `growth-and-renewal` | onboarding-welcome, new-year-message, sustainability-report, wellbeing-page | 278 |
 | `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 382 |
-| `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 391 |
-| `transformation-and-change` | change-management-sequence, transformation-programme-intro | 59 |
+| `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 419 |
+| `transformation-and-change` | change-management-sequence, transformation-programme-intro | 76 |
 | `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 1137 |
-| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 551 |
+| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 570 |
 | `trade-and-value` | finance-and-value-slides, market-overview-slides, procurement-and-partnership-page | 325 |
 | `freedom-and-ambition` | careers-page, vision-statement-sequence, keynote-opener | 260 |
-| `risk-awareness-and-resilience` | risk-management-dashboard, scenario-planning-slides, crisis-simulation-training, market-volatility-report | 219 |
+| `risk-awareness-and-resilience` | risk-management-dashboard, scenario-planning-slides, crisis-simulation-training, market-volatility-report | 229 |
 | `sustainability-and-nature` | sustainability-report, esg-page, wellbeing-page | 658 |
 
 ## Login-screen visuals: ancient Greek humanistic portraits
@@ -382,22 +382,22 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 ## Top assets per value
 
 
-**wisdom-and-learning**: Van Gogh, The Starry Night (10); Sherlock Holmes: farewell appearances of William (10); Aristotle with a Bust of Homer (10); Marble head of Epikouros (10); The Death of Socrates (10); William Gillette in Sherlock Holmes: the lamp an (10)
+**wisdom-and-learning**: Van Gogh, The Starry Night (10); Sherlock Holmes: farewell appearances of William (10); Aristotle with a Bust of Homer (10); Henry Ford before his factory, Samuel Johnson Wo (10); Frances Perkins, Secretary of Labor, Samuel John (10); A Hypocrite and a Slanderer, Franz Xaver Messers (10)
 
 
-**integrity-and-ethics**: The Death of Socrates (10); Abraham Lincoln, John McClernand, and Allan Pink (9); Allan Pinkerton, Alexander Gardner, September 18 (9); The Spy Zambur Brings Mahiya to the City of Tawa (9); Robert Le Roy Parker (9); Tableau synoptic des traits physionomiques: char (9)
+**integrity-and-ethics**: Portraits at the Stock Exchange, Edgar Degas, ca (10); The Death of Socrates (10); The South Sea Scheme, William Hogarth, 1722 (10); Big Fish Eat Little Fish, Pieter van der Heyden, (10); The Battle about Money, Pieter van der Heyden, a (10); Safety comes first, Allan Nase, 1936-37 (10)
 
 
 **dialogue-and-collaboration**: Stock Ticker (9.5); Cézanne, The Card Players (9.5); New York Stock Exchange Post #13, 1930 (9); The Stock Exchange (9); Kings of Wall Street (9); The School of Athens, after Raphael's fresco (9)
 
 
-**leadership-and-vision**: Marble head of Epikouros (10); The Parthenon (10); Friedrich, Two Men Contemplating the Moon (9.5); Bearded vulture / lammergeier (9); Krater with octopus, Mycenaean (9); Glass alabastron perfume bottle (9)
+**leadership-and-vision**: Henry Ford before his factory, Samuel Johnson Wo (10); Frances Perkins, Secretary of Labor, Samuel John (10); Charlotte Perkins Gilman, author of Women and Ec (10); Marble head of Epikouros (10); John Dewey, philosopher and psychologist, Samuel (10); William James, psychologist and philosopher, Pac (10)
 
 
-**craftsmanship-and-quality**: Bronze statue of Eros sleeping (10); Marble statue of a kouros (10); Early American coins with the Brasher Doubloon (9); Marble head of an athlete (9); Thames Police, James McNeill Whistler, 1859 (9); Bridge-spouted jar, Kamares ware (9)
+**craftsmanship-and-quality**: Bronze statue of Eros sleeping (10); Marble statue of a kouros (10); The Fellow 'Prentices at their Looms (10); Bronze statuette of an artisan with silver eyes, (10); Early American coins with the Brasher Doubloon (9); Marble head of an athlete (9)
 
 
-**heritage-and-tradition**: Aristotle with a Bust of Homer (10); Bronze statue of Eros sleeping (10); Marble head of Epikouros (10); Marble statue of a kouros (10); The Death of Socrates (10); The Parthenon (10)
+**heritage-and-tradition**: Aristotle with a Bust of Homer (10); Bronze statue of Eros sleeping (10); Marble head of Epikouros (10); Marble statue of a kouros (10); The Death of Socrates (10); The Fellow 'Prentices at their Looms (10)
 
 
 **trust-and-stability**: The Parthenon (10); Early American coins with the Brasher Doubloon (9); 1/6 Dollar, Continental Congress, 1776 (9); Rime-frosted pines in Brakelund, Sweden (9); Rain tree trunk over the Mekong at golden hour (9); Lemon tree flower and bud (9)
@@ -412,16 +412,16 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **resilience-and-endurance**: Vermeer, Young Woman with a Water Pitcher (9.5); Hokusai, South Wind, Clear Sky (9.5); Homer, Northeaster (9.5); Sisyphus, Titian, 1548-49 (9.5); Hokusai, Storm below Mount Fuji (9.5); Dead camel thorn tree, Dead Vlei, Namibia (9)
 
 
-**teamwork-and-community**: Friedrich, Two Men Contemplating the Moon (9.5); Cézanne, The Card Players (9.5); Bruegel, The Harvesters (9.5); 1/6 Dollar, Continental Congress, 1776 (9); Christ Driving the Money-Changers from the Templ (9); Lemon tree flower and bud (9)
+**teamwork-and-community**: Time clock from the R. H. Boyd Publishing Corpor (10); The Factory Village, Julian Alden Weir, 1897 (10); Factory interior, Louis Lafon, ca. 1880 (10); Assembly line at the Ford Motor Company's Highla (10); Safety comes first, Allan Nase, 1936-37 (10); Addie Card, 12 years, spinner in a Vermont cotto (10)
 
 
-**transformation-and-change**: High brown fritillary (9); Black-veined white (9); Robonaut 1A (9); Computer, Super, Cray-1, CPU (9); Red and white high-top sneakers (8.5); Shaq Attaq basketball sneaker (8.5)
+**transformation-and-change**: Time clock from the R. H. Boyd Publishing Corpor (10); The Factory Village, Julian Alden Weir, 1897 (10); Factory interior, Louis Lafon, ca. 1880 (10); Assembly line at the Ford Motor Company's Highla (10); Addie Card, 12 years, spinner in a Vermont cotto (10); A little spinner in the Mollahan Mills, Newberry (10)
 
 
 **creativity-and-arts**: Van Gogh, The Starry Night (10); Sherlock Holmes: farewell appearances of William (10); Marble statue of a kouros (10); The Death of Socrates (10); Hokusai, The Great Wave (10); The Parthenon (10)
 
 
-**innovation-and-curiosity**: Van Gogh, The Starry Night (10); Aristotle with a Bust of Homer (10); The Death of Socrates (10); Stock Ticker (9.5); Friedrich, Two Men Contemplating the Moon (9.5); Van Gogh, Wheat Field with Cypresses (9.5)
+**innovation-and-curiosity**: Van Gogh, The Starry Night (10); Aristotle with a Bust of Homer (10); A Hypocrite and a Slanderer, Franz Xaver Messers (10); The Death of Socrates (10); Attention (10); Melencolia I, Albrecht Dürer, 1514 (10)
 
 
 **trade-and-value**: Stock Ticker (9.5); Hokusai, South Wind, Clear Sky (9.5); Hiroshige, Sudden Shower over Shin-Ōhashi Bridge (9.5); Van Gogh, Starry Night Over the Rhône (9.5); Early American coins with the Brasher Doubloon (9); 1/6 Dollar, Continental Congress, 1776 (9)
@@ -430,7 +430,7 @@ The Greek set follows a founding-to-legacy arc that maps to a corporate-history 
 **freedom-and-ambition**: Hokusai, The Great Wave (10); Van Gogh, Starry Night Over the Rhône (9.5); Misty morning trees, Welte, Dülmen (9); Violet-crowned hummingbird / Eugenes spectabilis (9); William Henry Vanderbilt (9); Manet, Boating (9)
 
 
-**risk-awareness-and-resilience**: Hokusai, The Great Wave (10); Homer, Northeaster (9.5); Hokusai, Storm below Mount Fuji (9.5); Hiroshige, Sudden Shower over Shin-Ōhashi Bridge (9.5); Dead camel thorn tree, Dead Vlei, Namibia (9); Dead camel thorn tree, Dead Vlei, Namibia (9)
+**risk-awareness-and-resilience**: Portraits at the Stock Exchange, Edgar Degas, ca (10); The South Sea Scheme, William Hogarth, 1722 (10); Hokusai, The Great Wave (10); Big Fish Eat Little Fish, Pieter van der Heyden, (10); The Battle about Money, Pieter van der Heyden, a (10); Migrant Mother: destitute pea pickers in Califor (10)
 
 
 **sustainability-and-nature**: Hokusai, The Great Wave (10); Van Gogh, Irises (9.5); Van Gogh, Wheat Field with Cypresses (9.5); Bruegel, The Harvesters (9.5); Central Park, Winter – The Skating Pond (9.5); Hokusai, South Wind, Clear Sky (9.5)

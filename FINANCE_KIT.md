@@ -45,7 +45,7 @@ Colour themes are `ink`, `paper`, `lime` and `blueprint`. `kit.json` and `kit.cs
 - **Sensitive history:** 6 images relate to the slave trade or poll taxes and are tagged `sensitive-content`. Use them only with context. Sale and hire records of enslaved people were left out.
 - **Currency images:** some countries restrict reproducing banknotes, including historical ones. Check local rules before printing near actual size.
 - **Names and brands:** old company names and portraits show history, not endorsement.
-- **Gaps:** the set is mostly American and pre-1950. It has no modern trading floors, central-bank buildings or portraits of economists such as Adam Smith or Keynes.
+- **Gaps:** the set is mostly American and pre-1950. It has no modern trading floors, central-bank buildings or portrait of Keynes. Adam Smith, Ricardo, Mill and Marx are in the [Perspectives set](PERSPECTIVES_KIT.md).
 
 ## Artwork motifs
 

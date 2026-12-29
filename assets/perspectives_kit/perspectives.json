@@ -1,0 +1,1016 @@
+{
+ "chapters": [
+  {
+   "number": 1,
+   "plate": "chapters/01-steward.svg",
+   "title": "The steward",
+   "years": "4th century BCE to 1377",
+   "question": "How should a household be run well?",
+   "threads": [
+    "management",
+    "economics",
+    "psychology"
+   ],
+   "saw": "Xenophon's book on the household is a talk about running an estate: a place for each thing, a task for each person, and how to train a steward. In the Phaedrus, Plato pictures the soul as a driver with two winged horses. In 1377 Ibn Khaldun explains that people who share the work produce far more than each of them needs alone.",
+   "left_out": "The household ran on enslaved workers. The books speak about them, not with them.",
+   "threads_meet": "There is one thread, not three. The Greek word behind economics meant looking after a household, so money, people and character are one subject.",
+   "sources": [
+    "https://www.gutenberg.org/ebooks/1173",
+    "https://www.gutenberg.org/ebooks/1636",
+    "https://en.wikipedia.org/wiki/Muqaddimah"
+   ],
+   "cards": [],
+   "pictures": [
+    "perspectives/work-before-the-factory/met_Bronze_statuette_of_an_artisan_with_silver_eyes.jpg",
+    "perspectives/work-before-the-factory/met_Writing_board_of_an_apprentice_scribe.jpg",
+    "perspectives/work-before-the-factory/met_Women_spinning_weaving_and_sewing.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/abacus--paper.svg"
+   ]
+  },
+  {
+   "number": 2,
+   "plate": "chapters/02-trader.svg",
+   "title": "The trader with a conscience",
+   "years": "1759 and 1776",
+   "question": "What makes strangers deal fairly?",
+   "threads": [
+    "economics",
+    "psychology"
+   ],
+   "saw": "Adam Smith's first book begins with sympathy: we care about the fortune of others. His second begins with a pin workshop where ten people make 48,000 pins a day, and says we get our dinner from the self-interest of the butcher, the brewer and the baker.",
+   "left_out": "Smith saw the cost himself. Someone who repeats a few simple operations all day \"generally becomes as stupid and ignorant as it is possible for a human creature to become\".",
+   "threads_meet": "Economics and psychology are still one person's work. Read together, the two books describe traders who also want to be thought well of.",
+   "sources": [
+    "https://www.gutenberg.org/ebooks/67363",
+    "https://www.gutenberg.org/ebooks/3300"
+   ],
+   "cards": [
+    "cards/pin-factory.svg",
+    "cards/cloth-and-wine.svg"
+   ],
+   "pictures": [
+    "perspectives/thinkers-and-reformers/met_Adam_Smith_political_economist_medal.jpg",
+    "perspectives/work-before-the-factory/met_The_Fellow_Prentices_at_their_Looms_Industry_and_Idleness_pl.jpg",
+    "perspectives/markets-and-money/met_The_South_Sea_Scheme.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/balance-scale--paper.svg",
+    "finance_kit/elements/circular-flow--paper.svg"
+   ]
+  },
+  {
+   "number": 3,
+   "plate": "chapters/03-hands.svg",
+   "title": "The pair of hands",
+   "years": "1800 to 1867",
+   "question": "How much work can a day hold?",
+   "threads": [
+    "management",
+    "economics"
+   ],
+   "saw": "At New Lanark, Robert Owen hung a coloured block beside every worker to show yesterday's conduct. Charles Babbage worked out in 1832 that splitting a job lets the owner buy only the skill each step needs. In 1848 Marx and Engels wrote that \"all that is solid melts into air\"; in 1867 Marx asked who keeps the value of the working day.",
+   "left_out": "People appear as hands, hours and wages. Many of those hands were children's: Lewis Hine was still photographing them in the mills in 1908 and 1910.",
+   "threads_meet": "Management and economics twist together around cost. Psychology hardly exists as a separate field yet.",
+   "sources": [
+    "https://www.open.edu/openlearn/history-the-arts/history-art/robert-owen-and-new-lanark/content-section-6.4",
+    "https://www.gutenberg.org/ebooks/4238",
+    "https://www.gutenberg.org/ebooks/61"
+   ],
+   "cards": [
+    "cards/silent-monitor.svg",
+    "cards/tree-of-1855.svg"
+   ],
+   "pictures": [
+    "perspectives/factories-and-offices/loc_Addie_Card_12_years_spinner_in_a_Vermont_cotton_mill.jpg",
+    "perspectives/factories-and-offices/met_The_Factory_Village.jpg",
+    "perspectives/thinkers-and-reformers/loc_Karl_Marx.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/growth-columns--paper.svg",
+    "finance_kit/elements/lorenz-curve--paper.svg"
+   ]
+  },
+  {
+   "number": 4,
+   "plate": "chapters/04-senses.svg",
+   "title": "The bundle of senses",
+   "years": "1860 to 1885",
+   "question": "Can a feeling be measured?",
+   "threads": [
+    "economics",
+    "psychology"
+   ],
+   "saw": "Gustav Fechner publishes a way to measure sensation in 1860. Wilhelm Wundt opens a laboratory in Leipzig in 1879. Hermann Ebbinghaus memorises nonsense syllables and tests what is left. In 1871 Jevons and Menger, working apart, tie price to the worth of one more unit.",
+   "left_out": "Whoever is easy to measure stands in for everyone. Ebbinghaus had one subject, himself.",
+   "threads_meet": "On paper, Fechner's law and the worth of one more glass look alike: each extra unit adds a little less. We found no proof that one led to the other. From the 1930s many economists needed only the order of people's choices, not the strength of their feelings.",
+   "sources": [
+    "https://www.yorku.ca/pclassic/Special/Institutions/labsintro.htm",
+    "https://plato.stanford.edu/entries/wilhelm-wundt",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928",
+    "https://www.cambridge.org/core/books/wealth-of-ideas/marginalist-revolution-the-subjective-theory-of-value/77D8F4A126675BA4357C4C3D4A4DC7E2",
+    "https://academic.oup.com/book/11279/chapter/159839317"
+   ],
+   "cards": [
+    "cards/equal-steps.svg",
+    "cards/one-more-glass.svg",
+    "cards/forgetting-curve.svg",
+    "cards/the-two-lines.svg"
+   ],
+   "pictures": [
+    "perspectives/minds-and-measurement/loc_The_Symbolical_Head.jpg",
+    "perspectives/minds-and-measurement/met_Mental_concentration_figure_15.jpg",
+    "perspectives/minds-and-measurement/met_Anger_La_Col_re_from_Characters_of_the_Passions.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/supply-and-demand--paper.svg"
+   ]
+  },
+  {
+   "number": 5,
+   "plate": "chapters/05-motion.svg",
+   "title": "The motion to improve",
+   "years": "1909 to 1914",
+   "question": "Is there one best way to do it?",
+   "threads": [
+    "management",
+    "psychology"
+   ],
+   "saw": "Frank Gilbreth films and rearranges work; Taylor reports bricklaying cut \"from eighteen motions per brick to five\". Ford's moving line brings chassis assembly from about twelve and a half hours to 93 minutes. Hugo Münsterberg tests workers in the laboratory, and Lillian Gilbreth writes about the effect of directed work \"upon the mind of the worker\".",
+   "left_out": "A stopwatch counts seconds. It does not count boredom. Ford had to hire far more people than he kept, and in 1914 he doubled pay to five dollars a day.",
+   "threads_meet": "Management borrows psychology's instruments first, and its questions only afterwards.",
+   "sources": [
+    "https://www.gutenberg.org/ebooks/6435",
+    "https://corporate.ford.com/articles/history/moving-assembly-line/",
+    "https://www.gutenberg.org/ebooks/15154",
+    "https://www.gutenberg.org/ebooks/16256"
+   ],
+   "cards": [
+    "cards/motion-study.svg",
+    "cards/gantt-chart.svg"
+   ],
+   "pictures": [
+    "perspectives/factories-and-offices/loc_Assembly_line_at_the_Ford_Motor_Company_s_Highland_Park_plan.jpg",
+    "perspectives/minds-and-measurement/si_saam_Woman_lifting_and_carrying_a_child_from_Animal_Locomotion.jpg",
+    "perspectives/factories-and-offices/si_nmaahc_Time_clock_from_the_R_H_Boyd_Publishing_Corporation.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/time-value--paper.svg"
+   ]
+  },
+  {
+   "number": 6,
+   "plate": "chapters/06-post.svg",
+   "title": "The post in a chart",
+   "years": "1900 to 1922",
+   "question": "Who answers to whom?",
+   "threads": [],
+   "saw": "Henri Fayol lists five tasks of a manager in 1916. Max Weber describes the office run by rules and files, in a book printed after his death. In the same years Sigmund Freud's book on dreams, dated 1900, looks for what people do not know about themselves.",
+   "left_out": "The chart shows posts, not the people in them. The couch shows one person, not the job they go back to.",
+   "threads_meet": "This is where the threads move apart. One field draws the organisation, another looks inside the person, and they rarely speak.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henri_Fayol",
+    "https://open.oregonstate.education/sociologicaltheory/chapter/bureaucracy/",
+    "https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams"
+   ],
+   "cards": [
+    "cards/five-functions.svg",
+    "cards/fayols-bridge.svg",
+    "cards/span-of-control.svg"
+   ],
+   "pictures": [
+    "perspectives/factories-and-offices/loc_Telephone_operators_New_Quotation_Room_New_York_Stock_Exchan.jpg",
+    "perspectives/factories-and-offices/si_nmah_Sholes_Glidden_and_Soule_typewriter_patent_model.jpg",
+    "perspectives/minds-and-measurement/met_The_Sleep_of_Reason_Produces_Monsters_Los_Caprichos_plate_43.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/bank-temple--paper.svg"
+   ]
+  },
+  {
+   "number": 7,
+   "plate": "chapters/07-member.svg",
+   "title": "The member of a group",
+   "years": "1924 to 1947",
+   "question": "What happens between people?",
+   "threads": [
+    "management",
+    "psychology"
+   ],
+   "saw": "At the Hawthorne works near Chicago, researchers change the lamps, then watch six women assembling relays for five years. Mary Parker Follett writes of power with, not power over. Kurt Lewin studies groups and what holds a habit in place.",
+   "left_out": "The best-known result was not in the numbers. When economists found the original lighting data, they called the famous patterns \"entirely fictional\".",
+   "threads_meet": "Management and psychology twist together again. The unit is now the group, not the hand.",
+   "sources": [
+    "https://www.library.hbs.edu/hc/hawthorne/03.html",
+    "https://www.iese.edu/insight/articles/power-authority-ethics-mary-parker-follett/",
+    "https://www.nber.org/papers/w15016"
+   ],
+   "cards": [
+    "cards/power-with.svg",
+    "cards/force-field.svg",
+    "cards/the-group-says-a.svg"
+   ],
+   "pictures": [
+    "perspectives/factories-and-offices/loc_Telephone_operator_at_work.jpg",
+    "perspectives/thinkers-and-reformers/si_npg_Frances_Perkins_Secretary_of_Labor.jpg",
+    "perspectives/thinkers-and-reformers/si_npg_John_Dewey_philosopher_and_psychologist.jpg"
+   ],
+   "finance_designs": []
+  },
+  {
+   "number": 8,
+   "plate": "chapters/08-moods.svg",
+   "title": "The creature of moods",
+   "years": "1929 to 1936",
+   "question": "Why do whole crowds lose heart?",
+   "threads": [
+    "economics",
+    "psychology"
+   ],
+   "saw": "After the crash of 1929, banks close and work disappears. In 1936 John Maynard Keynes compares investing to a newspaper beauty contest: you win by guessing what everybody else will choose. Confidence becomes part of economics.",
+   "left_out": "Mood explains why spending stops. It says little about who suffers most, which is what Dorothea Lange's photograph shows.",
+   "threads_meet": "Economics needs psychology to explain a slump, but it takes the idea of mood without the laboratory.",
+   "sources": [
+    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch12.htm"
+   ],
+   "cards": [],
+   "pictures": [
+    "perspectives/markets-and-money/loc_Migrant_Mother_destitute_pea_pickers_in_California.jpg",
+    "perspectives/markets-and-money/met_Portraits_at_the_Stock_Exchange.jpg",
+    "perspectives/markets-and-money/loc_The_Bubblers_Mirrour_or_England_s_Folly.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/market-downturn--paper.svg",
+    "finance_kit/elements/business-cycle--paper.svg"
+   ]
+  },
+  {
+   "number": 9,
+   "plate": "chapters/09-limits.svg",
+   "title": "The problem solver with limits",
+   "years": "1944 to 1957",
+   "question": "How do we choose without knowing everything?",
+   "threads": [
+    "management",
+    "economics",
+    "psychology"
+   ],
+   "saw": "Herbert Simon watches real managers and concludes that nobody can weigh everything; we stop at good enough. He names this bounded rationality in 1957. At RAND, two mathematicians set a game in which two sensible choices make both players worse off. George Miller counts how much the mind holds at once.",
+   "left_out": "Limits are described as a matter of arithmetic. Fear, habit and fairness come back later.",
+   "threads_meet": "All three threads cross in one person. Simon worked in management, psychology and computing, and received the prize in economics.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/bios/Simon.html",
+    "https://plato.stanford.edu/entries/bounded-rationality/",
+    "https://plato.stanford.edu/entries/prisoner-dilemma/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+   ],
+   "cards": [
+    "cards/good-enough.svg",
+    "cards/two-prisoners.svg",
+    "cards/chunks.svg",
+    "cards/make-or-buy.svg"
+   ],
+   "pictures": [
+    "perspectives/minds-and-measurement/met_Micrographic_design_in_the_shape_of_a_labyrinth.jpg",
+    "perspectives/minds-and-measurement/met_Melencolia_I.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/monte-carlo-paths--paper.svg"
+   ]
+  },
+  {
+   "number": 10,
+   "plate": "chapters/10-system.svg",
+   "title": "The part of a system",
+   "years": "1950 to 1960",
+   "question": "Is it the person, or the system?",
+   "threads": [
+    "management",
+    "psychology"
+   ],
+   "saw": "W. Edwards Deming teaches statistics to Japanese managers from 1950: plan, do, study, act. Eric Trist and Ken Bamforth find that new coal-cutting machinery has broken up the teams that kept miners safe and willing. Toyota starts work only when the next step asks for it. Douglas McGregor asks what a manager assumes about people.",
+   "left_out": "\"The system\" can hide decisions that somebody made. Somebody still chooses the target.",
+   "threads_meet": "Management and psychology agree on one thing: before you blame a person, look at the work.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/PDCA",
+    "https://journals.sagepub.com/doi/10.1177/001872675100400101",
+    "https://en.wikipedia.org/wiki/Toyotism",
+    "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/theory-x-theory-y"
+   ],
+   "cards": [
+    "cards/plan-do-study-act.svg",
+    "cards/control-chart.svg",
+    "cards/pull-not-push.svg",
+    "cards/littles-law.svg",
+    "cards/people-and-machines.svg",
+    "cards/theory-x-theory-y.svg",
+    "cards/needs-ladder.svg"
+   ],
+   "pictures": [
+    "perspectives/safety-and-work-posters/loc_Safety_comes_first.jpg",
+    "perspectives/safety-and-work-posters/loc_Work_with_care.jpg",
+    "perspectives/safety-and-work-posters/loc_Protect_your_hands_You_work_with_them.jpg"
+   ],
+   "finance_designs": []
+  },
+  {
+   "number": 11,
+   "plate": "chapters/11-mistake.svg",
+   "title": "The predictable mistake",
+   "years": "1970 to 2008",
+   "question": "Why do we go wrong in the same direction?",
+   "threads": [
+    "economics",
+    "psychology"
+   ],
+   "saw": "George Akerlof shows how hidden faults can empty a market. Amos Tversky and Daniel Kahneman find mistakes that most people make in the same direction: a random number pulls a guess, and a loss weighs more than an equal gain. Kahneman, a psychologist, shares the economics prize in 2002; Richard Thaler receives it in 2017.",
+   "left_out": "Many of the experiments used students in rich countries. One review found that 96% of the people in a set of psychology studies came from countries with 12% of the world's population.",
+   "threads_meet": "Psychology goes back into economics, a century after the two separated.",
+   "sources": [
+    "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/",
+    "https://www.simplypsychology.org/what-is-the-anchoring-bias.html",
+    "https://psych.fullerton.edu/mbirnbaum/psych466/articles/Tversky_Kahneman_JRU_92.pdf",
+    "https://www.nobelprize.org/prizes/economic-sciences/2017/press-release/",
+    "https://www.nature.com/articles/466029a"
+   ],
+   "cards": [
+    "cards/market-for-lemons.svg",
+    "cards/the-anchor.svg",
+    "cards/losses-loom.svg",
+    "cards/five-forces.svg",
+    "cards/growth-choices.svg"
+   ],
+   "pictures": [
+    "perspectives/minds-and-measurement/met_The_Cage_of_Fools.jpg",
+    "perspectives/markets-and-money/met_The_Battle_about_Money.jpg",
+    "perspectives/minds-and-measurement/met_Attention_Le_Brun_Travested_or_Caricatures_of_the_Passions.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/option-payoff--paper.svg",
+    "finance_kit/elements/insurance-umbrella--paper.svg"
+   ]
+  },
+  {
+   "number": 12,
+   "plate": "chapters/12-learner.svg",
+   "title": "The learner",
+   "years": "1990 to today",
+   "question": "What do we still have wrong?",
+   "threads": [
+    "management",
+    "economics",
+    "psychology"
+   ],
+   "saw": "Elinor Ostrom collects shared pastures, forests and waters that neighbours have looked after for generations. Amy Edmondson finds that teams learn when it is safe to admit a mistake. Then the fields check themselves: when 100 psychology studies were repeated, 36% gave a statistically clear result again, compared with 97% of the originals. For 18 economics experiments it was about 61%.",
+   "left_out": "We do not know yet. That is what this chapter is about. After correcting for unpublished results, a 2022 analysis found no clear average effect of nudges.",
+   "threads_meet": "The threads are together again, and what joins them is a habit rather than a theory: say what you expect, look, and admit what you got wrong.",
+   "sources": [
+    "https://ostromworkshop.indiana.edu/courses-teaching/teaching-tools/ostrom-design/index.html",
+    "https://journals.sagepub.com/doi/10.2307/2666999",
+    "https://pubmed.ncbi.nlm.nih.gov/26315443/",
+    "https://authors.library.caltech.edu/64988",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351501/"
+   ],
+   "cards": [
+    "cards/sharing-a-commons.svg",
+    "cards/safe-to-speak.svg",
+    "cards/four-shapes.svg"
+   ],
+   "pictures": [
+    "perspectives/minds-and-measurement/si_nmah_Teaching_machine_used_at_Harvard.jpg",
+    "perspectives/work-before-the-factory/met_Design_for_the_Ancient_Order_of_Foresters_Unity_Benevolence.jpg",
+    "perspectives/thinkers-and-reformers/si_npg_Charlotte_Perkins_Gilman_author_of_Women_and_Economics.jpg"
+   ],
+   "finance_designs": [
+    "finance_kit/elements/payment-network--paper.svg"
+   ]
+  }
+ ],
+ "how_the_question_moved": [
+  {
+   "period": "Before 1800",
+   "economics": "How do I run a household well?",
+   "psychology": "What keeps a person good?",
+   "management": "Who does what?",
+   "threads": "One subject"
+  },
+  {
+   "period": "1800 to 1870",
+   "economics": "What makes a thing worth its price?",
+   "psychology": "Can feelings be measured?",
+   "management": "How do I keep a mill in order?",
+   "threads": "Cost joins management and economics"
+  },
+  {
+   "period": "1870 to 1920",
+   "economics": "What is one more unit worth?",
+   "psychology": "How fast, how much, how accurate?",
+   "management": "What is the one best way?",
+   "threads": "Measuring joins all three; then they separate"
+  },
+  {
+   "period": "1920 to 1945",
+   "economics": "Why do whole economies lose heart?",
+   "psychology": "What does a group do to a person?",
+   "management": "How do people work together?",
+   "threads": "The group brings psychology back"
+  },
+  {
+   "period": "1945 to 1970",
+   "economics": "What if choosers have limits?",
+   "psychology": "How much can a mind hold?",
+   "management": "Is it the person or the system?",
+   "threads": "Simon crosses all three"
+  },
+  {
+   "period": "1970 to today",
+   "economics": "Which mistakes can we predict?",
+   "psychology": "Does the finding repeat?",
+   "management": "Is it safe to speak up?",
+   "threads": "Shared habit: test it again"
+  }
+ ],
+ "timeline": [
+  {
+   "year": "4th c. BCE",
+   "event": "Xenophon writes a book on running a household",
+   "fields": [
+    "management",
+    "economics"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/1173"
+  },
+  {
+   "year": "4th c. BCE",
+   "event": "Plato pictures the mind as a driver with two horses",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/1636"
+  },
+  {
+   "year": "1377",
+   "event": "Ibn Khaldun describes how shared work makes plenty",
+   "fields": [
+    "economics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Muqaddimah"
+  },
+  {
+   "year": "1759",
+   "event": "Adam Smith starts from sympathy",
+   "fields": [
+    "economics",
+    "psychology"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/67363"
+  },
+  {
+   "year": "1776",
+   "event": "Smith's pin factory and the invisible hand",
+   "fields": [
+    "economics"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/3300"
+  },
+  {
+   "year": "1832",
+   "event": "Babbage pays for exactly the skill each step needs",
+   "fields": [
+    "management",
+    "economics"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/4238"
+  },
+  {
+   "year": "1855",
+   "event": "The Erie Railroad draws its organisation",
+   "fields": [
+    "management"
+   ],
+   "source": "https://www.loc.gov/item/2017586274"
+  },
+  {
+   "year": "1860",
+   "event": "Fechner measures sensation",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://www.yorku.ca/pclassic/Special/Institutions/labsintro.htm"
+  },
+  {
+   "year": "1867",
+   "event": "Marx asks who keeps the value of a working day",
+   "fields": [
+    "economics"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Das_Kapital"
+  },
+  {
+   "year": "1871",
+   "event": "Jevons and Menger: value lies in the next unit",
+   "fields": [
+    "economics"
+   ],
+   "source": "https://www.cambridge.org/core/books/wealth-of-ideas/marginalist-revolution-the-subjective-theory-of-value/77D8F4A126675BA4357C4C3D4A4DC7E2"
+  },
+  {
+   "year": "1879",
+   "event": "Wundt's laboratory opens in Leipzig",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://plato.stanford.edu/entries/wilhelm-wundt"
+  },
+  {
+   "year": "1885",
+   "event": "Ebbinghaus tests his own memory",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928"
+  },
+  {
+   "year": "1911",
+   "event": "Taylor: the system must be first",
+   "fields": [
+    "management"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/6435"
+  },
+  {
+   "year": "1913",
+   "event": "Ford's moving line; Münsterberg tests workers",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://corporate.ford.com/articles/history/moving-assembly-line/"
+  },
+  {
+   "year": "1914",
+   "event": "Lillian Gilbreth, The Psychology of Management",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://www.gutenberg.org/ebooks/16256"
+  },
+  {
+   "year": "1916",
+   "event": "Fayol names five tasks of a manager",
+   "fields": [
+    "management"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Henri_Fayol"
+  },
+  {
+   "year": "1924",
+   "event": "Follett: power with, not power over",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://www.iese.edu/insight/articles/power-authority-ethics-mary-parker-follett/"
+  },
+  {
+   "year": "1924",
+   "event": "Hawthorne's lamps are switched on",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://www.library.hbs.edu/hc/hawthorne/03.html"
+  },
+  {
+   "year": "1936",
+   "event": "Keynes: moods move markets",
+   "fields": [
+    "economics",
+    "psychology"
+   ],
+   "source": "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch12.htm"
+  },
+  {
+   "year": "1943",
+   "event": "Maslow lists human needs",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://www.scientificamerican.com/blog/beautiful-minds/who-created-maslows-iconic-pyramid"
+  },
+  {
+   "year": "1947",
+   "event": "Simon: choosing with limits",
+   "fields": [
+    "management",
+    "economics",
+    "psychology"
+   ],
+   "source": "https://www.econlib.org/library/Enc/bios/Simon.html"
+  },
+  {
+   "year": "1950",
+   "event": "Deming lectures in Japan",
+   "fields": [
+    "management"
+   ],
+   "source": "https://en.wikipedia.org/wiki/PDCA"
+  },
+  {
+   "year": "1951",
+   "event": "Trist and Bamforth go down a coal mine",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://journals.sagepub.com/doi/10.1177/001872675100400101"
+  },
+  {
+   "year": "1956",
+   "event": "Miller counts what the mind can hold",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+  },
+  {
+   "year": "1960",
+   "event": "McGregor: Theory X and Theory Y",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/theory-x-theory-y"
+  },
+  {
+   "year": "1970",
+   "event": "Akerlof's market for lemons",
+   "fields": [
+    "economics"
+   ],
+   "source": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/"
+  },
+  {
+   "year": "1979",
+   "event": "Kahneman and Tversky: losses weigh more",
+   "fields": [
+    "economics",
+    "psychology"
+   ],
+   "source": "https://psych.fullerton.edu/mbirnbaum/psych466/articles/Tversky_Kahneman_JRU_92.pdf"
+  },
+  {
+   "year": "1990",
+   "event": "Ostrom: how neighbours share",
+   "fields": [
+    "management",
+    "economics"
+   ],
+   "source": "https://ostromworkshop.indiana.edu/courses-teaching/teaching-tools/ostrom-design/index.html"
+  },
+  {
+   "year": "1999",
+   "event": "Edmondson: safe to speak",
+   "fields": [
+    "management",
+    "psychology"
+   ],
+   "source": "https://journals.sagepub.com/doi/10.2307/2666999"
+  },
+  {
+   "year": "2015",
+   "event": "100 psychology studies are run again",
+   "fields": [
+    "psychology"
+   ],
+   "source": "https://pubmed.ncbi.nlm.nih.gov/26315443/"
+  },
+  {
+   "year": "2022",
+   "event": "The evidence for nudges is checked again",
+   "fields": [
+    "economics",
+    "psychology"
+   ],
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351501/"
+  }
+ ],
+ "taught_wrong": [
+  {
+   "claim": "Maslow drew a pyramid of needs",
+   "record": "He never did. A consultant published the triangle in 1960. Maslow also wrote that needs overlap.",
+   "source": "https://www.scientificamerican.com/blog/beautiful-minds/who-created-maslows-iconic-pyramid"
+  },
+  {
+   "claim": "At Hawthorne, any change of light raised output",
+   "record": "The original data do not show it.",
+   "source": "https://www.nber.org/papers/w15016"
+  },
+  {
+   "claim": "Adam Smith preached selfishness",
+   "record": "His first book opens with sympathy. The \"invisible hand\" appears once in The Wealth of Nations.",
+   "source": "https://www.gutenberg.org/ebooks/67363"
+  },
+  {
+   "claim": "Peter Drucker said \"what gets measured gets managed\"",
+   "record": "He did not, and the Drucker Institute says so.",
+   "source": "https://medium.com/centre-for-public-impact/what-gets-measured-gets-managed-its-wrong-and-drucker-never-said-it-fe95886d3df6"
+  },
+  {
+   "claim": "Freud compared the mind to an iceberg",
+   "record": "Not in anything he published.",
+   "source": "https://quoteinvestigator.com/2024/08/07/mind-iceberg/"
+  },
+  {
+   "claim": "Max Weber wrote of an \"iron cage\"",
+   "record": "That is Talcott Parsons's translation of 1930. The German means a shell as hard as steel.",
+   "source": "https://historyandtheory.org/superlatives/baehr"
+  },
+  {
+   "claim": "Economics was called the dismal science because of Malthus",
+   "record": "Thomas Carlyle used the phrase in 1849, in a tract that argued for forced labour in the West Indies.",
+   "source": "https://www.econlib.org/library/Columns/LevyPeartdismal.html"
+  },
+  {
+   "claim": "A law of 1908 proves that some stress helps work",
+   "record": "Yerkes and Dodson gave mice electric shocks and timed their learning. The smooth hill-shaped curve for people was drawn later.",
+   "source": "https://learningscientists.org/blog/2024/2/29-1"
+  },
+  {
+   "claim": "Kurt Lewin's theory of change has three steps: unfreeze, change, refreeze",
+   "record": "The model took that form after his death.",
+   "source": "https://openaccess.wgtn.ac.nz/articles/journal_contribution/Unfreezing_change_as_three_steps_Rethinking_Kurt_Lewin_s_legacy_for_change_management/12735971"
+  },
+  {
+   "claim": "Taylor's worker \"Schmidt\" shows that the method worked",
+   "record": "Historians who checked the records found his account unreliable. The real person was Henry Noll.",
+   "source": "https://en.wikipedia.org/wiki/Schmidt_(worker)"
+  },
+  {
+   "claim": "Short-term memory holds seven things",
+   "record": "Miller used seven loosely. Later work puts the limit near four chunks.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034"
+  },
+  {
+   "claim": "The tulip craze of 1637 ruined Holland",
+   "record": "Trade records show few buyers and no wave of bankruptcies.",
+   "source": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+  }
+ ],
+ "moods": [
+  {
+   "slug": "the-works",
+   "title": "The works",
+   "mood": "Red thread, management. Something is always moving, and somebody is always watching the clock.",
+   "palette": [
+    {
+     "name": "Signal red",
+     "hex": "#A62F22"
+    },
+    {
+     "name": "Brick",
+     "hex": "#7A4636"
+    },
+    {
+     "name": "Machine grey",
+     "hex": "#8D98A0"
+    },
+    {
+     "name": "Pay-slip cream",
+     "hex": "#F3E8CC"
+    },
+    {
+     "name": "Oil black",
+     "hex": "#1A1D24"
+    }
+   ],
+   "lighting": [
+    "Light from tall windows on one side, dust in the beam.",
+    "One red object in each picture: the thing to look at first.",
+    "Show hands and tools before faces."
+   ],
+   "textures": "Oiled steel, brick dust, carbon paper, a bell heard through a wall.",
+   "phrases": [
+    "who asked the night shift?",
+    "the chart has no box for that",
+    "start with the work, not the worker",
+    "seven people knew; nobody was asked",
+    "measure it, then go and look",
+    "the line stops when anyone says so",
+    "what did we expect to happen?",
+    "good idea, whose afternoon?"
+   ],
+   "scenes": [
+    {
+     "title": "The quiet machine",
+     "concept": "A factory notices that the only machine that never fails has the only operator who talks to it.",
+     "visual": "One worker leaning close to a huge press, a small lamp, everyone else far away."
+    },
+    {
+     "title": "Rope for the boss",
+     "concept": "Every worker has a cord that stops the line. One morning the manager gets one too.",
+     "visual": "A row of red cords, the last one hanging over a desk."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1A1D24",
+    "background": "#F3E8CC",
+    "contrast": 13.8
+   },
+   "board": "boards/the-works.jpg",
+   "references": [
+    {
+     "file": "perspectives/factories-and-offices/met_Factory_interior.jpg",
+     "title": "Factory interior",
+     "artist": "Louis Lafon",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/289717"
+    },
+    {
+     "file": "perspectives/safety-and-work-posters/loc_Work_with_care_the_driller.jpg",
+     "title": "Work with care (the driller)",
+     "artist": "Robert Muchley",
+     "license": "No known restrictions (Library of Congress)",
+     "source": "https://www.loc.gov/item/92517365/"
+    },
+    {
+     "file": "perspectives/factories-and-offices/si_nmaahc_Time_clock_from_the_R_H_Boyd_Publishing_Corporation.jpg",
+     "title": "Time clock from the R. H. Boyd Publishing Corporation",
+     "artist": "International Time Recording Company",
+     "license": "CC0 1.0",
+     "source": "https://nmaahc.si.edu/object/nmaahc_2013.208.1a-f"
+    }
+   ]
+  },
+  {
+   "slug": "the-market",
+   "title": "The market",
+   "mood": "Gold thread, economics. Everyone wants something, and the price is a rumour with numbers on it.",
+   "palette": [
+    {
+     "name": "Coin gold",
+     "hex": "#C28A12"
+    },
+    {
+     "name": "Awning green",
+     "hex": "#2F5E4F"
+    },
+    {
+     "name": "Ledger paper",
+     "hex": "#EFE3C6"
+    },
+    {
+     "name": "Top-hat black",
+     "hex": "#17171C"
+    },
+    {
+     "name": "Exchange blue",
+     "hex": "#33506E"
+    }
+   ],
+   "lighting": [
+    "Warm light on goods, cool light on the sky behind.",
+    "Crowd the edges and leave a gap in the middle, where the deal happens.",
+    "Show who is not buying."
+   ],
+   "textures": "Worn brass, chalk prices, canvas, a coin turned over in a pocket.",
+   "phrases": [
+    "cheap for whom?",
+    "everybody was sure, which was the problem",
+    "the next glass is worth less",
+    "he sold it with tears in his eyes",
+    "two people can both win; it takes some explaining",
+    "the price went up because the price went up",
+    "what did you give up for it?",
+    "free, plus delivery"
+   ],
+   "scenes": [
+    {
+     "title": "The honest stall",
+     "concept": "A trader labels every fault in her goods. The queue grows, slowly and then all at once.",
+     "visual": "A market table with a handwritten note tied to each object."
+    },
+    {
+     "title": "One pin",
+     "concept": "A town makes the best pins in the world. Nobody there can remember how to make a whole one.",
+     "visual": "Ten hands, ten small steps, one tiny shining pin."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#17171C",
+    "background": "#EFE3C6",
+    "contrast": 14.0
+   },
+   "board": "boards/the-market.jpg",
+   "references": [
+    {
+     "file": "perspectives/markets-and-money/met_The_South_Sea_Scheme.jpg",
+     "title": "The South Sea Scheme",
+     "artist": "William Hogarth",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/396205"
+    },
+    {
+     "file": "perspectives/markets-and-money/met_Portraits_at_the_Stock_Exchange.jpg",
+     "title": "Portraits at the Stock Exchange",
+     "artist": "Edgar Degas",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/436154"
+    },
+    {
+     "file": "perspectives/markets-and-money/met_Big_Fish_Eat_Little_Fish.jpg",
+     "title": "Big Fish Eat Little Fish",
+     "artist": "Pieter van der Heyden, after Pieter Bruegel the Elder",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/338694"
+    }
+   ]
+  },
+  {
+   "slug": "the-inner-room",
+   "title": "The inner room",
+   "mood": "Blue thread, psychology. A quiet table, a careful question, and an answer nobody planned.",
+   "palette": [
+    {
+     "name": "Deep blue",
+     "hex": "#1D5FA8"
+    },
+    {
+     "name": "Bench green",
+     "hex": "#2F5148"
+    },
+    {
+     "name": "Lamp cream",
+     "hex": "#FFE9A8"
+    },
+    {
+     "name": "Bone paper",
+     "hex": "#F0E6CF"
+    },
+    {
+     "name": "Night ink",
+     "hex": "#10182A"
+    }
+   ],
+   "lighting": [
+    "One lamp. The person asking stays half in shadow.",
+    "Leave space around the head: thoughts need room.",
+    "Repeat a shape until the odd one shows."
+   ],
+   "textures": "Glass, felt, a tuning fork still humming, paper cut into small squares.",
+   "phrases": [
+    "which line is longer?",
+    "you are not the only one who missed it",
+    "sleep on it; the mind does",
+    "ask again, more slowly",
+    "I was sure, and I was wrong",
+    "what did you notice first?",
+    "attention is a small room",
+    "the average person was not available"
+   ],
+   "scenes": [
+    {
+     "title": "Subject number one",
+     "concept": "A researcher runs out of volunteers and tests himself for a year. The results are excellent. The marriage is not.",
+     "visual": "A man at breakfast reading nonsense words aloud, someone else pouring the tea."
+    },
+    {
+     "title": "The guessing wheel",
+     "concept": "A fairground wheel answers no questions, and yet everybody leaves with the same answer.",
+     "visual": "Coloured wheel at dusk, a line of people counting on their fingers."
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#10182A",
+    "background": "#FFE9A8",
+    "contrast": 14.7
+   },
+   "board": "boards/the-inner-room.jpg",
+   "references": [
+    {
+     "file": "perspectives/minds-and-measurement/loc_Dr_Spurzheim_divisions_of_the_organs_of_phrenology.jpg",
+     "title": "Dr. Spurzheim: divisions of the organs of phrenology",
+     "artist": "Pendleton's Lithography, Boston",
+     "license": "No known restrictions (Library of Congress)",
+     "source": "https://www.loc.gov/item/96510110/"
+    },
+    {
+     "file": "perspectives/minds-and-measurement/met_A_Hypocrite_and_a_Slanderer.jpg",
+     "title": "A Hypocrite and a Slanderer",
+     "artist": "Franz Xaver Messerschmidt",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/236688"
+    },
+    {
+     "file": "perspectives/minds-and-measurement/met_Mental_concentration_figure_15.jpg",
+     "title": "Mental concentration (figure 15)",
+     "artist": "Guillaume-Benjamin-Amand Duchenne de Boulogne",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/623033"
+    }
+   ]
+  }
+ ]
+}

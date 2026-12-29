@@ -1,4 +1,4 @@
-"""Add the reviewed detective images to assets/detective/. usage: det_add.py [stagedir [picks.json]]    (stagedir may hold copies named <stage>.jpg; anything missing is fetched from the image address)
+"""Add reviewed images to the library (detective set by default; each pick may name another group, as tools/per_picks.json does for assets/perspectives/). usage: det_add.py [stagedir [picks.json]]    (stagedir may hold copies named <stage>.jpg; anything missing is fetched from the image address)
 tools/det_picks.json holds what was checked by eye and the museum's own record: CC0 files, public-domain files, and Library of Congress items with "no known restrictions" that are dated before 1931. Safe to run again: files already in the manifest are skipped."""
 import json, sys, os, re, io, hashlib, requests
 from PIL import Image

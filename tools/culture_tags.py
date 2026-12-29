@@ -275,6 +275,14 @@ def culture(f):
         note.append("a myth of endless punishment: pair it with a message about persistence or rest, not about everyday workload")
         if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
         if has(tg,r"satire"): note.append("political satire of its time: check tone before use")
+    elif dom=="perspectives":
+        tg=" ".join(a["tags"]); hist=("origins-and-foundations","company-history: how ideas about work, money and the mind have changed")
+        for v in {"work-before-the-factory":["craftsmanship-and-quality","heritage-and-tradition"],"factories-and-offices":["transformation-and-change","teamwork-and-community"],"safety-and-work-posters":["integrity-and-ethics","teamwork-and-community"],"minds-and-measurement":["innovation-and-curiosity","wisdom-and-learning"],
+          "markets-and-money":["risk-awareness-and-resilience","integrity-and-ethics"],"thinkers-and-reformers":["wisdom-and-learning","leadership-and-vision"]}.get(cat,["heritage-and-tradition"]): add(v)
+        if has(tg,r"pseudoscience"): note.append("phrenology and physiognomy are discredited, and were used to justify racism: show them as history, never as fact")
+        if has(tg,r"child-labour"): note.append("shows a real child at work: use it for the history of labour law, not as decoration")
+        if has(tg,r"depression|unemployment"): note.append("shows real people in hardship: give the context")
+        if r.get("license","").startswith("No known"): note.append("rights statement: no known restrictions (the Library's finding, not a CC0 dedication)")
     elif dom=="detective":
         tg=" ".join(a["tags"]); hist=("origins-and-foundations","company-history: early investigations and finding things out")
         for v in {"detectives-and-rogues":["wisdom-and-learning","integrity-and-ethics"],"notices-and-records":["integrity-and-ethics","dialogue-and-collaboration"],"tools-and-objects":["craftsmanship-and-quality","innovation-and-curiosity"],"london-streets":["heritage-and-tradition","craftsmanship-and-quality"],

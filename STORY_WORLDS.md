@@ -20,10 +20,10 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
-| Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
-| Library (`library`) | 112 | 0 | 33 | 47 | 0 | 192 |
+| Laboratory (`laboratory`) | 91 | 0 | 48 | 47 | 0 | 186 |
+| Library (`library`) | 123 | 0 | 40 | 80 | 0 | 243 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 7 | 0 | 68 |
-| Trading floor (`trading-floor`) | 55 | 0 | 28 | 221 | 0 | 304 |
+| Trading floor (`trading-floor`) | 55 | 0 | 29 | 230 | 0 | 314 |
 | Street scene (`street-scene`) | 13 | 0 | 97 | 75 | 0 | 185 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
@@ -186,76 +186,76 @@ Instruments, calculating machines, geometric models and mathematicians.
 Scientists and their apparatus.
 
 
-**character** (top 6 of 89)
+**character** (top 6 of 91)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`met_437640_baron_alexander_von_humboldt_`](assets/people/scientists/alexander_von_humboldt/met_437640_baron_alexander_von_humboldt_1769_1859.jpg) | Alexander von Humboldt seated before a Andean volcano | 9 |  |
 | [`met_436106_antoine_laurent_lavoisier_174`](assets/people/scientists/antoine_lavoisier/met_436106_antoine_laurent_lavoisier_1743_1794_and_marie_anne.jpg) | Antoine and Marie-Anne Lavoisier, David double portrait | 9 |  |
 | [`met_283097_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_283097_sir_john_herschel.jpg) | Sir John Herschel, three-quarter study | 9 |  |
+| [`met_The_face_of_an_old_man_photographed_`](assets/perspectives/minds-and-measurement/met_The_face_of_an_old_man_photographed_in_repose_figure_3.jpg) | The face of an old man photographed in repose (figure 3), Guillaume-Benjamin-Amand Duchenne de Boulogne, 1854-56, printed 1862 | 9 |  |
 | [`met_282064_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_282064_sir_john_herschel.jpg) | Sir John Herschel, warm-toned albumen print | 9 |  |
-| [`met_263166_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_263166_sir_john_herschel.jpg) | Sir John Herschel by Julia Margaret Cameron, carbon print | 9 |  |
-| [`met_268827_sir_john_herschel.jpg`](assets/people/scientists/john_herschel/met_268827_sir_john_herschel.jpg) | Sir John Herschel, Cameron carbon print, grey tone | 9 |  |
+| [`met_Mental_concentration_figure_15.jpg`](assets/perspectives/minds-and-measurement/met_Mental_concentration_figure_15.jpg) | Mental concentration (figure 15), Guillaume-Benjamin-Amand Duchenne de Boulogne, 1854-56, printed 1862 | 9 |  |
 
-**backdrop** (top 6 of 46)
+**backdrop** (top 6 of 48)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
 | [`loc_2019636785_Dept_of_Agriculture_Compu`](assets/ai/computer-rooms/loc_2019636785_Dept_of_Agriculture_Computer_Room.jpg) | Dept. of Agriculture Computer Room | 8.5 |  |
 | [`loc_2023631866_Computer_room_at_the_U_S_`](assets/ai/computer-rooms/loc_2023631866_Computer_room_at_the_U_S_News_World_Report_M.jpg) | Computer room at the U.S. News & World Report Magazine offices | 8.5 |  |
+| [`si_saam_Woman_lifting_and_carrying_a_chi`](assets/perspectives/minds-and-measurement/si_saam_Woman_lifting_and_carrying_a_child_from_Animal_Locomotion.jpg) | Woman lifting and carrying a child, from Animal Locomotion, Eadweard Muybridge, ca. 1887 | 8 |  |
+| [`si_saam_Woman_descending_a_stairway_and_`](assets/perspectives/minds-and-measurement/si_saam_Woman_descending_a_stairway_and_turning_from_Animal_Locomoti.jpg) | Woman descending a stairway and turning, from Animal Locomotion, Eadweard Muybridge, ca. 1887 | 8 |  |
 | [`wellcome_p2qsq2eq_alchemist_s_laboratory`](assets/scenes/laboratory/wellcome_p2qsq2eq_alchemist_s_laboratory_oil_painting.jpg) | Alchemist's laboratory (oil painting) | 8 |  |
 | [`wellcome_y3gxpwfd_design_for_a_general_c`](assets/scenes/laboratory/wellcome_y3gxpwfd_design_for_a_general_chemical_laboratory_1822.jpg) | Design for a general chemical laboratory, 1822 | 8 |  |
-| [`loc_2014646471_chemistry_laboratory_at_t`](assets/scenes/laboratory/loc_2014646471_chemistry_laboratory_at_tuskegee_institute_c_.jpg) | Chemistry laboratory at Tuskegee Institute, c.1902 | 8 |  |
-| [`loc_2001705795_howard_university_bacteri`](assets/scenes/laboratory/loc_2001705795_howard_university_bacteriology_class_c_1900.jpg) | Howard University bacteriology class, c.1900 | 8 |  |
-
-**prop** (top 6 of 32)
-
-| File | Subject | Score | Note |
-|---|---|---|---|
-| [`si_98853934_1643398890826_0_Odhner_Arith`](assets/ai/calculating-machines/si_98853934_1643398890826_0_Odhner_Arithmometer.jpg) | Odhner Arithmometer | 9 |  |
-| [`si_00021979_1643400045046_0_Robonaut_1A.`](assets/ai/robots-and-thinking-machines/si_00021979_1643400045046_0_Robonaut_1A.jpg) | Robonaut 1A | 9 |  |
-| [`si_00021979_1643400035842_0_Computer_Sup`](assets/ai/robots-and-thinking-machines/si_00021979_1643400035842_0_Computer_Super_Cray_1_CPU.jpg) | Computer, Super, Cray-1, CPU | 9 |  |
-| [`si_98775873_1643398777962_0_Automaton_of`](assets/ai/automata/si_98775873_1643398777962_0_Automaton_of_a_Friar.jpg) | Automaton of a Friar | 9 |  |
-| [`cma_124421_Peacock_shaped_Hand_Washing_D`](assets/ai/automata/cma_124421_Peacock_shaped_Hand_Washing_Device_Illustrat.jpg) | Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Ja | 9 |  |
-| [`met_193623_Diana_and_the_Stag.jpg`](assets/ai/automata/met_193623_Diana_and_the_Stag.jpg) | Diana and the Stag | 9 |  |
-
-## Library
-
-Writers and poets.
-
-
-**character** (top 6 of 112)
-
-| File | Subject | Score | Note |
-|---|---|---|---|
-| [`cma_Men_of_the_Day_No_39_The_Novelist_wh`](assets/detective/holmes-and-doyle/cma_Men_of_the_Day_No_39_The_Novelist_who_invented_Sensation_Wil.jpg) | Men of the Day, No. 39: The Novelist who invented Sensation (Wilkie Collins), Adriano Cecioni, 1872 | 9 |  |
-| [`met_204668_victor_hugo.jpg`](assets/people/writers/victor_hugo/met_204668_victor_hugo.jpg) | Victor Hugo by Rodin, bronze bust | 9 |  |
-| [`met_708317_william_shakespeare.jpg`](assets/people/writers/william_shakespeare/met_708317_william_shakespeare.jpg) | William Shakespeare, Droeshout-type engraving | 9 |  |
-| [`met_285691_oscar_wilde.jpg`](assets/people/writers/oscar_wilde/met_285691_oscar_wilde.jpg) | Oscar Wilde, fur-collared portrait by Sarony | 9 |  |
-| [`met_10068_walt_whitman.jpg`](assets/people/writers/walt_whitman/met_10068_walt_whitman.jpg) | Walt Whitman, oil portrait with white beard | 9 |  |
-| [`met_205459_voltaire_fran_ois_marie_aroue`](assets/people/writers/voltaire/met_205459_voltaire_fran_ois_marie_arouet_1694_1778.jpg) | Voltaire, marble head against blue | 9 |  |
-
-**backdrop** (top 6 of 33)
-
-| File | Subject | Score | Note |
-|---|---|---|---|
-| [`met_Man_with_a_Magnifying_Glass.jpg`](assets/detective/tools-and-objects/met_Man_with_a_Magnifying_Glass.jpg) | Man with a Magnifying Glass, Rembrandt, early 1660s | 9 |  |
-| [`loc_2016812243_new_york_public_library_m`](assets/scenes/library/loc_2016812243_new_york_public_library_main_reading_room.jpg) | New York Public Library main reading room | 8.5 |  |
-| [`wellcome_rjuws5u3_wellcome_library_main_`](assets/scenes/library/wellcome_rjuws5u3_wellcome_library_main_hall_with_galleries.jpg) | Wellcome Library main hall with galleries | 8 |  |
-| [`loc_2016809263_library_of_congress_main_`](assets/scenes/library/loc_2016809263_library_of_congress_main_reading_room_with_do.jpg) | Library of Congress Main Reading Room with dome | 8 |  |
-| [`loc_1621_george_peabody_library_atrium_b`](assets/scenes/library/loc_1621_george_peabody_library_atrium_baltimore.jpg) | George Peabody Library atrium, Baltimore | 8 |  |
-| [`loc_Baltimore_s_Sherlock_we_have_our_own`](assets/detective/holmes-and-doyle/loc_Baltimore_s_Sherlock_we_have_our_own_Sherlock.jpg) | Baltimore's Sherlock: we have our own Sherlock, Felix Mahony, between 1898 and 1915 | 8 |  |
 
 **prop** (top 6 of 47)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`si_nmaahc_Poster_for_The_Flying_Ace.jpg`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Flying_Ace.jpg) | Poster for The Flying Ace, Norman Studios, 1926 | 9 |  |
-| [`si_nmaahc_Poster_for_The_Crimson_Skull.j`](assets/detective/mystery-on-stage-and-screen/si_nmaahc_Poster_for_The_Crimson_Skull.jpg) | Poster for The Crimson Skull, Norman Studios, 1922 | 9 |  |
-| [`met_The_Magnifying_Glass.jpg`](assets/detective/tools-and-objects/met_The_Magnifying_Glass.jpg) | The Magnifying Glass, Toriyama Sekien, ca. 1775 | 9 |  |
-| [`met_Tableau_synoptic_des_traits_physiono`](assets/detective/notices-and-records/met_Tableau_synoptic_des_traits_physionomiques_chart_for_the_por.jpg) | Tableau synoptic des traits physionomiques: chart for the 'portrait parlé', Alphonse Bertillon, ca. 1909 | 9 |  |
-| [`met_Bearded_Man_with_Magnifying_Glass_Ex`](assets/detective/tools-and-objects/met_Bearded_Man_with_Magnifying_Glass_Examining_a_Manuscript.jpg) | Bearded Man with Magnifying Glass Examining a Manuscript, Antoine-Samuel Adam-Salomon, 1870s | 9 |  |
-| [`met_Self_Portrait_at_the_etching_table.j`](assets/detective/tools-and-objects/met_Self_Portrait_at_the_etching_table.jpg) | Self-Portrait at the etching table, Henri Charles Guérard, ca. 1890 | 9 |  |
+| [`met_A_Hypocrite_and_a_Slanderer.jpg`](assets/perspectives/minds-and-measurement/met_A_Hypocrite_and_a_Slanderer.jpg) | A Hypocrite and a Slanderer, Franz Xaver Messerschmidt, ca. 1770-83 | 10 |  |
+| [`met_Attention_Le_Brun_Travested_or_Caric`](assets/perspectives/minds-and-measurement/met_Attention_Le_Brun_Travested_or_Caricatures_of_the_Passions.jpg) | Attention (Le Brun Travested, or Caricatures of the Passions), Thomas Rowlandson, 1800 | 10 |  |
+| [`met_Melencolia_I.jpg`](assets/perspectives/minds-and-measurement/met_Melencolia_I.jpg) | Melencolia I, Albrecht Dürer, 1514 | 10 |  |
+| [`met_The_Sleep_of_Reason_Produces_Monster`](assets/perspectives/minds-and-measurement/met_The_Sleep_of_Reason_Produces_Monsters_Los_Caprichos_plate_43.jpg) | The Sleep of Reason Produces Monsters (Los Caprichos, plate 43), Francisco de Goya, 1799 | 10 |  |
+| [`met_Anger_La_Col_re_from_Characters_of_t`](assets/perspectives/minds-and-measurement/met_Anger_La_Col_re_from_Characters_of_the_Passions.jpg) | Anger (La Colère), from Characters of the Passions, Sébastien Le Clerc the Younger, after Charles Le Brun, 1695-1720 | 10 |  |
+| [`loc_The_psychograph_a_phrenology_machine`](assets/perspectives/minds-and-measurement/loc_The_psychograph_a_phrenology_machine_at_an_industrial_exhibi.jpg) | The psychograph, a phrenology machine, at an industrial exhibition, Harris & Ewing, 1931 | 10 |  |
+
+## Library
+
+Writers and poets, and the perspectives set: early workshops, offices, safety posters, thinkers and reformers.
+
+
+**character** (top 6 of 123)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_npg_Henry_Ford_before_his_factory.jpg`](assets/perspectives/thinkers-and-reformers/si_npg_Henry_Ford_before_his_factory.jpg) | Henry Ford before his factory, Samuel Johnson Woolf, 1935 | 10 |  |
+| [`si_npg_Frances_Perkins_Secretary_of_Labo`](assets/perspectives/thinkers-and-reformers/si_npg_Frances_Perkins_Secretary_of_Labor.jpg) | Frances Perkins, Secretary of Labor, Samuel Johnson Woolf, 1933 | 10 |  |
+| [`si_npg_Charlotte_Perkins_Gilman_author_o`](assets/perspectives/thinkers-and-reformers/si_npg_Charlotte_Perkins_Gilman_author_of_Women_and_Economics.jpg) | Charlotte Perkins Gilman, author of Women and Economics, Ellen Day Hale, before 1880 | 10 |  |
+| [`si_npg_John_Dewey_philosopher_and_psycho`](assets/perspectives/thinkers-and-reformers/si_npg_John_Dewey_philosopher_and_psychologist.jpg) | John Dewey, philosopher and psychologist, Samuel Johnson Woolf, 1932 | 10 |  |
+| [`si_npg_William_James_psychologist_and_ph`](assets/perspectives/thinkers-and-reformers/si_npg_William_James_psychologist_and_philosopher.jpg) | William James, psychologist and philosopher, Pach Brothers Studio, ca. 1880 | 10 |  |
+| [`loc_Karl_Marx.jpg`](assets/perspectives/thinkers-and-reformers/loc_Karl_Marx.jpg) | Karl Marx, Unidentified engraver, 19th century | 10 |  |
+
+**backdrop** (top 6 of 40)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_The_Factory_Village.jpg`](assets/perspectives/factories-and-offices/met_The_Factory_Village.jpg) | The Factory Village, Julian Alden Weir, 1897 | 10 |  |
+| [`met_Factory_interior.jpg`](assets/perspectives/factories-and-offices/met_Factory_interior.jpg) | Factory interior, Louis Lafon, ca. 1880 | 10 |  |
+| [`loc_Assembly_line_at_the_Ford_Motor_Comp`](assets/perspectives/factories-and-offices/loc_Assembly_line_at_the_Ford_Motor_Company_s_Highland_Park_plan.jpg) | Assembly line at the Ford Motor Company's Highland Park plant, Unidentified photographer, ca. 1913 | 10 |  |
+| [`loc_A_little_spinner_in_the_Mollahan_Mil`](assets/perspectives/factories-and-offices/loc_A_little_spinner_in_the_Mollahan_Mills_Newberry_South_Caroli.jpg) | A little spinner in the Mollahan Mills, Newberry, South Carolina, Lewis Hine, 1908 | 10 |  |
+| [`met_French_Machinery_Paris_Universal_Exh`](assets/perspectives/factories-and-offices/met_French_Machinery_Paris_Universal_Exhibition.jpg) | French Machinery, Paris Universal Exhibition, Charles Thurston Thompson, 1855 | 9 |  |
+| [`met_Man_with_a_Magnifying_Glass.jpg`](assets/detective/tools-and-objects/met_Man_with_a_Magnifying_Glass.jpg) | Man with a Magnifying Glass, Rembrandt, early 1660s | 9 |  |
+
+**prop** (top 6 of 80)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`si_nmaahc_Time_clock_from_the_R_H_Boyd_P`](assets/perspectives/factories-and-offices/si_nmaahc_Time_clock_from_the_R_H_Boyd_Publishing_Corporation.jpg) | Time clock from the R. H. Boyd Publishing Corporation, International Time Recording Company, ca. 1912 | 10 |  |
+| [`met_The_Fellow_Prentices_at_their_Looms_`](assets/perspectives/work-before-the-factory/met_The_Fellow_Prentices_at_their_Looms_Industry_and_Idleness_pl.jpg) | The Fellow 'Prentices at their Looms (Industry and Idleness, plate 1), William Hogarth, 1747 | 10 |  |
+| [`met_Bronze_statuette_of_an_artisan_with_`](assets/perspectives/work-before-the-factory/met_Bronze_statuette_of_an_artisan_with_silver_eyes.jpg) | Bronze statuette of an artisan with silver eyes, Unidentified maker, Greek, ca. mid-1st century BCE | 10 |  |
+| [`met_Adam_Smith_political_economist_medal`](assets/perspectives/thinkers-and-reformers/met_Adam_Smith_political_economist_medal.jpg) | Adam Smith, political economist: medal, François-Joseph-Hubert Ponscarme, 1876 | 10 |  |
+| [`loc_Safety_comes_first.jpg`](assets/perspectives/safety-and-work-posters/loc_Safety_comes_first.jpg) | Safety comes first, Allan Nase, 1936-37 | 10 |  |
+| [`loc_Addie_Card_12_years_spinner_in_a_Ver`](assets/perspectives/factories-and-offices/loc_Addie_Card_12_years_spinner_in_a_Vermont_cotton_mill.jpg) | Addie Card, 12 years, spinner in a Vermont cotton mill, Lewis Hine, 1910 | 10 |  |
 
 ## Concert hall
 
@@ -311,7 +311,7 @@ Money, banks, exchanges, insurance and the people who ran them.
 | [`si_npg_99767201_0_William_Morris_Meredit`](assets/finance/treasury-secretaries/si_npg_99767201_0_William_Morris_Meredith.jpg) | William Morris Meredith | 8.5 |  |
 | [`si_npg_99762105_0_William_Pitt_Fessenden`](assets/finance/treasury-secretaries/si_npg_99762105_0_William_Pitt_Fessenden.jpg) | William Pitt Fessenden | 8.5 |  |
 
-**backdrop** (top 6 of 28)
+**backdrop** (top 6 of 29)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -322,16 +322,16 @@ Money, banks, exchanges, insurance and the people who ran them.
 | [`si_chndm_99933265_1_Christie_s_Auction_R`](assets/finance/markets-and-exchanges/si_chndm_99933265_1_Christie_s_Auction_Room.jpg) | Christie's Auction Room | 9 |  |
 | [`si_saam_81046679_0_Tontine_Building_Wall`](assets/finance/markets-and-exchanges/si_saam_81046679_0_Tontine_Building_Wall_Street_N_Y_1797.jpg) | Tontine Building, Wall Street, N.Y., 1797 | 9 |  |
 
-**prop** (top 6 of 221)
+**prop** (top 6 of 230)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`si_nmah_98870865_0_Stock_Ticker.jpg`](assets/finance/markets-and-exchanges/si_nmah_98870865_0_Stock_Ticker.jpg) | Stock Ticker | 9.5 |  |
-| [`si_nmah_99095859_0_Early_American_coins_`](assets/finance/coins-and-bullion/si_nmah_99095859_0_Early_American_coins_with_the_Brasher_Doublo.jpg) | Early American coins with the Brasher Doubloon | 9 |  |
-| [`si_nmah_99240734_0_1_6_Dollar_Continenta`](assets/finance/paper-money/si_nmah_99240734_0_1_6_Dollar_Continental_Congress_1776.jpg) | 1/6 Dollar, Continental Congress, 1776 | 9 |  |
-| [`si_nmah_99462801_0_New_York_Stock_Exchan`](assets/finance/markets-and-exchanges/si_nmah_99462801_0_New_York_Stock_Exchange_Post_13_1930.jpg) | New York Stock Exchange Post #13, 1930 | 9 |  |
-| [`si_chndm_99933816_1_The_Stock_Exchange.j`](assets/finance/markets-and-exchanges/si_chndm_99933816_1_The_Stock_Exchange.jpg) | The Stock Exchange | 9 |  |
-| [`si_npg_99780600_0_The_Penny_Image_of_Abr`](assets/finance/coins-and-bullion/si_npg_99780600_0_The_Penny_Image_of_Abraham_Lincoln.jpg) | The Penny Image of Abraham Lincoln | 9 |  |
+| [`met_Portraits_at_the_Stock_Exchange.jpg`](assets/perspectives/markets-and-money/met_Portraits_at_the_Stock_Exchange.jpg) | Portraits at the Stock Exchange, Edgar Degas, ca. 1878-79 | 10 |  |
+| [`met_The_South_Sea_Scheme.jpg`](assets/perspectives/markets-and-money/met_The_South_Sea_Scheme.jpg) | The South Sea Scheme, William Hogarth, 1722 | 10 |  |
+| [`met_Big_Fish_Eat_Little_Fish.jpg`](assets/perspectives/markets-and-money/met_Big_Fish_Eat_Little_Fish.jpg) | Big Fish Eat Little Fish, Pieter van der Heyden, after Pieter Bruegel the Elder, 1557 | 10 |  |
+| [`met_The_Battle_about_Money.jpg`](assets/perspectives/markets-and-money/met_The_Battle_about_Money.jpg) | The Battle about Money, Pieter van der Heyden, after Pieter Bruegel the Elder, after 1570 | 10 |  |
+| [`loc_Migrant_Mother_destitute_pea_pickers`](assets/perspectives/markets-and-money/loc_Migrant_Mother_destitute_pea_pickers_in_California.jpg) | Migrant Mother: destitute pea pickers in California, Dorothea Lange, 1936 | 10 |  |
+| [`loc_The_Bubblers_Mirrour_or_England_s_Fo`](assets/perspectives/markets-and-money/loc_The_Bubblers_Mirrour_or_England_s_Folly.jpg) | The Bubblers Mirrour, or England's Folly, Unidentified printmaker, 1720 | 10 |  |
 
 ## Street scene
 

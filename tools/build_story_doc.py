@@ -7,7 +7,7 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, later
  ("battlefield","Battlefield","Battle prints, war photographs, camps, medals and posters."),
  ("mathematics-maze","Mathematics maze","Instruments, calculating machines, geometric models and mathematicians."),
  ("laboratory","Laboratory","Scientists and their apparatus."),
- ("library","Library","Writers and poets."),
+ ("library","Library","Writers and poets, and the perspectives set: early workshops, offices, safety posters, thinkers and reformers."),
  ("concert-hall","Concert hall","Composers and musicians."),
  ("trading-floor","Trading floor","Money, banks, exchanges, insurance and the people who ran them."),
  ("street-scene","Street scene","Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the detective set: foggy streets, hansom cabs, night scenes and portraits of detectives and rogues."),

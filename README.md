@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2839 images, 1039 MB.**
+**2919 images, 1072 MB.**
 
 ## Contents
 
@@ -97,6 +97,12 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | people | musicians | 48 |
 | people | scientists | 104 |
 | people | writers | 129 |
+| perspectives | factories-and-offices | 17 |
+| perspectives | markets-and-money | 10 |
+| perspectives | minds-and-measurement | 19 |
+| perspectives | safety-and-work-posters | 11 |
+| perspectives | thinkers-and-reformers | 12 |
+| perspectives | work-before-the-factory | 11 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -125,6 +131,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Detectives and Sherlock Holmes:** historical images in `assets/detective/` (posters of the 1900 Sherlock Holmes play, Conan Doyle, Pinkerton photographs, Bertillon's police records, wanted notices, film posters, period tools, London streets), and original artwork in `assets/detective_kit/`: twelve casebook plates, characters, clues and evidence-board pieces, a stick-figure cipher, login backgrounds, posters, patterns, animated loops, one portrait in 24 art-historical looks and mood boards; see `DETECTIVE_KIT.md`.
 
+**Perspectives, management studies with economics and psychology:** one story of how the view of people at work has changed. Original artwork in `assets/perspectives_kit/` (twelve chapter plates, thirty-five idea cards, characters and objects, login backgrounds, posters, patterns and animated loops) and historical images in `assets/perspectives/` (early workshops, factories, safety posters, phrenology heads, market satires, thinkers and reformers); see `PERSPECTIVES_KIT.md`.
+
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.
@@ -145,12 +153,12 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2185
-- No known restrictions (Library of Congress): 294
+- CC0 1.0: 2236
+- No known restrictions (Library of Congress): 322
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50
-- Public domain: 23
+- Public domain: 24
 - No known restrictions: 22
 - CC BY 3.0: 6
 - CC BY 4.0: 5

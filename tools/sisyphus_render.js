@@ -1,7 +1,7 @@
 // WebP exports of a kit folder that has a kit.json. usage: [KIT=detective_kit] node tools/sisyphus_render.js [name-filter]   (default kit: sisyphus_kit; stills run four at a time, loops need Python with Pillow: set PYTHON if it is not python3)
 const {chromium}=require('playwright'); const fs=require('fs'), path=require('path'), os=require('os'), {spawn}=require('child_process');
 const K=path.join(__dirname,'..','assets',process.env.KIT||'sisyphus_kit'), filt=process.argv[2]||'', FPS=12.5;
-const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
+const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],chapters:[1,0.88],cards:[0.9,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
 // Every frame is a key frame: with difference frames libwebp skips small changes, and slow fades in the sky turn into blocks.
 const ENCODE=`
 import sys,glob
@@ -13,7 +13,7 @@ F[0].save(out,save_all=True,append_images=F[1:],duration=int(float(ms)),loop=0,q
 (async()=>{ const index=JSON.parse(fs.readFileSync(path.join(K,'kit.json'))), b=await chromium.launch(); const jobs=index.filter(r=>r.file.includes(filt)); let n=0;
  const stills=jobs.filter(r=>r.type!=='loops'), loops=jobs.filter(r=>r.type==='loops');
  await Promise.all([0,1,2,3].map(async()=>{ const p=await b.newPage(); await p.setContent('<canvas></canvas>');
-  for(let r;(r=stills.shift());){ const [s,q]=SIZE[r.type], k=r.name==='the-story'?0.7:s;
+  for(let r;(r=stills.shift());){ const [s,q]=SIZE[r.type], k=r.name==='the-story'?0.7:r.name==='three-threads-timeline'?1:s;
    const data=await p.evaluate(async([src,w,h,q])=>{const im=new Image(); im.src='data:image/svg+xml;base64,'+src; await im.decode(); const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').drawImage(im,0,0,w,h); return c.toDataURL('image/webp',q);},
      [fs.readFileSync(path.join(K,r.file)).toString('base64'),Math.round(r.width*k),Math.round(r.height*k),q]);
    r.webp=r.file.replace(/\.svg$/,'.webp'); fs.writeFileSync(path.join(K,r.webp),Buffer.from(data.split(',')[1],'base64')); n++; } }));
