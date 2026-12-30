@@ -25,6 +25,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 7 | 0 | 68 |
 | Trading floor (`trading-floor`) | 55 | 0 | 29 | 230 | 0 | 314 |
 | Street scene (`street-scene`) | 13 | 0 | 97 | 75 | 0 | 185 |
+| China through the ages (`china-through-the-ages`) | 4 | 0 | 72 | 77 | 0 | 153 |
 | Old China (`old-china`) | 5 | 2 | 53 | 87 | 0 | 147 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
@@ -371,6 +372,42 @@ Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the de
 | [`met_Bow_Street_Office.jpg`](assets/detective/london-streets/met_Bow_Street_Office.jpg) | Bow Street Office, Thomas Rowlandson, March 1, 1808 | 9 |  |
 | [`si_chndm_Model_of_a_Hansom_Carriage.jpg`](assets/detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg) | Model of a Hansom Carriage, Unidentified maker, 1860-90 | 9 |  |
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 9 |  |
+
+## China through the ages
+
+The set after Qian Mu's Outline of National History: bronzes, stone classics, cave temples, the Tang capital, Song scholars, canals and the Qing court, in eight periods.
+
+
+**character** (top 4 of 4)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`cma_The_Qianlong_Emperor.jpg`](assets/guoshi/qing/cma_The_Qianlong_Emperor.jpg) | The Qianlong Emperor, Giuseppe Castiglione, and others, 1736–70s | 10 |  |
+| [`cma_The_Qianlong_Empress.jpg`](assets/guoshi/qing/cma_The_Qianlong_Empress.jpg) | The Qianlong Empress, Giuseppe Castiglione, and others, 1736–70s | 10 |  |
+| [`met_Portrait_of_Huang_Jianyuan.jpg`](assets/guoshi/qing/met_Portrait_of_Huang_Jianyuan.jpg) | Portrait of Huang Jianyuan, Landscape by Ding Shangyong, late 19th century | 9 |  |
+| [`cma_Portrait_of_An_Qi.jpg`](assets/guoshi/qing/cma_Portrait_of_An_Qi.jpg) | Portrait of An Qi, Wang Hui, Tu Luo, Yang Jin, 1715 | 9 |  |
+
+**backdrop** (top 6 of 72)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_Forts_Zeelandia_and_Provintia_and_th`](assets/guoshi/qing/met_Forts_Zeelandia_and_Provintia_and_the_City_of_Tainan.jpg) | Forts Zeelandia and Provintia and the City of Tainan, Unidentified maker, China, 19th century | 10 |  |
+| [`met_Horsemen_in_a_Village_from_the_Kangx`](assets/guoshi/qing/met_Horsemen_in_a_Village_from_the_Kangxi_Emperor_s_Southern_Ins.jpg) | Horsemen in a Village, from the Kangxi Emperor's Southern Inspection Tour, Wang Hui, datable to 1698 | 10 |  |
+| [`met_The_Emperor_at_the_Riverbank_from_th`](assets/guoshi/qing/met_The_Emperor_at_the_Riverbank_from_the_Qianlong_Emperor_s_Sou.jpg) | The Emperor at the Riverbank, from the Qianlong Emperor's Southern Inspection Tour, Xu Yang, dated 1770 | 10 |  |
+| [`met_Remonstrating_with_the_Emperor.jpg`](assets/guoshi/yuan-ming/met_Remonstrating_with_the_Emperor.jpg) | Remonstrating with the Emperor, Liu Jun, late 15th–early 16th century | 10 |  |
+| [`met_The_River_Mouths_from_a_Map_of_the_G`](assets/guoshi/qing/met_The_River_Mouths_from_a_Map_of_the_Grand_Canal.jpg) | The River Mouths, from a Map of the Grand Canal, Unidentified maker, China, late 18th or early 19th century | 10 |  |
+| [`met_The_Yellow_Pavilion.jpg`](assets/guoshi/yuan-ming/met_The_Yellow_Pavilion.jpg) | The Yellow Pavilion, Xia Yong, ca.  1350 | 10 |  |
+
+**prop** (top 6 of 77)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_Horse_and_Rider.jpg`](assets/guoshi/sui-tang/met_Horse_and_Rider.jpg) | Horse and Rider, Unidentified maker, China, early 8th century | 10 |  |
+| [`met_Rank_Badge_with_a_Crane.jpg`](assets/guoshi/qing/met_Rank_Badge_with_a_Crane.jpg) | Rank Badge with a Crane, Unidentified maker, China, Qing dynasty (1644–1911), Kangxi period (1662–1722) | 10 |  |
+| [`met_Rectangular_Cauldron_Fangding.jpg`](assets/guoshi/antiquity/met_Rectangular_Cauldron_Fangding.jpg) | Rectangular Cauldron (Fangding), Unidentified maker, China, 12th–11th century BCE | 10 |  |
+| [`met_Ritual_Object_Cong.jpg`](assets/guoshi/antiquity/met_Ritual_Object_Cong.jpg) | Ritual Object (Cong), Unidentified maker, China, ca. 2400 BCE | 10 |  |
+| [`met_Imperial_Decree_on_Gold_Plates.jpg`](assets/guoshi/qing/met_Imperial_Decree_on_Gold_Plates.jpg) | Imperial Decree on Gold Plates, Unidentified maker, China, dated 1806 | 10 |  |
+| [`met_Male_Palace_Attendant.jpg`](assets/guoshi/six-dynasties/met_Male_Palace_Attendant.jpg) | Male Palace Attendant, Unidentified maker, China, early 6th century | 10 |  |
 
 ## Old China
 

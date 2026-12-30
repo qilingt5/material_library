@@ -13,7 +13,7 @@ for q in json.load(open(ROOT+"/tools/china_picks.json",encoding="utf-8")): PICK[
 def find(p): hit=sorted(k for k in rows if k.startswith("china/"+p)); assert len(hit)==1,(p,hit); return rows[hit[0]]
 def board(m,refs):                                                     # two rows of pictures, then the palette
     W,H,P=1600,2200,24; S=Image.new("RGB",(W,H),SM.BG); d=ImageDraw.Draw(S); d.text((P,18),m["title"].upper(),font=SM.caps(46),fill=SM.ACCENT); d.text((P,84),m["mood"],font=SM.body(29),fill="#E4DAC2"); y=140
-    ims=[Image.open(f"{A}/{r['file']}").convert("RGB") for r in refs]; asp=[i.width/i.height for i in ims]; n=len(ims); k=min(range(1,n),key=lambda k:abs(sum(asp[:k])-sum(asp[k:]))); hs=[(W-P*(len(a)+1))/sum(a) for a in(asp[:k],asp[k:])]
+    flat=lambda im: Image.alpha_composite(Image.new("RGBA",im.size,"#efe6d2"),im.convert("RGBA")).convert("RGB"); ims=[flat(Image.open(f"{A}/{r['file']}")) for r in refs]; asp=[i.width/i.height for i in ims]; n=len(ims); k=min(range(1,n),key=lambda k:abs(sum(asp[:k])-sum(asp[k:]))); hs=[(W-P*(len(a)+1))/sum(a) for a in(asp[:k],asp[k:])]
     for a,I,h in((asp[:k],ims[:k],hs[0]),(asp[k:],ims[k:],hs[1])):
         x=P
         for q,im in zip(a,I): S.paste(im.resize((int(h*q),int(h)),Image.LANCZOS),(int(x),int(y))); x+=h*q+P

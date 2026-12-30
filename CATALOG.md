@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**3165 annotated images** · mean score 7.65 · tiers A/B/C = 1667/1305/193
+**3318 annotated images** · mean score 7.74 · tiers A/B/C = 1820/1305/193
 
 ## Classification summary
 
@@ -432,6 +432,48 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | greek | 09_reception | prints_drawings | 3 | 7.7 |
 | greek | 09_reception | quotation | 1 | 3.0 |
 | greek | off-topic | — | 1 | 3.0 |
+| guoshi | antiquity | bronze | 10 | 9.4 |
+| guoshi | antiquity | ceramic | 3 | 9.3 |
+| guoshi | antiquity | jade | 2 | 9.5 |
+| guoshi | antiquity | writing | 1 | 9.0 |
+| guoshi | qin-han | bronze | 5 | 9.4 |
+| guoshi | qin-han | ceramic | 2 | 10.0 |
+| guoshi | qin-han | lacquer | 1 | 9.0 |
+| guoshi | qin-han | painting | 1 | 10.0 |
+| guoshi | qin-han | relief | 3 | 9.7 |
+| guoshi | qin-han | rubbing | 1 | 10.0 |
+| guoshi | qin-han | textile | 1 | 10.0 |
+| guoshi | qin-han | weapon | 1 | 8.0 |
+| guoshi | qing | armour | 1 | 10.0 |
+| guoshi | qing | ink | 1 | 9.0 |
+| guoshi | qing | map | 4 | 10.0 |
+| guoshi | qing | metalwork | 1 | 10.0 |
+| guoshi | qing | painting | 9 | 9.8 |
+| guoshi | qing | portrait | 4 | 9.5 |
+| guoshi | qing | print | 6 | 9.5 |
+| guoshi | qing | textile | 1 | 10.0 |
+| guoshi | six-dynasties | bronze | 1 | 9.0 |
+| guoshi | six-dynasties | ceramic | 4 | 10.0 |
+| guoshi | six-dynasties | painting | 7 | 9.6 |
+| guoshi | six-dynasties | sculpture | 8 | 9.2 |
+| guoshi | song | calligraphy | 4 | 9.8 |
+| guoshi | song | painting | 12 | 9.6 |
+| guoshi | song | print | 1 | 10.0 |
+| guoshi | spring-autumn-warring-states | bronze | 6 | 9.2 |
+| guoshi | spring-autumn-warring-states | jade | 1 | 9.0 |
+| guoshi | spring-autumn-warring-states | lacquer | 1 | 10.0 |
+| guoshi | spring-autumn-warring-states | painting | 6 | 9.3 |
+| guoshi | spring-autumn-warring-states | print | 4 | 9.2 |
+| guoshi | spring-autumn-warring-states | weapon | 2 | 9.0 |
+| guoshi | sui-tang | calligraphy | 1 | 10.0 |
+| guoshi | sui-tang | ceramic | 10 | 9.5 |
+| guoshi | sui-tang | metalwork | 1 | 9.0 |
+| guoshi | sui-tang | painting | 2 | 10.0 |
+| guoshi | sui-tang | print | 1 | 9.0 |
+| guoshi | sui-tang | sculpture | 2 | 9.5 |
+| guoshi | yuan-ming | metalwork | 1 | 10.0 |
+| guoshi | yuan-ming | painting | 19 | 9.7 |
+| guoshi | yuan-ming | sculpture | 1 | 10.0 |
 | hiphop | fashion | artifact-photograph | 8 | 7.9 |
 | hiphop | fashion | costume-photograph | 11 | 7.5 |
 | hiphop | flyers-and-posters | flyer | 19 | 7.5 |
@@ -5101,6 +5143,393 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 3 (C) | 6.7 | Living statue performer holding a rose, Annecy | Street performer in silver make-up and hat holding a red rose; not a plant or animal asset, unrelated to library themes | heritage-and-tradition | `plants/flowers/Homme_statue_214.jpg` |
+
+## guoshi / antiquity
+
+
+### guoshi/antiquity/bronze
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.9 | Bell of Lai (Lai Zhong), Unidentified maker, China, c. 800–700 BCE | Tall bronze bell with rows of studs and lines of inscription | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Bell_of_Lai_Lai_Zhong.jpg` |
+| 10 (A) | 8.6 | Square Wine Container (Fangyou), Unidentified maker, China, c. 1250–1046 BCE | Square wine vessel with lid and swing handle, covered in relief birds and masks | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Square_Wine_Container_Fangyou.jpg` |
+| 10 (A) | 9.5 | Rectangular Cauldron (Fangding), Unidentified maker, China, 12th–11th century BCE | Square bronze cauldron on four legs with masks and dragons on every side | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Rectangular_Cauldron_Fangding.jpg` |
+| 10 (A) | 5.4 | Ritual Altar Set, Unidentified maker, China, late 11th century BCE | Bronze altar table with thirteen vessels for wine set on and around it | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Ritual_Altar_Set.jpg` |
+| 9 (A) | 7.0 | Axe with a Horned Head, Unidentified maker, China, 1766–1045 BCE | Green axe blade with a round-eyed, horned animal looking up from its socket | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Axe_with_a_Horned_Head.jpg` |
+| 9 (A) | 6.4 | Food Steamer (Xian), Unidentified maker, China, c. 1000 BCE | Bronze steamer: a deep bowl over three swelling legs, each with an animal mask | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Food_Steamer_Xian.jpg` |
+| 9 (A) | 5.9 | Wine Vessel (Jia), Unidentified maker, China, c. 1250–1046 BCE | Grey bronze vessel on four pointed legs with two tall posts on its rim | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Wine_Vessel_Jia.jpg` |
+| 9 (A) | 7.3 | Ceremonial Halberd Blade or Finial, Unidentified maker, China, Western Zhou dynasty (1046–771 BCE) | Green bronze blade that breaks into three curling hooks | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Ceremonial_Halberd_Blade_or_Finial.jpg` |
+| 9 (A) | 6.6 | Ritual Tripod Cauldron (Ding), Unidentified maker, China, 12th–11th century BCE | Lobed bronze tripod with animal masks and two upright handles | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Ritual_Tripod_Cauldron_Ding.jpg` |
+| 9 (A) | 6.4 | Upright Bell (Nao), Unidentified maker, China, 13th century BCE | Green bronze bell that stands on its handle, with a mask of two square eyes | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Upright_Bell_Nao.jpg` |
+
+### guoshi/antiquity/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.0 | Jar with Spiral Designs, Unidentified maker, China, 3300–2650 BCE | Red clay jar covered with thin black lines that turn into two eyes | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Jar_with_Spiral_Designs.jpg` |
+| 9 (A) | 5.8 | Bird-shaped Urn, Unidentified maker, China, 2650–2350 BCE | Painted jar with its neck set to one side, so that the body reads as a bird | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Bird_shaped_Urn.jpg` |
+| 9 (A) | 4.4 | Jar with Curvilinear Designs, Unidentified maker, China, 2650–2350 BCE | Broad jar with sweeping black and maroon curves around its shoulder | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/cma_Jar_with_Curvilinear_Designs.jpg` |
+
+### guoshi/antiquity/jade
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.3 | Ritual Object (Cong), Unidentified maker, China, ca. 2400 BCE | Tall square column of dark jade, cut into many tiers, with a round bore | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Ritual_Object_Cong.jpg` |
+| 9 (A) | 5.2 | Ritual Disk (Bi), Unidentified maker, China, Neolithic period, Liangzhu culture (ca. 3200–2000 BCE) | Plain ring of brown jade with a round hole | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Ritual_Disk_Bi.jpg` |
+
+### guoshi/antiquity/writing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.2 | Oracle Bone, Unidentified maker, China, Shang dynasty (ca. 1600–1046 BCE) | Narrow strip of yellowed bone with rows of tiny scratched signs | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `guoshi/antiquity/met_Oracle_Bone.jpg` |
+
+## guoshi / qin-han
+
+
+### guoshi/qin-han/bronze
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.5 | Cylindrical Container with Cover (Lian), Unidentified maker, China, 100 BCE–100 CE | Gilt openwork disc of leaves and animals around a flower | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Cylindrical_Container_with_Cover_Lian.jpg` |
+| 10 (A) | 7.1 | Mat Weight in the Form of a Bear, Unidentified maker, China, 202 BCE–9 CE | Laughing gilt bear that sits with a paw on its knee | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Mat_Weight_in_the_Form_of_a_Bear.jpg` |
+| 9 (A) | 6.2 | Incense Burner (Boshan Lu), Unidentified maker, China, 200–100 BCE | Bronze stem cup for incense, with a broad foot | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Incense_Burner_Boshan_Lu.jpg` |
+| 9 (A) | 3.3 | Pair of Wild Horses, Unidentified maker, China, c. 100 BCE–100 CE | Two small bronze horses with lowered heads | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Pair_of_Wild_Horses.jpg` |
+| 9 (A) | 4.5 | Standing Horse, Unidentified maker, China, 206 BCE–220 CE | Small bronze horse with raised head and a red-green skin | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Standing_Horse.jpg` |
+
+### guoshi/qin-han/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.4 | Horse and Cavalry Rider, Unidentified maker, China, Han dynasty (206 BCE–220 CE) | Clay rider in red on a horse covered in painted cloud scrolls | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/met_Horse_and_Cavalry_Rider.jpg` |
+| 10 (A) | 6.5 | Liubo Board and Pieces, Unidentified maker, China, 1st century BCE–1st century CE | Clay game board with red marks and twelve small bone pieces | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/met_Liubo_Board_and_Pieces.jpg` |
+
+### guoshi/qin-han/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.8 | Winged Cup (Erbei), Unidentified maker, China, c. 206–100 BCE | Black lacquer drinking cup with a red inside and two flat handles | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Winged_Cup_Erbei.jpg` |
+
+### guoshi/qin-han/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.6 | The Hunt, Unidentified maker, China, 300–100 BCE | Inside of a white clam shell painted with a chariot, hunters and running deer | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_The_Hunt.jpg` |
+
+### guoshi/qin-han/relief
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.1 | Frieze Fragment with Chariot Procession, Unidentified maker, China, 100s CE | Stone band of chariots and horses under a row of curling clouds | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Frieze_Fragment_with_Chariot_Procession.jpg` |
+| 10 (A) | 8.9 | Tomb Panel with Figures in a Pavilion, Unidentified maker, China, early 2nd century | Carved stone with a two-storey hall, towers and rows of seated guests | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/met_Tomb_Panel_with_Figures_in_a_Pavilion.jpg` |
+| 9 (A) | 5.1 | The Killing of Three Warriors with Two Peaches, Unidentified maker, China, 202 BCE–220 CE | Long tile with a faint red tree and three warriors in relief | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_The_Killing_of_Three_Warriors_with_Two_Peaches.jpg` |
+
+### guoshi/qin-han/rubbing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.4 | Recovering the Tripod from the Si River, Unidentified maker, China, Rubbing 19th century (?), after a mid-2nd-century relief | Black silhouettes haul on ropes from a bridge while the cauldron slips away | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/met_Recovering_the_Tripod_from_the_Si_River.jpg` |
+
+### guoshi/qin-han/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.5 | Textile with Animals and Woven Inscription, Unidentified maker, China, 1st–3rd century | Torn brown silk with running animals among clouds and woven characters | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/met_Textile_with_Animals_and_Woven_Inscription.jpg` |
+
+### guoshi/qin-han/weapon
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.6 | Ring-Handled Sword, Unidentified maker, China, 206 BCE–220 CE | Straight blade with a ring at the end of its grip | trust-and-stability, leadership-and-vision, heritage-and-tradition | `guoshi/qin-han/cma_Ring_Handled_Sword.jpg` |
+
+## guoshi / qing
+
+
+### guoshi/qing/armour
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.8 | Ceremonial Armor, Unidentified maker, China, 18th century | Dark blue armour with gold dragons and a pointed helmet | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Ceremonial_Armor.jpg` |
+
+### guoshi/qing/ink
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.8 | Ink Tablet Named Gathering Flowers Academy, Workshop of Jian Guzhai, late 19th–early 20th century | Black lobed ink tablet with the name of a garden academy in gold | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Ink_Tablet_Named_Gathering_Flowers_Academy.jpg` |
+
+### guoshi/qing/map
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.4 | Forts Zeelandia and Provintia and the City of Tainan, Unidentified maker, China, 19th century | Harbour with many junks, two forts and a town, painted on deerskin | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Forts_Zeelandia_and_Provintia_and_the_City_of_Tainan.jpg` |
+| 10 (A) | 5.4 | Ten Thousand Miles along the Yellow River, Unidentified maker, China, datable to 1690–1722 | Gold river winds through green hills and towns like a dragon | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Ten_Thousand_Miles_along_the_Yellow_River.jpg` |
+| 10 (A) | 7.5 | The River Mouths, from a Map of the Grand Canal, Unidentified maker, China, late 18th or early 19th century | Patterned waves meet a web of rivers near the coast | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_The_River_Mouths_from_a_Map_of_the_Grand_Canal.jpg` |
+| 10 (A) | 6.8 | Yellow River and Canal, from a Map of the Grand Canal, Unidentified maker, China, late 18th or early 19th century | Green canal and orange Yellow River run side by side past small walled towns | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Yellow_River_and_Canal_from_a_Map_of_the_Grand_Canal.jpg` |
+
+### guoshi/qing/metalwork
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.2 | Imperial Decree on Gold Plates, Unidentified maker, China, dated 1806 | Book of gold sheets with rings, engraved with a dragon among clouds | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Imperial_Decree_on_Gold_Plates.jpg` |
+
+### guoshi/qing/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.9 | The Ninth Day Literary Gathering, Fang Shishu, and Ye Fanglin, 1743 | Scholars play the zither and talk in a garden with rocks and a screen | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Ninth_Day_Literary_Gathering.jpg` |
+| 10 (A) | 8.6 | Horsemen in a Village, from the Kangxi Emperor's Southern Inspection Tour, Wang Hui, datable to 1698 | Riders pass through a village among bare winter trees | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Horsemen_in_a_Village_from_the_Kangxi_Emperor_s_Southern_Ins.jpg` |
+| 10 (A) | 6.1 | Mount Tai, from the Kangxi Emperor's Southern Inspection Tour, Wang Hui, datable to 1698 | Green and ochre peaks fill the scroll above a thin line of riders | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Mount_Tai_from_the_Kangxi_Emperor_s_Southern_Inspection_Tour.jpg` |
+| 10 (A) | 6.0 | Suzhou Street and Gate, from the Qianlong Emperor's Southern Inspection Tour, Xu Yang, dated 1770 | Shops, a red stage and a crowded street below a city gate | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Suzhou_Street_and_Gate_from_the_Qianlong_Emperor_s_Southern.jpg` |
+| 10 (A) | 7.9 | The Bannermen Line Up, from a Horsemanship Competition, Nardunbu, 1662 | A rider stands on a galloping horse before rows of men with red banners | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_The_Bannermen_Line_Up_from_a_Horsemanship_Competition.jpg` |
+| 10 (A) | 6.2 | The Emperor at the Riverbank, from the Qianlong Emperor's Southern Inspection Tour, Xu Yang, dated 1770 | Officials stand in rows as the emperor, under a yellow parasol, looks over the flood waters | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_The_Emperor_at_the_Riverbank_from_the_Qianlong_Emperor_s_Sou.jpg` |
+| 10 (A) | 5.9 | Three Trick Riders, from a Horsemanship Competition, Nardunbu, 1662 | Three riders shoot and stand on running horses | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Three_Trick_Riders_from_a_Horsemanship_Competition.jpg` |
+| 9 (A) | 5.0 | The Crossing of the Yangzi River, Shang Rui, c. 1700–1720 | One small boat crosses wide water beyond a field of reeds | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Crossing_of_the_Yangzi_River.jpg` |
+| 9 (A) | 4.3 | The Dike Works, from the Qianlong Emperor's Southern Inspection Tour, Xu Yang, dated 1770 | Crowds of workers line a curved bank beside grey water and two tall masts | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_The_Dike_Works_from_the_Qianlong_Emperor_s_Southern_Inspecti.jpg` |
+
+### guoshi/qing/portrait
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.8 | The Qianlong Emperor, Giuseppe Castiglione, and others, 1736–70s | Young emperor in a fur hat and yellow dragon robe, seen from the front | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Qianlong_Emperor.jpg` |
+| 10 (A) | 8.3 | The Qianlong Empress, Giuseppe Castiglione, and others, 1736–70s | Empress in a fur hat with pearls and a yellow robe | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Qianlong_Empress.jpg` |
+| 9 (A) | 6.9 | Portrait of An Qi, Wang Hui, Tu Luo, Yang Jin, 1715 | A salt merchant and collector sits in a garden with a crane | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_Portrait_of_An_Qi.jpg` |
+| 9 (A) | 6.3 | Portrait of Huang Jianyuan, Landscape by Ding Shangyong, late 19th century | A man in a blue robe stands under a tree and holds a fan | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Portrait_of_Huang_Jianyuan.jpg` |
+
+### guoshi/qing/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.0 | View of Changmen Gate in Suzhou, Unidentified maker, China, 1700s | Red and black print of a bridge, shops and river boats below a city gate | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_View_of_Changmen_Gate_in_Suzhou.jpg` |
+| 10 (A) | 8.2 | Wife, Wealth, Sons, and a Salary, Unidentified maker, China, 1662–1722 | Eight framed scenes of a good life, from marriage to an official post | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_Wife_Wealth_Sons_and_a_Salary.jpg` |
+| 10 (A) | 8.0 | Xu Gate and the City Moat, Unidentified maker, China, 1736–95 | Round print of an arched bridge and city wall with Western-style depth | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_Xu_Gate_and_the_City_Moat.jpg` |
+| 9 (A) | 7.8 | The Khan of Badakhshan Presents Tribute, Jean Damascène Sallusti and others, c. 1765–74; poem dated 1759 | Copper engraving of a round camp full of soldiers in a wide valley | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Khan_of_Badakhshan_Presents_Tribute.jpg` |
+| 9 (A) | 7.5 | The Victory Banquet, Unidentified maker, China, c. 1765–74; poem dated 1760 | Copper engraving of rows of officials before great round tents | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/cma_The_Victory_Banquet.jpg` |
+| 9 (A) | 6.8 | Landscapes of Taiping Prefecture, Xiao Yuncong, 1648 | Open book with crowded peaks cut in crisp black line | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Landscapes_of_Taiping_Prefecture.jpg` |
+
+### guoshi/qing/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.2 | Rank Badge with a Crane, Unidentified maker, China, Qing dynasty (1644–1911), Kangxi period (1662–1722) | White crane above waves on an orange ground, the badge of the highest civil officials | leadership-and-vision, transformation-and-change, heritage-and-tradition | `guoshi/qing/met_Rank_Badge_with_a_Crane.jpg` |
+
+## guoshi / six-dynasties
+
+
+### guoshi/six-dynasties/bronze
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.4 | Tripod Container with Dragon-Head Handle, Unidentified maker, China, 500s | Three-legged bronze pan with a long neck that ends in a dragon's head | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Tripod_Container_with_Dragon_Head_Handle.jpg` |
+
+### guoshi/six-dynasties/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.0 | Chicken-Headed Ewer, Unidentified maker, China, 220–589 CE | Green-glazed jug with a rooster's head for a spout | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Chicken_Headed_Ewer.jpg` |
+| 10 (A) | 5.3 | Funerary Urn with Figures, Pavilions, and Birds, Unidentified maker, China, 265–316 CE | Grey-green urn with a small town of towers, people and birds on its shoulder | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Funerary_Urn_with_Figures_Pavilions_and_Birds.jpg` |
+| 10 (A) | 4.0 | Camel with Packs, Unidentified maker, China, mid-to-late 6th century | Reddish camel with folded cloth and packs between its humps | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Camel_with_Packs.jpg` |
+| 10 (A) | 6.5 | Male Palace Attendant, Unidentified maker, China, early 6th century | Tall slim clay figure in a dark red robe with hands in his sleeves | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Male_Palace_Attendant.jpg` |
+
+### guoshi/six-dynasties/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.4 | Lady Xuanwen Teaching the Rites of Zhou, Chen Hongshou, 1638 | A learned lady lectures from a screened seat to rows of men in wide sleeves | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Lady_Xuanwen_Teaching_the_Rites_of_Zhou.jpg` |
+| 10 (A) | 8.5 | Xu Jingyang Moving His Family, Cui Zizhong, 1644 | A family travels on foot along a mountain path under old trees | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Xu_Jingyang_Moving_His_Family.jpg` |
+| 10 (A) | 7.7 | Poets by the Stream, from Gathering at the Orchid Pavilion, Qian Gu, 1560 | Scholars sit in pairs along a winding stream where cups of wine float by | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Poets_by_the_Stream_from_Gathering_at_the_Orchid_Pavilion.jpg` |
+| 10 (A) | 5.5 | Wang Xizhi Watching Geese, Qian Xuan, ca. 1295 | The calligrapher leans from a small pavilion beside blue rocks and willows | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Wang_Xizhi_Watching_Geese.jpg` |
+| 9 (A) | 6.0 | The Farmstead, from Tao Yuanming's Return Home, Unidentified maker, China, 1300s | Roofs and courtyards among willows and misty rocks | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_The_Farmstead_from_Tao_Yuanming_s_Return_Home.jpg` |
+| 9 (A) | 6.7 | Zhi and Xu's Pure Conversation, Lan Ying, 1643 | Two tiny talkers sit below tall rough trees and a cliff | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Zhi_and_Xu_s_Pure_Conversation.jpg` |
+| 9 (A) | 7.8 | The Cave Seat, from Gathering at the Orchid Pavilion, Qian Gu, 1560 | One guest sits inside a hollow rock while others write by the water | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_The_Cave_Seat_from_Gathering_at_the_Orchid_Pavilion.jpg` |
+
+### guoshi/six-dynasties/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.7 | Altarpiece of the Buddha Maitreya, Unidentified maker, China, undated，ca. 525–30 | Gilt-bronze altar with flying musicians on a flaming halo | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Altarpiece_of_the_Buddha_Maitreya.jpg` |
+| 10 (A) | 6.9 | Buddha Dipankara, Unidentified maker, China, dated 495 | Standing Buddha before a pointed halo carved with flames and tiny figures | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Buddha_Dipankara.jpg` |
+| 10 (A) | 9.4 | Emperor Xiaowen and His Entourage, Unidentified maker, China, ca. 522–23 | Stone relief: an emperor and courtiers in Han-style robes walk in close rows | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Emperor_Xiaowen_and_His_Entourage.jpg` |
+| 9 (A) | 8.1 | Stele with Sakyamuni and Bodhisattvas, Unidentified maker, China, 537 | Leaf-shaped stone with a Buddha, two attendants and a wide halo of scrolls | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Stele_with_Sakyamuni_and_Bodhisattvas.jpg` |
+| 9 (A) | 7.5 | Bodhisattva with Crossed Ankles, Unidentified maker, China, ca. 470–80 | Sandstone figure in a tall crown who sits with ankles crossed | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Bodhisattva_with_Crossed_Ankles.jpg` |
+| 9 (A) | 8.5 | Stele Commissioned by Helian Ziyue and a Devotional Society, Unidentified maker, China, dated 533–43 | Tall dark stone with niches above and long columns of names below | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_Stele_Commissioned_by_Helian_Ziyue_and_a_Devotional_Society.jpg` |
+| 9 (A) | 7.7 | The Visit of Manjushri to Vimalakirti, Unidentified maker, China, inscription dated 533–43 | Base of a stele with a small Buddha, two debaters in tents and resting lions | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/met_The_Visit_of_Manjushri_to_Vimalakirti.jpg` |
+| 8 (A) | 7.9 | Panel from a Coffin Platform, Unidentified maker, China, 550–77 | Black stone panel with a row of lotus petals over fine scrolls | resilience-and-endurance, transformation-and-change, heritage-and-tradition | `guoshi/six-dynasties/cma_Panel_from_a_Coffin_Platform.jpg` |
+
+## guoshi / song
+
+
+### guoshi/song/calligraphy
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.5 | Biographies of Lian Po and Lin Xiangru, Huang Tingjian, ca. 1095 | Large wild cursive script that jumps in size across pale paper | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Biographies_of_Lian_Po_and_Lin_Xiangru.jpg` |
+| 10 (A) | 6.6 | Excerpt from Song of Leyou Park, Zhang Jizhi, 13th century | Eight big characters mounted on blue and red silk | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Excerpt_from_Song_of_Leyou_Park.jpg` |
+| 10 (A) | 6.3 | Poem Written in a Boat on the Wu River, Mi Fu, ca. 1095 | Tall running script with thick and dry strokes | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Poem_Written_in_a_Boat_on_the_Wu_River.jpg` |
+| 9 (A) | 6.2 | Sutra from the Jinsushan Tripitaka, Unidentified maker, China, datable to 1060s–1080s | Even rows of bold black characters on waxed yellow paper | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Sutra_from_the_Jinsushan_Tripitaka.jpg` |
+
+### guoshi/song/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.8 | Cloudy Mountains, Mi Youren, 1130 | Blue-grey hills float on bands of white cloud | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/cma_Cloudy_Mountains.jpg` |
+| 10 (A) | 5.3 | Offering Wine in the Hall, from the Seventh Month, Unidentified maker, China, 1200s | Elders share food and drink in an open hall by a willow | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/cma_Offering_Wine_in_the_Hall_from_the_Seventh_Month.jpg` |
+| 10 (A) | 4.9 | Finches and Bamboo, Emperor Huizong, early 12th century | Two small birds face each other on bamboo by a rock | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Finches_and_Bamboo.jpg` |
+| 10 (A) | 4.5 | Old Trees, Level Distance, Guo Xi, ca. 1080 | Bare twisted trees over a misty river, with red seals | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Old_Trees_Level_Distance.jpg` |
+| 10 (A) | 3.9 | Portrait of Bi Shichang, Unidentified maker, China, before 1056 | Retired official of ninety-four in a tall black hat and wide dark robe | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Portrait_of_Bi_Shichang.jpg` |
+| 10 (A) | 4.1 | Summer Mountains, Attributed to Qu Ding, ca. 1050 | Dark peaks rise over woods, temples and small boats | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Summer_Mountains.jpg` |
+| 10 (A) | 4.4 | The Classic of Filial Piety, Li Gonglin, ca. 1085 | A family watches a show before two seated elders, in fine line on dark silk | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_The_Classic_of_Filial_Piety.jpg` |
+| 9 (A) | 5.7 | Mending the House, from the Seventh Month, Unidentified maker, China, 1200s | Two people work at a fence before a raised farmhouse | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/cma_Mending_the_House_from_the_Seventh_Month.jpg` |
+| 9 (A) | 5.4 | Mountain Terrace and Pavilion, Unidentified maker, China, 960–1279 | Round fan with railings, steps and trees on dark silk | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/cma_Mountain_Terrace_and_Pavilion.jpg` |
+| 9 (A) | 4.3 | Portrait of Priest Dazhi, Master of the Law, Unidentified maker, China, 1100s | Monk in a black robe stands with a staff on worn brown silk | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/cma_Portrait_of_Priest_Dazhi_Master_of_the_Law.jpg` |
+| 9 (A) | 5.8 | The Harvest Feast, from the Odes of Bin, Ma Hezhi, mid-12th century | Small figures reap and carry on a wooded slope beside a poem | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_The_Harvest_Feast_from_the_Odes_of_Bin.jpg` |
+| 9 (A) | 6.5 | The Ruler's Hall, from the Seventh Month, Unidentified maker, China, 13th century | Fine ink lines show a tiled hall with railings and trees | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_The_Ruler_s_Hall_from_the_Seventh_Month.jpg` |
+
+### guoshi/song/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.8 | Page from Zhen Dexiu's Reading Notes, Unidentified maker, China, Song dynasty (960–1279) | Printed page that opens with Confucius on learning at fifteen, large text and small notes | wisdom-and-learning, integrity-and-ethics, heritage-and-tradition | `guoshi/song/met_Page_from_Zhen_Dexiu_s_Reading_Notes.jpg` |
+
+## guoshi / spring-autumn-warring-states
+
+
+### guoshi/spring-autumn-warring-states/bronze
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.7 | Bell (Bo Zhong), Unidentified maker, China, early 400s BCE | Large round-bodied bell with studs, a dragon crown and a worn blue-green skin | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Bell_Bo_Zhong.jpg` |
+| 9 (A) | 6.3 | Chariot Handle Bar Cap, Unidentified maker, China, 475–221 BCE | Round fitting inlaid with silver scrolls | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Chariot_Handle_Bar_Cap.jpg` |
+| 9 (A) | 4.2 | Duck-Headed Belt Hook, Unidentified maker, China, late 500s–early 400s BCE | Bronze hook with a duck's head and a body of tight spirals | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Duck_Headed_Belt_Hook.jpg` |
+| 9 (A) | 7.6 | Food Container (Gui), Unidentified maker, China, 600–500 BCE | Bronze grain vessel on a square base with openwork dragon handles | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Food_Container_Gui.jpg` |
+| 9 (A) | 4.7 | Mirror with Interlaced Dragons, Unidentified maker, China, 5th–4th century BCE | Round mirror back with a pierced net of dragons | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Mirror_with_Interlaced_Dragons.jpg` |
+| 9 (A) | 7.3 | Ritual Tripod Cauldron with Cover, Unidentified maker, China, 5th–4th century BCE | Smooth round cauldron with a lid that carries three rings | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Ritual_Tripod_Cauldron_with_Cover.jpg` |
+
+### guoshi/spring-autumn-warring-states/jade
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.7 | Jade Scepter with Interlocking Pattern, Unidentified maker, China, c. 600–400 BCE | Dark jade tablet with a dense pattern of locked hooks | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Jade_Scepter_with_Interlocking_Pattern.jpg` |
+
+### guoshi/spring-autumn-warring-states/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.6 | Cranes and Serpents, Unidentified maker, China, 475–221 BCE | Two tall lacquered cranes stand on coiled snakes | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Cranes_and_Serpents.jpg` |
+
+### guoshi/spring-autumn-warring-states/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.2 | Qu Yuan, from the Nine Songs, Zhang Wo, Chu Huan, 1361 | The poet Qu Yuan stands with one arm out, in fine ink line, between columns of clerical script | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_Qu_Yuan_from_the_Nine_Songs.jpg` |
+| 10 (A) | 8.2 | The Prince in the Hall, from Duke Wen of Jin Recovering His State, Attributed to Li Tang, mid-12th century | The exiled prince receives visitors in an open hall between two great trees | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_The_Prince_in_the_Hall_from_Duke_Wen_of_Jin_Recovering_His_S.jpg` |
+| 9 (A) | 7.3 | The Great One, from the Nine Songs, Zhang Wo, Chu Huan, 1361 | A god with a sword and fan, and his attendant, float on clouds | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_The_Great_One_from_the_Nine_Songs.jpg` |
+| 9 (A) | 6.0 | The Lord within the Clouds, from the Nine Songs, Zhang Wo, Chu Huan, 1361 | A cloud god and a banner bearer drift over waves of cloud with a small beast | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/cma_The_Lord_within_the_Clouds_from_the_Nine_Songs.jpg` |
+| 9 (A) | 7.6 | The Cart on the Road, from Duke Wen of Jin Recovering His State, Attributed to Li Tang, mid-12th century | A covered cart with walking attendants moves past a tree and a line of writing | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_The_Cart_on_the_Road_from_Duke_Wen_of_Jin_Recovering_His_Sta.jpg` |
+| 9 (A) | 7.1 | Through the Mountains, from Duke Wen of Jin Recovering His State, Attributed to Li Tang, mid-12th century | Horse, cart and followers pass under overhanging rocks | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Through_the_Mountains_from_Duke_Wen_of_Jin_Recovering_His_St.jpg` |
+
+### guoshi/spring-autumn-warring-states/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.3 | Editing the Classics, from the Life of Confucius, Unidentified maker, China, Probably late Qing dynasty (1644–1911) | Confucius sits behind a cloth-covered table while disciples read and carry scrolls | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Editing_the_Classics_from_the_Life_of_Confucius.jpg` |
+| 9 (A) | 4.0 | Confucius and a Disciple, from the Life of Confucius, Unidentified maker, China, Probably late Qing dynasty (1644–1911) | Two standing figures in plain line face right, one bearded with a staff | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Confucius_and_a_Disciple_from_the_Life_of_Confucius.jpg` |
+| 9 (A) | 5.6 | Learning the Zither from Master Xiang, from the Life of Confucius, Unidentified maker, China, Probably late Qing dynasty (1644–1911) | Confucius and the music master sit with zithers under a flowering tree | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Learning_the_Zither_from_Master_Xiang_from_the_Life_of_Confu.jpg` |
+| 9 (A) | 5.2 | Three Times the Bindings Broke, from the Life of Confucius, Unidentified maker, China, Probably late Qing dynasty (1644–1911) | Confucius reads the Book of Changes in an open hall with three disciples | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Three_Times_the_Bindings_Broke_from_the_Life_of_Confucius.jpg` |
+
+### guoshi/spring-autumn-warring-states/weapon
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.1 | Bronze Sword, Unidentified maker, China, 5th–4th century BCE | Straight two-edged sword with a round grip on a white ground | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Bronze_Sword.jpg` |
+| 9 (A) | 5.2 | Halberd, Unidentified maker, China, 6th–5th century BCE | Dagger-axe blade with silver inlay on its tang | wisdom-and-learning, freedom-and-ambition, heritage-and-tradition | `guoshi/spring-autumn-warring-states/met_Halberd.jpg` |
+
+## guoshi / sui-tang
+
+
+### guoshi/sui-tang/calligraphy
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.4 | Classic of Spiritual Flight, Attributed to Zhong Shaojing, ca. 738 | Five neat columns of small standard script on tan paper | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Classic_of_Spiritual_Flight.jpg` |
+
+### guoshi/sui-tang/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.6 | Bird-Headed Ewer, Unidentified maker, China, 600s–700s | Green jug with a bird's head and round medallions, a shape known from Persia | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Bird_Headed_Ewer.jpg` |
+| 10 (A) | 5.3 | Camel, Unidentified maker, China, 700s | Two-humped camel in brown glaze with its head thrown back | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Camel.jpg` |
+| 10 (A) | 4.5 | Polo Player, Unidentified maker, China, late 600s-early 700s | Rider in red leans over a galloping horse with one arm raised | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Polo_Player.jpg` |
+| 10 (A) | 7.3 | Tomb Guardian with Animal Head, Unidentified maker, China, early 700s | Winged beast with flame-like spikes in green, blue and amber glaze | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Tomb_Guardian_with_Animal_Head.jpg` |
+| 10 (A) | 6.0 | Horse and Rider, Unidentified maker, China, early 8th century | Rider in a red hood on a brown glazed horse | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Horse_and_Rider.jpg` |
+| 10 (A) | 6.7 | Seated Court Lady, Unidentified maker, China, 8th century | Round-faced lady in a green glazed robe with a small dog at her feet | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Seated_Court_Lady.jpg` |
+| 9 (A) | 6.3 | Court Lady with High Chignon, Unidentified maker, China, c. 700–750 | Slim lady in a striped high-waisted skirt with joined hands | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Court_Lady_with_High_Chignon.jpg` |
+| 9 (A) | 3.4 | Groom, Unidentified maker, China, late 500s–early 600s | Man with a beard and boots holds up a hand for the missing reins | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Groom.jpg` |
+| 9 (A) | 6.3 | Harpist, Unidentified maker, China, mid-700s | Seated musician with a tall angular harp | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Harpist.jpg` |
+| 8 (A) | 7.0 | Civil Official, Unidentified maker, China, ca. late 7th–first half of 8th century | Bearded official in a tall cap stands with sleeves joined, in an old black-and-white photograph | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Civil_Official.jpg` |
+
+### guoshi/sui-tang/metalwork
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.1 | Silver Stem Cup, Unidentified maker, China, early 700s | Small silver cup on a foot with engraved birds and leaves | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Silver_Stem_Cup.jpg` |
+
+### guoshi/sui-tang/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.0 | Emperor Xuanzong's Flight to Shu, Unidentified maker, China, mid-12th century | Riders in red and white pass under dark trees and a yellow cliff | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Emperor_Xuanzong_s_Flight_to_Shu.jpg` |
+| 10 (A) | 5.0 | Night-Shining White, Han Gan, ca. 750 | An emperor's white horse rears against a post, among red collectors' seals | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Night_Shining_White.jpg` |
+
+### guoshi/sui-tang/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.3 | The Greatly Merciful Bodhisattva Guanyin, Lei Yanmei, dated 947 | Early woodblock sheet: the bodhisattva above, a prayer in columns below | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_The_Greatly_Merciful_Bodhisattva_Guanyin.jpg` |
+
+### guoshi/sui-tang/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.2 | Head of a Bodhisattva, Unidentified maker, China, ca. early 8th century | Calm full face with half-closed eyes under piled hair | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/met_Head_of_a_Bodhisattva.jpg` |
+| 9 (A) | 5.8 | Pedestal of Fang Xuanling, Unidentified maker, China, 647 | Heavy stone base with carved cloth folds, small niches and lotus petals | freedom-and-ambition, excellence-and-achievement, heritage-and-tradition | `guoshi/sui-tang/cma_Pedestal_of_Fang_Xuanling.jpg` |
+
+## guoshi / yuan-ming
+
+
+### guoshi/yuan-ming/metalwork
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.1 | Presentation Dish for an Imperial Lecture, Unidentified maker, China, 1621 | Silver flower-shaped dish engraved with scholars in a palace courtyard | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Presentation_Dish_for_an_Imperial_Lecture.jpg` |
+
+### guoshi/yuan-ming/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.5 | Distant View of Tiger Hill from the Canal Mooring, Shen Zhou, after 1490 | Boats lie at the foot of a wooded hill with a pagoda and temple roofs | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Distant_View_of_Tiger_Hill_from_the_Canal_Mooring.jpg` |
+| 10 (A) | 6.2 | Mount Qingbian, Dong Qichang, 1617 | Leaning slabs of rock pile up a steep page | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Mount_Qingbian.jpg` |
+| 10 (A) | 5.1 | Saying Farewell at Xunyang, Wen Boren, 1500s | Two masts on a wide pale river, with red leaves on the near bank | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Saying_Farewell_at_Xunyang.jpg` |
+| 10 (A) | 4.4 | The Brown Horse, from Three Horses and Four Grooms, Ren Renfa, c. 1320s | A strong brown horse with a red tassel stands in profile | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_The_Brown_Horse_from_Three_Horses_and_Four_Grooms.jpg` |
+| 10 (A) | 4.8 | Two Grooms, from Three Horses and Four Grooms, Ren Renfa, c. 1320s | Two grooms, one in red, talk beside a bridled horse | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Two_Grooms_from_Three_Horses_and_Four_Grooms.jpg` |
+| 10 (A) | 9.0 | Writing Books under the Pine Trees, Wang Meng, c. 1308–85 | A scholar's hut stands under tall pines in dark, busy hills | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Writing_Books_under_the_Pine_Trees.jpg` |
+| 10 (A) | 7.5 | Writing a Sutra in Exchange for Tea, Qiu Ying, 1542–43 | A scholar and a monk sit at a stone table under pines while a boy brings a bundle | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Writing_a_Sutra_in_Exchange_for_Tea.jpg` |
+| 10 (A) | 4.1 | Elegant Gathering in the Apricot Garden, After Xie Huan, ca. 1437 | High officials in red, blue and black robes sit in a garden with paintings and a crane | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Elegant_Gathering_in_the_Apricot_Garden.jpg` |
+| 10 (A) | 5.7 | Garden of the Inept Administrator, Wen Zhengming, 1551 | A long fenced walk climbs beside bamboo to an open hall | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Garden_of_the_Inept_Administrator.jpg` |
+| 10 (A) | 3.4 | Grooms and Horses, Zhao Mengfu, Zhao Yong and Zhao Lin, dated 1296 and 1359 | A bearded groom in a long robe holds a white horse | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Grooms_and_Horses.jpg` |
+| 10 (A) | 6.6 | Remonstrating with the Emperor, Liu Jun, late 15th–early 16th century | An old minister bows before an emperor seated by a great screen | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Remonstrating_with_the_Emperor.jpg` |
+| 10 (A) | 6.5 | The Pavilion of Prince Teng, Tang Di, dated 1352 | Many-storeyed pavilion above rocks and trees in fine ink | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_The_Pavilion_of_Prince_Teng.jpg` |
+| 10 (A) | 7.1 | The Yellow Pavilion, Xia Yong, ca.  1350 | Ruled-line tower over a wide river, with a block of tiny writing in the sky | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_The_Yellow_Pavilion.jpg` |
+| 10 (A) | 4.8 | Three Heads from Twenty-Five Famous Scholars, Unidentified maker, China, 16th or 17th century | Three bearded men in tall cloth hats, drawn in brown ink | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Three_Heads_from_Twenty_Five_Famous_Scholars.jpg` |
+| 10 (A) | 6.1 | Woods and Valleys of Mount Yu, Ni Zan, dated 1372 | Thin trees on a bank, still water and an empty hill | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Woods_and_Valleys_of_Mount_Yu.jpg` |
+| 9 (A) | 4.4 | Leaping Carp, Liu Jie, 1368–1644 | A large carp jumps under hanging blossoms, a wish for examination success | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_Leaping_Carp.jpg` |
+| 9 (A) | 3.9 | River Village: Fisherman's Joy, Zhao Mengfu, c. 1302–3 | Fan with green hills, tall pines and a quiet lake | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/cma_River_Village_Fisherman_s_Joy.jpg` |
+| 9 (A) | 6.6 | Peaks and Pines, from Ten Thousand Li of the Yangzi, Unidentified maker, China, late 15th century | Pines and terraces under pale peaks in mist | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Peaks_and_Pines_from_Ten_Thousand_Li_of_the_Yangzi.jpg` |
+| 8 (A) | 6.0 | Paragons of Loyalty and Filial Piety, Wang Shanggong, 1593 | Fine ink lines show an old man by a fence of bamboo and tall trees | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Paragons_of_Loyalty_and_Filial_Piety.jpg` |
+
+### guoshi/yuan-ming/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.0 | Kui Xing, Star God of Examinations, Unidentified maker, China, 16th–17th century | Dark metal imp dances on one foot with a raised arm | dialogue-and-collaboration, integrity-and-ethics, heritage-and-tradition | `guoshi/yuan-ming/met_Kui_Xing_Star_God_of_Examinations.jpg` |
 
 ## hiphop / fashion
 

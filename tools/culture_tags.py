@@ -284,6 +284,10 @@ def culture(f):
         if has(tg,r"ancestor"): note.append("an ancestor portrait, made for family rites: treat it with respect")
         if has(tg,r"photograph"): note.append("an early photograph of real people, often posed for buyers abroad: name the photographer and date")
         if a["class"].endswith(("/painting","/print","/textile")) and w>=h*1.2 and a["score"]>=9 and not has(tg,r"poverty|zhong-kui|clothing"): login="secondary"; note.append("works as a wide backdrop; keep the text away from the figures")
+    elif dom=="guoshi":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: long institutions, public service and what learning is for")
+        for v in {"antiquity":["trust-and-stability","craftsmanship-and-quality"],"spring-autumn-warring-states":["wisdom-and-learning","freedom-and-ambition"],"qin-han":["trust-and-stability","leadership-and-vision"],"six-dynasties":["resilience-and-endurance","transformation-and-change"],"sui-tang":["freedom-and-ambition","excellence-and-achievement"],"song":["wisdom-and-learning","integrity-and-ethics"],"yuan-ming":["dialogue-and-collaboration","integrity-and-ethics"],"qing":["leadership-and-vision","transformation-and-change"]}[cat]+["heritage-and-tradition"]: add(v)
+        if a["class"].endswith(("/painting","/print","/map")) and w>=h*1.2 and a["score"]>=9: login="secondary"; note.append("works as a wide backdrop; keep the text away from the figures")
     elif dom=="myths":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: old stories for choices that keep coming back")
         for v in {"tantalus":["risk-awareness-and-resilience"],"prometheus":["innovation-and-curiosity","leadership-and-vision"],"odysseus":["leadership-and-vision","resilience-and-endurance"],"icarus":["risk-awareness-and-resilience","innovation-and-curiosity"],"charon":["transformation-and-change"],"penelope":["resilience-and-endurance","craftsmanship-and-quality"],

@@ -11,6 +11,7 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, the G
  ("concert-hall","Concert hall","Composers and musicians."),
  ("trading-floor","Trading floor","Money, banks, exchanges, insurance and the people who ran them."),
  ("street-scene","Street scene","Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the detective set: foggy streets, hansom cabs, night scenes and portraits of detectives and rogues."),
+ ("china-through-the-ages","China through the ages","The set after Qian Mu's Outline of National History: bronzes, stone classics, cave temples, the Tang capital, Song scholars, canals and the Qing court, in eight periods."),
  ("old-china","Old China","The pre-modern China set: rice fields, looms, markets, courtyards, teahouses, studies, festivals and rivers, from the Han to the late Qing."),
  ("winter-festival","Winter festival","Christmas artworks: nativity scenes, Santa, cards, winter landscapes and celebrations."),
  ("painted-world","Painted world","Paintings, prints and drawings to step into."),

@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**3165 images, 1181 MB.**
+**3318 images, 1238 MB.**
 
 ## Contents
 
@@ -87,6 +87,14 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | greek | 07_hellenistic | 79 |
 | greek | 08_roman_greece | 52 |
 | greek | 09_reception | 42 |
+| guoshi | antiquity | 16 |
+| guoshi | qin-han | 15 |
+| guoshi | qing | 27 |
+| guoshi | six-dynasties | 20 |
+| guoshi | song | 17 |
+| guoshi | spring-autumn-warring-states | 20 |
+| guoshi | sui-tang | 17 |
+| guoshi | yuan-ming | 21 |
 | hiphop | fashion | 19 |
 | hiphop | flyers-and-posters | 21 |
 | hiphop | sound-and-gear | 21 |
@@ -159,6 +167,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Everyday life in pre-modern China (中國前現代「封建社會」日常生活):** a day in twelve double-hours, twelve kinds of vernacular building, and how everyday things changed from the Han to the Qing. Original artwork in `assets/china_kit/` (framed plates, ink rubbings, labelled house cards, then-and-now cards, people, transparent objects, backgrounds, posters, patterns, animated loops and mood boards) and historical works in `assets/china/`; see `CHINA_KIT.md` (English) or `CHINA_KIT.zh-Hant.md` (繁體中文).
 
+**Outline of National History, after Qian Mu (錢穆《國史大綱》):** the eight parts of his 1940 book as a visual set. Original artwork in `assets/guoshi_kit/` (framed plates, ink rubbings, eight scholars, idea cards with his view and the reply, charts, posters, transparent objects, backgrounds, patterns, animated loops and mood boards) and historical works from Shang bronzes to the late Qing in `assets/guoshi/`; see `GUOSHI_KIT.md` (English) or `GUOSHI_KIT.zh-Hant.md` (繁體中文).
+
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.
@@ -179,7 +189,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2477
+- CC0 1.0: 2630
 - No known restrictions (Library of Congress): 322
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112

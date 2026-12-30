@@ -1,0 +1,2642 @@
+{
+ "about": [
+  {
+   "en": "The author. Qian Mu (錢穆, 1895–1990) taught himself, began as a village schoolteacher and became one of the best-known historians of 20th-century China. In 1949 he moved to Hong Kong, where he helped found New Asia College.",
+   "zh": "作者。 錢穆（1895–1990）自學成名，從鄉村小學教員做起，成為二十世紀最知名的中國史家之一。一九四九年到香港，參與創辦新亞書院。"
+  },
+  {
+   "en": "The book. He wrote it in 1938 and 1939 in a temple near Yiliang, Yunnan, while the universities had fled from the war. About once a week he took the small train to Kunming to lecture. The Commercial Press published it in June 1940. It has eight parts and 46 chapters, about 530,000 characters, and was soon a set text for university students.",
+   "zh": "這本書。 抗戰時大學南遷，他在一九三八到三九年間，住在雲南宜良的山寺裡寫成，大約每週搭一趟小火車去昆明上課。一九四〇年六月由商務印書館出版，全書八編四十六章，約五十三萬字，很快成為大學用書。"
+  },
+  {
+   "en": "The attitude. The preface asks readers for “warmth and respect” towards the past of their own country. It argues against two habits: treating the past as worthless, and measuring it only by a ladder of progress made elsewhere.",
+   "zh": "態度。 書前要求讀者對本國歷史懷有「溫情與敬意」。他反對兩種習慣：把過去看得一文不值，或只拿別處的進化階梯來量它。"
+  },
+  {
+   "en": "The thread. Three turns in government hold the story together, as the introduction tells it: from lords to one government of commanderies; from royal kin, in-laws and soldiers to educated officials; from great clans to open examinations. Behind all three stands one figure, the shi (士), the scholar who serves.",
+   "zh": "主線。 引論用三次轉變串起全書：由封建到統一的郡縣；由宗室、外戚、軍人到讀書人組成的政府；由門第到科舉。三次轉變背後是同一個人物：士。"
+  }
+ ],
+ "feudal": [
+  {
+   "en": "Our set on everyday life in pre-modern China leaves a question open: may the centuries from Qin to Qing be called “feudal”? Qian Mu says no, on three grounds:",
+   "zh": "前一套日常生活素材留下一個問題：秦到清能不能叫「封建社會」？錢穆說不能，理由有三："
+  },
+  {
+   "en": "| | Feudal order | China after Qin, as he sees it |\n|---|---|---|\n| Government | Hereditary lords rule their own land | One centre sends out officials, who can be moved and dismissed |\n| Learning | Kept by nobles and priests | Open to commoners since Confucius and Mozi |\n| Land | Peasants belong to a lord's estate | Tenant and landlord have a contract; land is bought and sold |",
+   "zh": "| | 封建社會 | 他眼中秦以後的中國 |\n|---|---|---|\n| 政治 | 世襲的領主各治其地 | 中央派官治理，官員可調可免 |\n| 學術 | 掌握在貴族與教士手裡 | 自孔子、墨子起就在民間 |\n| 經濟 | 農民附屬於領主的莊園 | 佃戶與地主是契約關係，田地可以買賣 |"
+  },
+  {
+   "en": "Marxist historians attacked the book in the 1940s, and their use of the word has defenders today: what counts for them is who owns the land and who works it. The two sides are partly answering different questions. Show both when you teach it.",
+   "zh": "馬克思主義史家在一九四〇年代猛烈批評這本書，他們的用法今天仍有人辯護：對他們來說，重要的是土地歸誰、由誰耕種。雙方回答的其實不完全是同一個問題，教學時最好兩邊都給。"
+  }
+ ],
+ "parts": [
+  {
+   "number": 1,
+   "name_zh": "上古三代",
+   "name": "High antiquity: Shang and Zhou",
+   "dates": "c. 1600–771 BCE",
+   "title_zh": "分封",
+   "title": "The king grants land",
+   "place_zh": "宗廟庭前",
+   "place": "before the ancestral hall",
+   "scene": {
+    "en": "A Zhou king stands before a screen painted with axes and gives a lord land and people. The lord bows on the steps. Bronze cauldrons steam in the yard.",
+    "zh": "周王站在畫著斧紋的屏風前，把土地和人民授給諸侯，諸侯在階前行禮，院子裡的銅鼎冒著熱氣。"
+   },
+   "qian_mu": {
+    "en": "This is the only age he calls feudal in the old sense: kings grant land, and lords hold it by birth.",
+    "zh": "只有這個時代，他用「封建」的本義來稱呼：王分封土地，諸侯世代相傳。"
+   },
+   "note": {
+    "en": "Archaeology has added a great deal since 1940, so this is the part that has aged most. The screen and the dress follow later ritual books.",
+    "zh": "一九四〇年以後考古發現極多，全書以這一編最需要補充。屏風與服飾是依後世禮書畫的。"
+   },
+   "quote": {
+    "text": "溥天之下，莫非王土。率土之濱，莫非王臣。",
+    "source_zh": "《詩經・北山》",
+    "source": "Book of Songs, “Beishan”",
+    "translation": "Under the wide sky, no land that is not the king’s; to the edges of the land, no one who is not his subject.",
+    "link": "https://www.gutenberg.org/ebooks/23873"
+   },
+   "plate": "parts/01-antiquity-the-king-grants-land.svg",
+   "rubbing": "rubbings/01-antiquity-the-king-grants-land.webp",
+   "pictures": [
+    "guoshi/antiquity/met_Upright_Bell_Nao.jpg",
+    "guoshi/antiquity/met_Oracle_Bone.jpg",
+    "guoshi/antiquity/met_Ritual_Altar_Set.jpg"
+   ]
+  },
+  {
+   "number": 2,
+   "name_zh": "春秋戰國",
+   "name": "Spring and Autumn, Warring States",
+   "dates": "770–221 BCE",
+   "title_zh": "杏壇",
+   "title": "Teaching leaves the court",
+   "place_zh": "城外樹下",
+   "place": "under an apricot tree",
+   "scene": {
+    "en": "Confucius teaches under an apricot tree. The students come from different walks of life. In the distance chariots leave a walled town.",
+    "zh": "孔子在杏樹下講學，學生出身各不相同。遠處，戰車正駛出城門。"
+   },
+   "qian_mu": {
+    "en": "Learning leaves the noble houses and reaches the people. From here on, scholars who belong to no lord become a force of their own.",
+    "zh": "學問走出貴族之家，散到民間。從此，不屬於任何領主的士成了一股獨立的力量。"
+   },
+   "note": {
+    "en": "The “apricot terrace” is a tradition that goes back to the Zhuangzi, not a recorded place. The four-character quotation can also be read as “teaching removes the differences between people”.",
+    "zh": "「杏壇」的說法源自《莊子》，不是確有記錄的地點。「有教無類」也可以理解為：受了教育，人就不再分類別。"
+   },
+   "quote": {
+    "text": "有教無類。",
+    "source_zh": "《論語・衛靈公》",
+    "source": "Analects 15",
+    "translation": "Where there is teaching, there are no classes of people.",
+    "link": "https://www.gutenberg.org/ebooks/23839"
+   },
+   "plate": "parts/02-spring-autumn-warring-states-teaching-leaves-the-court.svg",
+   "rubbing": "rubbings/02-spring-autumn-warring-states-teaching-leaves-the-court.webp",
+   "pictures": [
+    "guoshi/spring-autumn-warring-states/met_Editing_the_Classics_from_the_Life_of_Confucius.jpg",
+    "guoshi/spring-autumn-warring-states/met_Three_Times_the_Bindings_Broke_from_the_Life_of_Confucius.jpg",
+    "guoshi/spring-autumn-warring-states/cma_Qu_Yuan_from_the_Nine_Songs.jpg"
+   ]
+  },
+  {
+   "number": 3,
+   "name_zh": "秦漢",
+   "name": "Qin and Han",
+   "dates": "221 BCE–220 CE",
+   "title_zh": "石經",
+   "title": "The stone classics",
+   "place_zh": "洛陽太學",
+   "place": "Imperial Academy, Luoyang",
+   "scene": {
+    "en": "Students copy the classics from stone slabs at the Imperial Academy in Luoyang, so that everyone has the same text.",
+    "zh": "洛陽太學門外立著石經，學生圍著抄寫，大家讀的從此是同一個本子。"
+   },
+   "qian_mu": {
+    "en": "Two things happen here: one government for the whole country, and then, from Emperor Wu on, a government staffed by educated men.",
+    "zh": "這裡發生兩件事：先是全國歸於一個政府，再來是漢武帝以後，政府漸漸由讀書人組成。"
+   },
+   "note": {
+    "en": "Two dates meet in this plate. The quotation is about the 2nd century BCE; the stone classics were cut in 175–183 CE. Critics such as Zhang Junmai and Xu Fuguan reply that no office could really bind the emperor.",
+    "zh": "這張圖把兩個年代放在一起：引文講的是西元前二世紀，石經則刻於西元一七五到一八三年。張君勱、徐復觀等人反駁：沒有哪個官職真正約束得了皇帝。"
+   },
+   "quote": {
+    "text": "自此以來，則公卿大夫士吏斌斌多文學之士矣",
+    "source_zh": "《史記・儒林列傳》",
+    "source": "Records of the Grand Historian, ch. 121",
+    "translation": "From this time on, ministers, grandees and officials were in good number men of learning.",
+    "link": "https://www.gutenberg.org/ebooks/24226"
+   },
+   "plate": "parts/03-qin-han-the-stone-classics.svg",
+   "rubbing": "rubbings/03-qin-han-the-stone-classics.webp",
+   "pictures": [
+    "guoshi/qin-han/met_Recovering_the_Tripod_from_the_Si_River.jpg",
+    "guoshi/qin-han/met_Tomb_Panel_with_Figures_in_a_Pavilion.jpg",
+    "guoshi/qin-han/met_Textile_with_Animals_and_Woven_Inscription.jpg"
+   ]
+  },
+  {
+   "number": 4,
+   "name_zh": "魏晉南北朝",
+   "name": "Wei, Jin and the Northern and Southern Dynasties",
+   "dates": "220–589",
+   "title_zh": "新亭",
+   "title": "At the New Pavilion",
+   "place_zh": "建康江邊",
+   "place": "by the Yangzi near Jiankang",
+   "scene": {
+    "en": "Officials who fled south sit on the grass by the Yangzi. The view is lovely, and one of them says what everyone thinks: it is not home.",
+    "zh": "南渡的士人坐在江邊草地上。風景很好，有人說出了大家心裡的話：這裡不是故鄉。"
+   },
+   "qian_mu": {
+    "en": "The unity of Han is lost. Great families hold land, office and learning; he calls this “a feudal power in disguise”. They also keep culture alive through the wars.",
+    "zh": "漢代的統一不再。大族握有土地、官位與學問，他稱之為「變相的封建勢力」；但戰亂中，文化也靠他們保存。"
+   },
+   "note": {
+    "en": "The north has its own story: a Xianbei dynasty, great cave temples and a court that chose Chinese ways. The pictures below show that side too.",
+    "zh": "北方有另一段故事：鮮卑人的王朝、宏大的石窟，以及主動採行漢制的朝廷。下面的圖像也收了這一面。"
+   },
+   "quote": {
+    "text": "風景不殊，正自有山河之異！",
+    "source_zh": "《世說新語・言語》",
+    "source": "A New Account of the Tales of the World, ch. 2",
+    "translation": "The scenery is no different; it is only that the hills and rivers have changed.",
+    "link": "https://www.gutenberg.org/ebooks/24047"
+   },
+   "plate": "parts/04-six-dynasties-at-the-new-pavilion.svg",
+   "rubbing": "rubbings/04-six-dynasties-at-the-new-pavilion.webp",
+   "pictures": [
+    "guoshi/six-dynasties/met_Emperor_Xiaowen_and_His_Entourage.jpg",
+    "guoshi/six-dynasties/met_Poets_by_the_Stream_from_Gathering_at_the_Orchid_Pavilion.jpg",
+    "guoshi/six-dynasties/cma_Lady_Xuanwen_Teaching_the_Rites_of_Zhou.jpg"
+   ]
+  },
+  {
+   "number": 5,
+   "name_zh": "隋唐五代",
+   "name": "Sui, Tang and the Five Dynasties",
+   "dates": "581–960",
+   "title_zh": "放榜",
+   "title": "The list goes up",
+   "place_zh": "長安春日",
+   "place": "spring in Chang’an",
+   "scene": {
+    "en": "The list of graduates is up. One rides off with a flower in his hat. On the right someone in grey walks away.",
+    "zh": "金榜貼出來了，有人簪花騎馬而去；右邊，一個灰衣人轉身走開。"
+   },
+   "qian_mu": {
+    "en": "Examinations replace birth as the way into office. Together with regular appointment by rules, they are one of the two pillars of government for him.",
+    "zh": "考試取代出身，成為做官的途徑。在他看來，考試與銓選是支撐政府的兩根柱子。"
+   },
+   "note": {
+    "en": "The change was slow. Nicolas Tackett shows great clans in high office until the wars of the 880s. How far exams moved families up is still debated: see Elman and a 2023 study of the Ming.",
+    "zh": "變化很慢。譚凱指出大族一直占據高位，直到八八〇年代的戰亂。科舉究竟讓多少家庭往上走，至今仍有爭論，可看艾爾曼與一篇二〇二三年的明代研究。"
+   },
+   "quote": {
+    "text": "春風得意馬蹄疾，一日看盡長安花",
+    "source_zh": "孟郊〈登科後〉",
+    "source": "Meng Jiao, “After Passing the Examination” (796)",
+    "translation": "Pleased with the spring wind, the horse’s hooves run fast; in one day I see all the flowers of Chang’an.",
+    "link": "https://zh.wikisource.org/wiki/全唐詩/卷374"
+   },
+   "plate": "parts/05-sui-tang-the-list-goes-up.svg",
+   "rubbing": "rubbings/05-sui-tang-the-list-goes-up.webp",
+   "pictures": [
+    "guoshi/sui-tang/met_Night_Shining_White.jpg",
+    "guoshi/sui-tang/met_Emperor_Xuanzong_s_Flight_to_Shu.jpg",
+    "guoshi/sui-tang/met_Civil_Official.jpg"
+   ]
+  },
+  {
+   "number": 6,
+   "name_zh": "兩宋",
+   "name": "Northern and Southern Song",
+   "dates": "960–1279",
+   "title_zh": "先憂",
+   "title": "First to worry",
+   "place_zh": "山寺夜讀",
+   "place": "night reading in a hill temple",
+   "scene": {
+    "en": "A student reads by lamplight in a hill temple in winter. A bowl of cold porridge stands on the desk, a printing block on the floor.",
+    "zh": "冬夜，山寺裡一個學生就著燈讀書，桌上一碗冷粥，地上一塊雕版。"
+   },
+   "qian_mu": {
+    "en": "The dynasty is poor and weak, and yet scholars wake up to a duty towards the whole world. For him this is the moral height of the shi.",
+    "zh": "國家貧弱，讀書人卻自覺要對天下負責。在他筆下，這是士的精神最高的時候。"
+   },
+   "note": {
+    "en": "Young Fan Zhongyan, who cut his cold porridge into portions, is a later anecdote, so the figure is simply “a Song student”.",
+    "zh": "范仲淹年少時劃粥而食，是後人記下的軼事，所以圖中人物只當作「一個宋代學生」。"
+   },
+   "quote": {
+    "text": "先天下之憂而憂，後天下之樂而樂乎",
+    "source_zh": "范仲淹《岳陽樓記》",
+    "source": "Fan Zhongyan, “Yueyang Tower” (1046)",
+    "translation": "Be first in the world to worry over its worries, and last to enjoy its joys.",
+    "link": "https://www.gutenberg.org/ebooks/25225"
+   },
+   "plate": "parts/06-song-first-to-worry.svg",
+   "rubbing": "rubbings/06-song-first-to-worry.webp",
+   "pictures": [
+    "guoshi/song/met_Portrait_of_Bi_Shichang.jpg",
+    "guoshi/song/met_Page_from_Zhen_Dexiu_s_Reading_Notes.jpg",
+    "guoshi/song/met_The_Classic_of_Filial_Piety.jpg"
+   ]
+  },
+  {
+   "number": 7,
+   "name_zh": "元明",
+   "name": "Yuan and Ming",
+   "dates": "1271–1644",
+   "title_zh": "講學",
+   "title": "Open lectures",
+   "place_zh": "運河邊的書院",
+   "place": "an academy beside the canal",
+   "scene": {
+    "en": "An academy by the canal: a teacher speaks, officials and students listen, and porters stop at the edge to hear. Grain boats pass behind.",
+    "zh": "運河邊的書院，先生開講，官員與學生同聽，挑夫也在邊上停下腳步，後面漕船經過。"
+   },
+   "qian_mu": {
+    "en": "He is hard on the Ming: with no chief minister, the throne stood alone. The free lectures of the academies are the answer from below.",
+    "zh": "他對明代批評很重：廢了宰相，皇權再無人分擔。書院講學則是來自民間的回應。"
+   },
+   "note": {
+    "en": "The line on the plate was written in the 1660s, after the Ming had fallen. Guo Qiyong notes that the book is brief on Liao, Jin, Yuan and Qing.",
+    "zh": "圖上的引文寫於一六六〇年代，明朝已亡。郭齊勇指出，這本書談遼、金、元、清較為簡略。"
+   },
+   "quote": {
+    "text": "天子之所是未必是，天子之所非未必非",
+    "source_zh": "黃宗羲《明夷待訪錄》",
+    "source": "Huang Zongxi, Waiting for the Dawn (1660s)",
+    "translation": "What the Son of Heaven holds right is not always right; what he holds wrong is not always wrong.",
+    "link": "https://www.gutenberg.org/ebooks/23855"
+   },
+   "plate": "parts/07-yuan-ming-open-lectures.svg",
+   "rubbing": "rubbings/07-yuan-ming-open-lectures.webp",
+   "pictures": [
+    "guoshi/yuan-ming/met_Elegant_Gathering_in_the_Apricot_Garden.jpg",
+    "guoshi/yuan-ming/met_Presentation_Dish_for_an_Imperial_Lecture.jpg",
+    "guoshi/yuan-ming/cma_Distant_View_of_Tiger_Hill_from_the_Canal_Mooring.jpg"
+   ]
+  },
+  {
+   "number": 8,
+   "name_zh": "清代",
+   "name": "Qing",
+   "dates": "1644–1912",
+   "title_zh": "海通",
+   "title": "The sea lanes open",
+   "place_zh": "通商口岸",
+   "place": "a treaty port",
+   "scene": {
+    "en": "A treaty port at dusk: steamer and junk, a telegraph line, a newspaper read aloud on the quay.",
+    "zh": "傍晚的通商口岸：輪船與帆船並泊，電線橫過天空，碼頭上有人在念報。"
+   },
+   "qian_mu": {
+    "en": "He criticises Manchu rule as the rule of one group over the rest, and sees scholars retreat into textual study. Then the shock comes from the sea.",
+    "zh": "他批評清朝是一個部族凌駕其上的政權，讀書人退入考據。接著，衝擊從海上來。"
+   },
+   "note": {
+    "en": "Later historians give the Qing more credit as an empire of many peoples. The pictures below come from that empire: its court, its rivers, its wars and its towns.",
+    "zh": "後來的史家更看重清朝作為多民族帝國的一面。下面的圖像就來自這個帝國：宮廷、河工、戰事與城市。"
+   },
+   "quote": {
+    "text": "保天下者，匹夫之賤，與有責焉耳矣",
+    "source_zh": "顧炎武《日知錄》",
+    "source": "Gu Yanwu, Record of Daily Knowledge (17th century)",
+    "translation": "Keeping the world whole is a duty in which even the humblest man has a share.",
+    "link": "https://www.gutenberg.org/ebooks/25262"
+   },
+   "plate": "parts/08-qing-the-sea-lanes-open.svg",
+   "rubbing": "rubbings/08-qing-the-sea-lanes-open.webp",
+   "pictures": [
+    "guoshi/qing/met_Mount_Tai_from_the_Kangxi_Emperor_s_Southern_Inspection_Tour.jpg",
+    "guoshi/qing/met_Suzhou_Street_and_Gate_from_the_Qianlong_Emperor_s_Southern.jpg",
+    "guoshi/qing/met_Forts_Zeelandia_and_Provintia_and_the_City_of_Tainan.jpg"
+   ]
+  }
+ ],
+ "scholars": [
+  {
+   "number": 1,
+   "name_zh": "封建之士",
+   "name": "Shi of the Zhou order",
+   "line_zh": "最低一級的貴族，替君主和卿大夫辦事",
+   "line": "The lowest rank of nobles, serving lords and ministers",
+   "file": "scholars/01-zhou-shi.svg"
+  },
+  {
+   "number": 2,
+   "name_zh": "游士",
+   "name": "Wandering scholar",
+   "line_zh": "帶著學問與主張，在列國之間找任用",
+   "line": "Carries learning and plans from state to state, looking for a post",
+   "file": "scholars/02-wandering-scholar.svg"
+  },
+  {
+   "number": 3,
+   "name_zh": "儒生與郎吏",
+   "name": "Han student and clerk",
+   "line_zh": "由太學、察舉進入政府",
+   "line": "Enters government through the Academy or by recommendation",
+   "file": "scholars/03-han-scholar-official.svg"
+  },
+  {
+   "number": 4,
+   "name_zh": "門第名士",
+   "name": "Gentleman of a great clan",
+   "line_zh": "出身決定官位，清談決定名聲",
+   "line": "Birth decides the post, conversation the reputation",
+   "file": "scholars/04-great-clan-gentleman.svg"
+  },
+  {
+   "number": 5,
+   "name_zh": "科舉進士",
+   "name": "Tang examination graduate",
+   "line_zh": "投牒應試，憑詩賦與策問出頭",
+   "line": "Applies in person, and rises by verse and policy essays",
+   "file": "scholars/05-tang-graduate.svg"
+  },
+  {
+   "number": 6,
+   "name_zh": "士大夫",
+   "name": "Song scholar-official",
+   "line_zh": "自覺把天下當作自己的責任",
+   "line": "Takes the whole realm as his own duty",
+   "file": "scholars/06-song-literatus.svg"
+  },
+  {
+   "number": 7,
+   "name_zh": "書院講學者",
+   "name": "Ming academy lecturer",
+   "line_zh": "在官學之外聚眾講論",
+   "line": "Gathers listeners outside the state schools",
+   "file": "scholars/07-ming-lecturer.svg"
+  },
+  {
+   "number": 8,
+   "name_zh": "考據學者",
+   "name": "Qing evidential scholar",
+   "line_zh": "退到書齋，用證據校讀經史",
+   "line": "Withdraws to the study to test the classics against evidence",
+   "file": "scholars/08-qing-evidential-scholar.svg"
+  }
+ ],
+ "ideas": [
+  {
+   "name_zh": "封建",
+   "name": "What does “feudal” mean?",
+   "qian_mu": {
+    "en": "Feudal order meant the Zhou grants of land. After Qin, appointed officials ruled, so the name no longer fits.",
+    "zh": "封建指的是西周的分封。秦以後由朝廷派官治理，不該再叫封建社會。"
+   },
+   "others": {
+    "en": "Marxist historians look at landlord and tenant, and use the word for the centuries after Qin as well.",
+    "zh": "馬克思主義史學著眼於地主與佃農的關係，把秦以後也叫封建社會。"
+   },
+   "sources": [
+    "https://www.aisixiang.com/data/118417.html",
+    "https://xsyk021.com/fileXSYK/journal/article/xsyk/2025/11/PDF/xsyk-57-11-177.pdf"
+   ],
+   "card": "ideas/01-feudal.svg"
+  },
+  {
+   "name_zh": "士人政府",
+   "name": "Government by scholars",
+   "qian_mu": {
+    "en": "From Emperor Wu of Han on, educated men came to staff the government; the emperor did not rule alone.",
+    "zh": "漢武帝以後，受過教育的士人逐漸組成政府，皇帝並不是獨自統治。"
+   },
+   "others": {
+    "en": "Zhang Junmai and Xu Fuguan answered that such institutions never truly bound the throne.",
+    "zh": "張君勱、徐復觀反駁：這些制度終究約束不了皇權。"
+   },
+   "sources": [
+    "https://www.rujiazg.com/article/12136",
+    "https://www.rujiazg.com/article/26191"
+   ],
+   "card": "ideas/02-scholar-government.svg"
+  },
+  {
+   "name_zh": "門第",
+   "name": "The great clans",
+   "qian_mu": {
+    "en": "He calls the great families of this age “a feudal power in disguise”.",
+    "zh": "魏晉南北朝的大族，他稱為「變相的封建勢力」。"
+   },
+   "others": {
+    "en": "Nicolas Tackett argues that they lasted into the late Tang and fell in the violence of the 880s.",
+    "zh": "譚凱認為大族一直延續到晚唐，八八〇年代的戰亂才摧毀他們。"
+   },
+   "sources": [
+    "https://read.99csw.com/book/8111/",
+    "https://muse.jhu.edu/book/61396"
+   ],
+   "card": "ideas/03-great-clans.svg"
+  },
+  {
+   "name_zh": "科舉",
+   "name": "The examinations",
+   "qian_mu": {
+    "en": "Examinations opened government to society. Testing and regular appointment were its two pillars.",
+    "zh": "考試讓政府向民間開放；考試與銓選是支撐政府的兩根柱子。"
+   },
+   "others": {
+    "en": "Open in theory, less so in practice. Ho Ping-ti and Benjamin Elman differ on how much it moved people up.",
+    "zh": "名義上開放，實際並非人人能考。何炳棣與艾爾曼對流動程度看法不同。"
+   },
+   "sources": [
+    "https://www.rujiazg.com/article/12136",
+    "https://mittalsouthasiainstitute.harvard.edu/wp-content/uploads/2018/11/Elman-2014-Late-Traditional-Chinese-Civilization-in-Motion2c-1.pdf"
+   ],
+   "card": "ideas/04-examinations.svg"
+  },
+  {
+   "name_zh": "由北向南",
+   "name": "From north to south",
+   "qian_mu": {
+    "en": "Three chapters trace the shift of economy and culture from north to south.",
+    "zh": "書中用上、中、下三章，談經濟與文化由北向南的轉移。"
+   },
+   "others": {
+    "en": "Of the registered population, the south held about a quarter in 609 and about 54 per cent in 1080.",
+    "zh": "登記人口裡，南方在六〇九年約占四分之一，一〇八〇年約占五成四。"
+   },
+   "sources": [
+    "https://read.99csw.com/book/8111/",
+    "https://history.berkeley.edu/sites/default/files/tackett_dissertation.pdf"
+   ],
+   "card": "ideas/05-north-to-south.svg"
+  },
+  {
+   "name_zh": "溫情與敬意",
+   "name": "Warmth and respect",
+   "qian_mu": {
+    "en": "Read the past of your own country with “warmth and respect”, not only as a burden.",
+    "zh": "讀本國的歷史，要帶著「溫情與敬意」，不要只把它看成負擔。"
+   },
+   "others": {
+    "en": "Respect still needs evidence. Guo Qiyong adds that readers today should step outside a Han-centred view.",
+    "zh": "敬意之外還要證據。郭齊勇提醒，今天讀這本書要走出漢族中心的眼光。"
+   },
+   "sources": [
+    "https://www.chinulture.com/ebook/read/341680/514616?lang=zh",
+    "https://m.thepaper.cn/newsDetail_forward_1359858"
+   ],
+   "card": "ideas/06-warmth-and-respect.svg"
+  }
+ ],
+ "registered_population_south": [
+  {
+   "year": 609,
+   "dynasty_zh": "隋",
+   "dynasty": "Sui",
+   "share_percent": 25,
+   "note": "about"
+  },
+  {
+   "year": 742,
+   "dynasty_zh": "唐",
+   "dynasty": "Tang",
+   "share_percent": 40,
+   "note": "about"
+  },
+  {
+   "year": 1080,
+   "dynasty_zh": "北宋",
+   "dynasty": "Northern Song",
+   "share_percent": 54,
+   "note": "about"
+  }
+ ],
+ "often_said": [
+  {
+   "claim": {
+    "en": "Qian Mu praised everything old",
+    "zh": "錢穆凡是古的都說好"
+   },
+   "sources_say": {
+    "en": "He attacked Ming despotism and Manchu rule in sharp words. Respect was his starting point, not his verdict.",
+    "zh": "他對明代專制與清代部族政權批評得很重。敬意是他的起點，不是結論。"
+   },
+   "source": "https://dr.ntu.edu.sg/server/api/core/bitstreams/f2a1c75e-1a36-4ae5-8e4c-ab4be05a10eb/content"
+  },
+  {
+   "claim": {
+    "en": "With the examinations, anyone could rise",
+    "zh": "有了科舉，人人都能翻身"
+   },
+   "sources_say": {
+    "en": "Open in name. Family wealth and earlier success still mattered a great deal; about 95 in 100 candidates failed, Elman says.",
+    "zh": "名義上開放。家境與家族過去的功名仍然很有影響；艾爾曼說，約百分之九十五的考生落第。"
+   },
+   "source": "https://mittalsouthasiainstitute.harvard.edu/wp-content/uploads/2018/11/Elman-2014-Late-Traditional-Chinese-Civilization-in-Motion2c-1.pdf"
+  },
+  {
+   "claim": {
+    "en": "“Every common man is answerable for the fate of the world” is Gu Yanwu's sentence",
+    "zh": "「天下興亡，匹夫有責」是顧炎武的原句"
+   },
+   "sources_say": {
+    "en": "It is a later short form, usually credited to Liang Qichao. Gu's own words are on plate eight, and he speaks of keeping the world (天下), which he separates from keeping a dynasty.",
+    "zh": "這是後人的縮寫，一般歸於梁啟超。原句就在第八張圖上，而且他說的是「保天下」，與保一家一姓的「國」分得很清楚。"
+   },
+   "source": "https://www.gutenberg.org/ebooks/25262"
+  },
+  {
+   "claim": {
+    "en": "The examinations ended the great clans at once",
+    "zh": "科舉一來，門第就垮了"
+   },
+   "sources_say": {
+    "en": "They lived side by side for nearly three centuries.",
+    "zh": "兩者並存了將近三百年。"
+   },
+   "source": "https://muse.jhu.edu/book/61396"
+  },
+  {
+   "claim": {
+    "en": "By Song times most people lived in the south",
+    "zh": "宋代大多數人已經住在南方"
+   },
+   "sources_say": {
+    "en": "A small majority of the registered population, about 54 per cent in 1080. Counts and borders differ from study to study.",
+    "zh": "以一〇八〇年的登記人口來說，剛過半，約五成四。各家的統計與分界不同。"
+   },
+   "source": "https://dokumen.pub/china-during-the-tang-song-interregnum-878978-new-approaches-to-the-southern-kingdoms-1032053623-9781032053622.html"
+  }
+ ],
+ "moods": [
+  {
+   "slug": "bronze-and-smoke",
+   "title": "Bronze and smoke",
+   "mood": "Heavy, slow and formal. Something is being given that cannot be taken back.",
+   "palette": [
+    {
+     "name": "Patina",
+     "hex": "#3F5A4C",
+     "name_zh": "銅綠"
+    },
+    {
+     "name": "Bright bronze",
+     "hex": "#B08D3F",
+     "name_zh": "亮銅"
+    },
+    {
+     "name": "Rammed earth",
+     "hex": "#D9B987",
+     "name_zh": "夯土黃"
+    },
+    {
+     "name": "Ritual red",
+     "hex": "#8E2A22",
+     "name_zh": "朱紅"
+    },
+    {
+     "name": "Night black",
+     "hex": "#1D1A1E",
+     "name_zh": "玄黑"
+    }
+   ],
+   "lighting": [
+    "Low sun through steam.",
+    "Keep the metal darker than the ground behind it.",
+    "One edge catches the light, the rest stays quiet."
+   ],
+   "textures": "Cast spirals, packed earth, straw roof, cold jade.",
+   "phrases": [
+    "given once, kept for ever",
+    "the vessel remembers the hand",
+    "stand where the smoke rises",
+    "a promise weighs what bronze weighs"
+   ],
+   "scenes": [
+    {
+     "title": "The oath",
+     "concept": "Two people make a promise in front of a vessel older than both of them.",
+     "visual": "Hands on the rim, steam between the faces.",
+     "title_zh": "立約",
+     "concept_zh": "兩個人在比他們都老的器物前，許下一個承諾。",
+     "visual_zh": "手按著鼎沿，熱氣隔在兩張臉之間。"
+    },
+    {
+     "title": "Inventory",
+     "concept": "A young keeper counts the bronzes every evening. Tonight there is one more.",
+     "visual": "A row of dark shapes, one of them still warm.",
+     "title_zh": "清點",
+     "concept_zh": "年輕的守庫人每晚清點銅器，今晚多了一件。",
+     "visual_zh": "一排暗影，其中一件還是溫的。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1D1A1E",
+    "background": "#D9B987",
+    "contrast": 9.2
+   },
+   "board": "boards/bronze-and-smoke.jpg",
+   "title_zh": "青銅與煙",
+   "mood_zh": "厚重、緩慢、莊嚴。有件東西正被交付，再也收不回來。",
+   "lighting_zh": [
+    "低斜的日光穿過蒸氣。",
+    "金屬要比背後的地面更暗。",
+    "只讓一道邊緣發亮，其他都安靜。"
+   ],
+   "textures_zh": "鑄出的回紋、夯實的土、茅草頂、冰涼的玉。",
+   "phrases_zh": [
+    "給了一次，守一輩子",
+    "器物記得鑄它的手",
+    "站到煙升起的地方",
+    "承諾有青銅的重量"
+   ],
+   "references": [
+    {
+     "file": "guoshi_kit/parts/01-antiquity-the-king-grants-land.webp",
+     "title": "The king grants land: High antiquity: Shang and Zhou (c. 1600–771 BCE)",
+     "title_zh": "第一編　上古三代・分封",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/patterns/thunder-spirals.webp",
+     "title": "Squared spirals, after Shang and Zhou bronzes",
+     "title_zh": "雷紋",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi/antiquity/met_Ritual_Altar_Set.jpg",
+     "title": "Ritual Altar Set",
+     "title_zh": "寶雞出土柉禁諸器",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/76974"
+    },
+    {
+     "file": "guoshi/antiquity/cma_Square_Wine_Container_Fangyou.jpg",
+     "title": "Square Wine Container (Fangyou)",
+     "title_zh": "商代方卣",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1963.103"
+    },
+    {
+     "file": "guoshi/antiquity/met_Upright_Bell_Nao.jpg",
+     "title": "Upright Bell (Nao)",
+     "title_zh": "商代銅鐃",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/61220"
+    },
+    {
+     "file": "guoshi/antiquity/cma_Bell_of_Lai_Lai_Zhong.jpg",
+     "title": "Bell of Lai (Lai Zhong)",
+     "title_zh": "西周逨鐘",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1989.3"
+    }
+   ]
+  },
+  {
+   "slug": "list-in-spring",
+   "title": "The list in spring",
+   "mood": "A bright morning that splits a crowd in two.",
+   "palette": [
+    {
+     "name": "Apricot",
+     "hex": "#F0B4A8",
+     "name_zh": "杏花粉"
+    },
+    {
+     "name": "New robe",
+     "hex": "#C4412D",
+     "name_zh": "新袍紅"
+    },
+    {
+     "name": "List gold",
+     "hex": "#EAC55F",
+     "name_zh": "榜紙金"
+    },
+    {
+     "name": "Spring sky",
+     "hex": "#7FB6CF",
+     "name_zh": "春空藍"
+    },
+    {
+     "name": "City grey",
+     "hex": "#5A5B62",
+     "name_zh": "城灰"
+    }
+   ],
+   "lighting": [
+    "High clear light, short shadows.",
+    "Let the losers stand in the same sun as the winners.",
+    "Petals in the air, never on the ground."
+   ],
+   "textures": "Silk, horse hair, fresh paste, warm brick.",
+   "phrases": [
+    "read it twice",
+    "today the whole city is one street",
+    "the horse knew before I did",
+    "next year has the same spring"
+   ],
+   "scenes": [
+    {
+     "title": "Two friends",
+     "concept": "They studied from the same book. One name is on the wall.",
+     "visual": "Two hats in the crowd, one turned away.",
+     "title_zh": "兩個朋友",
+     "concept_zh": "他們讀同一本書，牆上只有一個名字。",
+     "visual_zh": "人群裡兩頂帽子，一頂轉過身去。"
+    },
+    {
+     "title": "The one who carries the paste",
+     "concept": "The clerk who hangs the list has failed it nine times.",
+     "visual": "A brush, a bucket, a wall of gold paper.",
+     "title_zh": "提漿糊的人",
+     "concept_zh": "貼榜的小吏自己考過九次，都沒中。",
+     "visual_zh": "一把刷子、一只桶、一牆金紙。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#5A5B62",
+    "background": "#EAC55F",
+    "contrast": 4.1
+   },
+   "board": "boards/list-in-spring.jpg",
+   "title_zh": "春日放榜",
+   "mood_zh": "一個明亮的早晨，把人群分成兩半。",
+   "lighting_zh": [
+    "高而清的光，影子短。",
+    "落榜的人和上榜的人站在同一片陽光裡。",
+    "花瓣留在空中，不要落地。"
+   ],
+   "textures_zh": "絲綢、馬鬃、未乾的漿糊、曬暖的磚。",
+   "phrases_zh": [
+    "再看一遍",
+    "今天，整座城只是一條街",
+    "馬比我先知道",
+    "明年也有同樣的春天"
+   ],
+   "references": [
+    {
+     "file": "guoshi_kit/parts/05-sui-tang-the-list-goes-up.webp",
+     "title": "The list goes up: Sui, Tang and the Five Dynasties (581–960)",
+     "title_zh": "第五編　隋唐五代・放榜",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/scenes/changan-spring--desktop.webp",
+     "title": "Pagoda, apricot blossom and a waiting horse",
+     "title_zh": "長安春",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi/sui-tang/met_Night_Shining_White.jpg",
+     "title": "Night-Shining White",
+     "title_zh": "韓幹《照夜白圖》",
+     "artist": "Han Gan",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/39901"
+    },
+    {
+     "file": "guoshi/sui-tang/met_Horse_and_Rider.jpg",
+     "title": "Horse and Rider",
+     "title_zh": "唐三彩騎馬俑",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/44805"
+    },
+    {
+     "file": "guoshi/sui-tang/cma_Polo_Player.jpg",
+     "title": "Polo Player",
+     "title_zh": "唐代打馬球俑",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1964.181"
+    },
+    {
+     "file": "guoshi/sui-tang/cma_Harpist.jpg",
+     "title": "Harpist",
+     "title_zh": "唐代彈箜篌俑",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1931.450"
+    }
+   ]
+  },
+  {
+   "slug": "lamp-in-snow",
+   "title": "A lamp in the snow",
+   "mood": "Poor, clear and wide awake.",
+   "palette": [
+    {
+     "name": "Ink blue",
+     "hex": "#1F3F5F",
+     "name_zh": "墨藍"
+    },
+    {
+     "name": "Lamp",
+     "hex": "#E8B765",
+     "name_zh": "燈火"
+    },
+    {
+     "name": "Snow paper",
+     "hex": "#EFE9DB",
+     "name_zh": "雪紙"
+    },
+    {
+     "name": "Plain robe",
+     "hex": "#6B8BA8",
+     "name_zh": "布衣藍"
+    },
+    {
+     "name": "Old wood",
+     "hex": "#5A4436",
+     "name_zh": "舊木"
+    }
+   ],
+   "lighting": [
+    "One flame, and nothing else warm.",
+    "Snow outside is brighter than the wall inside.",
+    "Light the page first and the face second."
+   ],
+   "textures": "Cotton paper, ash, cold porridge, carved pearwood.",
+   "phrases": [
+    "the lamp is small; the page is not",
+    "somebody should worry first",
+    "cold hands, warm sentence",
+    "still awake, on behalf of others"
+   ],
+   "scenes": [
+    {
+     "title": "The other lamp",
+     "concept": "Every night the student sees a second light on the opposite hill, and never learns whose it is.",
+     "visual": "Two points of yellow, one valley of snow.",
+     "title_zh": "另一盞燈",
+     "concept_zh": "學生每晚看見對面山上也有一點燈，始終不知道是誰的。",
+     "visual_zh": "兩點黃光，一谷的雪。"
+    },
+    {
+     "title": "Backwards",
+     "concept": "The woodcutter who carves the book reads only mirror writing.",
+     "visual": "A block in the lamplight, curls of wood on the sleeve.",
+     "title_zh": "反字",
+     "concept_zh": "刻書的匠人只認得反寫的字。",
+     "visual_zh": "燈下一塊版，袖口沾著木屑。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1F3F5F",
+    "background": "#EFE9DB",
+    "contrast": 9.0
+   },
+   "board": "boards/lamp-in-snow.jpg",
+   "title_zh": "雪夜一燈",
+   "mood_zh": "清貧、明白、毫無睡意。",
+   "lighting_zh": [
+    "一點火苗，其他都是冷的。",
+    "窗外的雪要比屋裡的牆亮。",
+    "先照亮書頁，再照亮臉。"
+   ],
+   "textures_zh": "綿紙、炭灰、冷粥、刻過的梨木。",
+   "phrases_zh": [
+    "燈很小，書頁不小",
+    "總得有人先憂",
+    "手是冷的，句子是熱的",
+    "還醒著，替別人醒著"
+   ],
+   "references": [
+    {
+     "file": "guoshi_kit/parts/06-song-first-to-worry.webp",
+     "title": "First to worry: Northern and Southern Song (960–1279)",
+     "title_zh": "第六編　兩宋・先憂",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/elements/printing-block.webp",
+     "title": "Printing block (Northern and Southern Song)",
+     "title_zh": "雕版",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi/song/met_Old_Trees_Level_Distance.jpg",
+     "title": "Old Trees, Level Distance",
+     "title_zh": "郭熙《樹色平遠圖》",
+     "artist": "Guo Xi",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/39668"
+    },
+    {
+     "file": "guoshi/song/met_Page_from_Zhen_Dexiu_s_Reading_Notes.jpg",
+     "title": "Page from Zhen Dexiu's Reading Notes",
+     "title_zh": "宋版《西山先生真文忠公讀書記》書葉",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/60776"
+    },
+    {
+     "file": "guoshi/song/met_Portrait_of_Bi_Shichang.jpg",
+     "title": "Portrait of Bi Shichang",
+     "title_zh": "《睢陽五老圖・畢世長像》",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/72606"
+    },
+    {
+     "file": "guoshi/song/cma_Cloudy_Mountains.jpg",
+     "title": "Cloudy Mountains",
+     "title_zh": "米友仁《雲山圖》",
+     "artist": "Mi Youren",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1933.220"
+    }
+   ]
+  },
+  {
+   "slug": "voices-by-the-canal",
+   "title": "Voices by the canal",
+   "mood": "Open doors, a clear voice, boats going past.",
+   "palette": [
+    {
+     "name": "Willow",
+     "hex": "#8FA05A",
+     "name_zh": "柳綠"
+    },
+    {
+     "name": "Hall green",
+     "hex": "#38695A",
+     "name_zh": "堂綠"
+    },
+    {
+     "name": "Water",
+     "hex": "#A9C6D0",
+     "name_zh": "河水"
+    },
+    {
+     "name": "Lime wall",
+     "hex": "#F1ECDD",
+     "name_zh": "粉牆"
+    },
+    {
+     "name": "Rice sack",
+     "hex": "#D8BF8A",
+     "name_zh": "米袋黃"
+    }
+   ],
+   "lighting": [
+    "Soft daylight from the water side.",
+    "Leave the doorway brighter than the room.",
+    "Everyone who listens gets some light."
+   ],
+   "textures": "Wet rope, lattice shadow, thin robe, damp paper.",
+   "phrases": [
+    "the door is part of the lesson",
+    "ask louder",
+    "rice goes north, words go everywhere",
+    "a hall is as big as its listeners"
+   ],
+   "scenes": [
+    {
+     "title": "The question",
+     "concept": "A porter at the back asks what no student dared to ask.",
+     "visual": "Every head turned, one straw hat.",
+     "title_zh": "那個問題",
+     "concept_zh": "站在最後面的挑夫，問出了學生不敢問的話。",
+     "visual_zh": "所有的頭都轉過去，一頂斗笠。"
+    },
+    {
+     "title": "Closed by order",
+     "concept": "The academy is shut. The next lecture takes place on a grain boat.",
+     "visual": "A circle of people on rice sacks, the bank gliding by.",
+     "title_zh": "奉令關閉",
+     "concept_zh": "書院被封了，下一堂課在漕船上開講。",
+     "visual_zh": "一圈人坐在米袋上，河岸慢慢後退。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#38695A",
+    "background": "#F1ECDD",
+    "contrast": 5.3
+   },
+   "board": "boards/voices-by-the-canal.jpg",
+   "title_zh": "運河邊的講堂",
+   "mood_zh": "門開著，聲音清楚，船從旁邊過去。",
+   "lighting_zh": [
+    "柔和的天光從水邊來。",
+    "門口要比屋裡亮。",
+    "每個在聽的人都分到一點光。"
+   ],
+   "textures_zh": "濕纜繩、窗格影子、單薄的袍子、受潮的紙。",
+   "phrases_zh": [
+    "門也是課的一部分",
+    "問大聲一點",
+    "米往北運，話往四處走",
+    "聽的人有多少，講堂就有多大"
+   ],
+   "references": [
+    {
+     "file": "guoshi_kit/parts/07-yuan-ming-open-lectures.webp",
+     "title": "Open lectures: Yuan and Ming (1271–1644)",
+     "title_zh": "第七編　元明・講學",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/elements/grain-barge.webp",
+     "title": "Grain barge (Yuan and Ming)",
+     "title_zh": "漕船",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi/yuan-ming/cma_Distant_View_of_Tiger_Hill_from_the_Canal_Mooring.jpg",
+     "title": "Distant View of Tiger Hill from the Canal Mooring",
+     "title_zh": "沈周《虎丘十二景圖冊》運河泊舟",
+     "artist": "Shen Zhou",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1964.371.1"
+    },
+    {
+     "file": "guoshi/yuan-ming/met_Elegant_Gathering_in_the_Apricot_Garden.jpg",
+     "title": "Elegant Gathering in the Apricot Garden",
+     "title_zh": "謝環《杏園雅集圖》",
+     "artist": "After Xie Huan",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/41478"
+    },
+    {
+     "file": "guoshi/yuan-ming/met_Garden_of_the_Inept_Administrator.jpg",
+     "title": "Garden of the Inept Administrator",
+     "title_zh": "文徵明《拙政園圖冊》",
+     "artist": "Wen Zhengming",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/39654"
+    },
+    {
+     "file": "guoshi/qing/met_Yellow_River_and_Canal_from_a_Map_of_the_Grand_Canal.jpg",
+     "title": "Yellow River and Canal, from a Map of the Grand Canal",
+     "title_zh": "《運河圖》黃河與運河",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/72326"
+    }
+   ]
+  },
+  {
+   "slug": "the-temple-room",
+   "title": "The temple room",
+   "mood": "A war is on. Someone writes down three thousand years before they can be lost.",
+   "palette": [
+    {
+     "name": "Lamp amber",
+     "hex": "#E8B765",
+     "name_zh": "燈琥珀"
+    },
+    {
+     "name": "Manuscript",
+     "hex": "#F5ECDA",
+     "name_zh": "稿紙白"
+    },
+    {
+     "name": "Long gown",
+     "hex": "#4F6F86",
+     "name_zh": "長衫藍"
+    },
+    {
+     "name": "Floor",
+     "hex": "#5A4436",
+     "name_zh": "地板褐"
+    },
+    {
+     "name": "Mountain night",
+     "hex": "#22304F",
+     "name_zh": "山夜"
+    }
+   ],
+   "lighting": [
+    "Lamp from the right, moon from behind.",
+    "The window shows a world that keeps moving.",
+    "No face: the coat on the chair is enough."
+   ],
+   "textures": "Thin wartime paper, lamp soot, bamboo, worn leather.",
+   "phrases": [
+    "write faster than the war",
+    "the train is late; the chapter is not",
+    "everything I own fits beside the chair",
+    "begin with respect"
+   ],
+   "scenes": [
+    {
+     "title": "The suitcase",
+     "concept": "The manuscript is the only copy. It travels on the writer's knees.",
+     "visual": "A small train, a leather case, hills at dusk.",
+     "title_zh": "皮箱",
+     "concept_zh": "稿子只有這一份，坐車時就擱在膝上。",
+     "visual_zh": "一列小火車、一只皮箱、傍晚的山。"
+    },
+    {
+     "title": "The young monk",
+     "concept": "He trims the lamp each evening and asks which century it is tonight.",
+     "visual": "Two hands at the lamp, a page still wet.",
+     "title_zh": "小沙彌",
+     "concept_zh": "他每晚來剪燈芯，總要問：今晚寫到哪一朝了？",
+     "visual_zh": "燈旁一雙手，一頁墨跡未乾。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#22304F",
+    "background": "#F5ECDA",
+    "contrast": 11.2
+   },
+   "board": "boards/the-temple-room.jpg",
+   "title_zh": "山寺稿紙",
+   "mood_zh": "外面在打仗。有人趕在失去之前，把三千年寫下來。",
+   "lighting_zh": [
+    "燈在右，月在後。",
+    "窗外的世界一直在動。",
+    "不必畫臉，椅背上的外衣就夠了。"
+   ],
+   "textures_zh": "戰時的薄紙、燈煙、竹子、磨舊的皮箱。",
+   "phrases_zh": [
+    "寫得比戰火快",
+    "火車誤點，這一章沒有",
+    "全部家當放得進椅子旁邊",
+    "從敬意開始"
+   ],
+   "references": [
+    {
+     "file": "guoshi_kit/scenes/temple-study-1939--desktop.webp",
+     "title": "The empty temple room near Yiliang where the book was written, with lamp, manuscript and the night train",
+     "title_zh": "山寺寫書",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/scholars/08-qing-evidential-scholar.webp",
+     "title": "Qing evidential scholar: Withdraws to the study to test the classics against evidence",
+     "title_zh": "考據學者",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi_kit/ideas/06-warmth-and-respect.webp",
+     "title": "Warmth and respect One view and one answer",
+     "title_zh": "溫情與敬意",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "guoshi/qin-han/met_Recovering_the_Tripod_from_the_Si_River.jpg",
+     "title": "Recovering the Tripod from the Si River",
+     "title_zh": "《泗水撈鼎》拓片",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/40368"
+    },
+    {
+     "file": "guoshi/yuan-ming/cma_Writing_Books_under_the_Pine_Trees.jpg",
+     "title": "Writing Books under the Pine Trees",
+     "title_zh": "王蒙《松下著書圖》",
+     "artist": "Wang Meng",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1997.94"
+    },
+    {
+     "file": "guoshi/qing/met_Ink_Tablet_Named_Gathering_Flowers_Academy.jpg",
+     "title": "Ink Tablet Named Gathering Flowers Academy",
+     "title_zh": "「彙芳書院」墨",
+     "artist": "Workshop of Jian Guzhai",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/41842"
+    }
+   ]
+  }
+ ],
+ "pictures": [
+  {
+   "file": "guoshi/antiquity/cma_Jar_with_Spiral_Designs.jpg",
+   "title": "Jar with Spiral Designs",
+   "title_zh": "馬家窯文化旋紋彩陶壺",
+   "maker": "Unidentified maker, China",
+   "date": "3300–2650 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2004.64"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Jar_with_Curvilinear_Designs.jpg",
+   "title": "Jar with Curvilinear Designs",
+   "title_zh": "半山類型彩陶壺",
+   "maker": "Unidentified maker, China",
+   "date": "2650–2350 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1930.332"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Bird_shaped_Urn.jpg",
+   "title": "Bird-shaped Urn",
+   "title_zh": "半山類型鳥形陶壺",
+   "maker": "Unidentified maker, China",
+   "date": "2650–2350 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2007.276"
+  },
+  {
+   "file": "guoshi/antiquity/met_Ritual_Object_Cong.jpg",
+   "title": "Ritual Object (Cong)",
+   "title_zh": "良渚文化玉琮",
+   "maker": "Unidentified maker, China",
+   "date": "ca. 2400 BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72376"
+  },
+  {
+   "file": "guoshi/antiquity/met_Ritual_Disk_Bi.jpg",
+   "title": "Ritual Disk (Bi)",
+   "title_zh": "良渚文化玉璧",
+   "maker": "Unidentified maker, China",
+   "date": "Neolithic period, Liangzhu culture (ca. 3200–2000 BCE)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42749"
+  },
+  {
+   "file": "guoshi/antiquity/met_Oracle_Bone.jpg",
+   "title": "Oracle Bone",
+   "title_zh": "甲骨",
+   "maker": "Unidentified maker, China",
+   "date": "Shang dynasty (ca. 1600–1046 BCE)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42045"
+  },
+  {
+   "file": "guoshi/antiquity/met_Upright_Bell_Nao.jpg",
+   "title": "Upright Bell (Nao)",
+   "title_zh": "商代銅鐃",
+   "maker": "Unidentified maker, China",
+   "date": "13th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61220"
+  },
+  {
+   "file": "guoshi/antiquity/met_Rectangular_Cauldron_Fangding.jpg",
+   "title": "Rectangular Cauldron (Fangding)",
+   "title_zh": "商代方鼎",
+   "maker": "Unidentified maker, China",
+   "date": "12th–11th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60594"
+  },
+  {
+   "file": "guoshi/antiquity/met_Ritual_Tripod_Cauldron_Ding.jpg",
+   "title": "Ritual Tripod Cauldron (Ding)",
+   "title_zh": "商代圓鼎",
+   "maker": "Unidentified maker, China",
+   "date": "12th–11th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61239"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Square_Wine_Container_Fangyou.jpg",
+   "title": "Square Wine Container (Fangyou)",
+   "title_zh": "商代方卣",
+   "maker": "Unidentified maker, China",
+   "date": "c. 1250–1046 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1963.103"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Wine_Vessel_Jia.jpg",
+   "title": "Wine Vessel (Jia)",
+   "title_zh": "商代方斝",
+   "maker": "Unidentified maker, China",
+   "date": "c. 1250–1046 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2005.54"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Food_Steamer_Xian.jpg",
+   "title": "Food Steamer (Xian)",
+   "title_zh": "商周之際銅甗",
+   "maker": "Unidentified maker, China",
+   "date": "c. 1000 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.96"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Axe_with_a_Horned_Head.jpg",
+   "title": "Axe with a Horned Head",
+   "title_zh": "商代獸首銅斧",
+   "maker": "Unidentified maker, China",
+   "date": "1766–1045 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1941.549"
+  },
+  {
+   "file": "guoshi/antiquity/met_Ritual_Altar_Set.jpg",
+   "title": "Ritual Altar Set",
+   "title_zh": "寶雞出土柉禁諸器",
+   "maker": "Unidentified maker, China",
+   "date": "late 11th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/76974"
+  },
+  {
+   "file": "guoshi/antiquity/met_Ceremonial_Halberd_Blade_or_Finial.jpg",
+   "title": "Ceremonial Halberd Blade or Finial",
+   "title_zh": "西周銅鉤戟",
+   "maker": "Unidentified maker, China",
+   "date": "Western Zhou dynasty (1046–771 BCE)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/815862"
+  },
+  {
+   "file": "guoshi/antiquity/cma_Bell_of_Lai_Lai_Zhong.jpg",
+   "title": "Bell of Lai (Lai Zhong)",
+   "title_zh": "西周逨鐘",
+   "maker": "Unidentified maker, China",
+   "date": "c. 800–700 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1989.3"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Bell_Bo_Zhong.jpg",
+   "title": "Bell (Bo Zhong)",
+   "title_zh": "東周銅鎛",
+   "maker": "Unidentified maker, China",
+   "date": "early 400s BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1962.44"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Food_Container_Gui.jpg",
+   "title": "Food Container (Gui)",
+   "title_zh": "春秋銅簋",
+   "maker": "Unidentified maker, China",
+   "date": "600–500 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1974.73"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Ritual_Tripod_Cauldron_with_Cover.jpg",
+   "title": "Ritual Tripod Cauldron with Cover",
+   "title_zh": "東周蓋鼎",
+   "maker": "Unidentified maker, China",
+   "date": "5th–4th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61040"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Mirror_with_Interlaced_Dragons.jpg",
+   "title": "Mirror with Interlaced Dragons",
+   "title_zh": "戰國透雕蟠龍鏡",
+   "maker": "Unidentified maker, China",
+   "date": "5th–4th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61403"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Cranes_and_Serpents.jpg",
+   "title": "Cranes and Serpents",
+   "title_zh": "楚地漆木鶴蛇",
+   "maker": "Unidentified maker, China",
+   "date": "475–221 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1938.9"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Chariot_Handle_Bar_Cap.jpg",
+   "title": "Chariot Handle Bar Cap",
+   "title_zh": "戰國嵌銀車飾",
+   "maker": "Unidentified maker, China",
+   "date": "475–221 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1985.128"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Duck_Headed_Belt_Hook.jpg",
+   "title": "Duck-Headed Belt Hook",
+   "title_zh": "東周鴨首帶鉤",
+   "maker": "Unidentified maker, China",
+   "date": "late 500s–early 400s BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1992.49"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Jade_Scepter_with_Interlocking_Pattern.jpg",
+   "title": "Jade Scepter with Interlocking Pattern",
+   "title_zh": "春秋勾連紋玉圭",
+   "maker": "Unidentified maker, China",
+   "date": "c. 600–400 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1953.359"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Halberd.jpg",
+   "title": "Halberd",
+   "title_zh": "春秋嵌銀銅戈",
+   "maker": "Unidentified maker, China",
+   "date": "6th–5th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49407"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Bronze_Sword.jpg",
+   "title": "Bronze Sword",
+   "title_zh": "戰國銅劍",
+   "maker": "Unidentified maker, China",
+   "date": "5th–4th century BCE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/25653"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_The_Prince_in_the_Hall_from_Duke_Wen_of_Jin_Recovering_His_S.jpg",
+   "title": "The Prince in the Hall, from Duke Wen of Jin Recovering His State",
+   "title_zh": "李唐《晉文公復國圖》堂上局部",
+   "maker": "Attributed to Li Tang",
+   "date": "mid-12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40051"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_The_Cart_on_the_Road_from_Duke_Wen_of_Jin_Recovering_His_Sta.jpg",
+   "title": "The Cart on the Road, from Duke Wen of Jin Recovering His State",
+   "title_zh": "李唐《晉文公復國圖》行車局部",
+   "maker": "Attributed to Li Tang",
+   "date": "mid-12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40051"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Through_the_Mountains_from_Duke_Wen_of_Jin_Recovering_His_St.jpg",
+   "title": "Through the Mountains, from Duke Wen of Jin Recovering His State",
+   "title_zh": "李唐《晉文公復國圖》山行局部",
+   "maker": "Attributed to Li Tang",
+   "date": "mid-12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40051"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_Qu_Yuan_from_the_Nine_Songs.jpg",
+   "title": "Qu Yuan, from the Nine Songs",
+   "title_zh": "張渥《九歌圖》屈原",
+   "maker": "Zhang Wo, Chu Huan",
+   "date": "1361",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1959.138"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_The_Great_One_from_the_Nine_Songs.jpg",
+   "title": "The Great One, from the Nine Songs",
+   "title_zh": "張渥《九歌圖》東皇太一",
+   "maker": "Zhang Wo, Chu Huan",
+   "date": "1361",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1959.138"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/cma_The_Lord_within_the_Clouds_from_the_Nine_Songs.jpg",
+   "title": "The Lord within the Clouds, from the Nine Songs",
+   "title_zh": "張渥《九歌圖》雲中君",
+   "maker": "Zhang Wo, Chu Huan",
+   "date": "1361",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1959.138"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Confucius_and_a_Disciple_from_the_Life_of_Confucius.jpg",
+   "title": "Confucius and a Disciple, from the Life of Confucius",
+   "title_zh": "《聖蹟圖》孔子與弟子",
+   "maker": "Unidentified maker, China",
+   "date": "Probably late Qing dynasty (1644–1911)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60773"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Editing_the_Classics_from_the_Life_of_Confucius.jpg",
+   "title": "Editing the Classics, from the Life of Confucius",
+   "title_zh": "《聖蹟圖》退修詩書",
+   "maker": "Unidentified maker, China",
+   "date": "Probably late Qing dynasty (1644–1911)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60773"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Three_Times_the_Bindings_Broke_from_the_Life_of_Confucius.jpg",
+   "title": "Three Times the Bindings Broke, from the Life of Confucius",
+   "title_zh": "《聖蹟圖》韋編三絕",
+   "maker": "Unidentified maker, China",
+   "date": "Probably late Qing dynasty (1644–1911)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60773"
+  },
+  {
+   "file": "guoshi/spring-autumn-warring-states/met_Learning_the_Zither_from_Master_Xiang_from_the_Life_of_Confu.jpg",
+   "title": "Learning the Zither from Master Xiang, from the Life of Confucius",
+   "title_zh": "《聖蹟圖》學琴師襄",
+   "maker": "Unidentified maker, China",
+   "date": "Probably late Qing dynasty (1644–1911)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60773"
+  },
+  {
+   "file": "guoshi/qin-han/met_Recovering_the_Tripod_from_the_Si_River.jpg",
+   "title": "Recovering the Tripod from the Si River",
+   "title_zh": "《泗水撈鼎》拓片",
+   "maker": "Unidentified maker, China",
+   "date": "Rubbing 19th century (?), after a mid-2nd-century relief",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40368"
+  },
+  {
+   "file": "guoshi/qin-han/cma_The_Killing_of_Three_Warriors_with_Two_Peaches.jpg",
+   "title": "The Killing of Three Warriors with Two Peaches",
+   "title_zh": "《二桃殺三士》畫像磚",
+   "maker": "Unidentified maker, China",
+   "date": "202 BCE–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1946.238"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Frieze_Fragment_with_Chariot_Procession.jpg",
+   "title": "Frieze Fragment with Chariot Procession",
+   "title_zh": "車馬出行畫像石",
+   "maker": "Unidentified maker, China",
+   "date": "100s CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1985.73"
+  },
+  {
+   "file": "guoshi/qin-han/met_Tomb_Panel_with_Figures_in_a_Pavilion.jpg",
+   "title": "Tomb Panel with Figures in a Pavilion",
+   "title_zh": "東漢樓閣人物畫像石",
+   "maker": "Unidentified maker, China",
+   "date": "early 2nd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44791"
+  },
+  {
+   "file": "guoshi/qin-han/cma_The_Hunt.jpg",
+   "title": "The Hunt",
+   "title_zh": "彩繪蚌殼狩獵圖",
+   "maker": "Unidentified maker, China",
+   "date": "300–100 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1957.141"
+  },
+  {
+   "file": "guoshi/qin-han/met_Horse_and_Cavalry_Rider.jpg",
+   "title": "Horse and Cavalry Rider",
+   "title_zh": "漢代彩繪騎兵俑",
+   "maker": "Unidentified maker, China",
+   "date": "Han dynasty (206 BCE–220 CE)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44410"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Standing_Horse.jpg",
+   "title": "Standing Horse",
+   "title_zh": "漢代銅馬",
+   "maker": "Unidentified maker, China",
+   "date": "206 BCE–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.57"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Pair_of_Wild_Horses.jpg",
+   "title": "Pair of Wild Horses",
+   "title_zh": "鄂爾多斯銅馬",
+   "maker": "Unidentified maker, China",
+   "date": "c. 100 BCE–100 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1962.155"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Ring_Handled_Sword.jpg",
+   "title": "Ring-Handled Sword",
+   "title_zh": "漢代環首劍",
+   "maker": "Unidentified maker, China",
+   "date": "206 BCE–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.232"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Incense_Burner_Boshan_Lu.jpg",
+   "title": "Incense Burner (Boshan Lu)",
+   "title_zh": "西漢銅薰爐",
+   "maker": "Unidentified maker, China",
+   "date": "200–100 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1986.46.a"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Cylindrical_Container_with_Cover_Lian.jpg",
+   "title": "Cylindrical Container with Cover (Lian)",
+   "title_zh": "漢代鎏金銅奩",
+   "maker": "Unidentified maker, China",
+   "date": "100 BCE–100 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1972.44.b"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Mat_Weight_in_the_Form_of_a_Bear.jpg",
+   "title": "Mat Weight in the Form of a Bear",
+   "title_zh": "西漢鎏金熊形席鎮",
+   "maker": "Unidentified maker, China",
+   "date": "202 BCE–9 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1994.203"
+  },
+  {
+   "file": "guoshi/qin-han/cma_Winged_Cup_Erbei.jpg",
+   "title": "Winged Cup (Erbei)",
+   "title_zh": "西漢漆耳杯",
+   "maker": "Unidentified maker, China",
+   "date": "c. 206–100 BCE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1991.7"
+  },
+  {
+   "file": "guoshi/qin-han/met_Liubo_Board_and_Pieces.jpg",
+   "title": "Liubo Board and Pieces",
+   "title_zh": "漢代六博局與棋子",
+   "maker": "Unidentified maker, China",
+   "date": "1st century BCE–1st century CE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/50484"
+  },
+  {
+   "file": "guoshi/qin-han/met_Textile_with_Animals_and_Woven_Inscription.jpg",
+   "title": "Textile with Animals and Woven Inscription",
+   "title_zh": "東漢織字動物紋錦",
+   "maker": "Unidentified maker, China",
+   "date": "1st–3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/65598"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Funerary_Urn_with_Figures_Pavilions_and_Birds.jpg",
+   "title": "Funerary Urn with Figures, Pavilions, and Birds",
+   "title_zh": "西晉青瓷堆塑罐",
+   "maker": "Unidentified maker, China",
+   "date": "265–316 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2017.22"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Chicken_Headed_Ewer.jpg",
+   "title": "Chicken-Headed Ewer",
+   "title_zh": "南朝青瓷雞首壺",
+   "maker": "Unidentified maker, China",
+   "date": "220–589 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1973.84"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Tripod_Container_with_Dragon_Head_Handle.jpg",
+   "title": "Tripod Container with Dragon-Head Handle",
+   "title_zh": "南北朝龍首柄銅鐎斗",
+   "maker": "Unidentified maker, China",
+   "date": "500s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1983.214"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Male_Palace_Attendant.jpg",
+   "title": "Male Palace Attendant",
+   "title_zh": "北魏男侍俑",
+   "maker": "Unidentified maker, China",
+   "date": "early 6th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/73803"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Camel_with_Packs.jpg",
+   "title": "Camel with Packs",
+   "title_zh": "北朝載貨駱駝俑",
+   "maker": "Unidentified maker, China",
+   "date": "mid-to-late 6th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44795"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Emperor_Xiaowen_and_His_Entourage.jpg",
+   "title": "Emperor Xiaowen and His Entourage",
+   "title_zh": "龍門《孝文帝禮佛圖》",
+   "maker": "Unidentified maker, China",
+   "date": "ca. 522–23",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42707"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Bodhisattva_with_Crossed_Ankles.jpg",
+   "title": "Bodhisattva with Crossed Ankles",
+   "title_zh": "雲岡交腳彌勒菩薩",
+   "maker": "Unidentified maker, China",
+   "date": "ca. 470–80",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42711"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Buddha_Dipankara.jpg",
+   "title": "Buddha Dipankara",
+   "title_zh": "北魏太和十九年燃燈佛",
+   "maker": "Unidentified maker, China",
+   "date": "dated 495",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42719"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Altarpiece_of_the_Buddha_Maitreya.jpg",
+   "title": "Altarpiece of the Buddha Maitreya",
+   "title_zh": "北魏鎏金彌勒佛壇",
+   "maker": "Unidentified maker, China",
+   "date": "undated，ca. 525–30",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/53474"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Stele_with_Sakyamuni_and_Bodhisattvas.jpg",
+   "title": "Stele with Sakyamuni and Bodhisattvas",
+   "title_zh": "東魏釋迦三尊像",
+   "maker": "Unidentified maker, China",
+   "date": "537",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1914.567"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Stele_Commissioned_by_Helian_Ziyue_and_a_Devotional_Society.jpg",
+   "title": "Stele Commissioned by Helian Ziyue and a Devotional Society",
+   "title_zh": "東魏赫連子悅造像碑",
+   "maker": "Unidentified maker, China",
+   "date": "dated 533–43",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40406"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_The_Visit_of_Manjushri_to_Vimalakirti.jpg",
+   "title": "The Visit of Manjushri to Vimalakirti",
+   "title_zh": "《文殊問疾》碑座",
+   "maker": "Unidentified maker, China",
+   "date": "inscription dated 533–43",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40407"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Panel_from_a_Coffin_Platform.jpg",
+   "title": "Panel from a Coffin Platform",
+   "title_zh": "北齊石棺床前檔",
+   "maker": "Unidentified maker, China",
+   "date": "550–77",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.260.b"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Poets_by_the_Stream_from_Gathering_at_the_Orchid_Pavilion.jpg",
+   "title": "Poets by the Stream, from Gathering at the Orchid Pavilion",
+   "title_zh": "錢穀《蘭亭修禊圖》曲水局部",
+   "maker": "Qian Gu",
+   "date": "1560",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/48901"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_The_Cave_Seat_from_Gathering_at_the_Orchid_Pavilion.jpg",
+   "title": "The Cave Seat, from Gathering at the Orchid Pavilion",
+   "title_zh": "錢穀《蘭亭修禊圖》石洞局部",
+   "maker": "Qian Gu",
+   "date": "1560",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/48901"
+  },
+  {
+   "file": "guoshi/six-dynasties/met_Wang_Xizhi_Watching_Geese.jpg",
+   "title": "Wang Xizhi Watching Geese",
+   "title_zh": "錢選《王羲之觀鵝圖》",
+   "maker": "Qian Xuan",
+   "date": "ca. 1295",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40081"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Lady_Xuanwen_Teaching_the_Rites_of_Zhou.jpg",
+   "title": "Lady Xuanwen Teaching the Rites of Zhou",
+   "title_zh": "陳洪綬《宣文君授經圖》",
+   "maker": "Chen Hongshou",
+   "date": "1638",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1961.89"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Xu_Jingyang_Moving_His_Family.jpg",
+   "title": "Xu Jingyang Moving His Family",
+   "title_zh": "崔子忠《許旌陽移居圖》局部",
+   "maker": "Cui Zizhong",
+   "date": "1644",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1961.90"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_Zhi_and_Xu_s_Pure_Conversation.jpg",
+   "title": "Zhi and Xu's Pure Conversation",
+   "title_zh": "藍瑛《支許清言圖》",
+   "maker": "Lan Ying",
+   "date": "1643",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1970.128"
+  },
+  {
+   "file": "guoshi/six-dynasties/cma_The_Farmstead_from_Tao_Yuanming_s_Return_Home.jpg",
+   "title": "The Farmstead, from Tao Yuanming's Return Home",
+   "title_zh": "元人《歸去來圖》田舍局部",
+   "maker": "Unidentified maker, China",
+   "date": "1300s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.152"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Night_Shining_White.jpg",
+   "title": "Night-Shining White",
+   "title_zh": "韓幹《照夜白圖》",
+   "maker": "Han Gan",
+   "date": "ca. 750",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39901"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Emperor_Xuanzong_s_Flight_to_Shu.jpg",
+   "title": "Emperor Xuanzong's Flight to Shu",
+   "title_zh": "《明皇幸蜀圖》",
+   "maker": "Unidentified maker, China",
+   "date": "mid-12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40055"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Classic_of_Spiritual_Flight.jpg",
+   "title": "Classic of Spiritual Flight",
+   "title_zh": "《靈飛經》冊葉",
+   "maker": "Attributed to Zhong Shaojing",
+   "date": "ca. 738",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36439"
+  },
+  {
+   "file": "guoshi/sui-tang/met_The_Greatly_Merciful_Bodhisattva_Guanyin.jpg",
+   "title": "The Greatly Merciful Bodhisattva Guanyin",
+   "title_zh": "雷延美刻《大慈大悲救苦觀世音菩薩》",
+   "maker": "Lei Yanmei",
+   "date": "dated 947",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/63182"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Pedestal_of_Fang_Xuanling.jpg",
+   "title": "Pedestal of Fang Xuanling",
+   "title_zh": "貞觀二十一年房玄齡款石座",
+   "maker": "Unidentified maker, China",
+   "date": "647",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.334.2"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Head_of_a_Bodhisattva.jpg",
+   "title": "Head of a Bodhisattva",
+   "title_zh": "唐代菩薩頭像",
+   "maker": "Unidentified maker, China",
+   "date": "ca. early 8th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39640"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Civil_Official.jpg",
+   "title": "Civil Official",
+   "title_zh": "唐三彩文官俑",
+   "maker": "Unidentified maker, China",
+   "date": "ca. late 7th–first half of 8th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49198"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Horse_and_Rider.jpg",
+   "title": "Horse and Rider",
+   "title_zh": "唐三彩騎馬俑",
+   "maker": "Unidentified maker, China",
+   "date": "early 8th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44805"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Camel.jpg",
+   "title": "Camel",
+   "title_zh": "唐代褐釉駱駝",
+   "maker": "Unidentified maker, China",
+   "date": "700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1967.147"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Polo_Player.jpg",
+   "title": "Polo Player",
+   "title_zh": "唐代打馬球俑",
+   "maker": "Unidentified maker, China",
+   "date": "late 600s-early 700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.181"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Groom.jpg",
+   "title": "Groom",
+   "title_zh": "隋唐胡人馬伕俑",
+   "maker": "Unidentified maker, China",
+   "date": "late 500s–early 600s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1970.58"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Court_Lady_with_High_Chignon.jpg",
+   "title": "Court Lady with High Chignon",
+   "title_zh": "唐代高髻仕女俑",
+   "maker": "Unidentified maker, China",
+   "date": "c. 700–750",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1983.25"
+  },
+  {
+   "file": "guoshi/sui-tang/met_Seated_Court_Lady.jpg",
+   "title": "Seated Court Lady",
+   "title_zh": "唐三彩坐姿仕女俑",
+   "maker": "Unidentified maker, China",
+   "date": "8th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/75765"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Harpist.jpg",
+   "title": "Harpist",
+   "title_zh": "唐代彈箜篌俑",
+   "maker": "Unidentified maker, China",
+   "date": "mid-700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1931.450"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Tomb_Guardian_with_Animal_Head.jpg",
+   "title": "Tomb Guardian with Animal Head",
+   "title_zh": "唐三彩鎮墓獸",
+   "maker": "Unidentified maker, China",
+   "date": "early 700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2000.118.1"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Bird_Headed_Ewer.jpg",
+   "title": "Bird-Headed Ewer",
+   "title_zh": "唐代鳳首壺",
+   "maker": "Unidentified maker, China",
+   "date": "600s–700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1989.2"
+  },
+  {
+   "file": "guoshi/sui-tang/cma_Silver_Stem_Cup.jpg",
+   "title": "Silver Stem Cup",
+   "title_zh": "唐代銀高足杯",
+   "maker": "Unidentified maker, China",
+   "date": "early 700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1951.396"
+  },
+  {
+   "file": "guoshi/song/met_Portrait_of_Bi_Shichang.jpg",
+   "title": "Portrait of Bi Shichang",
+   "title_zh": "《睢陽五老圖・畢世長像》",
+   "maker": "Unidentified maker, China",
+   "date": "before 1056",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72606"
+  },
+  {
+   "file": "guoshi/song/met_Biographies_of_Lian_Po_and_Lin_Xiangru.jpg",
+   "title": "Biographies of Lian Po and Lin Xiangru",
+   "title_zh": "黃庭堅草書《廉頗藺相如列傳》",
+   "maker": "Huang Tingjian",
+   "date": "ca. 1095",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39918"
+  },
+  {
+   "file": "guoshi/song/met_Poem_Written_in_a_Boat_on_the_Wu_River.jpg",
+   "title": "Poem Written in a Boat on the Wu River",
+   "title_zh": "米芾《吳江舟中詩》",
+   "maker": "Mi Fu",
+   "date": "ca. 1095",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39919"
+  },
+  {
+   "file": "guoshi/song/met_Excerpt_from_Song_of_Leyou_Park.jpg",
+   "title": "Excerpt from Song of Leyou Park",
+   "title_zh": "張即之書杜甫《樂遊園歌》",
+   "maker": "Zhang Jizhi",
+   "date": "13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39534"
+  },
+  {
+   "file": "guoshi/song/met_Page_from_Zhen_Dexiu_s_Reading_Notes.jpg",
+   "title": "Page from Zhen Dexiu's Reading Notes",
+   "title_zh": "宋版《西山先生真文忠公讀書記》書葉",
+   "maker": "Unidentified maker, China",
+   "date": "Song dynasty (960–1279)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60776"
+  },
+  {
+   "file": "guoshi/song/met_Sutra_from_the_Jinsushan_Tripitaka.jpg",
+   "title": "Sutra from the Jinsushan Tripitaka",
+   "title_zh": "《金粟山大藏經・雜阿含經卷二十五》",
+   "maker": "Unidentified maker, China",
+   "date": "datable to 1060s–1080s",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39914"
+  },
+  {
+   "file": "guoshi/song/met_The_Classic_of_Filial_Piety.jpg",
+   "title": "The Classic of Filial Piety",
+   "title_zh": "李公麟《孝經圖》",
+   "maker": "Li Gonglin",
+   "date": "ca. 1085",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39895"
+  },
+  {
+   "file": "guoshi/song/met_Old_Trees_Level_Distance.jpg",
+   "title": "Old Trees, Level Distance",
+   "title_zh": "郭熙《樹色平遠圖》",
+   "maker": "Guo Xi",
+   "date": "ca. 1080",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39668"
+  },
+  {
+   "file": "guoshi/song/met_Summer_Mountains.jpg",
+   "title": "Summer Mountains",
+   "title_zh": "屈鼎《夏山圖》",
+   "maker": "Attributed to Qu Ding",
+   "date": "ca. 1050",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39915"
+  },
+  {
+   "file": "guoshi/song/cma_Cloudy_Mountains.jpg",
+   "title": "Cloudy Mountains",
+   "title_zh": "米友仁《雲山圖》",
+   "maker": "Mi Youren",
+   "date": "1130",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1933.220"
+  },
+  {
+   "file": "guoshi/song/met_Finches_and_Bamboo.jpg",
+   "title": "Finches and Bamboo",
+   "title_zh": "宋徽宗《竹禽圖》",
+   "maker": "Emperor Huizong",
+   "date": "early 12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39936"
+  },
+  {
+   "file": "guoshi/song/cma_Portrait_of_Priest_Dazhi_Master_of_the_Law.jpg",
+   "title": "Portrait of Priest Dazhi, Master of the Law",
+   "title_zh": "《大智律師像》",
+   "maker": "Unidentified maker, China",
+   "date": "1100s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1974.29"
+  },
+  {
+   "file": "guoshi/song/cma_Mountain_Terrace_and_Pavilion.jpg",
+   "title": "Mountain Terrace and Pavilion",
+   "title_zh": "宋人山臺樓閣團扇",
+   "maker": "Unidentified maker, China",
+   "date": "960–1279",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.701"
+  },
+  {
+   "file": "guoshi/song/cma_Offering_Wine_in_the_Hall_from_the_Seventh_Month.jpg",
+   "title": "Offering Wine in the Hall, from the Seventh Month",
+   "title_zh": "《豳風七月圖》堂上局部",
+   "maker": "Unidentified maker, China",
+   "date": "1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1980.187"
+  },
+  {
+   "file": "guoshi/song/cma_Mending_the_House_from_the_Seventh_Month.jpg",
+   "title": "Mending the House, from the Seventh Month",
+   "title_zh": "《豳風七月圖》葺屋局部",
+   "maker": "Unidentified maker, China",
+   "date": "1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1980.187"
+  },
+  {
+   "file": "guoshi/song/met_The_Harvest_Feast_from_the_Odes_of_Bin.jpg",
+   "title": "The Harvest Feast, from the Odes of Bin",
+   "title_zh": "馬和之《豳風圖・七月》",
+   "maker": "Ma Hezhi",
+   "date": "mid-12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40054"
+  },
+  {
+   "file": "guoshi/song/met_The_Ruler_s_Hall_from_the_Seventh_Month.jpg",
+   "title": "The Ruler's Hall, from the Seventh Month",
+   "title_zh": "《豳風七月圖》公堂局部",
+   "maker": "Unidentified maker, China",
+   "date": "13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40287"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Grooms_and_Horses.jpg",
+   "title": "Grooms and Horses",
+   "title_zh": "趙孟頫等《趙氏三世人馬圖》",
+   "maker": "Zhao Mengfu, Zhao Yong and Zhao Lin",
+   "date": "dated 1296 and 1359",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40507"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Two_Grooms_from_Three_Horses_and_Four_Grooms.jpg",
+   "title": "Two Grooms, from Three Horses and Four Grooms",
+   "title_zh": "任仁發《三馬四圉圖》雙圉局部",
+   "maker": "Ren Renfa",
+   "date": "c. 1320s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1960.181"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_The_Brown_Horse_from_Three_Horses_and_Four_Grooms.jpg",
+   "title": "The Brown Horse, from Three Horses and Four Grooms",
+   "title_zh": "任仁發《三馬四圉圖》棗騮局部",
+   "maker": "Ren Renfa",
+   "date": "c. 1320s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1960.181"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_River_Village_Fisherman_s_Joy.jpg",
+   "title": "River Village: Fisherman's Joy",
+   "title_zh": "趙孟頫《江村漁樂圖》",
+   "maker": "Zhao Mengfu",
+   "date": "c. 1302–3",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1978.66"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Writing_Books_under_the_Pine_Trees.jpg",
+   "title": "Writing Books under the Pine Trees",
+   "title_zh": "王蒙《松下著書圖》",
+   "maker": "Wang Meng",
+   "date": "c. 1308–85",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1997.94"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Woods_and_Valleys_of_Mount_Yu.jpg",
+   "title": "Woods and Valleys of Mount Yu",
+   "title_zh": "倪瓚《虞山林壑圖》",
+   "maker": "Ni Zan",
+   "date": "dated 1372",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/45636"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_The_Pavilion_of_Prince_Teng.jpg",
+   "title": "The Pavilion of Prince Teng",
+   "title_zh": "唐棣《滕王閣圖》",
+   "maker": "Tang Di",
+   "date": "dated 1352",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40134"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_The_Yellow_Pavilion.jpg",
+   "title": "The Yellow Pavilion",
+   "title_zh": "夏永《黃樓圖》",
+   "maker": "Xia Yong",
+   "date": "ca.  1350",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41476"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Peaks_and_Pines_from_Ten_Thousand_Li_of_the_Yangzi.jpg",
+   "title": "Peaks and Pines, from Ten Thousand Li of the Yangzi",
+   "title_zh": "明人《長江萬里圖》山松局部",
+   "maker": "Unidentified maker, China",
+   "date": "late 15th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36011"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Distant_View_of_Tiger_Hill_from_the_Canal_Mooring.jpg",
+   "title": "Distant View of Tiger Hill from the Canal Mooring",
+   "title_zh": "沈周《虎丘十二景圖冊》運河泊舟",
+   "maker": "Shen Zhou",
+   "date": "after 1490",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.371.1"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Garden_of_the_Inept_Administrator.jpg",
+   "title": "Garden of the Inept Administrator",
+   "title_zh": "文徵明《拙政園圖冊》",
+   "maker": "Wen Zhengming",
+   "date": "1551",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39654"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Saying_Farewell_at_Xunyang.jpg",
+   "title": "Saying Farewell at Xunyang",
+   "title_zh": "文伯仁《潯陽送客圖》",
+   "maker": "Wen Boren",
+   "date": "1500s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1954.581"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Elegant_Gathering_in_the_Apricot_Garden.jpg",
+   "title": "Elegant Gathering in the Apricot Garden",
+   "title_zh": "謝環《杏園雅集圖》",
+   "maker": "After Xie Huan",
+   "date": "ca. 1437",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41478"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Remonstrating_with_the_Emperor.jpg",
+   "title": "Remonstrating with the Emperor",
+   "title_zh": "劉俊《納諫圖》",
+   "maker": "Liu Jun",
+   "date": "late 15th–early 16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39552"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Presentation_Dish_for_an_Imperial_Lecture.jpg",
+   "title": "Presentation Dish for an Imperial Lecture",
+   "title_zh": "天啟元年經筵銀盤",
+   "maker": "Unidentified maker, China",
+   "date": "1621",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/815076"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Three_Heads_from_Twenty_Five_Famous_Scholars.jpg",
+   "title": "Three Heads from Twenty-Five Famous Scholars",
+   "title_zh": "明人《二十五先賢像》局部",
+   "maker": "Unidentified maker, China",
+   "date": "16th or 17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51810"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Paragons_of_Loyalty_and_Filial_Piety.jpg",
+   "title": "Paragons of Loyalty and Filial Piety",
+   "title_zh": "明人《忠孝圖》局部",
+   "maker": "Wang Shanggong",
+   "date": "1593",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/48947"
+  },
+  {
+   "file": "guoshi/yuan-ming/met_Kui_Xing_Star_God_of_Examinations.jpg",
+   "title": "Kui Xing, Star God of Examinations",
+   "title_zh": "魁星像",
+   "maker": "Unidentified maker, China",
+   "date": "16th–17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40096"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Writing_a_Sutra_in_Exchange_for_Tea.jpg",
+   "title": "Writing a Sutra in Exchange for Tea",
+   "title_zh": "仇英《趙孟頫寫經換茶圖》",
+   "maker": "Qiu Ying",
+   "date": "1542–43",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1963.102"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Mount_Qingbian.jpg",
+   "title": "Mount Qingbian",
+   "title_zh": "董其昌《青弁圖》",
+   "maker": "Dong Qichang",
+   "date": "1617",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1980.10"
+  },
+  {
+   "file": "guoshi/yuan-ming/cma_Leaping_Carp.jpg",
+   "title": "Leaping Carp",
+   "title_zh": "劉節《躍鯉圖》",
+   "maker": "Liu Jie",
+   "date": "1368–1644",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.55"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Qianlong_Emperor.jpg",
+   "title": "The Qianlong Emperor",
+   "title_zh": "郎世寧等《心寫治平圖》乾隆帝",
+   "maker": "Giuseppe Castiglione, and others",
+   "date": "1736–70s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1969.31"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Qianlong_Empress.jpg",
+   "title": "The Qianlong Empress",
+   "title_zh": "郎世寧等《心寫治平圖》皇后",
+   "maker": "Giuseppe Castiglione, and others",
+   "date": "1736–70s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1969.31"
+  },
+  {
+   "file": "guoshi/qing/met_Mount_Tai_from_the_Kangxi_Emperor_s_Southern_Inspection_Tour.jpg",
+   "title": "Mount Tai, from the Kangxi Emperor's Southern Inspection Tour",
+   "title_zh": "王翬等《康熙南巡圖》第三卷・泰山",
+   "maker": "Wang Hui",
+   "date": "datable to 1698",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49156"
+  },
+  {
+   "file": "guoshi/qing/met_Horsemen_in_a_Village_from_the_Kangxi_Emperor_s_Southern_Ins.jpg",
+   "title": "Horsemen in a Village, from the Kangxi Emperor's Southern Inspection Tour",
+   "title_zh": "王翬等《康熙南巡圖》第三卷・村莊",
+   "maker": "Wang Hui",
+   "date": "datable to 1698",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49156"
+  },
+  {
+   "file": "guoshi/qing/met_The_Emperor_at_the_Riverbank_from_the_Qianlong_Emperor_s_Sou.jpg",
+   "title": "The Emperor at the Riverbank, from the Qianlong Emperor's Southern Inspection Tour",
+   "title_zh": "徐揚《乾隆南巡圖》第四卷・閱視河工",
+   "maker": "Xu Yang",
+   "date": "dated 1770",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49251"
+  },
+  {
+   "file": "guoshi/qing/met_The_Dike_Works_from_the_Qianlong_Emperor_s_Southern_Inspecti.jpg",
+   "title": "The Dike Works, from the Qianlong Emperor's Southern Inspection Tour",
+   "title_zh": "徐揚《乾隆南巡圖》第四卷・堤岸",
+   "maker": "Xu Yang",
+   "date": "dated 1770",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49251"
+  },
+  {
+   "file": "guoshi/qing/met_Suzhou_Street_and_Gate_from_the_Qianlong_Emperor_s_Southern.jpg",
+   "title": "Suzhou Street and Gate, from the Qianlong Emperor's Southern Inspection Tour",
+   "title_zh": "徐揚《乾隆南巡圖》第六卷・姑蘇城門",
+   "maker": "Xu Yang",
+   "date": "dated 1770",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41493"
+  },
+  {
+   "file": "guoshi/qing/met_Yellow_River_and_Canal_from_a_Map_of_the_Grand_Canal.jpg",
+   "title": "Yellow River and Canal, from a Map of the Grand Canal",
+   "title_zh": "《運河圖》黃河與運河",
+   "maker": "Unidentified maker, China",
+   "date": "late 18th or early 19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72326"
+  },
+  {
+   "file": "guoshi/qing/met_The_River_Mouths_from_a_Map_of_the_Grand_Canal.jpg",
+   "title": "The River Mouths, from a Map of the Grand Canal",
+   "title_zh": "《運河圖》海口",
+   "maker": "Unidentified maker, China",
+   "date": "late 18th or early 19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72326"
+  },
+  {
+   "file": "guoshi/qing/met_Ten_Thousand_Miles_along_the_Yellow_River.jpg",
+   "title": "Ten Thousand Miles along the Yellow River",
+   "title_zh": "《黃河萬里圖》",
+   "maker": "Unidentified maker, China",
+   "date": "datable to 1690–1722",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/73299"
+  },
+  {
+   "file": "guoshi/qing/met_The_Bannermen_Line_Up_from_a_Horsemanship_Competition.jpg",
+   "title": "The Bannermen Line Up, from a Horsemanship Competition",
+   "title_zh": "《順治朝馬技圖》旗隊",
+   "maker": "Nardunbu",
+   "date": "1662",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/65013"
+  },
+  {
+   "file": "guoshi/qing/met_Three_Trick_Riders_from_a_Horsemanship_Competition.jpg",
+   "title": "Three Trick Riders, from a Horsemanship Competition",
+   "title_zh": "《順治朝馬技圖》三騎",
+   "maker": "Nardunbu",
+   "date": "1662",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/65013"
+  },
+  {
+   "file": "guoshi/qing/met_Ceremonial_Armor.jpg",
+   "title": "Ceremonial Armor",
+   "title_zh": "清代禮儀甲冑",
+   "maker": "Unidentified maker, China",
+   "date": "18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/35831"
+  },
+  {
+   "file": "guoshi/qing/met_Imperial_Decree_on_Gold_Plates.jpg",
+   "title": "Imperial Decree on Gold Plates",
+   "title_zh": "嘉慶十一年金冊",
+   "maker": "Unidentified maker, China",
+   "date": "dated 1806",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61012"
+  },
+  {
+   "file": "guoshi/qing/met_Rank_Badge_with_a_Crane.jpg",
+   "title": "Rank Badge with a Crane",
+   "title_zh": "康熙朝緙絲仙鶴補子",
+   "maker": "Unidentified maker, China",
+   "date": "Qing dynasty (1644–1911), Kangxi period (1662–1722)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60511"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Khan_of_Badakhshan_Presents_Tribute.jpg",
+   "title": "The Khan of Badakhshan Presents Tribute",
+   "title_zh": "《平定西域戰圖・拔達山汗納款》",
+   "maker": "Jean Damascène Sallusti and others",
+   "date": "c. 1765–74; poem dated 1759",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1998.103.13"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Victory_Banquet.jpg",
+   "title": "The Victory Banquet",
+   "title_zh": "《平定西域戰圖・凱宴成功諸將士》",
+   "maker": "Unidentified maker, China",
+   "date": "c. 1765–74; poem dated 1760",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1998.103.16"
+  },
+  {
+   "file": "guoshi/qing/met_Forts_Zeelandia_and_Provintia_and_the_City_of_Tainan.jpg",
+   "title": "Forts Zeelandia and Provintia and the City of Tainan",
+   "title_zh": "《熱蘭遮城、普羅民遮城與臺南府城圖》",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/35968"
+  },
+  {
+   "file": "guoshi/qing/cma_View_of_Changmen_Gate_in_Suzhou.jpg",
+   "title": "View of Changmen Gate in Suzhou",
+   "title_zh": "《姑蘇閶門圖》",
+   "maker": "Unidentified maker, China",
+   "date": "1700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.100"
+  },
+  {
+   "file": "guoshi/qing/cma_Xu_Gate_and_the_City_Moat.jpg",
+   "title": "Xu Gate and the City Moat",
+   "title_zh": "《胥門城河圖》",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.85"
+  },
+  {
+   "file": "guoshi/qing/cma_Wife_Wealth_Sons_and_a_Salary.jpg",
+   "title": "Wife, Wealth, Sons, and a Salary",
+   "title_zh": "《妻財子祿》年畫",
+   "maker": "Unidentified maker, China",
+   "date": "1662–1722",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.94"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Ninth_Day_Literary_Gathering.jpg",
+   "title": "The Ninth Day Literary Gathering",
+   "title_zh": "方士庶、葉芳林《九日行庵文讌圖》",
+   "maker": "Fang Shishu, and Ye Fanglin",
+   "date": "1743",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1979.72"
+  },
+  {
+   "file": "guoshi/qing/cma_Portrait_of_An_Qi.jpg",
+   "title": "Portrait of An Qi",
+   "title_zh": "王翬等《安岐像》",
+   "maker": "Wang Hui, Tu Luo, Yang Jin",
+   "date": "1715",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1971.17"
+  },
+  {
+   "file": "guoshi/qing/cma_The_Crossing_of_the_Yangzi_River.jpg",
+   "title": "The Crossing of the Yangzi River",
+   "title_zh": "上睿《渡江圖》",
+   "maker": "Shang Rui",
+   "date": "c. 1700–1720",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1968.365"
+  },
+  {
+   "file": "guoshi/qing/met_Landscapes_of_Taiping_Prefecture.jpg",
+   "title": "Landscapes of Taiping Prefecture",
+   "title_zh": "蕭雲從《太平山水圖》",
+   "maker": "Xiao Yuncong",
+   "date": "1648",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60764"
+  },
+  {
+   "file": "guoshi/qing/met_Ink_Tablet_Named_Gathering_Flowers_Academy.jpg",
+   "title": "Ink Tablet Named Gathering Flowers Academy",
+   "title_zh": "「彙芳書院」墨",
+   "maker": "Workshop of Jian Guzhai",
+   "date": "late 19th–early 20th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41842"
+  },
+  {
+   "file": "guoshi/qing/met_Portrait_of_Huang_Jianyuan.jpg",
+   "title": "Portrait of Huang Jianyuan",
+   "title_zh": "清末黃氏像",
+   "maker": "Landscape by Ding Shangyong",
+   "date": "late 19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/894760"
+  }
+ ],
+ "sources": {
+  "book": "https://zh.wikipedia.org/zh-tw/國史大綱",
+  "review": "https://www.aisixiang.com/data/104908.html",
+  "temple": "https://news.gmw.cn/2019-08/11/content_33068927.htm",
+  "train": "http://www.yn.chinanews.com.cn/news/2023/0209/71291.html",
+  "chapters": "https://read.99csw.com/book/8111/",
+  "warmth": "https://www.chinulture.com/ebook/read/341680/514616?lang=zh",
+  "feudal": "https://www.aisixiang.com/data/118417.html",
+  "stages": "https://www.rujiazg.com/article/12136",
+  "ming": "https://dr.ntu.edu.sg/server/api/core/bitstreams/f2a1c75e-1a36-4ae5-8e4c-ab4be05a10eb/content",
+  "critics": "https://www.rujiazg.com/article/26191",
+  "guo": "https://m.thepaper.cn/newsDetail_forward_1359858",
+  "marx": "https://xsyk021.com/fileXSYK/journal/article/xsyk/2025/11/PDF/xsyk-57-11-177.pdf",
+  "feng_zhou": "https://www.aisixiang.com/data/58322.html",
+  "tackett": "https://muse.jhu.edu/book/61396",
+  "elman": "https://mittalsouthasiainstitute.harvard.edu/wp-content/uploads/2018/11/Elman-2014-Late-Traditional-Chinese-Civilization-in-Motion2c-1.pdf",
+  "mobility": "https://cbdb.hsites.harvard.edu/resource/canadianreviewofsociology-2023-zhang",
+  "lse": "https://blogs.lse.ac.uk/economichistory/2022/02/15/faking-meritocracy-in-china-1700-1900",
+  "south": "https://history.berkeley.edu/sites/default/files/tackett_dissertation.pdf",
+  "south2": "https://dokumen.pub/china-during-the-tang-song-interregnum-878978-new-approaches-to-the-southern-kingdoms-1032053623-9781032053622.html",
+  "pifu": "https://www.chinawriter.com.cn/n1/2023/0103/c442005-32598547.html",
+  "stones": "https://en.wikipedia.org/wiki/Xiping_Stone_Classics",
+  "analects": "https://www.gutenberg.org/ebooks/23839",
+  "huang": "https://www.gutenberg.org/ebooks/23855",
+  "gu": "https://www.gutenberg.org/ebooks/25262",
+  "shiji": "https://www.gutenberg.org/ebooks/24226"
+ }
+}

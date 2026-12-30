@@ -25,11 +25,13 @@ Everything in [`assets/china_kit/`](assets/china_kit/) was drawn for this librar
 
 ## About the word feudal
 
-You asked for 'feudal society', and this is how many Chinese textbooks name the long period from the Qin to the Qing. The name is contested, so the guide says 'pre-modern' in most places. Both views, briefly:
+You asked for 'feudal society', and this is how many Chinese textbooks name the long period from the Qin to the Qing. The name is contested, so the guide says 'pre-modern' in most places. Three views, briefly:
 
 **For the word.** In Marxist history, 'feudal' means a society in which landlords live from the work of tenant farmers. The usage spread in the debates of the 1920s and 1930s, with Guo Moruo among its best-known voices. [Zhou Jianming](https://www.aisixiang.com/data/58322.html) defends it: the term grew out of the revolution's own analysis, and should not be judged by its dictionary meaning alone.
 
 **Against it.** In old Chinese texts [*fengjian*](https://en.wikipedia.org/wiki/Fengjian) (封建) is something else: the Zhou kings gave land and titles to lords. The Qin ended it with appointed officials in commanderies and counties (郡縣), and later scholars argued for centuries about [which was better](https://ics.um.edu.my/img/files/IJCSV2N2/mcmullen.pdf). [Feng Tianyu](https://www.aisixiang.com/data/15191.html) therefore calls the modern use a mistake, and proposes other names.
+
+**A third voice: Qian Mu.** His *Outline of National History* (1940) keeps the word for the Zhou and refuses it for everything after Qin, on three grounds. Government came from one centre, learning belonged to commoners, and tenants had contracts, not lords. See [the set built on his book](GUOSHI_KIT.md#is-it-feudal), which also gives the replies.
 
 If you write a caption, 'late imperial China', 'Song dynasty' or a century is always safer than one word for two thousand years.
 
