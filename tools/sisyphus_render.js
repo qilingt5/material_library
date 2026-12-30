@@ -1,7 +1,7 @@
 // WebP exports of a kit folder that has a kit.json. usage: [KIT=detective_kit] node tools/sisyphus_render.js [name-filter]   (default kit: sisyphus_kit; stills run four at a time, loops need Python with Pillow: set PYTHON if it is not python3)
 const {chromium}=require('playwright'); const fs=require('fs'), path=require('path'), os=require('os'), {spawn}=require('child_process');
 const K=path.join(__dirname,'..','assets',process.env.KIT||'sisyphus_kit'), filt=process.argv[2]||'', FPS=12.5;
-const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],chapters:[1,0.88],plates:[1,0.88],moments:[0.9,0.86],friezes:[0.6,0.86],cards:[0.9,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
+const SIZE={elements:[0.9,0.9],story:[1,0.88],casebook:[1,0.88],chapters:[1,0.88],plates:[1,0.88],moments:[0.9,0.86],friezes:[0.6,0.86],hours:[1,0.88],dwellings:[1,0.88],eras:[0.9,0.88],people:[0.9,0.9],cards:[0.9,0.88],cipher:[1,0.9],scenes:[1,0.86],posters:[0.8,0.86],patterns:[1,0.88]};
 // Every frame is a key frame: with difference frames libwebp skips small changes, and slow fades in the sky turn into blocks.
 const ENCODE=`
 import sys,glob

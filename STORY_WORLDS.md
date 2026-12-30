@@ -25,6 +25,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 7 | 0 | 68 |
 | Trading floor (`trading-floor`) | 55 | 0 | 29 | 230 | 0 | 314 |
 | Street scene (`street-scene`) | 13 | 0 | 97 | 75 | 0 | 185 |
+| Old China (`old-china`) | 5 | 2 | 53 | 87 | 0 | 147 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
 | Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
@@ -370,6 +371,50 @@ Hip-hop culture (graffiti and murals, DJ gear, event flyers, fashion) and the de
 | [`met_Bow_Street_Office.jpg`](assets/detective/london-streets/met_Bow_Street_Office.jpg) | Bow Street Office, Thomas Rowlandson, March 1, 1808 | 9 |  |
 | [`si_chndm_Model_of_a_Hansom_Carriage.jpg`](assets/detective/london-streets/si_chndm_Model_of_a_Hansom_Carriage.jpg) | Model of a Hansom Carriage, Unidentified maker, 1860-90 | 9 |  |
 | [`si_98738600_1643398748652_0_j_dilla_s_mp`](assets/hiphop/sound-and-gear/si_98738600_1643398748652_0_j_dilla_s_mpc_3000_sampler.jpg) | J Dilla's MPC 3000 sampler | 9 |  |
+
+## Old China
+
+The pre-modern China set: rice fields, looms, markets, courtyards, teahouses, studies, festivals and rivers, from the Han to the late Qing.
+
+
+**character** (top 5 of 5)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`cma_Portrait_of_an_Official.jpg`](assets/china/people/cma_Portrait_of_an_Official.jpg) | Portrait of an Official, Unidentified maker, China, 1600s–1700s | 10 |  |
+| [`cma_Madam_Han_Neefang.jpg`](assets/china/people/cma_Madam_Han_Neefang.jpg) | Madam Han Neefang, Unidentified maker, China, 1368–1644 | 10 |  |
+| [`cma_Ancestor_Group_Portrait.jpg`](assets/china/people/cma_Ancestor_Group_Portrait.jpg) | Ancestor Group Portrait, Unidentified maker, China, 1796–1820 | 10 |  |
+| [`met_Two_Women_Standing_Beside_a_Table_Ho`](assets/china/people/met_Two_Women_Standing_Beside_a_Table_Hong_Kong.jpg) | Two Women Standing Beside a Table, Hong Kong, Pun-Lun, 1860s–70s | 10 |  |
+| [`met_Boy_with_water_buffalo.jpg`](assets/china/farming/met_Boy_with_water_buffalo.jpg) | Boy with water buffalo, Unidentified maker, China, 18th century | 9 |  |
+
+**creature** (top 2 of 2)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`cma_Dog_lying_down.jpg`](assets/china/dwellings/cma_Dog_lying_down.jpg) | Dog lying down, Unidentified maker, China, 25–220 CE | 9 |  |
+| [`met_Figure_of_a_Dog.jpg`](assets/china/dwellings/met_Figure_of_a_Dog.jpg) | Figure of a Dog, Unidentified maker, China, Eastern Han dynasty (25–220) | 9 |  |
+
+**backdrop** (top 6 of 53)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_Dragon_boat_festival_performance.jpg`](assets/china/festivals-and-children/met_Dragon_boat_festival_performance.jpg) | Dragon-boat festival performance, Unidentified maker, China, late 18th to early 19th century | 10 |  |
+| [`met_Drinking_in_the_Bamboo_Garden_on_the`](assets/china/festivals-and-children/met_Drinking_in_the_Bamboo_Garden_on_the_Lantern_Festival.jpg) | Drinking in the Bamboo Garden on the Lantern Festival, Luo Ping, 1773 | 10 |  |
+| [`cma_Listening_to_the_Qin.jpg`](assets/china/study/cma_Listening_to_the_Qin.jpg) | Listening to the Qin, Liu Songnian, 1150–after 1225 | 10 |  |
+| [`cma_The_Knickknack_Peddler.jpg`](assets/china/market/cma_The_Knickknack_Peddler.jpg) | The Knickknack Peddler, Li Song, 1212 | 10 |  |
+| [`cma_A_Scholar_at_a_Table.jpg`](assets/china/study/cma_A_Scholar_at_a_Table.jpg) | A Scholar at a Table, Hua Yan, 1745 | 10 |  |
+| [`cma_Boy_Tending_a_Water_Buffalo.jpg`](assets/china/farming/cma_Boy_Tending_a_Water_Buffalo.jpg) | Boy Tending a Water Buffalo, Hua Yan, 1745 | 10 |  |
+
+**prop** (top 6 of 87)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`met_Stove_with_a_stepped_chimney.jpg`](assets/china/household/met_Stove_with_a_stepped_chimney.jpg) | Stove with a stepped chimney, Unidentified maker, China, 1st–early 3rd century | 10 |  |
+| [`met_House_with_Courtyard.jpg`](assets/china/dwellings/met_House_with_Courtyard.jpg) | House with Courtyard, Unidentified maker, China, 1st–early 3rd century | 10 |  |
+| [`met_Central_Watchtower.jpg`](assets/china/dwellings/met_Central_Watchtower.jpg) | Central Watchtower, Unidentified maker, China, 1st–early 3rd century | 10 |  |
+| [`met_Multistoried_Watchtower_with_Front_C`](assets/china/dwellings/met_Multistoried_Watchtower_with_Front_Court.jpg) | Multistoried Watchtower with Front Court, Unidentified maker, China, ca. 1st–early 3rd century | 10 |  |
+| [`met_Pigsty.jpg`](assets/china/dwellings/met_Pigsty.jpg) | Pigsty, Unidentified maker, China, 1st–early 3rd century | 10 |  |
+| [`met_Pillow_with_boy_on_hobbyhorse.jpg`](assets/china/household/met_Pillow_with_boy_on_hobbyhorse.jpg) | Pillow with boy on hobbyhorse, Zhang family workshop, 12th–13th century | 10 |  |
 
 ## Winter festival
 

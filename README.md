@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**3018 images, 1125 MB.**
+**3165 images, 1181 MB.**
 
 ## Contents
 
@@ -26,6 +26,17 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | art | romanticism | 32 |
 | art | symbolism | 29 |
 | art | ukiyo-e | 61 |
+| china | dress | 9 |
+| china | dwellings | 16 |
+| china | farming | 13 |
+| china | festivals-and-children | 17 |
+| china | household | 24 |
+| china | market | 11 |
+| china | people | 8 |
+| china | rivers-and-roads | 13 |
+| china | study | 14 |
+| china | tea-and-table | 11 |
+| china | weaving | 11 |
 | christmas | botanicals | 3 |
 | christmas | cards-and-posters | 14 |
 | christmas | family-and-celebration | 13 |
@@ -146,6 +157,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Twelve Greek myths:** Tantalus, Prometheus, Odysseus, Sisyphus, Icarus, Charon, Penelope, Orestes, the Trojan Horse, the ship of Theseus, Oedipus and Orpheus. Original artwork in `assets/myths_kit/` (framed plates, copperplate engravings, three-step panels in Greek vase technique, friezes, login backgrounds, transparent elements, posters, patterns, animated loops and mood boards) and historical works in `assets/myths/`; see `MYTHS_KIT.md`.
 
+**Everyday life in pre-modern China (中國前現代「封建社會」日常生活):** a day in twelve double-hours, twelve kinds of vernacular building, and how everyday things changed from the Han to the Qing. Original artwork in `assets/china_kit/` (framed plates, ink rubbings, labelled house cards, then-and-now cards, people, transparent objects, backgrounds, posters, patterns, animated loops and mood boards) and historical works in `assets/china/`; see `CHINA_KIT.md` (English) or `CHINA_KIT.zh-Hant.md` (繁體中文).
+
 **Economics and finance:** historical images in `assets/finance/` (Smithsonian Open Access, CC0) and original SVG artwork in `assets/finance_kit/`; see `FINANCE_KIT.md`.
 
 **AI and geometry:** historical images in `assets/ai/` and `assets/geometry/`, original SVG artwork in `assets/ai_kit/` and `assets/geometry_kit/`; see `AI_GEOMETRY_KIT.md`.
@@ -166,7 +179,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2330
+- CC0 1.0: 2477
 - No known restrictions (Library of Congress): 322
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112

@@ -275,6 +275,15 @@ def culture(f):
         note.append("a myth of endless punishment: pair it with a message about persistence or rest, not about everyday workload")
         if has(tg,r"nudity"): note.append("contains nudity: check suitability before corporate use")
         if has(tg,r"satire"): note.append("political satire of its time: check tone before use")
+    elif dom=="china":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: how people worked, built and traded before the factory age")
+        for v in {"farming":["sustainability-and-nature","teamwork-and-community"],"weaving":["craftsmanship-and-quality","teamwork-and-community"],"market":["trade-and-value","resilience-and-endurance"],"dwellings":["trust-and-stability","craftsmanship-and-quality"],"household":["craftsmanship-and-quality","trust-and-stability"],"tea-and-table":["craftsmanship-and-quality","dialogue-and-collaboration"],
+          "study":["wisdom-and-learning","craftsmanship-and-quality"],"dress":["craftsmanship-and-quality","creativity-and-arts"],"festivals-and-children":["teamwork-and-community","growth-and-renewal"],"rivers-and-roads":["resilience-and-endurance","sustainability-and-nature"],"people":["teamwork-and-community"]}[cat]+["heritage-and-tradition"]: add(v)
+        if has(tg,r"tomb-model"): note.append("made to be buried with the dead: say so in a caption, and avoid it for celebrations")
+        if has(tg,r"poverty"): note.append("shows people in real hardship: give the context, do not use it as decoration or as a joke")
+        if has(tg,r"ancestor"): note.append("an ancestor portrait, made for family rites: treat it with respect")
+        if has(tg,r"photograph"): note.append("an early photograph of real people, often posed for buyers abroad: name the photographer and date")
+        if a["class"].endswith(("/painting","/print","/textile")) and w>=h*1.2 and a["score"]>=9 and not has(tg,r"poverty|zhong-kui|clothing"): login="secondary"; note.append("works as a wide backdrop; keep the text away from the figures")
     elif dom=="myths":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: old stories for choices that keep coming back")
         for v in {"tantalus":["risk-awareness-and-resilience"],"prometheus":["innovation-and-curiosity","leadership-and-vision"],"odysseus":["leadership-and-vision","resilience-and-endurance"],"icarus":["risk-awareness-and-resilience","innovation-and-curiosity"],"charon":["transformation-and-change"],"penelope":["resilience-and-endurance","craftsmanship-and-quality"],

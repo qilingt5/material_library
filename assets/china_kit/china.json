@@ -1,0 +1,2986 @@
+{
+ "term_note": [
+  {
+   "en": "You asked for 'feudal society', and this is how many Chinese textbooks name the long period from the Qin to the Qing. The name is contested, so the guide says 'pre-modern' in most places. Both views, briefly:",
+   "zh": "這套素材依需求以「封建社會」為題，許多中文教科書也這樣稱呼秦到清的漫長時期。不過這個名稱有爭論，所以導覽裡多半寫「前現代」。兩種看法簡單說明如下："
+  },
+  {
+   "en": "For the word. In Marxist history, 'feudal' means a society in which landlords live from the work of tenant farmers. The usage spread in the debates of the 1920s and 1930s, with Guo Moruo among its best-known voices. Zhou Jianming defends it: the term grew out of the revolution's own analysis, and should not be judged by its dictionary meaning alone.",
+   "zh": "贊成使用。 馬克思主義史學裡，「封建」指地主靠佃農勞動生活的社會。這個用法在一九二〇、三〇年代的社會史論戰中傳開，郭沫若是最知名的代表之一。周建明為它辯護：這個詞來自革命理論自身的分析，不能只從字面名實來判斷。"
+  },
+  {
+   "en": "Against it. In old Chinese texts fengjian (封建) is something else: the Zhou kings gave land and titles to lords. The Qin ended it with appointed officials in commanderies and counties (郡縣), and later scholars argued for centuries about which was better. Feng Tianyu therefore calls the modern use a mistake, and proposes other names.",
+   "zh": "反對使用。 古書裡的「封建」是另一回事：周王分封土地和爵位給諸侯。秦改用朝廷任命官員的郡縣制，後世為封建與郡縣孰優爭論了很多個世紀。馮天瑜因此認為現代的用法是誤植，主張換別的名稱。"
+  },
+  {
+   "en": "If you write a caption, 'late imperial China', 'Song dynasty' or a century is always safer than one word for two thousand years.",
+   "zh": "寫圖說的時候，用「明清時期」「宋代」或直接寫世紀，總比用一個詞蓋住兩千年穩妥。"
+  }
+ ],
+ "hours": [
+  {
+   "number": 1,
+   "branch": "子",
+   "name_zh": "夜半",
+   "title_zh": "夜市",
+   "title": "Night market",
+   "time": "23:00–1:00",
+   "place_zh": "城中街巷",
+   "place": "town lane",
+   "scene": {
+    "en": "Shutters are down along the lane, but one stove still smokes. A noodle seller has set his carrying pole on its two boxes; a late customer eats on a bench. The night watchman passes with his lantern and clapper.",
+    "zh": "巷子裡的門板都上了，只有一口爐子還冒著煙。賣麵的把擔子擱下，晚歸的人坐在條凳上吃。更夫提燈走過，手裡敲著梆子。"
+   },
+   "note": {
+    "en": "Night was counted in five watches (更). The quotation is about Kaifeng, the Northern Song capital, where the market rested only during the fourth. Other cities and other centuries had curfews.",
+    "zh": "古人把一夜分成五更。引文寫的是北宋都城開封，夜市只在四更歇一會兒。別的城市、別的朝代多有宵禁。"
+   },
+   "quote": {
+    "text": "夜市直至三更盡，才五更又復開張。",
+    "source_zh": "《東京夢華錄》",
+    "source": "Dreams of the Eastern Capital (12th century)",
+    "translation": "The night market runs to the end of the third watch, and opens again as soon as the fifth begins.",
+    "link": "https://www.gutenberg.org/ebooks/24137"
+   },
+   "plate": "hours/01-zi-night-market.svg",
+   "rubbing": "rubbings/01-zi-night-market.webp",
+   "pictures": [
+    "china/market/met_Wandering_restaurant_north_of_China.jpg",
+    "china/household/cma_Lamp_Stand_with_Coiling_Dragons_and_Lotus_Design.jpg",
+    "china/festivals-and-children/cma_Happy_New_Year.jpg"
+   ]
+  },
+  {
+   "number": 2,
+   "branch": "丑",
+   "name_zh": "雞鳴",
+   "title_zh": "磨豆腐",
+   "title": "Grinding beans for tofu",
+   "time": "1:00–3:00",
+   "place_zh": "村中作坊",
+   "place": "village workshop",
+   "scene": {
+    "en": "Tofu has to be ready before breakfast, so the work starts now. One person pushes the stone mill round, soaked beans go in at the top, and white milk runs into the bucket. The other watches the pot.",
+    "zh": "豆腐要趕在早飯前做好，所以這時就得動手。一人推磨，泡好的豆子從上頭添進去，白漿流進桶裡；另一人守著鍋。"
+   },
+   "note": {
+    "en": "The Chinese name of this hour is 'cockcrow', which is why a rooster is already awake in the corner.",
+    "zh": "這個時辰又叫「雞鳴」，所以角落裡的公雞已經醒了。"
+   },
+   "quote": {
+    "text": "凡為豉、為醬、為腐，皆於大豆中取質焉。",
+    "source_zh": "《天工開物・乃粒》",
+    "source": "Tiangong kaiwu (1637)",
+    "translation": "Fermented beans, sauce and curd all take their substance from the soybean.",
+    "link": "https://www.gutenberg.org/ebooks/25273"
+   },
+   "plate": "hours/02-chou-grinding-beans-for-tofu.svg",
+   "rubbing": "rubbings/02-chou-grinding-beans-for-tofu.webp",
+   "pictures": [
+    "china/farming/met_Pounding_rice_in_the_mortar_from_Rice_Culture.jpg",
+    "china/dwellings/met_Model_of_a_mill_shed.jpg",
+    "china/household/met_Stove_with_figures.jpg"
+   ]
+  },
+  {
+   "number": 3,
+   "branch": "寅",
+   "name_zh": "平旦",
+   "title_zh": "報曉",
+   "title": "The dawn call",
+   "time": "3:00–5:00",
+   "place_zh": "北方胡同與四合院門",
+   "place": "northern lane and courtyard gate",
+   "scene": {
+    "en": "A temple attendant goes from door to door and knocks on a wooden fish. People get up by it. A woman opens the gate with a bucket in her hand, and someone is already sweeping the lane.",
+    "zh": "寺院的行者敲著木魚，挨門報曉，人們聽著起身。婦人提桶開門，巷子裡已經有人在掃地。"
+   },
+   "note": {
+    "en": "The custom is recorded for Song dynasty Kaifeng. The brick courtyard gate in the picture belongs to a later northern type: the plate mixes the two on purpose.",
+    "zh": "打木魚報曉的記載出自宋代開封；圖中的磚砌院門是更晚的北方樣式。這張圖是有意把兩者放在一起。"
+   },
+   "quote": {
+    "text": "每日交五更，諸寺院行者打鐵牌子或木魚循門報曉",
+    "source_zh": "《東京夢華錄》",
+    "source": "Dreams of the Eastern Capital (12th century)",
+    "translation": "Each day at the fifth watch, temple attendants go from door to door striking an iron plate or a wooden fish to announce the dawn.",
+    "link": "https://www.gutenberg.org/ebooks/24137"
+   },
+   "plate": "hours/03-yin-the-dawn-call.svg",
+   "rubbing": "rubbings/03-yin-the-dawn-call.webp",
+   "pictures": [
+    "china/dwellings/met_Figure_of_a_Dog.jpg",
+    "china/dwellings/met_House_with_Courtyard.jpg",
+    "china/dwellings/cma_New_Year_s_Day_in_a_Village_at_Stone_Lake.jpg"
+   ]
+  },
+  {
+   "number": 4,
+   "branch": "卯",
+   "name_zh": "日出",
+   "title_zh": "犁田",
+   "title": "Ploughing the paddy",
+   "time": "5:00–7:00",
+   "place_zh": "西南山地梯田與吊腳樓",
+   "place": "southwestern terraces and stilt houses",
+   "scene": {
+    "en": "Sunrise on the terraces. A farmer walks behind a buffalo and leans on a plough with a curved beam. The curved beam turns easily at the end of a small field.",
+    "zh": "太陽剛出梯田。農夫扶著曲轅犁，跟在水牛後面走。犁轅是彎的，在小塊田裡掉頭省力。"
+   },
+   "note": {
+    "en": "The book says that rice made up seven parts in ten of the people's food. That was one writer's estimate in 1637, not a survey, and much of the north ate wheat and millet.",
+    "zh": "「稻居什七」是宋應星一六三七年的估計，不是統計；北方許多地方吃的是麥和粟。"
+   },
+   "quote": {
+    "text": "今天下育民人者，稻居什七",
+    "source_zh": "《天工開物・乃粒》",
+    "source": "Tiangong kaiwu (1637)",
+    "translation": "Of the grain that feeds people today, rice makes up seven parts in ten.",
+    "link": "https://www.gutenberg.org/ebooks/25273"
+   },
+   "plate": "hours/04-mao-ploughing-the-paddy.svg",
+   "rubbing": "rubbings/04-mao-ploughing-the-paddy.webp",
+   "pictures": [
+    "china/farming/met_Treading_water_into_the_field_from_Rice_Culture.jpg",
+    "china/farming/cma_Man_Buffalo_and_Calf.jpg",
+    "china/farming/met_Vase_with_the_ploughing_scene.jpg"
+   ]
+  },
+  {
+   "number": 5,
+   "branch": "辰",
+   "name_zh": "食時",
+   "title_zh": "灶下",
+   "title": "At the stove",
+   "time": "7:00–9:00",
+   "place_zh": "江南灶間",
+   "place": "kitchen south of the Yangzi",
+   "scene": {
+    "en": "The stove feeds the family and also houses a god: the paper picture of the Stove God hangs above it. Rice steams in the basket while a child feeds straw to the fire.",
+    "zh": "灶養活一家人，灶上還供著灶君。蒸籠冒著熱氣，孩子坐在灶口添柴。"
+   },
+   "note": {
+    "en": "Two meals a day were common for a long time. This is the first of them, and its name, 'mealtime' (食時), became the name of the hour.",
+    "zh": "很長一段時間裡，一天兩餐很常見。這是第一餐，「食時」也就成了這個時辰的名字。"
+   },
+   "quote": {
+    "text": "生人不能久生而五穀生之",
+    "source_zh": "《天工開物・乃粒》",
+    "source": "Tiangong kaiwu (1637)",
+    "translation": "People cannot live long on their own; the five grains keep them alive.",
+    "link": "https://www.gutenberg.org/ebooks/25273"
+   },
+   "plate": "hours/05-chen-at-the-stove.svg",
+   "rubbing": "rubbings/05-chen-at-the-stove.webp",
+   "pictures": [
+    "china/household/met_Stove_with_a_stepped_chimney.jpg",
+    "china/dwellings/met_Model_of_a_well_head_and_bucket.jpg",
+    "china/dwellings/met_Granary_Tower.jpg"
+   ]
+  },
+  {
+   "number": 6,
+   "branch": "巳",
+   "name_zh": "隅中",
+   "title_zh": "紡紗",
+   "title": "Spinning cotton",
+   "time": "9:00–11:00",
+   "place_zh": "黃土高原窯洞",
+   "place": "cave dwellings on the loess plateau",
+   "scene": {
+    "en": "In front of cave rooms cut into the loess, two women turn cotton into thread. Corn dries by the doors, hens walk between the stools.",
+    "zh": "黃土崖上挖出的窯洞前，兩位婦人在紡棉線。門邊掛著玉米，母雞在凳子間走來走去。"
+   },
+   "note": {
+    "en": "The maize dates the picture: it came from the Americas in the 16th century, so this scene is late Ming or later.",
+    "zh": "玉米透露了年代：它在十六世紀才從美洲傳來，所以這個場景不會早於晚明。"
+   },
+   "quote": {
+    "text": "織機十室必有，不必具圖。",
+    "source_zh": "《天工開物・乃服》",
+    "source": "Tiangong kaiwu (1637)",
+    "translation": "Every ten households are sure to have a loom; there is no need to draw one.",
+    "link": "https://www.gutenberg.org/ebooks/25273"
+   },
+   "plate": "hours/06-si-spinning-cotton.svg",
+   "rubbing": "rubbings/06-si-spinning-cotton.webp",
+   "pictures": [
+    "china/weaving/met_At_the_loom_from_the_Book_of_Plowing_and_Weaving.jpg",
+    "china/weaving/cma_The_drawloom_from_Sericulture.jpg",
+    "china/weaving/met_Laying_out_the_warp_from_the_Book_of_Plowing_and_Weaving.jpg"
+   ]
+  },
+  {
+   "number": 7,
+   "branch": "午",
+   "name_zh": "日中",
+   "title_zh": "日中為市",
+   "title": "Market at noon",
+   "time": "11:00–13:00",
+   "place_zh": "臨街店鋪",
+   "place": "shopfronts on a market street",
+   "scene": {
+    "en": "Noon, and the street is full. The shops have taken down their boards. A pedlar with two cabinets of small goods stops for a child; a fish seller holds up his scale.",
+    "zh": "正午，街上最熱鬧。店家卸了門板，貨郎挑著兩櫃小東西，被孩子攔住；賣魚的舉著秤。"
+   },
+   "note": {
+    "en": "'At midday they held a market' is a classic early line about trade: people came, exchanged and went home, each with what they needed.",
+    "zh": "「日中為市」是古書裡談交易的名句：大家來了，換好東西，各取所需回家去。"
+   },
+   "quote": {
+    "text": "日中為市",
+    "source_zh": "《易經・繫辭下》",
+    "source": "Book of Changes, Appended Phrases",
+    "translation": "At midday they held a market.",
+    "link": "https://www.gutenberg.org/ebooks/25501"
+   },
+   "plate": "hours/07-wu-market-at-noon.svg",
+   "rubbing": "rubbings/07-wu-market-at-noon.webp",
+   "pictures": [
+    "china/market/cma_The_Knickknack_Peddler.jpg",
+    "china/market/met_Shoemaker_north_of_China.jpg",
+    "china/market/cma_Coins_1736_95.jpg"
+   ]
+  },
+  {
+   "number": 8,
+   "branch": "未",
+   "name_zh": "日昳",
+   "title_zh": "村塾",
+   "title": "The village school",
+   "time": "13:00–15:00",
+   "place_zh": "徽州宅院的天井廳堂",
+   "place": "hall beside a skywell, Huizhou",
+   "scene": {
+    "en": "A village school in the hall of a Huizhou house. The light comes from the open skywell on the left. The pupils read aloud and write; the teacher listens with a book in his hand.",
+    "zh": "徽州宅子的廳堂裡開了村塾，光從左邊的天井落下來。學童一邊念一邊寫，先生拿著書聽。"
+   },
+   "note": {
+    "en": "The couplet and the quotation come from the Three Character Classic, a first reading book. Village schools taught mostly boys. Some girls learned at home, and a great many people never learned to read.",
+    "zh": "對聯和引文都出自《三字經》，是啟蒙第一本書。村塾多半只收男孩，有些女孩在家裡學，還有很多人一輩子不識字。"
+   },
+   "quote": {
+    "text": "玉不琢，不成器。人不學，不知義。",
+    "source_zh": "《三字經》",
+    "source": "Three Character Classic",
+    "translation": "Jade uncut makes no vessel; a person untaught does not know what is right.",
+    "link": "https://www.gutenberg.org/ebooks/12479"
+   },
+   "plate": "hours/08-wei-the-village-school.svg",
+   "rubbing": "rubbings/08-wei-the-village-school.webp",
+   "pictures": [
+    "china/study/cma_A_Scholar_at_a_Table.jpg",
+    "china/study/cma_Box_with_Ink_Cakes.jpg",
+    "china/festivals-and-children/met_Children_at_Play_in_a_Garden.jpg"
+   ]
+  },
+  {
+   "number": 9,
+   "branch": "申",
+   "name_zh": "晡時",
+   "title_zh": "茶亭",
+   "title": "Tea on the bridge",
+   "time": "15:00–17:00",
+   "place_zh": "閩浙廊橋",
+   "place": "Zhejiang–Fujian hills",
+   "scene": {
+    "en": "A covered bridge is a road, a shelter and a teahouse in one. Porters put down their loads and drink. A boat with a mat roof goes under the arch.",
+    "zh": "廊橋既是路，也是避雨的地方，還是茶亭。挑夫放下擔子喝茶，烏篷船從拱下過。"
+   },
+   "note": {
+    "en": "The roof is there for the wood: rain would rot the arch. The seat along the side is a gift to walkers.",
+    "zh": "橋上蓋屋頂是為了木頭：淋了雨，拱木會朽。兩邊的長凳則是給行人的好意。"
+   },
+   "quote": {
+    "text": "用山水上，江水中，井水下。",
+    "source_zh": "《茶經》",
+    "source": "Classic of Tea (8th century)",
+    "translation": "Mountain water is best, river water middling, well water last.",
+    "link": "https://www.gutenberg.org/ebooks/7406"
+   },
+   "plate": "hours/09-shen-tea-on-the-bridge.svg",
+   "rubbing": "rubbings/09-shen-tea-on-the-bridge.webp",
+   "pictures": [
+    "china/tea-and-table/cma_Tea_Bowl_Jian_Ware.jpg",
+    "china/tea-and-table/cma_Teapot_Yixing_ware.jpg",
+    "china/rivers-and-roads/cma_The_log_bridge_from_Returning_to_the_Village_in_a_Rainstorm.jpg"
+   ]
+  },
+  {
+   "number": 10,
+   "branch": "酉",
+   "name_zh": "日入",
+   "title_zh": "牛羊下來",
+   "title": "Coming home",
+   "time": "17:00–19:00",
+   "place_zh": "閩西土樓",
+   "place": "earth buildings, western Fujian",
+   "scene": {
+    "en": "The day is over when the animals come down. A boy rides the buffalo home and plays a flute. Behind him smoke rises from a round earth building.",
+    "zh": "牛羊下山，一天就算過完了。牧童騎在牛背上吹笛，身後的圓土樓升起炊煙。"
+   },
+   "note": {
+    "en": "In the Book of Songs the line is not cheerful. A wife sees the sheep and cattle come home and thinks of her husband, who is away on duty and has not.",
+    "zh": "在《詩經》裡這一句並不輕鬆：妻子看見牛羊都回來了，想到丈夫在外服役，還沒回來。"
+   },
+   "quote": {
+    "text": "日之夕矣、羊牛下來。",
+    "source_zh": "《詩經・王風・君子于役》",
+    "source": "Book of Songs",
+    "translation": "The day turns to evening; the sheep and oxen come down.",
+    "link": "https://www.gutenberg.org/ebooks/23873"
+   },
+   "plate": "hours/10-you-coming-home.svg",
+   "rubbing": "rubbings/10-you-coming-home.webp",
+   "pictures": [
+    "china/farming/cma_Water_Buffalo_and_Herdboys.jpg",
+    "china/dwellings/cma_Village_gate_from_Returning_to_the_Village_in_a_Rainstorm.jpg",
+    "china/farming/met_Into_the_granary_from_Rice_Culture.jpg"
+   ]
+  },
+  {
+   "number": 11,
+   "branch": "戌",
+   "name_zh": "黃昏",
+   "title_zh": "社戲",
+   "title": "Opera by the water",
+   "time": "19:00–21:00",
+   "place_zh": "江南水鄉戲臺",
+   "place": "waterside stage in canal country",
+   "scene": {
+    "en": "The opera has come to the village. The stage stands by the canal, so some of the audience watch from boats. Children sit on the steps in front.",
+    "zh": "村裡來了戲班。戲臺臨水，有人划船來看，孩子坐在臺前的石階上。"
+   },
+   "note": {
+    "en": "The performance is for the local god as much as for the people, and the lanterns are part of the offering. Zhang Dai quotes the couplet in the 17th century and gives The Water Margin as its source.",
+    "zh": "社戲是演給人看的，也是演給神看的，燈火是供奉的一部分。這副對句是十七世紀張岱引用的，他說出自《水滸傳》。"
+   },
+   "quote": {
+    "text": "樓台上下火照火，車馬往來人看人。",
+    "source_zh": "《陶庵夢憶》引《水滸傳》",
+    "source": "The Water Margin, as quoted by Zhang Dai (17th century)",
+    "translation": "Above and below the towers light answers light; as carriages come and go, people watch people.",
+    "link": "https://www.gutenberg.org/ebooks/25401"
+   },
+   "plate": "hours/11-xu-opera-by-the-water.svg",
+   "rubbing": "rubbings/11-xu-opera-by-the-water.webp",
+   "pictures": [
+    "china/festivals-and-children/met_Dragon_boat_festival_performance.jpg",
+    "china/people/met_Dancer_and_Musicians.jpg",
+    "china/festivals-and-children/cma_Leifeng_Pagoda_Board_Game.jpg"
+   ]
+  },
+  {
+   "number": 12,
+   "branch": "亥",
+   "name_zh": "人定",
+   "title_zh": "燈下",
+   "title": "By lamplight",
+   "time": "21:00–23:00",
+   "place_zh": "內室",
+   "place": "inner room",
+   "scene": {
+    "en": "One lamp, two people. She embroiders in a round frame, he reads. When the oil is gone they will stop.",
+    "zh": "一盞燈，兩個人。一個繃著繡框做針線，一個讀書。油盡了，也就歇了。"
+   },
+   "note": {
+    "en": "Oil cost money, so work after dark was a choice. The writer of the quotation goes on to explain which seeds give the best lamp oil.",
+    "zh": "點燈要花油錢，夜裡做活是要盤算的。引文後面，作者接著講哪些種子榨的燈油最好。"
+   },
+   "quote": {
+    "text": "天道平分晝夜，而人工繼晷以襄事",
+    "source_zh": "《天工開物・膏液》",
+    "source": "Tiangong kaiwu (1637)",
+    "translation": "Heaven divides day and night evenly, yet human work goes on by lamplight to see things done.",
+    "link": "https://www.gutenberg.org/ebooks/25273"
+   },
+   "plate": "hours/12-hai-by-lamplight.svg",
+   "rubbing": "rubbings/12-hai-by-lamplight.webp",
+   "pictures": [
+    "china/household/cma_Pillow_with_a_running_deer.jpg",
+    "china/household/cma_Candle_Stand.jpg",
+    "china/dress/met_At_the_Dressing_Table.jpg"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "number": 1,
+   "name_zh": "四合院",
+   "name": "Courtyard house",
+   "region_zh": "北京及華北",
+   "region": "Beijing and the north",
+   "materials_zh": [
+    "木",
+    "磚"
+   ],
+   "how_it_works": {
+    "en": "Four buildings face inward round a yard. The street sees only a wall and one gate, set at the southeast corner. The best rooms look south, and the family's order of age decides who lives where.",
+    "zh": "四面房子朝裡圍成院子，街上只看得見牆和一扇門，門開在東南角。正房朝南，長幼次序決定誰住哪一間。"
+   },
+   "note": {
+    "en": "Behind the gate stands a screen wall (影壁), hidden here by the angle.",
+    "zh": "門內還有一道影壁，這個角度看不見。"
+   },
+   "card": "dwellings/01-siheyuan.svg"
+  },
+  {
+   "number": 2,
+   "name_zh": "地坑院窯洞",
+   "name": "Sunken cave courtyard",
+   "region_zh": "豫西、晉南、陝北、隴東",
+   "region": "loess plateau",
+   "materials_zh": [
+    "土",
+    "磚"
+   ],
+   "how_it_works": {
+    "en": "Where the soil is deep loess, people dug down first and then sideways: a square pit, with rooms in its walls. Earth keeps the rooms mild in summer and winter.",
+    "zh": "黃土夠厚的地方，人們先往下挖一個方坑，再往四壁挖房間。土層厚，屋裡冬暖夏涼。"
+   },
+   "note": {
+    "en": "From the fields above you see treetops and smoke, and no house.",
+    "zh": "從地面上看，只見樹梢和炊煙，不見房子。"
+   },
+   "card": "dwellings/02-yaodong.svg"
+  },
+  {
+   "number": 3,
+   "name_zh": "徽州民居",
+   "name": "Huizhou house",
+   "region_zh": "皖南、贛東北",
+   "region": "southern Anhui, northeastern Jiangxi",
+   "materials_zh": [
+    "木",
+    "磚",
+    "灰"
+   ],
+   "how_it_works": {
+    "en": "High white walls and small windows outside, a tall wooden hall inside. Light, air and rain all come through the skywell (天井). Stepped gables stand above the roofs to stop a fire next door.",
+    "zh": "外面是高白牆和小窗，裡面是高敞的木構廳堂。光、風、雨都從天井進來。高過屋頂的階梯形馬頭牆，用來擋鄰家的火。"
+   },
+   "note": {
+    "en": "Rain from all four roofs falls into the house's own yard, which people read as wealth coming home.",
+    "zh": "四面屋頂的雨水都流進自家天井，俗稱「四水歸堂」，取財水歸家的意思。"
+   },
+   "card": "dwellings/03-huizhou.svg"
+  },
+  {
+   "number": 4,
+   "name_zh": "一顆印",
+   "name": "Seal-shaped house",
+   "region_zh": "雲南昆明一帶",
+   "region": "around Kunming, Yunnan",
+   "materials_zh": [
+    "土",
+    "木"
+   ],
+   "how_it_works": {
+    "en": "A two-storey block of mud brick round a very small yard, square like a seal. The thick walls keep out strong sun and wind.",
+    "zh": "土坯牆圍出兩層樓的小方塊，中間一個很小的天井，方正得像一顆印。厚牆擋得住烈日和大風。"
+   },
+   "note": {
+    "en": "A common plan has three bays in the main house and two small wings on each side (三間四耳).",
+    "zh": "常見格局是正房三間、兩側耳房各兩間，叫「三間四耳」。"
+   },
+   "card": "dwellings/04-yikeyin.svg"
+  },
+  {
+   "number": 5,
+   "name_zh": "江南水鄉",
+   "name": "Canal-town houses",
+   "region_zh": "江浙太湖流域",
+   "region": "lower Yangzi, Lake Tai",
+   "materials_zh": [
+    "木",
+    "磚",
+    "石"
+   ],
+   "how_it_works": {
+    "en": "The front door opens on a lane and the back door on water. Steps go down to the canal for washing, loading and buying vegetables from a boat.",
+    "zh": "前門是街，後門是水。石階一直下到河裡，洗衣、裝貨、向船上買菜都在這裡。"
+   },
+   "note": {
+    "en": "The bridge is a high arch so that boats with roofs can pass under it.",
+    "zh": "橋拱做得高，有篷的船才過得去。"
+   },
+   "card": "dwellings/05-canal-town.svg"
+  },
+  {
+   "number": 6,
+   "name_zh": "圓土樓",
+   "name": "Round earth building",
+   "region_zh": "閩西、閩南",
+   "region": "western and southern Fujian",
+   "materials_zh": [
+    "土",
+    "木"
+   ],
+   "how_it_works": {
+    "en": "Rammed earth walls, a wooden ring of rooms inside, and one gate. Rooms are alike: each family gets a slice from the ground to the roof.",
+    "zh": "外面是夯土牆，裡面是一圈木構房間，只開一道大門。房間大小相同，每家分到從地面到屋頂的一豎條。"
+   },
+   "note": {
+    "en": "UNESCO lists 46 of them, built between the 15th and the 20th century. There are square ones too.",
+    "zh": "世界遺產收錄了四十六座，建於十五到二十世紀。也有方形的。"
+   },
+   "card": "dwellings/06-tulou.svg"
+  },
+  {
+   "number": 7,
+   "name_zh": "吊腳樓",
+   "name": "Stilt house",
+   "region_zh": "湘鄂渝黔桂山區",
+   "region": "hills of the southwest",
+   "materials_zh": [
+    "木",
+    "竹"
+   ],
+   "how_it_works": {
+    "en": "On a steep slope, posts are easier than digging. The family lives on the raised floor, dry and in the wind. Animals and tools stay below.",
+    "zh": "坡太陡，立柱比挖地省事。人住在架高的樓板上，乾爽通風，牲口和農具放在下面。"
+   },
+   "note": {
+    "en": "Miao, Dong, Tujia, Zhuang and other peoples of the southwest each have their own forms. This is one simplified type.",
+    "zh": "苗、侗、土家、壯等西南各族各有做法，這裡只畫一種簡化的樣子。"
+   },
+   "card": "dwellings/07-diaojiaolou.svg"
+  },
+  {
+   "number": 8,
+   "name_zh": "鑊耳屋",
+   "name": "Wok-ear house",
+   "region_zh": "廣東珠江三角洲",
+   "region": "Pearl River Delta, Guangdong",
+   "materials_zh": [
+    "磚",
+    "木"
+   ],
+   "how_it_works": {
+    "en": "Grey brick, a narrow lane, and gables shaped like the handles of a wok. At the door is a sliding gate of round bars (趟櫳), which lets the breeze in and keeps strangers out.",
+    "zh": "青磚、窄巷，山牆的形狀像鍋耳。門口有橫木條的趟櫳，讓風進來，把生人擋在外面。"
+   },
+   "note": {
+    "en": "Narrow lanes shade each other, which matters in a hot, wet climate.",
+    "zh": "窄巷互相遮蔭，在濕熱的地方很要緊。"
+   },
+   "card": "dwellings/08-wok-ear.svg"
+  },
+  {
+   "number": 9,
+   "name_zh": "蒙古包",
+   "name": "Mongol ger",
+   "region_zh": "北方草原",
+   "region": "northern grasslands",
+   "materials_zh": [
+    "木",
+    "氈"
+   ],
+   "how_it_works": {
+    "en": "A folding lattice, roof poles, felt and rope. It can be taken down, loaded on a cart and built again on new grass.",
+    "zh": "可以收折的木柵、撐頂的木杆、氈子和繩索。拆下來裝上車，到了新草場再搭起來。"
+   },
+   "note": {
+    "en": "The stove is in the middle and the smoke leaves through the crown.",
+    "zh": "爐子在正中，煙從頂圈出去。"
+   },
+   "card": "dwellings/09-ger.svg"
+  },
+  {
+   "number": 10,
+   "name_zh": "藏式碉房",
+   "name": "Tibetan stone house",
+   "region_zh": "青藏高原及川西",
+   "region": "Tibetan plateau, western Sichuan",
+   "materials_zh": [
+    "石",
+    "木"
+   ],
+   "how_it_works": {
+    "en": "Thick stone walls that lean slightly inward, small windows, and a flat roof for drying barley. Animals below, people above.",
+    "zh": "厚石牆微微向內收，窗很小，平屋頂可以曬青稞。下層養牲口，上層住人。"
+   },
+   "note": {
+    "en": "Prayer flags on the roof belong to the house as much as the beams do.",
+    "zh": "屋頂的經幡和房梁一樣，是這座房子的一部分。"
+   },
+   "card": "dwellings/10-diaofang.svg"
+  },
+  {
+   "number": 11,
+   "name_zh": "木拱廊橋",
+   "name": "Timber-arch covered bridge",
+   "region_zh": "浙南、閩東北",
+   "region": "southern Zhejiang, northeastern Fujian",
+   "materials_zh": [
+    "木",
+    "石"
+   ],
+   "how_it_works": {
+    "en": "Short timbers are woven together under and over each other, so that they press tighter under load and reach across without a pillar.",
+    "zh": "短木料上下交錯編成拱，越壓越緊，中間不用一根橋柱就能跨過河。"
+   },
+   "note": {
+    "en": "More than a hundred are still in use in Zhejiang and Fujian. The Rulong Bridge of 1625 is the oldest one with a firm date.",
+    "zh": "浙江、福建至今還有一百多座在用。年代確切的以一六二五年的如龍橋最早。"
+   },
+   "card": "dwellings/11-covered-bridge.svg"
+  },
+  {
+   "number": 12,
+   "name_zh": "臨街店鋪",
+   "name": "Street shop with home above",
+   "region_zh": "南北市鎮",
+   "region": "market towns",
+   "materials_zh": [
+    "木",
+    "磚"
+   ],
+   "how_it_works": {
+    "en": "Boards close the front at night. In the morning they come off one by one and the whole room opens to the street. The family lives upstairs or at the back.",
+    "zh": "夜裡上門板，早上一塊塊卸下來，整間店就向街敞開。一家人住在樓上或後面。"
+   },
+   "note": {
+    "en": "Hanging signs show the goods as well as the name, for customers who cannot read.",
+    "zh": "招牌掛的不只是字號，也有實物的樣子，方便不識字的客人。"
+   },
+   "card": "dwellings/12-shophouse.svg"
+  }
+ ],
+ "changes": [
+  {
+   "key": "sitting",
+   "name_zh": "坐",
+   "periods": [
+    "Han",
+    "Tang",
+    "Ming"
+   ],
+   "text": {
+    "en": "People sat on mats, with low tables. The folding stool was a foreign fashion already known at the Later Han court; chairs reached ordinary homes only in the Song. When people sat higher, tables, bowls and windows rose too.",
+    "zh": "早期席地而坐，用矮几。胡床是外來的時髦，東漢宮廷已經有了；椅子到宋代才進入一般人家。人坐高了，桌子、碗和窗也跟著變高。"
+   },
+   "card": "eras/01-sitting.svg"
+  },
+  {
+   "key": "tea",
+   "name_zh": "茶",
+   "periods": [
+    "Tang",
+    "Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "Tang tea was ground from a cake and boiled. Song tea was powder, whisked in a dark bowl that showed the white foam. In 1391 the Ming court stopped taking cakes as tribute and asked for leaves, and the teapot took over.",
+    "zh": "唐人把茶餅碾碎了煮；宋人用茶末，在黑盞裡打出白沫。一三九一年明廷停收團餅貢茶，改收芽葉，茶壺從此當家。"
+   },
+   "card": "eras/02-tea.svg"
+  },
+  {
+   "key": "books",
+   "name_zh": "書",
+   "periods": [
+    "Han",
+    "Tang",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "Bamboo strips tied with string, then paper rolls, then pages sewn along one edge. A roll has to be opened to the right place; a sewn book can be opened anywhere.",
+    "zh": "先是繩子編起來的竹簡，再是紙卷，後來是一邊縫線的書冊。卷子要一路展到那一段，線裝書隨手就能翻開。"
+   },
+   "card": "eras/03-books.svg"
+  },
+  {
+   "key": "field",
+   "name_zh": "耕",
+   "periods": [
+    "Han",
+    "Tang",
+    "Song"
+   ],
+   "text": {
+    "en": "The long straight beam needed two oxen and a wide turn. The short curved beam, described by Lu Guimeng in the 9th century, suits small wet fields. The seedling horse is a small wooden sled for a sore back; Su Shi wrote a song about it.",
+    "zh": "直轅犁又長又直，常要兩頭牛，掉頭要大圈。曲轅犁短而彎，九世紀陸龜蒙寫過它，適合小塊水田。秧馬是木頭小滑座，讓腰少受些罪，蘇軾為它寫過歌。"
+   },
+   "card": "eras/04-field.svg"
+  },
+  {
+   "key": "water",
+   "name_zh": "水",
+   "periods": [
+    "Han",
+    "Tang–Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "The windlass lifts one bucket. The bamboo wheel works by the current alone. The chain pump needs feet: it is shown last, but it was recorded in 186 CE.",
+    "zh": "轆轤一次提一桶。筒車靠水流自己轉。龍骨水車要用腳踩；它排在最後，卻早在東漢一八六年就有記載。"
+   },
+   "card": "eras/05-water.svg"
+  },
+  {
+   "key": "money",
+   "name_zh": "錢",
+   "periods": [
+    "Han",
+    "Tang",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "The wuzhu coin was cast from 118 BCE and stayed the standard until 621, when the Tang brought in Kaiyuan tongbao. Later, large sums were weighed out in silver and small ones counted on strings.",
+    "zh": "五銖錢從公元前一一八年開始鑄，一直用到六二一年唐朝改鑄開元通寶。後來大錢用銀子秤，小錢用繩子串。"
+   },
+   "card": "eras/06-money.svg"
+  },
+  {
+   "key": "light",
+   "name_zh": "燈",
+   "periods": [
+    "Han",
+    "Tang–Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "The stemmed lamp never really went away. The oil-saving lamp has a hollow base for water, which keeps the oil cool. A Song poet said it saves half; a modern test measured 8 to 14 per cent on average.",
+    "zh": "豆形燈其實一直有人用。省油燈的夾層裡注水，讓油不那麼熱。宋人說能省一半，現代實驗測得平均百分之八到十四。"
+   },
+   "card": "eras/07-light.svg"
+  },
+  {
+   "key": "cups",
+   "name_zh": "碗",
+   "periods": [
+    "Han",
+    "Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "Lacquered wood for wine, held by two ears. Then green-glazed stoneware, then cobalt blue on white porcelain, which travelled the world.",
+    "zh": "先是兩耳的漆木酒杯，再是青瓷，後來是白瓷上的鈷藍，一路賣到世界各地。"
+   },
+   "card": "eras/08-cups.svg"
+  },
+  {
+   "key": "dress",
+   "name_zh": "衣",
+   "periods": [
+    "Han",
+    "Tang",
+    "Ming"
+   ],
+   "text": {
+    "en": "A wrapped robe, a skirt tied high under the arms, a jacket over a pleated skirt. These are types for one kind of person in each period. Workers wore short jackets and trousers all the time.",
+    "zh": "交領纏身的深衣、束在胸前的高腰裙、襖配馬面裙。這只是各時代某一類人的穿法，做活的人一直穿短衣長褲。"
+   },
+   "card": "eras/09-dress.svg"
+  },
+  {
+   "key": "house",
+   "name_zh": "屋",
+   "periods": [
+    "Han",
+    "Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "The first is a clay model from a tomb: our best evidence for ordinary Han houses. The second is how Song painters drew the countryside. The third still stands.",
+    "zh": "第一間是墓裡的陶屋，是了解漢代普通房舍最好的證據。第二間是宋人畫裡的鄉下。第三間今天還看得到。"
+   },
+   "card": "eras/10-house.svg"
+  },
+  {
+   "key": "staples",
+   "name_zh": "食",
+   "periods": [
+    "Han",
+    "Song",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "Millet and beans, then more rice and wheat. Maize, sweet potato and chilli came from the Americas from the 16th century and spread to poor hill land.",
+    "zh": "先是粟和豆，後來稻麥越來越多。玉米、番薯、辣椒十六世紀起從美洲傳來，種進了貧瘠的山地。"
+   },
+   "card": "eras/11-staples.svg"
+  },
+  {
+   "key": "cloth",
+   "name_zh": "布",
+   "periods": [
+    "Han",
+    "Yuan",
+    "Ming–Qing"
+   ],
+   "text": {
+    "en": "Silk for the few and hemp for the many. Cotton spread widely from the Yuan on and changed what most people wore. Printed indigo was village cloth: paste keeps the white, the vat gives the blue.",
+    "zh": "絲是少數人的，麻是多數人的。元代以後棉花普及，改變了大多數人的衣裳。藍印花布是鄉下的布：灰漿留白，染缸給藍。"
+   },
+   "card": "eras/12-cloth.svg"
+  }
+ ],
+ "often_said": [
+  {
+   "claim": {
+    "en": "China was 'feudal' from the Qin to the Qing",
+    "zh": "從秦到清都是「封建社會」"
+   },
+   "sources_say": {
+    "en": "That is one school's name for it, and it is disputed. See the note on the word.",
+    "zh": "這是其中一派的叫法，學界有爭論。見關於「封建」。"
+   },
+   "source": "https://www.aisixiang.com/data/58322.html"
+  },
+  {
+   "claim": {
+    "en": "A double-hour was always exactly 120 minutes",
+    "zh": "一個時辰從來就是兩小時整"
+   },
+   "sources_say": {
+    "en": "The names came first, as moments such as 'cockcrow' and 'mealtime'. Twelve equal parts came later, and clock times are our conversion.",
+    "zh": "先有的是「雞鳴」「食時」這些時段名稱，十二等分是後來的制度，對應的鐘點更是今人換算的。"
+   },
+   "source": "https://www.sohu.com/a/460797406_385778"
+  },
+  {
+   "claim": {
+    "en": "Folding stools and chairs began in the Song",
+    "zh": "胡床和椅子到宋代才有"
+   },
+   "sources_say": {
+    "en": "The folding stool was in fashion at court in the 2nd century. What the Song changed was how many people sat on chairs.",
+    "zh": "二世紀的宮廷已經流行胡床。宋代改變的是有多少人坐椅子。"
+   },
+   "source": "https://www.sohu.com/a/225864607_415387"
+  },
+  {
+   "claim": {
+    "en": "The dragon-bone pump is a late invention",
+    "zh": "龍骨水車是很晚的發明"
+   },
+   "sources_say": {
+    "en": "It is recorded in 186 CE. A scroll from before 1353 in this set shows four people treading one.",
+    "zh": "一八六年就有記載。本套一三五三年以前的畫卷裡，有四個人正在踩它。"
+   },
+   "source": "https://www.cdstm.cn/theme/nytd/nyjx/201407/t20140710_462032.html"
+  },
+  {
+   "claim": {
+    "en": "The first Ming emperor banned tea cakes everywhere",
+    "zh": "朱元璋禁絕了全國的茶餅"
+   },
+   "sources_say": {
+    "en": "The order of 1391 was about tribute tea for the court. Cakes went on being made, above all in the southwest.",
+    "zh": "一三九一年的命令管的是進貢給宮廷的茶。茶餅還在做，西南尤其多。"
+   },
+   "source": "https://archive.globalteahut.org/article/880"
+  },
+  {
+   "claim": {
+    "en": "Earth buildings are a thousand years old",
+    "zh": "土樓都有上千年"
+   },
+   "sources_say": {
+    "en": "UNESCO's current entry dates the listed ones to the 15th to 20th centuries. An older version of the entry said 12th.",
+    "zh": "聯合國教科文組織現行說明把入選的土樓定在十五到二十世紀；舊版說明寫過十二世紀。"
+   },
+   "source": "https://whc.unesco.org/en/list/1113/"
+  },
+  {
+   "claim": {
+    "en": "The covered bridges are Song bridges",
+    "zh": "廊橋都是宋代的橋"
+   },
+   "sources_say": {
+    "en": "Some were founded in the Song and rebuilt since. The oldest firmly dated one still standing is from 1625.",
+    "zh": "有些始建於宋，後來重建過。現存年代確切的最早一座是一六二五年的。"
+   },
+   "source": "https://link.springer.com/10.1186/s43238-020-00010-w"
+  },
+  {
+   "claim": {
+    "en": "Chilli has always been part of the food",
+    "zh": "中國菜自古就吃辣椒"
+   },
+   "sources_say": {
+    "en": "Chilli, maize and sweet potato are American plants and arrived in the 16th century at the earliest.",
+    "zh": "辣椒、玉米、番薯都是美洲作物，最早十六世紀才傳來。"
+   },
+   "source": "https://econ.fudan.edu.cn/__local/2/EB/81/6144EA6D47F61EA754E61E8C0EB_2041DEAA_1519AD.pdf?e=.pdf"
+  },
+  {
+   "claim": {
+    "en": "Rich people could build as they liked",
+    "zh": "有錢就能隨意蓋房"
+   },
+   "sources_say": {
+    "en": "Ming rules limited commoners' main buildings to three bays, however many they owned. How well the rule was kept is another question.",
+    "zh": "明代規定庶民房舍再多，每座「不得過三間」。守不守得住，是另一回事。"
+   },
+   "source": "https://zh.wikisource.org/wiki/%E6%98%8E%E3%91%B9%E5%85%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7059"
+  },
+  {
+   "claim": {
+    "en": "Women stayed indoors and did not do field work",
+    "zh": "女人都在屋裡，不下田"
+   },
+   "sources_say": {
+    "en": "The rice scroll in this set shows women gathering straw beside the men who winnow, and one who has come to the reapers with a jug. The silk pictures are full of women. What was expected and what was done differed by class and place.",
+    "zh": "本套的耕稼圖卷裡，男人揚穀，婦女在旁邊收拾稻草，也有人提壺到田邊；蠶織圖裡更到處是她們。規矩怎麼說和日子怎麼過，因階層和地方而異。"
+   },
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "claim": {
+    "en": "Night markets are modern",
+    "zh": "夜市是現代才有的"
+   },
+   "sources_say": {
+    "en": "In 12th-century Kaifeng they ran until the third watch and opened again at the fifth.",
+    "zh": "十二世紀的開封，夜市直到三更盡，才五更又重新開張。"
+   },
+   "source": "https://www.gutenberg.org/ebooks/24137"
+  },
+  {
+   "claim": {
+    "en": "The oil-saving lamp cut the oil in half",
+    "zh": "省油燈能省一半的油"
+   },
+   "sources_say": {
+    "en": "That is what a Song text says. Measured on copies: 8 to 14 per cent on average, 22 at best.",
+    "zh": "這是宋人的說法。複製品實測平均省百分之八到十四，最多約二十二。"
+   },
+   "source": "https://www.thepaper.cn/newsDetail_forward_5375111"
+  }
+ ],
+ "moods": [
+  {
+   "slug": "before-dawn",
+   "title": "Before dawn",
+   "mood": "The hour when only bakers, sweepers and roosters are awake.",
+   "palette": [
+    {
+     "name": "Night indigo",
+     "hex": "#27405F",
+     "name_zh": "夜藍"
+    },
+    {
+     "name": "Mill stone",
+     "hex": "#8E9594",
+     "name_zh": "磨石灰"
+    },
+    {
+     "name": "Steam",
+     "hex": "#EFE8D6",
+     "name_zh": "水氣"
+    },
+    {
+     "name": "Lamp oil",
+     "hex": "#E0A93E",
+     "name_zh": "燈油黃"
+    },
+    {
+     "name": "Wet earth",
+     "hex": "#3A2A22",
+     "name_zh": "濕土"
+    }
+   ],
+   "lighting": [
+    "One warm window in a blue street.",
+    "Let steam catch the light, not smoke.",
+    "Faces lit from the stove, never from above."
+   ],
+   "textures": "Wet stone, soaked beans, straw, cold brass.",
+   "phrases": [
+    "the rooster is early; the mill is earlier",
+    "somebody is always already awake",
+    "five watches, and I heard them all",
+    "sweep first, then speak",
+    "the first light belongs to the stove",
+    "quiet is also work"
+   ],
+   "scenes": [
+    {
+     "title": "The last bowl",
+     "concept": "The noodle seller and the tofu maker meet at the same corner every night: one is going home, one is starting.",
+     "visual": "Two carrying poles leaning on one wall, one lamp.",
+     "title_zh": "最後一碗",
+     "concept_zh": "賣麵的和磨豆腐的每晚在同一個巷口碰面，一個收工，一個上工。",
+     "visual_zh": "兩根扁擔靠著同一面牆，一盞燈。"
+    },
+    {
+     "title": "Third knock",
+     "concept": "A child counts the watchman's knocks and always falls asleep before the last.",
+     "visual": "A paper window with a lantern passing outside.",
+     "title_zh": "第三聲",
+     "concept_zh": "孩子數更夫的梆子，總在最後一聲前睡著。",
+     "visual_zh": "紙窗外一盞燈籠走過。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#3A2A22",
+    "background": "#EFE8D6",
+    "contrast": 11.2
+   },
+   "board": "boards/before-dawn.jpg",
+   "title_zh": "天未亮",
+   "mood_zh": "只有磨豆腐的、掃街的和公雞醒著的時候。",
+   "lighting_zh": [
+    "一條藍色的街，只亮一扇暖窗。",
+    "讓光落在蒸氣上，不是煙上。",
+    "臉由灶火照亮，不要從頭頂打光。"
+   ],
+   "textures_zh": "濕石頭、泡過的豆子、稻草、冰涼的銅。",
+   "phrases_zh": [
+    "雞起得早，磨起得更早",
+    "總有人已經醒了",
+    "五更，我一更一更聽過來",
+    "先掃地，再說話",
+    "第一道光是灶裡的",
+    "安靜也是活計"
+   ],
+   "references": [
+    {
+     "file": "china_kit/hours/01-zi-night-market.webp",
+     "title": "Night market (23:00–1:00), town lane",
+     "title_zh": "子時・夜市",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china_kit/hours/02-chou-grinding-beans-for-tofu.webp",
+     "title": "Grinding beans for tofu (1:00–3:00), village workshop",
+     "title_zh": "丑時・磨豆腐",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/household/met_Stove_with_figures.jpg",
+     "title": "Stove with figures",
+     "title_zh": "青瓷人物灶",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/44342"
+    },
+    {
+     "file": "china/market/met_Wandering_restaurant_north_of_China.jpg",
+     "title": "Wandering restaurant, north of China",
+     "title_zh": "挑擔賣食",
+     "artist": "Attributed to John Thomson",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/289374"
+    },
+    {
+     "file": "china/farming/met_Pounding_rice_in_the_mortar_from_Rice_Culture.jpg",
+     "title": "Pounding rice in the mortar, from Rice Culture",
+     "title_zh": "《耕稼圖》舂碓",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/72769"
+    },
+    {
+     "file": "china/dwellings/met_Figure_of_a_Dog.jpg",
+     "title": "Figure of a Dog",
+     "title_zh": "綠釉陶狗",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/42361"
+    }
+   ]
+  },
+  {
+   "slug": "rain-on-tiles",
+   "title": "Rain on tiles",
+   "mood": "Grey roofs, green moss, and a whole day indoors.",
+   "palette": [
+    {
+     "name": "Tile grey",
+     "hex": "#4B565B",
+     "name_zh": "瓦灰"
+    },
+    {
+     "name": "Lime white",
+     "hex": "#F1ECDD",
+     "name_zh": "粉牆白"
+    },
+    {
+     "name": "Moss",
+     "hex": "#5E7F63",
+     "name_zh": "苔綠"
+    },
+    {
+     "name": "Pond",
+     "hex": "#A9C3BD",
+     "name_zh": "池水"
+    },
+    {
+     "name": "Lacquer",
+     "hex": "#7C2E27",
+     "name_zh": "漆紅"
+    }
+   ],
+   "lighting": [
+    "Flat light, soft edges.",
+    "Dark roof above, bright wall below.",
+    "Show the rain only against something dark."
+   ],
+   "textures": "Dripping eaves, damp wood, oiled paper, old brick.",
+   "phrases": [
+    "four roofs, one pool",
+    "the umbrella remembers three owners",
+    "today the yard belongs to the rain",
+    "read until the gutters stop",
+    "the wall is white so that the rain can write",
+    "nobody visits; put the kettle on"
+   ],
+   "scenes": [
+    {
+     "title": "The borrowed umbrella",
+     "concept": "An umbrella goes round a whole village in one wet spring and comes back mended.",
+     "visual": "A row of doors, the same umbrella at each.",
+     "title_zh": "借來的傘",
+     "concept_zh": "一把傘在雨季裡傳遍全村，回來時已經補好了。",
+     "visual_zh": "一排門，每扇門邊都是同一把傘。"
+    },
+    {
+     "title": "Water clock",
+     "concept": "Two children race paper boats in the skywell and judge the winner by thunder.",
+     "visual": "Paper boats on a stone pool, seen from above.",
+     "title_zh": "簷滴",
+     "concept_zh": "兩個孩子在天井放紙船，用雷聲判輸贏。",
+     "visual_zh": "從上往下看，石池裡兩隻紙船。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#7C2E27",
+    "background": "#F1ECDD",
+    "contrast": 7.8
+   },
+   "board": "boards/rain-on-tiles.jpg",
+   "title_zh": "瓦上雨",
+   "mood_zh": "灰瓦、青苔，整天待在屋裡。",
+   "lighting_zh": [
+    "光要平，邊緣要軟。",
+    "上面是深色的屋頂，下面是亮的牆。",
+    "雨絲只在暗處才看得見。"
+   ],
+   "textures_zh": "滴水的簷口、潮木頭、油紙、舊磚。",
+   "phrases_zh": [
+    "四面屋頂，一方池水",
+    "這把傘換過三個主人",
+    "今天院子是雨的",
+    "讀到簷水停了為止",
+    "牆白，是留給雨寫字的",
+    "沒人來，燒水吧"
+   ],
+   "references": [
+    {
+     "file": "china_kit/dwellings/03-huizhou.webp",
+     "title": "Huizhou house, southern Anhui, northeastern Jiangxi, with its parts named",
+     "title_zh": "徽州民居",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/rivers-and-roads/cma_Two_Men_with_an_Umbrella.jpg",
+     "title": "Two Men with an Umbrella",
+     "title_zh": "曾衍東冊頁・共傘",
+     "artist": "Zeng Yandong",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1975.11.h"
+    },
+    {
+     "file": "china/dwellings/cma_Houses_in_the_rain_from_Returning_to_the_Village_in_a_Rainst.jpg",
+     "title": "Houses in the rain, from Returning to the Village in a Rainstorm",
+     "title_zh": "謝時臣《風雨歸村圖》村舍局部",
+     "artist": "Xie Shichen",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1975.94"
+    },
+    {
+     "file": "china_kit/scenes/rain-in-the-skywell--desktop.webp",
+     "title": "Rain falling into a Huizhou skywell",
+     "title_zh": "天井聽雨",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/rivers-and-roads/cma_The_log_bridge_from_Returning_to_the_Village_in_a_Rainstorm.jpg",
+     "title": "The log bridge, from Returning to the Village in a Rainstorm",
+     "title_zh": "謝時臣《風雨歸村圖》過橋局部",
+     "artist": "Xie Shichen",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1975.94"
+    },
+    {
+     "file": "china/rivers-and-roads/met_Towing_a_Boat_in_a_Rainstorm.jpg",
+     "title": "Towing a Boat in a Rainstorm",
+     "title_zh": "《雨中牽舟圖》",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/36056"
+    }
+   ]
+  },
+  {
+   "slug": "market-noise",
+   "title": "Market noise",
+   "mood": "Everything is for sale and everybody is talking.",
+   "palette": [
+    {
+     "name": "Cinnabar",
+     "hex": "#C4412D",
+     "name_zh": "硃砂"
+    },
+    {
+     "name": "Gamboge",
+     "hex": "#E3AE3F",
+     "name_zh": "藤黃"
+    },
+    {
+     "name": "Malachite",
+     "hex": "#4E8A6B",
+     "name_zh": "石綠"
+    },
+    {
+     "name": "Shop indigo",
+     "hex": "#1F3F5F",
+     "name_zh": "招牌藍"
+    },
+    {
+     "name": "Bun white",
+     "hex": "#F4EBD6",
+     "name_zh": "饅頭白"
+    }
+   ],
+   "lighting": [
+    "High noon: short shadows, strong colour.",
+    "Let signs and goods cover part of every face.",
+    "One still person in a moving crowd."
+   ],
+   "textures": "Rope, bamboo, copper, fish scales, painted boards.",
+   "phrases": [
+    "weigh it again, slowly",
+    "the scale is honest; ask the thumb",
+    "I came for salt and left with a kite",
+    "three coins, two stories",
+    "the pedlar knows every dog by name",
+    "buy the basket, keep the fish"
+   ],
+   "scenes": [
+    {
+     "title": "Inventory",
+     "concept": "A pedlar lists the hundreds of things on his rack. One of them is not for sale.",
+     "visual": "A wall of tiny goods, one empty hook.",
+     "title_zh": "盤貨",
+     "concept_zh": "貨郎數架上的幾百樣東西，只有一樣不賣。",
+     "visual_zh": "滿滿一架小玩意，空著一個鉤子。"
+    },
+    {
+     "title": "Counterweight",
+     "concept": "The market's one honest weight is lost. By evening everybody is polite.",
+     "visual": "A steelyard hanging still in an empty street.",
+     "title_zh": "秤砣",
+     "concept_zh": "市集上唯一準的秤砣丟了。到傍晚，人人都客氣起來。",
+     "visual_zh": "空街上一桿不動的秤。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1F3F5F",
+    "background": "#F4EBD6",
+    "contrast": 9.2
+   },
+   "board": "boards/market-noise.jpg",
+   "title_zh": "市聲",
+   "mood_zh": "什麼都賣，人人都在說話。",
+   "lighting_zh": [
+    "正午：影子短，顏色足。",
+    "讓招牌和貨物擋住一部分人臉。",
+    "流動的人群裡，留一個不動的人。"
+   ],
+   "textures_zh": "繩、竹、銅、魚鱗、上漆的木板。",
+   "phrases_zh": [
+    "再秤一次，慢一點",
+    "秤是老實的，問問那根拇指",
+    "來買鹽，帶了一隻風箏回去",
+    "三文錢，兩個故事",
+    "貨郎叫得出每隻狗的名字",
+    "買了籃子，附送魚"
+   ],
+   "references": [
+    {
+     "file": "china_kit/hours/07-wu-market-at-noon.webp",
+     "title": "Market at noon (11:00–13:00), shopfronts on a market street",
+     "title_zh": "午時・日中為市",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/market/cma_The_Knickknack_Peddler.jpg",
+     "title": "The Knickknack Peddler",
+     "title_zh": "李嵩《嬰戲貨郎圖》",
+     "artist": "Li Song",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1963.582"
+    },
+    {
+     "file": "china/festivals-and-children/cma_Children_at_Play.jpg",
+     "title": "Children at Play",
+     "title_zh": "夏葵《嬰戲圖》",
+     "artist": "Xia Kui",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1915.110"
+    },
+    {
+     "file": "china/market/met_Shoemaker_north_of_China.jpg",
+     "title": "Shoemaker, north of China",
+     "title_zh": "修鞋匠",
+     "artist": "Attributed to John Thomson",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/289374"
+    },
+    {
+     "file": "china/market/cma_Coins_1736_95.jpg",
+     "title": "Coins, 1736–95",
+     "title_zh": "銅錢一串",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1918.793"
+    },
+    {
+     "file": "china_kit/dwellings/12-shophouse.webp",
+     "title": "Street shop with home above, market towns, with its parts named",
+     "title_zh": "臨街店鋪",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "lamp-and-thread",
+   "title": "Lamp and thread",
+   "mood": "Work done sitting down, close to a small light.",
+   "palette": [
+    {
+     "name": "Ink night",
+     "hex": "#1E1C22",
+     "name_zh": "墨夜"
+    },
+    {
+     "name": "Silk",
+     "hex": "#EADFC3",
+     "name_zh": "生絲"
+    },
+    {
+     "name": "Madder",
+     "hex": "#A2453B",
+     "name_zh": "茜紅"
+    },
+    {
+     "name": "Mulberry",
+     "hex": "#4A3340",
+     "name_zh": "桑紫"
+    },
+    {
+     "name": "Flame",
+     "hex": "#F0B85A",
+     "name_zh": "燈花"
+    }
+   ],
+   "lighting": [
+    "One source, low, at hand height.",
+    "Let the background go fully dark.",
+    "Light the thread before the face."
+   ],
+   "textures": "Raw silk, beeswax, bamboo frame, worn wood.",
+   "phrases": [
+    "one more row, then the oil is gone",
+    "the knot is on the side you do not see",
+    "she measured the cloth in evenings",
+    "needle first, news later",
+    "the loom keeps the time",
+    "enough light for four hands"
+   ],
+   "scenes": [
+    {
+     "title": "The back of the cloth",
+     "concept": "Two sisters embroider the same flower from both sides and never see each other's work.",
+     "visual": "One frame, two pairs of hands, one lamp between.",
+     "title_zh": "布的背面",
+     "concept_zh": "姊妹倆從兩面繡同一朵花，誰也沒見過對方那一面。",
+     "visual_zh": "一個繃架，兩雙手，中間一盞燈。"
+    },
+    {
+     "title": "Oil for four pages",
+     "concept": "A student buys oil by the page. The last page is always read twice.",
+     "visual": "A book, a shallow lamp, the wick almost out.",
+     "title_zh": "四頁的油",
+     "concept_zh": "窮學生按頁數買燈油，最後一頁總要讀兩遍。",
+     "visual_zh": "一本書，一盞淺燈，燈芯快盡了。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#1E1C22",
+    "background": "#EADFC3",
+    "contrast": 12.7
+   },
+   "board": "boards/lamp-and-thread.jpg",
+   "title_zh": "燈與線",
+   "mood_zh": "坐著，湊近一點小光做的活。",
+   "lighting_zh": [
+    "單一光源，放低，與手同高。",
+    "背景就讓它全黑。",
+    "先照亮線，再照亮臉。"
+   ],
+   "textures_zh": "生絲、蜂蠟、竹繃、磨亮的木頭。",
+   "phrases_zh": [
+    "再繡一行，油就盡了",
+    "結在你看不見的那一面",
+    "她用一個個夜晚來量布",
+    "先穿針，再說新聞",
+    "織機自己會打拍子",
+    "一盞燈，夠四隻手用"
+   ],
+   "references": [
+    {
+     "file": "china_kit/hours/12-hai-by-lamplight.webp",
+     "title": "By lamplight (21:00–23:00), inner room",
+     "title_zh": "亥時・燈下",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/weaving/cma_The_drawloom_from_Sericulture.jpg",
+     "title": "The drawloom, from Sericulture",
+     "title_zh": "傳梁楷《耕織圖》織機局部",
+     "artist": "Attributed to Liang Kai",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1977.5"
+    },
+    {
+     "file": "china/household/cma_Lamp_Stand_with_Coiling_Dragons_and_Lotus_Design.jpg",
+     "title": "Lamp Stand with Coiling Dragons and Lotus Design",
+     "title_zh": "三彩蟠龍蓮座燈臺",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/2017.13"
+    },
+    {
+     "file": "china_kit/eras/07-light.webp",
+     "title": "Light in three periods: Stemmed lamp (Han); Oil-saving lamp (Tang–Song); Paper lantern (Ming–Qing)",
+     "title_zh": "燈",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/weaving/met_At_the_loom_from_the_Book_of_Plowing_and_Weaving.jpg",
+     "title": "At the loom, from the Book of Plowing and Weaving",
+     "title_zh": "《御製耕織圖・織》",
+     "artist": "After Jiao Bingzhen, cut by Zhu Gui",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/51081"
+    },
+    {
+     "file": "china/household/cma_Candle_Stand.jpg",
+     "title": "Candle Stand",
+     "title_zh": "白瓷蟠龍燭臺",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1930.322"
+    }
+   ]
+  },
+  {
+   "slug": "new-year-red",
+   "title": "New Year red",
+   "mood": "Doors papered, debts settled, everyone home if the roads allow.",
+   "palette": [
+    {
+     "name": "Door red",
+     "hex": "#B8322A",
+     "name_zh": "門紅"
+    },
+    {
+     "name": "Gold paper",
+     "hex": "#D9A441",
+     "name_zh": "金紙"
+    },
+    {
+     "name": "Snow",
+     "hex": "#F3EFE6",
+     "name_zh": "雪"
+    },
+    {
+     "name": "Pine",
+     "hex": "#2F5D4F",
+     "name_zh": "松青"
+    },
+    {
+     "name": "Smoke",
+     "hex": "#6B6A72",
+     "name_zh": "爆竹煙"
+    }
+   ],
+   "lighting": [
+    "Warm lanterns against blue snow.",
+    "Red in small, repeated patches.",
+    "Leave the doorway open and lit."
+   ],
+   "textures": "Rice paste, red paper, frost, pine smoke.",
+   "phrases": [
+    "the paste is still warm",
+    "leave the door open; one is on the road",
+    "last year's tiger, this year's hat",
+    "snow first, then guests",
+    "the lucky word is upside down on purpose",
+    "count the bowls again"
+   ],
+   "scenes": [
+    {
+     "title": "The extra bowl",
+     "concept": "A family sets one bowl too many every year and argues about whose it is.",
+     "visual": "A round table from above, one place untouched.",
+     "title_zh": "多一副碗筷",
+     "concept_zh": "一家人每年都多擺一副碗筷，年年爭論是給誰的。",
+     "visual_zh": "俯看一張圓桌，一個位子沒動。"
+    },
+    {
+     "title": "Snow lion",
+     "concept": "Children build a lion of snow at the gate. By the Lantern Festival it is a dog.",
+     "visual": "Paw prints of meltwater leading down the lane.",
+     "title_zh": "雪獅",
+     "concept_zh": "孩子在門口堆了一隻雪獅，到元宵時已經瘦成一隻狗。",
+     "visual_zh": "化雪的腳印一路往巷口去。"
+    }
+   ],
+   "readable_text_pair": {
+    "text": "#2F5D4F",
+    "background": "#F3EFE6",
+    "contrast": 6.5
+   },
+   "board": "boards/new-year-red.jpg",
+   "title_zh": "年紅",
+   "mood_zh": "門聯貼好，帳結清，路通的話人都到家。",
+   "lighting_zh": [
+    "藍色的雪地，暖的燈籠。",
+    "紅色要小塊、要重複。",
+    "門開著，裡面亮著。"
+   ],
+   "textures_zh": "漿糊、紅紙、霜、松煙。",
+   "phrases_zh": [
+    "漿糊還是熱的",
+    "門別關，還有一個在路上",
+    "去年的老虎，今年的帽子",
+    "先下雪，再來客",
+    "福字是故意倒著貼的",
+    "碗再數一遍"
+   ],
+   "references": [
+    {
+     "file": "china_kit/hours/03-yin-the-dawn-call.webp",
+     "title": "The dawn call (3:00–5:00), northern lane and courtyard gate",
+     "title_zh": "寅時・報曉",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/festivals-and-children/cma_Happy_New_Year.jpg",
+     "title": "Happy New Year",
+     "title_zh": "《新春樂》",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/2025.93"
+    },
+    {
+     "file": "china/festivals-and-children/met_Children_at_Play_in_a_Garden.jpg",
+     "title": "Children at Play in a Garden",
+     "title_zh": "《狀元坊》童子年畫",
+     "artist": "Unidentified maker, China",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/63784"
+    },
+    {
+     "file": "china_kit/scenes/lantern-festival--desktop.webp",
+     "title": "Lantern Festival street at night",
+     "title_zh": "元宵燈市",
+     "artist": "original artwork",
+     "license": "this library",
+     "source": ""
+    },
+    {
+     "file": "china/festivals-and-children/met_Drinking_in_the_Bamboo_Garden_on_the_Lantern_Festival.jpg",
+     "title": "Drinking in the Bamboo Garden on the Lantern Festival",
+     "title_zh": "羅聘《上元夜飲圖》",
+     "artist": "Luo Ping",
+     "license": "CC0 1.0",
+     "source": "https://www.metmuseum.org/art/collection/search/49254"
+    },
+    {
+     "file": "china/dwellings/cma_New_Year_s_Day_in_a_Village_at_Stone_Lake.jpg",
+     "title": "New Year's Day in a Village at Stone Lake",
+     "title_zh": "李士達《石湖村舍》",
+     "artist": "Li Shida",
+     "license": "CC0 1.0",
+     "source": "https://clevelandart.org/art/1980.178"
+    }
+   ]
+  }
+ ],
+ "pictures": [
+  {
+   "file": "china/farming/met_Treading_water_into_the_field_from_Rice_Culture.jpg",
+   "title": "Treading water into the field, from Rice Culture",
+   "title_zh": "《耕稼圖》灌溉",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/met_Cutting_and_carrying_the_rice_from_Rice_Culture.jpg",
+   "title": "Cutting and carrying the rice, from Rice Culture",
+   "title_zh": "《耕稼圖》收刈",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/met_Threshing_with_flails_from_Rice_Culture.jpg",
+   "title": "Threshing with flails, from Rice Culture",
+   "title_zh": "《耕稼圖》持穗",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/met_Winnowing_the_grain_from_Rice_Culture.jpg",
+   "title": "Winnowing the grain, from Rice Culture",
+   "title_zh": "《耕稼圖》簸揚",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/met_Pounding_rice_in_the_mortar_from_Rice_Culture.jpg",
+   "title": "Pounding rice in the mortar, from Rice Culture",
+   "title_zh": "《耕稼圖》舂碓",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/met_Into_the_granary_from_Rice_Culture.jpg",
+   "title": "Into the granary, from Rice Culture",
+   "title_zh": "《耕稼圖》入倉",
+   "maker": "Unidentified maker, China",
+   "date": "before 1353",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/72769"
+  },
+  {
+   "file": "china/farming/cma_Man_Buffalo_and_Calf.jpg",
+   "title": "Man, Buffalo, and Calf",
+   "title_zh": "《牧牛圖》冊頁",
+   "maker": "Li You",
+   "date": "1145",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1960.41"
+  },
+  {
+   "file": "china/farming/cma_Water_Buffalo_and_Herdboys.jpg",
+   "title": "Water Buffalo and Herdboys",
+   "title_zh": "牧牛圖",
+   "maker": "Unidentified maker, China",
+   "date": "late 1200s–early 1300s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.200"
+  },
+  {
+   "file": "china/farming/cma_Boy_Tending_a_Water_Buffalo.jpg",
+   "title": "Boy Tending a Water Buffalo",
+   "title_zh": "華嵒《小雨涼生犢背春》冊頁",
+   "maker": "Hua Yan",
+   "date": "1745",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.68.12"
+  },
+  {
+   "file": "china/farming/cma_Spring_Plowing.jpg",
+   "title": "Spring Plowing",
+   "title_zh": "查士標《四季山水圖冊・春耕》",
+   "maker": "Zha Shibiao",
+   "date": "1684",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1955.37.2"
+  },
+  {
+   "file": "china/farming/met_Vase_with_the_ploughing_scene.jpg",
+   "title": "Vase with the ploughing scene",
+   "title_zh": "五彩耕織圖瓶（耕）",
+   "maker": "Unidentified maker, China",
+   "date": "late 17th–early 18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/50840"
+  },
+  {
+   "file": "china/farming/met_Boy_with_water_buffalo.jpg",
+   "title": "Boy with water buffalo",
+   "title_zh": "玉童子牧牛",
+   "maker": "Unidentified maker, China",
+   "date": "18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41918"
+  },
+  {
+   "file": "china/farming/cma_The_Spring_Ox.jpg",
+   "title": "The Spring Ox",
+   "title_zh": "《春牛圖》年畫",
+   "maker": "Unidentified maker, China",
+   "date": "1882",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.74"
+  },
+  {
+   "file": "china/weaving/met_Picking_mulberry_leaves_from_the_Book_of_Plowing_and_Weaving.jpg",
+   "title": "Picking mulberry leaves, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・採桑》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/met_Reeling_silk_from_the_Book_of_Plowing_and_Weaving.jpg",
+   "title": "Reeling silk, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・練絲》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/met_Laying_out_the_warp_from_the_Book_of_Plowing_and_Weaving.jpg",
+   "title": "Laying out the warp, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・經》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/met_At_the_loom_from_the_Book_of_Plowing_and_Weaving.jpg",
+   "title": "At the loom, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・織》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/met_Dyeing_the_silk_from_the_Book_of_Plowing_and_Weaving.jpg",
+   "title": "Dyeing the silk, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・染色》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/met_Cutting_and_sewing_the_clothes_from_the_Book_of_Plowing_and.jpg",
+   "title": "Cutting and sewing the clothes, from the Book of Plowing and Weaving",
+   "title_zh": "《御製耕織圖・成衣》",
+   "maker": "After Jiao Bingzhen, cut by Zhu Gui",
+   "date": "1696",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51081"
+  },
+  {
+   "file": "china/weaving/cma_Silkworms_on_trays_from_Sericulture.jpg",
+   "title": "Silkworms on trays, from Sericulture",
+   "title_zh": "傳梁楷《耕織圖》養蠶局部",
+   "maker": "Attributed to Liang Kai",
+   "date": "early 1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.5"
+  },
+  {
+   "file": "china/weaving/cma_Taking_cocoons_off_the_frames_from_Sericulture.jpg",
+   "title": "Taking cocoons off the frames, from Sericulture",
+   "title_zh": "傳梁楷《耕織圖》下簇局部",
+   "maker": "Attributed to Liang Kai",
+   "date": "early 1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.5"
+  },
+  {
+   "file": "china/weaving/cma_The_drawloom_from_Sericulture.jpg",
+   "title": "The drawloom, from Sericulture",
+   "title_zh": "傳梁楷《耕織圖》織機局部",
+   "maker": "Attributed to Liang Kai",
+   "date": "early 1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.5"
+  },
+  {
+   "file": "china/weaving/met_Vase_with_a_scene_of_household_work.jpg",
+   "title": "Vase with a scene of household work",
+   "title_zh": "五彩耕織圖瓶（織）",
+   "maker": "Unidentified maker, China",
+   "date": "late 17th–early 18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/50839"
+  },
+  {
+   "file": "china/weaving/met_Purse_with_boys_playing.jpg",
+   "title": "Purse with boys playing",
+   "title_zh": "童子紋錦荷包",
+   "maker": "Unidentified maker, China",
+   "date": "10th–11th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39597"
+  },
+  {
+   "file": "china/market/cma_The_Knickknack_Peddler.jpg",
+   "title": "The Knickknack Peddler",
+   "title_zh": "李嵩《嬰戲貨郎圖》",
+   "maker": "Li Song",
+   "date": "1212",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1963.582"
+  },
+  {
+   "file": "china/market/met_Knickknack_peddler_with_banners.jpg",
+   "title": "Knickknack peddler with banners",
+   "title_zh": "貨郎圖團扇",
+   "maker": "Unidentified maker, China",
+   "date": "13th–15th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40102"
+  },
+  {
+   "file": "china/market/met_Bird_peddler.jpg",
+   "title": "Bird peddler",
+   "title_zh": "貨郎圖（賣鳥）",
+   "maker": "Unidentified maker, China",
+   "date": "late 15th–early 16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39810"
+  },
+  {
+   "file": "china/market/met_Chinese_Man_with_Parasol_Rattle_and_Box.jpg",
+   "title": "Chinese Man with Parasol, Rattle and Box",
+   "title_zh": "持傘搖鼓貨郎外銷畫",
+   "maker": "Anonymous, Chinese, 19th century",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/387499"
+  },
+  {
+   "file": "china/market/met_Shoemaker_north_of_China.jpg",
+   "title": "Shoemaker, north of China",
+   "title_zh": "修鞋匠",
+   "maker": "Attributed to John Thomson",
+   "date": "ca. 1869",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/289374"
+  },
+  {
+   "file": "china/market/met_Wandering_restaurant_north_of_China.jpg",
+   "title": "Wandering restaurant, north of China",
+   "title_zh": "挑擔賣食",
+   "maker": "Attributed to John Thomson",
+   "date": "ca. 1869",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/289374"
+  },
+  {
+   "file": "china/market/met_Tub_mending_about_1869.jpg",
+   "title": "Tub mending, about 1869",
+   "title_zh": "箍桶匠",
+   "maker": "Attributed to John Thomson",
+   "date": "ca. 1869",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/289367"
+  },
+  {
+   "file": "china/market/met_Duck_Market.jpg",
+   "title": "Duck Market",
+   "title_zh": "賴阿芳攝鴨市",
+   "maker": "Lai Afong",
+   "date": "ca. 1869",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/289309"
+  },
+  {
+   "file": "china/market/cma_Coins_1736_95.jpg",
+   "title": "Coins, 1736–95",
+   "title_zh": "銅錢一串",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1918.793"
+  },
+  {
+   "file": "china/market/met_Model_of_a_coin_box.jpg",
+   "title": "Model of a coin box",
+   "title_zh": "陶錢櫃明器",
+   "maker": "Unidentified maker, China",
+   "date": "1st–2nd century CE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/53042"
+  },
+  {
+   "file": "china/market/met_Ox_cart.jpg",
+   "title": "Ox cart",
+   "title_zh": "陶牛車",
+   "maker": "Unidentified maker, China",
+   "date": "7th–8th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/53686"
+  },
+  {
+   "file": "china/dwellings/met_Central_Watchtower.jpg",
+   "title": "Central Watchtower",
+   "title_zh": "綠釉陶望樓",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49519"
+  },
+  {
+   "file": "china/dwellings/met_Multistoried_Watchtower_with_Front_Court.jpg",
+   "title": "Multistoried Watchtower with Front Court",
+   "title_zh": "陶望樓與前院",
+   "maker": "Unidentified maker, China",
+   "date": "ca. 1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49520"
+  },
+  {
+   "file": "china/dwellings/cma_Watchtower_in_a_basin.jpg",
+   "title": "Watchtower in a basin",
+   "title_zh": "綠釉水榭",
+   "maker": "Unidentified maker, China",
+   "date": "25–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1989.71"
+  },
+  {
+   "file": "china/dwellings/met_House_with_Courtyard.jpg",
+   "title": "House with Courtyard",
+   "title_zh": "陶院落",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49517"
+  },
+  {
+   "file": "china/dwellings/met_Model_of_a_storeyed_house.jpg",
+   "title": "Model of a storeyed house",
+   "title_zh": "陶樓",
+   "maker": "Unidentified maker, China",
+   "date": "Eastern Han dynasty",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/62567"
+  },
+  {
+   "file": "china/dwellings/met_Model_of_a_mill_shed.jpg",
+   "title": "Model of a mill shed",
+   "title_zh": "陶磨坊",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44430"
+  },
+  {
+   "file": "china/dwellings/met_Granary_Tower.jpg",
+   "title": "Granary Tower",
+   "title_zh": "陶倉",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/52010"
+  },
+  {
+   "file": "china/dwellings/met_Model_of_a_well_head_and_bucket.jpg",
+   "title": "Model of a well head and bucket",
+   "title_zh": "陶井與水桶",
+   "maker": "Unidentified maker, China",
+   "date": "1st–2nd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/48533"
+  },
+  {
+   "file": "china/dwellings/met_Square_wellhead_with_bucket.jpg",
+   "title": "Square wellhead with bucket",
+   "title_zh": "方形陶井",
+   "maker": "Unidentified maker, China",
+   "date": "Eastern Han dynasty (25–220)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44321"
+  },
+  {
+   "file": "china/dwellings/met_Pigsty.jpg",
+   "title": "Pigsty",
+   "title_zh": "綠釉陶豬圈",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44325"
+  },
+  {
+   "file": "china/dwellings/met_Figure_of_a_Dog.jpg",
+   "title": "Figure of a Dog",
+   "title_zh": "綠釉陶狗",
+   "maker": "Unidentified maker, China",
+   "date": "Eastern Han dynasty (25–220)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42361"
+  },
+  {
+   "file": "china/dwellings/cma_Dog_lying_down.jpg",
+   "title": "Dog lying down",
+   "title_zh": "褐釉陶臥狗",
+   "maker": "Unidentified maker, China",
+   "date": "25–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1983.1"
+  },
+  {
+   "file": "china/dwellings/cma_New_Year_s_Day_in_a_Village_at_Stone_Lake.jpg",
+   "title": "New Year's Day in a Village at Stone Lake",
+   "title_zh": "李士達《石湖村舍》",
+   "maker": "Li Shida",
+   "date": "1609",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1980.178"
+  },
+  {
+   "file": "china/dwellings/cma_River_Village_in_High_Summer.jpg",
+   "title": "River Village in High Summer",
+   "title_zh": "翟大坤《江鄉清夏》",
+   "maker": "Zhai Dakun",
+   "date": "1775",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1986.49.5"
+  },
+  {
+   "file": "china/dwellings/cma_Houses_in_the_rain_from_Returning_to_the_Village_in_a_Rainst.jpg",
+   "title": "Houses in the rain, from Returning to the Village in a Rainstorm",
+   "title_zh": "謝時臣《風雨歸村圖》村舍局部",
+   "maker": "Xie Shichen",
+   "date": "1530",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.94"
+  },
+  {
+   "file": "china/dwellings/cma_Village_gate_from_Returning_to_the_Village_in_a_Rainstorm.jpg",
+   "title": "Village gate, from Returning to the Village in a Rainstorm",
+   "title_zh": "謝時臣《風雨歸村圖》村口局部",
+   "maker": "Xie Shichen",
+   "date": "1530",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.94"
+  },
+  {
+   "file": "china/household/met_Stove_with_a_stepped_chimney.jpg",
+   "title": "Stove with a stepped chimney",
+   "title_zh": "陶灶",
+   "maker": "Unidentified maker, China",
+   "date": "1st–early 3rd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49518"
+  },
+  {
+   "file": "china/household/met_Model_of_a_cooking_stove.jpg",
+   "title": "Model of a cooking stove",
+   "title_zh": "陶灶與釜",
+   "maker": "Unidentified maker, China",
+   "date": "1st–2nd century CE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/62841"
+  },
+  {
+   "file": "china/household/met_Stove_with_figures.jpg",
+   "title": "Stove with figures",
+   "title_zh": "青瓷人物灶",
+   "maker": "Unidentified maker, China",
+   "date": "ca. late 5th–early 6th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44342"
+  },
+  {
+   "file": "china/household/met_Folding_Chair.jpg",
+   "title": "Folding Chair",
+   "title_zh": "交椅",
+   "maker": "Unidentified maker, China",
+   "date": "16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/56369"
+  },
+  {
+   "file": "china/household/cma_Pair_of_Roundback_Armchairs.jpg",
+   "title": "Pair of Roundback Armchairs",
+   "title_zh": "黃花梨圈椅一對",
+   "maker": "Unidentified maker, China",
+   "date": "1600–1700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1955.40"
+  },
+  {
+   "file": "china/household/cma_Pair_of_Stools.jpg",
+   "title": "Pair of Stools",
+   "title_zh": "雞翅木方凳一對",
+   "maker": "Unidentified maker, China",
+   "date": "1700–1725",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.114"
+  },
+  {
+   "file": "china/household/cma_Game_Table.jpg",
+   "title": "Game Table",
+   "title_zh": "黃花梨桌",
+   "maker": "Unidentified maker, China",
+   "date": "1600s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1955.38"
+  },
+  {
+   "file": "china/household/met_Painting_table.jpg",
+   "title": "Painting table",
+   "title_zh": "黃花梨畫案",
+   "maker": "Unidentified maker, China",
+   "date": "late 16th–early 17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39614"
+  },
+  {
+   "file": "china/household/met_Couch_Table.jpg",
+   "title": "Couch Table",
+   "title_zh": "炕几",
+   "maker": "Unidentified maker, China",
+   "date": "17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42747"
+  },
+  {
+   "file": "china/household/cma_Table_Top_Cupboard.jpg",
+   "title": "Table Top Cupboard",
+   "title_zh": "黃花梨櫃",
+   "maker": "Unidentified maker, China",
+   "date": "1500s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.231"
+  },
+  {
+   "file": "china/household/met_Wardrobe.jpg",
+   "title": "Wardrobe",
+   "title_zh": "黃花梨大四件櫃",
+   "maker": "Unidentified maker, China",
+   "date": "16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42742"
+  },
+  {
+   "file": "china/household/cma_Table_Screen_The_Peach_Blossom_Spring.jpg",
+   "title": "Table Screen: The Peach Blossom Spring",
+   "title_zh": "螺鈿《桃花源》插屏",
+   "maker": "Unidentified maker, China",
+   "date": "1300s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1978.2"
+  },
+  {
+   "file": "china/household/cma_Wickerwork_Box.jpg",
+   "title": "Wickerwork Box",
+   "title_zh": "籃胎漆盒",
+   "maker": "Unidentified maker, China",
+   "date": "1609",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1965.30"
+  },
+  {
+   "file": "china/household/cma_Chest_for_Storing_Garments.jpg",
+   "title": "Chest for Storing Garments",
+   "title_zh": "螺鈿衣箱",
+   "maker": "Unidentified maker, China",
+   "date": "1400s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.10"
+  },
+  {
+   "file": "china/household/met_Rice_measure_with_four_constellation_deities.jpg",
+   "title": "Rice measure with four constellation deities",
+   "title_zh": "剔彩米斗",
+   "maker": "Unidentified maker, China",
+   "date": "16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39618"
+  },
+  {
+   "file": "china/household/met_Picnic_basket.jpg",
+   "title": "Picnic basket",
+   "title_zh": "紫檀螺鈿提盒",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/39932"
+  },
+  {
+   "file": "china/household/met_Box_with_Lock.jpg",
+   "title": "Box with Lock",
+   "title_zh": "螺鈿鎖盒",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/60961"
+  },
+  {
+   "file": "china/household/cma_Pillow_with_a_running_deer.jpg",
+   "title": "Pillow with a running deer",
+   "title_zh": "白地黑花鹿紋枕",
+   "maker": "Unidentified maker, China",
+   "date": "1100s–1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.506"
+  },
+  {
+   "file": "china/household/met_Pillow_with_boy_on_hobbyhorse.jpg",
+   "title": "Pillow with boy on hobbyhorse",
+   "title_zh": "磁州窯竹馬童子枕",
+   "maker": "Zhang family workshop",
+   "date": "12th–13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42435"
+  },
+  {
+   "file": "china/household/cma_Pillow_with_Mandarin_Duck.jpg",
+   "title": "Pillow with Mandarin Duck",
+   "title_zh": "三彩鴛鴦枕",
+   "maker": "Unidentified maker, China",
+   "date": "12th-13th Century",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1983.27"
+  },
+  {
+   "file": "china/household/cma_Lamp_Stand_with_Coiling_Dragons_and_Lotus_Design.jpg",
+   "title": "Lamp Stand with Coiling Dragons and Lotus Design",
+   "title_zh": "三彩蟠龍蓮座燈臺",
+   "maker": "Unidentified maker, China",
+   "date": "581–907",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2017.13"
+  },
+  {
+   "file": "china/household/cma_Candle_Stand.jpg",
+   "title": "Candle Stand",
+   "title_zh": "白瓷蟠龍燭臺",
+   "maker": "Unidentified maker, China",
+   "date": "600s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1930.322"
+  },
+  {
+   "file": "china/household/cma_Huzhou_Mirror.jpg",
+   "title": "Huzhou Mirror",
+   "title_zh": "湖州素鏡",
+   "maker": "Unidentified maker, China",
+   "date": "1500s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1995.370"
+  },
+  {
+   "file": "china/household/met_Mirror_with_game_board_design.jpg",
+   "title": "Mirror with game board design",
+   "title_zh": "博局紋鏡",
+   "maker": "Unidentified maker, China",
+   "date": "1st–2nd century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/61417"
+  },
+  {
+   "file": "china/tea-and-table/cma_Tea_Bowl_Jian_Ware.jpg",
+   "title": "Tea Bowl: Jian Ware",
+   "title_zh": "建窯兔毫盞",
+   "maker": "Unidentified maker, China",
+   "date": "960–1279",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1942.132"
+  },
+  {
+   "file": "china/tea-and-table/cma_Cup_and_Stand.jpg",
+   "title": "Cup and Stand",
+   "title_zh": "青白釉杯與托",
+   "maker": "Unidentified maker, China",
+   "date": "1100s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1980.185"
+  },
+  {
+   "file": "china/tea-and-table/cma_Teapot_Yixing_ware.jpg",
+   "title": "Teapot: Yixing ware",
+   "title_zh": "宜興紫砂壺",
+   "maker": "Unidentified maker, China",
+   "date": "1644–1911",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1955.299"
+  },
+  {
+   "file": "china/tea-and-table/cma_Yixing_Teapot_with_plum_branch.jpg",
+   "title": "Yixing Teapot with plum branch",
+   "title_zh": "宜興梅樁壺",
+   "maker": "Unidentified maker, China",
+   "date": "1800s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1995.12"
+  },
+  {
+   "file": "china/tea-and-table/cma_Cup_and_Saucer.jpg",
+   "title": "Cup and Saucer",
+   "title_zh": "五彩杯與碟",
+   "maker": "Unidentified maker, China",
+   "date": "1662–1722",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1944.144"
+  },
+  {
+   "file": "china/tea-and-table/cma_Blue_and_white_tea_cup.jpg",
+   "title": "Blue-and-white tea cup",
+   "title_zh": "青花茶杯",
+   "maker": "Unidentified maker, China",
+   "date": "c. 1690",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1998.282"
+  },
+  {
+   "file": "china/tea-and-table/cma_Wine_Cup_with_Children_at_Play.jpg",
+   "title": "Wine Cup with Children at Play",
+   "title_zh": "成化鬥彩嬰戲杯",
+   "maker": "Unidentified maker, China",
+   "date": "1465–87",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1957.61"
+  },
+  {
+   "file": "china/tea-and-table/cma_Ewer_Cizhou_ware.jpg",
+   "title": "Ewer: Cizhou ware",
+   "title_zh": "磁州窯執壺",
+   "maker": "Unidentified maker, China",
+   "date": "1105",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1956.717"
+  },
+  {
+   "file": "china/tea-and-table/cma_Ear_Cup_for_Wine.jpg",
+   "title": "Ear Cup for Wine",
+   "title_zh": "耳杯",
+   "maker": "Unidentified maker, China",
+   "date": "206 BCE–220 CE",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1929.992"
+  },
+  {
+   "file": "china/tea-and-table/met_Mold_for_a_Bowl.jpg",
+   "title": "Mold for a Bowl",
+   "title_zh": "耀州窯碗模",
+   "maker": "Unidentified maker, China",
+   "date": "11th–12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49202"
+  },
+  {
+   "file": "china/tea-and-table/cma_Tea_cup_in_carved_lacquer.jpg",
+   "title": "Tea cup in carved lacquer",
+   "title_zh": "剔犀茶盞",
+   "maker": "Unidentified maker, China",
+   "date": "early 1500s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1930.305"
+  },
+  {
+   "file": "china/study/met_Writing_brush_with_geometric_patterns.jpg",
+   "title": "Writing brush with geometric patterns",
+   "title_zh": "剔犀毛筆",
+   "maker": "Unidentified maker, China",
+   "date": "13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40178"
+  },
+  {
+   "file": "china/study/met_Brush_holder_with_garden_scene.jpg",
+   "title": "Brush holder with garden scene",
+   "title_zh": "竹雕園林筆筒",
+   "maker": "Unidentified maker, China",
+   "date": "17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42157"
+  },
+  {
+   "file": "china/study/met_Brush_holder_with_scholars_in_a_garden.jpg",
+   "title": "Brush holder with scholars in a garden",
+   "title_zh": "剔紅高士筆筒",
+   "maker": "Unidentified maker, China",
+   "date": "late 18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/40245"
+  },
+  {
+   "file": "china/study/met_Inkstone_in_the_Shape_of_the_Character_Wind.jpg",
+   "title": "Inkstone in the Shape of the Character Wind",
+   "title_zh": "風字硯",
+   "maker": "Unidentified maker, China",
+   "date": "Song dynasty (960–1279)",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41873"
+  },
+  {
+   "file": "china/study/cma_Inkstone_in_the_Shape_of_a_Roof_Tile.jpg",
+   "title": "Inkstone in the Shape of a Roof Tile",
+   "title_zh": "仿漢瓦當歙硯",
+   "maker": "Workshop of Jian Guzhai",
+   "date": "1700s–1800s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2023.50"
+  },
+  {
+   "file": "china/study/cma_Box_with_Ink_Cakes.jpg",
+   "title": "Box with Ink Cakes",
+   "title_zh": "彩墨與漆盒",
+   "maker": "Unidentified maker, China",
+   "date": "1795–1820",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1942.206"
+  },
+  {
+   "file": "china/study/cma_Ink_Cake_with_One_Hundred_Children_at_Play.jpg",
+   "title": "Ink Cake with One Hundred Children at Play",
+   "title_zh": "百子圖墨",
+   "maker": "Unidentified maker, China",
+   "date": "1368–1644",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1942.214"
+  },
+  {
+   "file": "china/study/cma_Wooden_Moveable_Type.jpg",
+   "title": "Wooden Moveable Type",
+   "title_zh": "木活字",
+   "maker": "Unidentified maker, China",
+   "date": "probably 1800s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1924.974"
+  },
+  {
+   "file": "china/study/cma_Ten_Bamboo_Studio_Collection_of_Calligraphy_and_Painting.jpg",
+   "title": "Ten Bamboo Studio Collection of Calligraphy and Painting",
+   "title_zh": "《十竹齋書畫譜》",
+   "maker": "Hu Zhengyan",
+   "date": "1633",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1984.45"
+  },
+  {
+   "file": "china/study/cma_A_Scholar_at_a_Table.jpg",
+   "title": "A Scholar at a Table",
+   "title_zh": "華嵒詩意圖冊・書案",
+   "maker": "Hua Yan",
+   "date": "1745",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.68.10"
+  },
+  {
+   "file": "china/study/cma_Listening_to_the_Qin.jpg",
+   "title": "Listening to the Qin",
+   "title_zh": "劉松年《聽琴圖》",
+   "maker": "Liu Songnian",
+   "date": "1150–after 1225",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1983.85"
+  },
+  {
+   "file": "china/study/cma_Guqin_made_by_Zhang_Ruixiu_of_Suzhou.jpg",
+   "title": "Guqin made by Zhang Ruixiu of Suzhou",
+   "title_zh": "張睿脩製古琴",
+   "maker": "Unidentified maker, China",
+   "date": "1584",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1918.371"
+  },
+  {
+   "file": "china/study/met_Pipa.jpg",
+   "title": "Pipa",
+   "title_zh": "琵琶",
+   "maker": "Jiu-cheng",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/500625"
+  },
+  {
+   "file": "china/study/cma_Moon_Lute_Yueqin.jpg",
+   "title": "Moon Lute (Yueqin)",
+   "title_zh": "月琴",
+   "maker": "Unidentified maker, China",
+   "date": "1800s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1918.382"
+  },
+  {
+   "file": "china/dress/met_Woman_s_Wedding_Coat.jpg",
+   "title": "Woman's Wedding Coat",
+   "title_zh": "紅地刺繡婚服",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/69721"
+  },
+  {
+   "file": "china/dress/met_Woman_s_Informal_Jacket_with_Antiquities_in_Medallions.jpg",
+   "title": "Woman's Informal Jacket with Antiquities in Medallions",
+   "title_zh": "博古團紋女褂",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/42113"
+  },
+  {
+   "file": "china/dress/met_Woman_s_Jacket_with_cloud_collar.jpg",
+   "title": "Woman's Jacket with cloud collar",
+   "title_zh": "雲肩女襖",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/68584"
+  },
+  {
+   "file": "china/dress/met_Woman_s_Skirt.jpg",
+   "title": "Woman's Skirt",
+   "title_zh": "馬面裙",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/69737"
+  },
+  {
+   "file": "china/dress/met_Child_s_Robe.jpg",
+   "title": "Child's Robe",
+   "title_zh": "童袍",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/68279"
+  },
+  {
+   "file": "china/dress/met_Festive_hat_with_blue_ornaments.jpg",
+   "title": "Festive hat with blue ornaments",
+   "title_zh": "點翠紅絨帽",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/88619"
+  },
+  {
+   "file": "china/dress/cma_Set_of_Headdress_Ornaments.jpg",
+   "title": "Set of Headdress Ornaments",
+   "title_zh": "點翠頭飾",
+   "maker": "Unidentified maker, China",
+   "date": "1700s or 1800s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2001.179"
+  },
+  {
+   "file": "china/dress/met_Jade_hairpin.jpg",
+   "title": "Jade hairpin",
+   "title_zh": "玉簪",
+   "maker": "Unidentified maker, China",
+   "date": "15th–16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41742"
+  },
+  {
+   "file": "china/dress/met_At_the_Dressing_Table.jpg",
+   "title": "At the Dressing Table",
+   "title_zh": "對鏡理妝圖",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51511"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Happy_New_Year.jpg",
+   "title": "Happy New Year",
+   "title_zh": "《新春樂》",
+   "maker": "Unidentified maker, China",
+   "date": "1662–1722",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.93"
+  },
+  {
+   "file": "china/festivals-and-children/met_Drinking_in_the_Bamboo_Garden_on_the_Lantern_Festival.jpg",
+   "title": "Drinking in the Bamboo Garden on the Lantern Festival",
+   "title_zh": "羅聘《上元夜飲圖》",
+   "maker": "Luo Ping",
+   "date": "1773",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/49254"
+  },
+  {
+   "file": "china/festivals-and-children/cma_The_Lantern_Night_Excursion_of_Zhong_Kui_detail.jpg",
+   "title": "The Lantern Night Excursion of Zhong Kui, detail",
+   "title_zh": "顏輝《鍾馗元夜出遊圖》局部",
+   "maker": "Yan Hui",
+   "date": "late 1200s–early 1300s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1961.206"
+  },
+  {
+   "file": "china/festivals-and-children/met_Dragon_boat_festival_performance.jpg",
+   "title": "Dragon-boat festival performance",
+   "title_zh": "緙絲龍舟競渡圖",
+   "maker": "Unidentified maker, China",
+   "date": "late 18th to early 19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/51764"
+  },
+  {
+   "file": "china/festivals-and-children/met_Vase_with_Scene_from_the_Dragon_Boat_Festival.jpg",
+   "title": "Vase with Scene from the Dragon Boat Festival",
+   "title_zh": "五彩龍舟瓶",
+   "maker": "Unidentified maker, China",
+   "date": "late 17th–early 18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/48711"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Children_at_Play.jpg",
+   "title": "Children at Play",
+   "title_zh": "夏葵《嬰戲圖》",
+   "maker": "Xia Kui",
+   "date": "1508",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.110"
+  },
+  {
+   "file": "china/festivals-and-children/cma_One_Hundred_Children_at_Play.jpg",
+   "title": "One Hundred Children at Play",
+   "title_zh": "傳蘇漢臣一派《百子圖》",
+   "maker": "Tradition of Su Hanchen, tradition of Wang Juzhen",
+   "date": "1100s–1200s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1961.261"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Children_Playing_by_a_Garden_Rock.jpg",
+   "title": "Children Playing by a Garden Rock",
+   "title_zh": "華嵒詩意圖冊・嬰戲",
+   "maker": "Hua Yan",
+   "date": "1745",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.68.9"
+  },
+  {
+   "file": "china/festivals-and-children/met_Children_Playing_with_goldfish.jpg",
+   "title": "Children Playing with goldfish",
+   "title_zh": "童子觀魚圖",
+   "maker": "Unidentified maker, China",
+   "date": "16th–17th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36028"
+  },
+  {
+   "file": "china/festivals-and-children/met_Children_at_Play_in_a_Garden.jpg",
+   "title": "Children at Play in a Garden",
+   "title_zh": "《狀元坊》童子年畫",
+   "maker": "Unidentified maker, China",
+   "date": "19th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/63784"
+  },
+  {
+   "file": "china/festivals-and-children/met_Bowl_with_children_in_a_garden.jpg",
+   "title": "Bowl with children in a garden",
+   "title_zh": "嘉靖青花嬰戲碗",
+   "maker": "Unidentified maker, China",
+   "date": "mid-16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/64484"
+  },
+  {
+   "file": "china/festivals-and-children/met_Dish_with_children_playing_in_a_garden.jpg",
+   "title": "Dish with children playing in a garden",
+   "title_zh": "銀鎏金嬰戲盤",
+   "maker": "Unidentified maker, China",
+   "date": "13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/64879"
+  },
+  {
+   "file": "china/festivals-and-children/met_Snuff_Bottle_with_Children_at_Play.jpg",
+   "title": "Snuff Bottle with Children at Play",
+   "title_zh": "剔紅嬰戲鼻煙壺",
+   "maker": "Unidentified maker, China",
+   "date": "18th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/41238"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Leifeng_Pagoda_Board_Game.jpg",
+   "title": "Leifeng Pagoda Board Game",
+   "title_zh": "《雷峰塔》牌子",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.105"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Mother_with_Sons_Playing_Music.jpg",
+   "title": "Mother with Sons Playing Music",
+   "title_zh": "《母子奏樂圖》",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.36"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Playing_with_an_Infant.jpg",
+   "title": "Playing with an Infant",
+   "title_zh": "《嬰戲圖》",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.34"
+  },
+  {
+   "file": "china/festivals-and-children/cma_Boy_Bringing_Wealth.jpg",
+   "title": "Boy Bringing Wealth",
+   "title_zh": "《招財童子》",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.59"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Bridge_and_willows_from_Fisherman_s_Joy.jpg",
+   "title": "Bridge and willows, from Fisherman's Joy",
+   "title_zh": "錢穀《漁樂圖》橋柳局部",
+   "maker": "Qian Gu",
+   "date": "1572",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.56"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Nets_among_the_reeds_from_Fisherman_s_Joy.jpg",
+   "title": "Nets among the reeds, from Fisherman's Joy",
+   "title_zh": "錢穀《漁樂圖》葦間局部",
+   "maker": "Qian Gu",
+   "date": "1572",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.56"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_A_meal_on_the_bank_from_Fisherman_s_Joy.jpg",
+   "title": "A meal on the bank, from Fisherman's Joy",
+   "title_zh": "錢穀《漁樂圖》岸邊聚飲局部",
+   "maker": "Qian Gu",
+   "date": "1572",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1977.56"
+  },
+  {
+   "file": "china/rivers-and-roads/met_Towing_a_Boat_in_a_Rainstorm.jpg",
+   "title": "Towing a Boat in a Rainstorm",
+   "title_zh": "《雨中牽舟圖》",
+   "maker": "Unidentified maker, China",
+   "date": "late 12th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36056"
+  },
+  {
+   "file": "china/rivers-and-roads/met_Fisherman_and_family.jpg",
+   "title": "Fisherman and family",
+   "title_zh": "傳張路《漁父圖》",
+   "maker": "Attributed to Zhang Lu",
+   "date": "16th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36023"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_The_log_bridge_from_Returning_to_the_Village_in_a_Rainstorm.jpg",
+   "title": "The log bridge, from Returning to the Village in a Rainstorm",
+   "title_zh": "謝時臣《風雨歸村圖》過橋局部",
+   "maker": "Xie Shichen",
+   "date": "1530",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.94"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_River_ferries_from_Returning_to_the_Village_in_a_Rainstorm.jpg",
+   "title": "River ferries, from Returning to the Village in a Rainstorm",
+   "title_zh": "謝時臣《風雨歸村圖》渡船局部",
+   "maker": "Xie Shichen",
+   "date": "1530",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.94"
+  },
+  {
+   "file": "china/rivers-and-roads/met_Mountain_Market_Clearing_Mist.jpg",
+   "title": "Mountain Market, Clearing Mist",
+   "title_zh": "夏圭《山市晴嵐》",
+   "maker": "Xia Gui",
+   "date": "early 13th century",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/36005"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Boating_in_Spring_Water.jpg",
+   "title": "Boating in Spring Water",
+   "title_zh": "查士標《四季山水圖冊・春水》",
+   "maker": "Zha Shibiao",
+   "date": "1684",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1955.37.3"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Two_Men_with_an_Umbrella.jpg",
+   "title": "Two Men with an Umbrella",
+   "title_zh": "曾衍東冊頁・共傘",
+   "maker": "Zeng Yandong",
+   "date": "1822",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.11.h"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Old_Man_on_a_Donkey.jpg",
+   "title": "Old Man on a Donkey",
+   "title_zh": "曾衍東冊頁・騎驢",
+   "maker": "Zeng Yandong",
+   "date": "1822",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1975.11.l"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_Happy_Fisherfolk.jpg",
+   "title": "Happy Fisherfolk",
+   "title_zh": "《漁家歡樂》",
+   "maker": "Unidentified maker, China",
+   "date": "1662–1722",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.91.b"
+  },
+  {
+   "file": "china/rivers-and-roads/cma_A_Fisherman_s_Daughter.jpg",
+   "title": "A Fisherman's Daughter",
+   "title_zh": "《漁家女》",
+   "maker": "Unidentified maker, China",
+   "date": "1736–95",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2025.65"
+  },
+  {
+   "file": "china/people/cma_Monkey_trainer_and_mouse_trainer_from_Beggars_and_Street_Cha.jpg",
+   "title": "Monkey trainer and mouse trainer, from Beggars and Street Characters",
+   "title_zh": "周臣《流氓圖》耍猴與弄鼠",
+   "maker": "Zhou Chen",
+   "date": "1516",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.94"
+  },
+  {
+   "file": "china/people/cma_Firewood_carrier_and_drummer_from_Beggars_and_Street_Charact.jpg",
+   "title": "Firewood carrier and drummer, from Beggars and Street Characters",
+   "title_zh": "周臣《流氓圖》負薪者與敲鼓人",
+   "maker": "Zhou Chen",
+   "date": "1516",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.94"
+  },
+  {
+   "file": "china/people/cma_Two_walkers_with_sticks_from_Beggars_and_Street_Characters.jpg",
+   "title": "Two walkers with sticks, from Beggars and Street Characters",
+   "title_zh": "周臣《流氓圖》負筐者與拄杖者",
+   "maker": "Zhou Chen",
+   "date": "1516",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1964.94"
+  },
+  {
+   "file": "china/people/cma_Portrait_of_an_Official.jpg",
+   "title": "Portrait of an Official",
+   "title_zh": "明代官員像",
+   "maker": "Unidentified maker, China",
+   "date": "1600s–1700s",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1982.35"
+  },
+  {
+   "file": "china/people/cma_Madam_Han_Neefang.jpg",
+   "title": "Madam Han Neefang",
+   "title_zh": "韓夫人方氏像",
+   "maker": "Unidentified maker, China",
+   "date": "1368–1644",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/1915.112"
+  },
+  {
+   "file": "china/people/cma_Ancestor_Group_Portrait.jpg",
+   "title": "Ancestor Group Portrait",
+   "title_zh": "祖先群像",
+   "maker": "Unidentified maker, China",
+   "date": "1796–1820",
+   "license": "CC0 1.0",
+   "source": "https://clevelandart.org/art/2019.82"
+  },
+  {
+   "file": "china/people/met_Two_Women_Standing_Beside_a_Table_Hong_Kong.jpg",
+   "title": "Two Women Standing Beside a Table, Hong Kong",
+   "title_zh": "香港繽綸照相館：桌旁兩位女子",
+   "maker": "Pun-Lun",
+   "date": "1860s–70s",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/738482"
+  },
+  {
+   "file": "china/people/met_Dancer_and_Musicians.jpg",
+   "title": "Dancer and Musicians",
+   "title_zh": "陶舞者與樂人",
+   "maker": "Unidentified maker, China",
+   "date": "1st century BCE–1st century CE",
+   "license": "CC0 1.0",
+   "source": "https://www.metmuseum.org/art/collection/search/44386"
+  }
+ ],
+ "sources": {
+  "hours": "https://www.sohu.com/a/460797406_385778",
+  "feng_wiki": "https://en.wikipedia.org/wiki/Fengjian",
+  "feng_zhou": "https://www.aisixiang.com/data/58322.html",
+  "feng_guo": "https://www.aisixiang.com/data/15191.html",
+  "mcm": "https://ics.um.edu.my/img/files/IJCSV2N2/mcmullen.pdf",
+  "knapp": "https://manifold.uhpress.hawaii.edu/projects/china-s-old-dwellings",
+  "heritage": "https://built-heritage.springeropen.com/counter/pdf/10.1186/s43238-024-00153-0.pdf",
+  "tulou": "https://whc.unesco.org/en/list/1113/",
+  "bridge": "https://ich.unesco.org/en/RL/traditional-design-and-practices-for-building-chinese-wooden-arch-bridges-02156",
+  "rulong": "https://link.springer.com/10.1186/s43238-020-00010-w",
+  "huidian": "https://zh.wikisource.org/wiki/%E6%98%8E%E3%91%B9%E5%85%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7059",
+  "stool": "https://www.sohu.com/a/225864607_415387",
+  "pump": "https://www.cdstm.cn/theme/nytd/nyjx/201407/t20140710_462032.html",
+  "wheel": "https://cdstm.cn/theme/nytd/nyjx/201407/t20140710_462040.html",
+  "tea": "https://archive.globalteahut.org/article/880",
+  "crops": "https://econ.fudan.edu.cn/__local/2/EB/81/6144EA6D47F61EA754E61E8C0EB_2041DEAA_1519AD.pdf?e=.pdf",
+  "wuzhu": "https://en.wikipedia.org/wiki/Wu_Zhu",
+  "lamp": "https://www.thepaper.cn/newsDetail_forward_5375111",
+  "lu": "https://data.ctext.org/entity/427436",
+  "meng": "https://www.gutenberg.org/ebooks/24137",
+  "tian": "https://www.gutenberg.org/ebooks/25273",
+  "rice": "https://www.metmuseum.org/art/collection/search/72769",
+  "silk": "https://clevelandart.org/art/1977.5"
+ }
+}

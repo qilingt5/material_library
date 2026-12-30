@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**3018 annotated images** · mean score 7.55 · tiers A/B/C = 1520/1305/193
+**3165 annotated images** · mean score 7.65 · tiers A/B/C = 1667/1305/193
 
 ## Classification summary
 
@@ -148,6 +148,50 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | art | ukiyo-e | seascape | 6 | 8.7 |
 | art | ukiyo-e | snow-scene | 5 | 8.1 |
 | art | ukiyo-e | stormscape | 2 | 9.2 |
+| china | dress | headwear | 1 | 10.0 |
+| china | dress | jewellery | 2 | 9.0 |
+| china | dress | painting | 1 | 10.0 |
+| china | dress | textile | 5 | 8.8 |
+| china | dwellings | painting | 4 | 9.8 |
+| china | dwellings | tomb-model | 12 | 9.6 |
+| china | farming | carving | 1 | 9.0 |
+| china | farming | ceramic | 1 | 9.0 |
+| china | farming | painting | 10 | 9.8 |
+| china | farming | print | 1 | 10.0 |
+| china | festivals-and-children | ceramic | 2 | 9.5 |
+| china | festivals-and-children | lacquer | 1 | 9.0 |
+| china | festivals-and-children | metal | 1 | 9.0 |
+| china | festivals-and-children | painting | 6 | 9.8 |
+| china | festivals-and-children | print | 6 | 9.7 |
+| china | festivals-and-children | textile | 1 | 10.0 |
+| china | household | ceramic | 5 | 9.6 |
+| china | household | furniture | 9 | 9.4 |
+| china | household | lacquer | 5 | 9.6 |
+| china | household | metal | 2 | 9.0 |
+| china | household | tomb-model | 3 | 9.7 |
+| china | market | drawing | 1 | 10.0 |
+| china | market | object | 3 | 9.3 |
+| china | market | painting | 3 | 9.7 |
+| china | market | photograph | 4 | 9.8 |
+| china | people | painting | 3 | 10.0 |
+| china | people | portrait-painting | 3 | 10.0 |
+| china | people | portrait-photograph | 1 | 10.0 |
+| china | people | sculpture | 1 | 10.0 |
+| china | rivers-and-roads | painting | 11 | 9.6 |
+| china | rivers-and-roads | print | 2 | 9.5 |
+| china | study | carving | 1 | 10.0 |
+| china | study | instrument | 3 | 9.0 |
+| china | study | lacquer | 3 | 9.7 |
+| china | study | object | 2 | 9.0 |
+| china | study | painting | 2 | 10.0 |
+| china | study | print | 1 | 10.0 |
+| china | study | stone | 2 | 9.5 |
+| china | tea-and-table | ceramic | 10 | 9.6 |
+| china | tea-and-table | lacquer | 1 | 10.0 |
+| china | weaving | ceramic | 1 | 9.0 |
+| china | weaving | painting | 3 | 10.0 |
+| china | weaving | print | 6 | 10.0 |
+| china | weaving | textile | 1 | 9.0 |
 | christmas | botanicals | botanical-plate | 3 | 8.0 |
 | christmas | cards-and-posters | card | 8 | 8.4 |
 | christmas | cards-and-posters | poster | 6 | 8.2 |
@@ -2116,6 +2160,406 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9.5 (A) | 5.0 | Hokusai, Storm below Mount Fuji | Dark base of Fuji with red lightning below a clear peak, thunderstorm beneath calm summit | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36492_Storm_below_Mount_Fuji_Sanka_no_haku_u_from_the_series_Thirty_six_View.jpg` |
 | 9 (A) | 8.0 | Hokusai, Ejiri in Suruga Province (windy field) | Travellers struggling in strong wind as papers and hats fly over rice fields, Fuji small in distance | **risk-management / market-conditions** (storm-conditions) | `art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg` |
+
+## china / dress
+
+
+### china/dress/headwear
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.0 | Festive hat with blue ornaments, Unidentified maker, China, 19th century | Red padded hat covered in bright blue and gold ornaments with small hanging beads | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Festive_hat_with_blue_ornaments.jpg` |
+
+### china/dress/jewellery
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.6 | Set of Headdress Ornaments, Unidentified maker, China, 1700s or 1800s | Bright blue kingfisher-feather birds and flowers strung with small beads | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/cma_Set_of_Headdress_Ornaments.jpg` |
+| 8 (A) | 4.2 | Jade hairpin, Unidentified maker, China, 15th–16th century | Slim white jade pin with a pierced head | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Jade_hairpin.jpg` |
+
+### china/dress/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 2.5 | At the Dressing Table, Unidentified maker, China, 19th century | A woman bends her head and lifts both arms to dress her hair, beside a mirror stand on a dark table | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_At_the_Dressing_Table.jpg` |
+
+### china/dress/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.3 | Woman's Wedding Coat, Unidentified maker, China, 19th century | Deep red silk coat with embroidered figures, flowers and a striped wave hem | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Woman_s_Wedding_Coat.jpg` |
+| 9 (A) | 7.0 | Woman's Informal Jacket with Antiquities in Medallions, Unidentified maker, China, 19th century | Dark gauze jacket with round medallions of vases and butterflies | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Woman_s_Informal_Jacket_with_Antiquities_in_Medallions.jpg` |
+| 9 (A) | 7.3 | Woman's Skirt, Unidentified maker, China, 19th century | Pleated skirt with an embroidered flat panel at the front | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Woman_s_Skirt.jpg` |
+| 8 (A) | 7.0 | Child's Robe, Unidentified maker, China, 19th century | Small dragon-medallion robe with a striped wave hem | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Child_s_Robe.jpg` |
+| 8 (A) | 6.7 | Woman's Jacket with cloud collar, Unidentified maker, China, 19th century | Black and white photograph of a jacket with a broad scalloped collar | craftsmanship-and-quality, creativity-and-arts, heritage-and-tradition | `china/dress/met_Woman_s_Jacket_with_cloud_collar.jpg` |
+
+## china / dwellings
+
+
+### china/dwellings/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.2 | Houses in the rain, from Returning to the Village in a Rainstorm, Xie Shichen, 1530 | A two-storey thatched house among trees, with people at the upper windows | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_Houses_in_the_rain_from_Returning_to_the_Village_in_a_Rainst.jpg` |
+| 10 (A) | 8.3 | New Year's Day in a Village at Stone Lake, Li Shida, 1609 | Bare willows round thatched houses; villagers meet by a bridge and a small open hall | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_New_Year_s_Day_in_a_Village_at_Stone_Lake.jpg` |
+| 10 (A) | 6.3 | Village gate, from Returning to the Village in a Rainstorm, Xie Shichen, 1530 | People with umbrellas come down to a wooden gate and thatched roofs | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_Village_gate_from_Returning_to_the_Village_in_a_Rainstorm.jpg` |
+| 9 (A) | 5.5 | River Village in High Summer, Zhai Dakun, 1775 | Willows, a low bridge and small roofs along a hazy river | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_River_Village_in_High_Summer.jpg` |
+
+### china/dwellings/tomb-model
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.1 | Watchtower in a basin, Unidentified maker, China, 25–220 CE | Open green tower standing in a water basin, with people aiming bows from the balcony and small animals on the rim | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_Watchtower_in_a_basin.jpg` |
+| 10 (A) | 8.0 | Central Watchtower, Unidentified maker, China, 1st–early 3rd century | Three-storey green tower with lattice windows, brackets and tiled roofs | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Central_Watchtower.jpg` |
+| 10 (A) | 5.7 | House with Courtyard, Unidentified maker, China, 1st–early 3rd century | Two tiled houses joined by a wall, with an animal in the yard between them | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_House_with_Courtyard.jpg` |
+| 10 (A) | 3.5 | Model of a mill shed, Unidentified maker, China, 1st–early 3rd century | Tiled shed with a tilt hammer and a round grindstone inside | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Model_of_a_mill_shed.jpg` |
+| 10 (A) | 5.6 | Model of a well head and bucket, Unidentified maker, China, 1st–2nd century | Round well head with a pulley frame and a bucket on the rim | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Model_of_a_well_head_and_bucket.jpg` |
+| 10 (A) | 5.8 | Multistoried Watchtower with Front Court, Unidentified maker, China, ca. 1st–early 3rd century | Narrow five-storey tower with people looking out of the balconies | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Multistoried_Watchtower_with_Front_Court.jpg` |
+| 10 (A) | 6.6 | Pigsty, Unidentified maker, China, 1st–early 3rd century | A fat pig lies in a walled pen beside a raised shed | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Pigsty.jpg` |
+| 9 (A) | 5.9 | Dog lying down, Unidentified maker, China, 25–220 CE | Amber-glazed dog with a long neck and open mouth | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/cma_Dog_lying_down.jpg` |
+| 9 (A) | 4.3 | Figure of a Dog, Unidentified maker, China, Eastern Han dynasty (25–220) | Green-glazed dog with a curled tail and a harness | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Figure_of_a_Dog.jpg` |
+| 9 (A) | 8.5 | Granary Tower, Unidentified maker, China, 1st–early 3rd century | Round clay granary with a ribbed roof and animal-shaped feet | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Granary_Tower.jpg` |
+| 9 (A) | 3.2 | Model of a storeyed house, Unidentified maker, China, Eastern Han dynasty | Tall building with painted lozenge bands and small dark windows | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Model_of_a_storeyed_house.jpg` |
+| 9 (A) | 4.2 | Square wellhead with bucket, Unidentified maker, China, Eastern Han dynasty (25–220) | Square well with reliefs on the sides, a pulley and a small jar | trust-and-stability, craftsmanship-and-quality, heritage-and-tradition | `china/dwellings/met_Square_wellhead_with_bucket.jpg` |
+
+## china / farming
+
+
+### china/farming/carving
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Boy with water buffalo, Unidentified maker, China, 18th century | White jade buffalo lying down, with a boy who holds a sprig of rice | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Boy_with_water_buffalo.jpg` |
+
+### china/farming/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.6 | Vase with the ploughing scene, Unidentified maker, China, late 17th–early 18th century | Tall enamelled vase: a man drives a buffalo and plough through a green paddy, with a poem above | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Vase_with_the_ploughing_scene.jpg` |
+
+### china/farming/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.7 | Boy Tending a Water Buffalo, Hua Yan, 1745 | A boy in a straw hat sits on a buffalo beside two bent trees, with a line of poetry | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/cma_Boy_Tending_a_Water_Buffalo.jpg` |
+| 10 (A) | 7.9 | Man, Buffalo, and Calf, Li You, 1145 | Round album leaf: a buffalo leads her calf home under an old tree, and the herder comes last | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/cma_Man_Buffalo_and_Calf.jpg` |
+| 10 (A) | 3.9 | Cutting and carrying the rice, from Rice Culture, Unidentified maker, China, before 1353 | Reapers bend in the paddy; a woman has come with a jug, and a man stands under a parasol | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Cutting_and_carrying_the_rice_from_Rice_Culture.jpg` |
+| 10 (A) | 5.3 | Into the granary, from Rice Culture, Unidentified maker, China, before 1353 | A clerk looks out of a window while porters bring baskets of grain to a tiled storehouse | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Into_the_granary_from_Rice_Culture.jpg` |
+| 10 (A) | 6.3 | Pounding rice in the mortar, from Rice Culture, Unidentified maker, China, before 1353 | A family pounds, treads and sieves rice under a thatched roof | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Pounding_rice_in_the_mortar_from_Rice_Culture.jpg` |
+| 10 (A) | 5.6 | Threshing with flails, from Rice Culture, Unidentified maker, China, before 1353 | Four people swing flails around a ring of rice sheaves; hens pick up the grain | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Threshing_with_flails_from_Rice_Culture.jpg` |
+| 10 (A) | 4.6 | Treading water into the field, from Rice Culture, Unidentified maker, China, before 1353 | Four people tread a chain pump under a mat awning while a fifth works a well-sweep | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Treading_water_into_the_field_from_Rice_Culture.jpg` |
+| 10 (A) | 4.0 | Winnowing the grain, from Rice Culture, Unidentified maker, China, before 1353 | Men winnow with baskets and a long scoop; women gather and shake out the straw | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/met_Winnowing_the_grain_from_Rice_Culture.jpg` |
+| 9 (A) | 7.6 | Spring Plowing, Zha Shibiao, 1684 | Thatched farmhouses among pollarded willows on a wide spring river | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/cma_Spring_Plowing.jpg` |
+| 9 (A) | 4.3 | Water Buffalo and Herdboys, Unidentified maker, China, late 1200s–early 1300s | Grey river bank: one buffalo wades in with a boy on its back, the other rests in the water | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/cma_Water_Buffalo_and_Herdboys.jpg` |
+
+### china/farming/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.7 | The Spring Ox, Unidentified maker, China, 1882 | New Year almanac sheet in orange, yellow and blue, with the spring ox under the calendar columns | sustainability-and-nature, teamwork-and-community, heritage-and-tradition | `china/farming/cma_The_Spring_Ox.jpg` |
+
+## china / festivals-and-children
+
+
+### china/festivals-and-children/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.6 | Bowl with children in a garden, Unidentified maker, China, mid-16th century | Blue and white bowl: boys march in a row with a parasol | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Bowl_with_children_in_a_garden.jpg` |
+| 9 (A) | 8.5 | Vase with Scene from the Dragon Boat Festival, Unidentified maker, China, late 17th–early 18th century | Tall enamelled vase with a red dragon boat on foaming water | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Vase_with_Scene_from_the_Dragon_Boat_Festival.jpg` |
+
+### china/festivals-and-children/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.4 | Snuff Bottle with Children at Play, Unidentified maker, China, 18th century | Small red carved bottle with boys under a pine | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Snuff_Bottle_with_Children_at_Play.jpg` |
+
+### china/festivals-and-children/metal
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.1 | Dish with children playing in a garden, Unidentified maker, China, 13th century | Eight-sided silver dish with small boys in relief | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Dish_with_children_playing_in_a_garden.jpg` |
+
+### china/festivals-and-children/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.6 | Children Playing by a Garden Rock, Hua Yan, 1745 | Boys pull blossom branches round a tall pierced rock while one looks out through a hole | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Children_Playing_by_a_Garden_Rock.jpg` |
+| 10 (A) | 5.8 | Children at Play, Xia Kui, 1508 | A crowd of boys play games: they wave flags and fans, climb on stands and gather round a tub | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Children_at_Play.jpg` |
+| 10 (A) | 4.8 | The Lantern Night Excursion of Zhong Kui, detail, Yan Hui, late 1200s–early 1300s | The demon queller rides on his servants' shoulders under a ragged parasol | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_The_Lantern_Night_Excursion_of_Zhong_Kui_detail.jpg` |
+| 10 (A) | 4.6 | Children Playing with goldfish, Unidentified maker, China, 16th–17th century | Two boys lean over a big wooden tub and dip their hands among red fish | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Children_Playing_with_goldfish.jpg` |
+| 10 (A) | 8.3 | Drinking in the Bamboo Garden on the Lantern Festival, Luo Ping, 1773 | Friends sit in a small open house among bamboo and bare trees | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Drinking_in_the_Bamboo_Garden_on_the_Lantern_Festival.jpg` |
+| 9 (A) | 5.9 | One Hundred Children at Play, Tradition of Su Hanchen, tradition of Wang Juzhen, 1100s–1200s | Round fan with a hundred tiny boys in a walled garden at dusk | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_One_Hundred_Children_at_Play.jpg` |
+
+### china/festivals-and-children/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.0 | Happy New Year, Unidentified maker, China, 1662–1722 | A huge lantern tower fills a courtyard while crowds watch from every balcony | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Happy_New_Year.jpg` |
+| 10 (A) | 8.6 | Leifeng Pagoda Board Game, Unidentified maker, China, 1736–95 | Orange and black spiral game board with characters of the White Snake story in every space | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Leifeng_Pagoda_Board_Game.jpg` |
+| 10 (A) | 5.7 | Playing with an Infant, Unidentified maker, China, 1736–95 | Two women sit on a couch and hold their arms out to a baby in a red apron | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Playing_with_an_Infant.jpg` |
+| 10 (A) | 6.0 | Children at Play in a Garden, Unidentified maker, China, 19th century | Boys act out a top scholar's parade with a hobby horse, a parasol and banners | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Children_at_Play_in_a_Garden.jpg` |
+| 9 (A) | 7.3 | Boy Bringing Wealth, Unidentified maker, China, 1736–95 | Chubby boy in a patterned robe lifts a lotus over his head while bats fly up and a toad sits in a basin | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Boy_Bringing_Wealth.jpg` |
+| 9 (A) | 8.5 | Mother with Sons Playing Music, Unidentified maker, China, 1736–95 | A tall woman looks down at a small boy who reaches for her sleeve, beside a peacock on a rock | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/cma_Mother_with_Sons_Playing_Music.jpg` |
+
+### china/festivals-and-children/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.7 | Dragon-boat festival performance, Unidentified maker, China, late 18th to early 19th century | Silk tapestry: boats, bridges and pavilions on a green lake | teamwork-and-community, growth-and-renewal, heritage-and-tradition | `china/festivals-and-children/met_Dragon_boat_festival_performance.jpg` |
+
+## china / household
+
+
+### china/household/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.9 | Lamp Stand with Coiling Dragons and Lotus Design, Unidentified maker, China, 581–907 | Green dragon coils round a post that holds a lotus-shaped candle cup | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Lamp_Stand_with_Coiling_Dragons_and_Lotus_Design.jpg` |
+| 10 (A) | 8.6 | Pillow with a running deer, Unidentified maker, China, 1100s–1200s | White ceramic pillow with a spotted deer in brown-black line | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Pillow_with_a_running_deer.jpg` |
+| 10 (A) | 7.8 | Pillow with boy on hobbyhorse, Zhang family workshop, 12th–13th century | Oval pillow with a boy riding a bamboo stick | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Pillow_with_boy_on_hobbyhorse.jpg` |
+| 9 (A) | 4.9 | Candle Stand, Unidentified maker, China, 600s | White column with two dragons under a drip tray | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Candle_Stand.jpg` |
+| 9 (A) | 6.8 | Pillow with Mandarin Duck, Unidentified maker, China, 12th-13th Century | Bean-shaped green pillow with a duck among lotus leaves | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Pillow_with_Mandarin_Duck.jpg` |
+
+### china/household/furniture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.2 | Pair of Roundback Armchairs, Unidentified maker, China, 1600–1700s | Two pale wooden chairs with one continuous curved arm rail | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Pair_of_Roundback_Armchairs.jpg` |
+| 10 (A) | 9.0 | Table Screen: The Peach Blossom Spring, Unidentified maker, China, 1300s | Black lacquer screen in a red frame, with a village scene in shell inlay | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Table_Screen_The_Peach_Blossom_Spring.jpg` |
+| 10 (A) | 5.7 | Table Top Cupboard, Unidentified maker, China, 1500s | Cupboard with two doors, a long brass plate and an overhanging top | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Table_Top_Cupboard.jpg` |
+| 10 (A) | 4.5 | Painting table, Unidentified maker, China, late 16th–early 17th century | Long honey-coloured table with splayed legs | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Painting_table.jpg` |
+| 9 (A) | 4.8 | Game Table, Unidentified maker, China, 1600s | Small square-legged table with a curved apron | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Game_Table.jpg` |
+| 9 (A) | 4.7 | Pair of Stools, Unidentified maker, China, 1700–1725 | Two square dark stools with rounded legs | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Pair_of_Stools.jpg` |
+| 9 (A) | 4.2 | Couch Table, Unidentified maker, China, 17th century | Low table whose ends roll into scrolls | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Couch_Table.jpg` |
+| 9 (A) | 2.9 | Folding Chair, Unidentified maker, China, 16th century | Black folding chair with crossed legs and a carved back | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Folding_Chair.jpg` |
+| 9 (A) | 2.6 | Wardrobe, Unidentified maker, China, 16th century | Tall dark wardrobe with a separate top chest and pale metal fittings | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Wardrobe.jpg` |
+
+### china/household/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.5 | Wickerwork Box, Unidentified maker, China, 1609 | Square box of fine red basketwork with black lacquer corners | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Wickerwork_Box.jpg` |
+| 10 (A) | 5.4 | Picnic basket, Unidentified maker, China, 19th century | Tiered carrying box with a handle and inlaid flowers | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Picnic_basket.jpg` |
+| 10 (A) | 8.9 | Rice measure with four constellation deities, Unidentified maker, China, 16th century | Carved red measure, wide at the top, with figures on each side | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Rice_measure_with_four_constellation_deities.jpg` |
+| 9 (A) | 9.2 | Chest for Storing Garments, Unidentified maker, China, 1400s | Domed black chest with small figures in mother-of-pearl | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Chest_for_Storing_Garments.jpg` |
+| 9 (A) | 3.0 | Box with Lock, Unidentified maker, China, 19th century | Long black box with shell flowers and a brass lock plate | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Box_with_Lock.jpg` |
+
+### china/household/metal
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.7 | Huzhou Mirror, Unidentified maker, China, 1500s | Plain round bronze mirror with a maker's mark on the central knob | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/cma_Huzhou_Mirror.jpg` |
+| 9 (A) | 7.7 | Mirror with game board design, Unidentified maker, China, 1st–2nd century | Bronze mirror back with a square, a ring of knobs and angular marks | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Mirror_with_game_board_design.jpg` |
+
+### china/household/tomb-model
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.5 | Stove with a stepped chimney, Unidentified maker, China, 1st–early 3rd century | Clay stove with a tall chimney that has its own little roof | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Stove_with_a_stepped_chimney.jpg` |
+| 10 (A) | 3.0 | Stove with figures, Unidentified maker, China, ca. late 5th–early 6th century | A cook stands behind a curved stove while a child looks round the fire wall | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Stove_with_figures.jpg` |
+| 9 (A) | 5.6 | Model of a cooking stove, Unidentified maker, China, 1st–2nd century CE | Long block stove with two cooking pots and a ladle | craftsmanship-and-quality, trust-and-stability, heritage-and-tradition | `china/household/met_Model_of_a_cooking_stove.jpg` |
+
+## china / market
+
+
+### china/market/drawing
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.0 | Chinese Man with Parasol, Rattle and Box, Anonymous, Chinese, 19th century, 19th century | A travelling seller with a wooden box on his back, a rattle and a black parasol | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Chinese_Man_with_Parasol_Rattle_and_Box.jpg` |
+
+### china/market/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.6 | Coins, 1736–95, Unidentified maker, China, 1736–95 | Dozens of round bronze coins with square holes, threaded on a string | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/cma_Coins_1736_95.jpg` |
+| 9 (A) | 4.5 | Model of a coin box, Unidentified maker, China, 1st–2nd century CE | Chest on bear-shaped feet with a slot in the lid and a small figure on top | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Model_of_a_coin_box.jpg` |
+| 9 (A) | 4.2 | Ox cart, Unidentified maker, China, 7th–8th century | Clay ox pulling a high two-wheeled cart | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Ox_cart.jpg` |
+
+### china/market/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.9 | The Knickknack Peddler, Li Song, 1212 | A pedlar's rack holds hundreds of small goods; children pull at him and a mother follows | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/cma_The_Knickknack_Peddler.jpg` |
+| 10 (A) | 5.2 | Bird peddler, Unidentified maker, China, late 15th–early 16th century | A red canopy cart hung with cages, ribbons and toys, and children crowding round | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Bird_peddler.jpg` |
+| 9 (A) | 5.3 | Knickknack peddler with banners, Unidentified maker, China, 13th–15th century | A stall piled with small goods fills the left side; a woman and children come up from the right | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Knickknack_peddler_with_banners.jpg` |
+
+### china/market/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.9 | Shoemaker, north of China, Attributed to John Thomson, ca. 1869 | A shoemaker sits by his tall tool rack and works on a customer's shoe | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Shoemaker_north_of_China.jpg` |
+| 10 (A) | 8.3 | Tub mending, about 1869, Attributed to John Thomson, ca. 1869 | A cooper leans over a big tub beside his tools and a wheelbarrow | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Tub_mending_about_1869.jpg` |
+| 10 (A) | 6.4 | Wandering restaurant, north of China, Attributed to John Thomson, ca. 1869 | A food seller carries a stove on one end of his pole and a cupboard on the other | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Wandering_restaurant_north_of_China.jpg` |
+| 9 (A) | 9.1 | Duck Market, Lai Afong, ca. 1869 | A dense crowd on a pebble river bank under jagged hills | trade-and-value, resilience-and-endurance, heritage-and-tradition | `china/market/met_Duck_Market.jpg` |
+
+## china / people
+
+
+### china/people/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.9 | Firewood carrier and drummer, from Beggars and Street Characters, Zhou Chen, 1516 | A thin man carries bundled wood on his back; another taps a drum | teamwork-and-community, heritage-and-tradition | `china/people/cma_Firewood_carrier_and_drummer_from_Beggars_and_Street_Charact.jpg` |
+| 10 (A) | 7.5 | Monkey trainer and mouse trainer, from Beggars and Street Characters, Zhou Chen, 1516 | One ragged showman leads a monkey, the other carries a small frame with a mouse | teamwork-and-community, heritage-and-tradition | `china/people/cma_Monkey_trainer_and_mouse_trainer_from_Beggars_and_Street_Cha.jpg` |
+| 10 (A) | 7.3 | Two walkers with sticks, from Beggars and Street Characters, Zhou Chen, 1516 | A thin man with a bundle on his back hugs himself; an older man in a pale robe leans on a stick | teamwork-and-community, heritage-and-tradition | `china/people/cma_Two_walkers_with_sticks_from_Beggars_and_Street_Characters.jpg` |
+
+### china/people/portrait-painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.2 | Ancestor Group Portrait, Unidentified maker, China, 1796–1820 | Men and women of one family sit in rows below an altar table | teamwork-and-community, heritage-and-tradition | `china/people/cma_Ancestor_Group_Portrait.jpg` |
+| 10 (A) | 4.5 | Madam Han Neefang, Unidentified maker, China, 1368–1644 | An elderly woman in a red robe and jewelled headdress sits facing us | teamwork-and-community, heritage-and-tradition | `china/people/cma_Madam_Han_Neefang.jpg` |
+| 10 (A) | 4.9 | Portrait of an Official, Unidentified maker, China, 1600s–1700s | A bearded man in a black winged hat and red robe with an embroidered cloud square | teamwork-and-community, heritage-and-tradition | `china/people/cma_Portrait_of_an_Official.jpg` |
+
+### china/people/portrait-photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.4 | Two Women Standing Beside a Table, Hong Kong, Pun-Lun, 1860s–70s | Studio portrait of two women in dark jackets and light headscarves | teamwork-and-community, heritage-and-tradition | `china/people/met_Two_Women_Standing_Beside_a_Table_Hong_Kong.jpg` |
+
+### china/people/sculpture
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.5 | Dancer and Musicians, Unidentified maker, China, 1st century BCE–1st century CE | Three small clay figures: one swings long sleeves and two play | teamwork-and-community, heritage-and-tradition | `china/people/met_Dancer_and_Musicians.jpg` |
+
+## china / rivers-and-roads
+
+
+### china/rivers-and-roads/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.8 | A meal on the bank, from Fisherman's Joy, Qian Gu, 1572 | Families sit in a ring and share food under a twisted tree | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_A_meal_on_the_bank_from_Fisherman_s_Joy.jpg` |
+| 10 (A) | 6.3 | Bridge and willows, from Fisherman's Joy, Qian Gu, 1572 | Fishermen rest under willows while a man in a straw coat crosses a plank bridge | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Bridge_and_willows_from_Fisherman_s_Joy.jpg` |
+| 10 (A) | 6.9 | Nets among the reeds, from Fisherman's Joy, Qian Gu, 1572 | Two boats spread their nets beside a clump of reeds under a steep bank | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Nets_among_the_reeds_from_Fisherman_s_Joy.jpg` |
+| 10 (A) | 5.1 | Old Man on a Donkey, Zeng Yandong, 1822 | An old man in a wide hat rides a donkey and carries a sprig of plum blossom | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Old_Man_on_a_Donkey.jpg` |
+| 10 (A) | 6.4 | The log bridge, from Returning to the Village in a Rainstorm, Xie Shichen, 1530 | Porters with umbrellas and loads cross a rough bridge in the rain | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_The_log_bridge_from_Returning_to_the_Village_in_a_Rainstorm.jpg` |
+| 10 (A) | 4.5 | Two Men with an Umbrella, Zeng Yandong, 1822 | Two barefoot men share one torn umbrella, with a poem in rough script | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Two_Men_with_an_Umbrella.jpg` |
+| 10 (A) | 4.9 | Fisherman and family, Attributed to Zhang Lu, 16th century | A fisherman and his family share a small boat under a cliff | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/met_Fisherman_and_family.jpg` |
+| 9 (A) | 6.5 | Boating in Spring Water, Zha Shibiao, 1684 | Two people row between cliffs, with a pavilion and willows on the near shore | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Boating_in_Spring_Water.jpg` |
+| 9 (A) | 6.4 | River ferries, from Returning to the Village in a Rainstorm, Xie Shichen, 1530 | Three full boats and a fisherman's lift net on a brown river | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_River_ferries_from_Returning_to_the_Village_in_a_Rainstorm.jpg` |
+| 9 (A) | 3.8 | Mountain Market, Clearing Mist, Xia Gui, early 13th century | Small roofs and walkers among trees in thin mountain mist | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/met_Mountain_Market_Clearing_Mist.jpg` |
+| 9 (A) | 5.6 | Towing a Boat in a Rainstorm, Unidentified maker, China, late 12th century | Tiny figures bend into the tow rope on a windy river bank | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/met_Towing_a_Boat_in_a_Rainstorm.jpg` |
+
+### china/rivers-and-roads/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 7.7 | Happy Fisherfolk, Unidentified maker, China, 1662–1722 | Fishing boats circle a red house on a rock among curling golden waves | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_Happy_Fisherfolk.jpg` |
+| 9 (A) | 6.9 | A Fisherman's Daughter, Unidentified maker, China, 1736–95 | A woman sits at a small table with a candle; an old man brings her a fish | resilience-and-endurance, sustainability-and-nature, heritage-and-tradition | `china/rivers-and-roads/cma_A_Fisherman_s_Daughter.jpg` |
+
+## china / study
+
+
+### china/study/carving
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 8.9 | Brush holder with garden scene, Unidentified maker, China, 17th century | Deep-carved bamboo pot with a pavilion and people under trees | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/met_Brush_holder_with_garden_scene.jpg` |
+
+### china/study/instrument
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.9 | Guqin made by Zhang Ruixiu of Suzhou, Unidentified maker, China, 1584 | Long black zither with yellow tassels | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Guqin_made_by_Zhang_Ruixiu_of_Suzhou.jpg` |
+| 9 (A) | 5.2 | Moon Lute (Yueqin), Unidentified maker, China, 1800s | Round dark wooden lute with four pegs | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Moon_Lute_Yueqin.jpg` |
+| 9 (A) | 3.5 | Pipa, Jiu-cheng, 19th century | Pear-shaped lute with a pale face and a carved head | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/met_Pipa.jpg` |
+
+### china/study/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 9.1 | Box with Ink Cakes, Unidentified maker, China, 1795–1820 | Box of red, blue, yellow, pink and green ink cakes beside a gold dragon lid | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Box_with_Ink_Cakes.jpg` |
+| 10 (A) | 4.7 | Writing brush with geometric patterns, Unidentified maker, China, 13th century | Brush and cap in carved lacquer | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/met_Writing_brush_with_geometric_patterns.jpg` |
+| 9 (A) | 9.5 | Brush holder with scholars in a garden, Unidentified maker, China, late 18th century | Red carved pot with scholars round a table | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/met_Brush_holder_with_scholars_in_a_garden.jpg` |
+
+### china/study/object
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 9.1 | Ink Cake with One Hundred Children at Play, Unidentified maker, China, 1368–1644 | Round black ink cake crowded with tiny children | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Ink_Cake_with_One_Hundred_Children_at_Play.jpg` |
+| 9 (A) | 6.1 | Wooden Moveable Type, Unidentified maker, China, probably 1800s | One worn wooden block with a character cut on its face | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Wooden_Moveable_Type.jpg` |
+
+### china/study/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.6 | A Scholar at a Table, Hua Yan, 1745 | A scholar in a red robe thinks at a table in a thatched pavilion while a boy grinds ink | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_A_Scholar_at_a_Table.jpg` |
+| 10 (A) | 4.0 | Listening to the Qin, Liu Songnian, 1150–after 1225 | Two gentlemen sit under a pine; one plays the qin on a stand, and a boy waits | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Listening_to_the_Qin.jpg` |
+
+### china/study/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.0 | Ten Bamboo Studio Collection of Calligraphy and Painting, Hu Zhengyan, 1633 | Two blue cloth book cases with paper title labels, holding a colour-printed manual of 1633 | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Ten_Bamboo_Studio_Collection_of_Calligraphy_and_Painting.jpg` |
+
+### china/study/stone
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.2 | Inkstone in the Shape of the Character Wind, Unidentified maker, China, Song dynasty (960–1279) | Plain sloping stone tray, wide at the front | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/met_Inkstone_in_the_Shape_of_the_Character_Wind.jpg` |
+| 9 (A) | 5.2 | Inkstone in the Shape of a Roof Tile, Workshop of Jian Guzhai, 1700s–1800s | Round black stone with seal characters in four quarters | wisdom-and-learning, craftsmanship-and-quality, heritage-and-tradition | `china/study/cma_Inkstone_in_the_Shape_of_a_Roof_Tile.jpg` |
+
+## china / tea-and-table
+
+
+### china/tea-and-table/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 4.8 | Cup and Stand, Unidentified maker, China, 1100s | Pale bluish-white cup on a foliate stand with a pierced foot | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Cup_and_Stand.jpg` |
+| 10 (A) | 3.2 | Tea Bowl: Jian Ware, Unidentified maker, China, 960–1279 | Dark brown bowl with fine rust-coloured streaks | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Tea_Bowl_Jian_Ware.jpg` |
+| 10 (A) | 2.4 | Teapot: Yixing ware, Unidentified maker, China, 1644–1911 | Round brown clay teapot with a short spout | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Teapot_Yixing_ware.jpg` |
+| 10 (A) | 3.8 | Wine Cup with Children at Play, Unidentified maker, China, 1465–87 | Tiny white cup: two children play on the ground under a pine | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Wine_Cup_with_Children_at_Play.jpg` |
+| 10 (A) | 5.1 | Yixing Teapot with plum branch, Unidentified maker, China, 1800s | Red clay teapot shaped like a tree stump with plum blossom | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Yixing_Teapot_with_plum_branch.jpg` |
+| 10 (A) | 7.4 | Mold for a Bowl, Unidentified maker, China, 11th–12th century | Carved clay mould beside the thin bowl it shaped | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/met_Mold_for_a_Bowl.jpg` |
+| 9 (A) | 5.1 | Blue-and-white tea cup, Unidentified maker, China, c. 1690 | Flared white cup with blue flowers in petal panels | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Blue_and_white_tea_cup.jpg` |
+| 9 (A) | 4.5 | Cup and Saucer, Unidentified maker, China, 1662–1722 | Small enamelled cup and saucer with flowers on dark green | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Cup_and_Saucer.jpg` |
+| 9 (A) | 3.3 | Ear Cup for Wine, Unidentified maker, China, 206 BCE–220 CE | Shallow oval cup with a flat handle along each side | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Ear_Cup_for_Wine.jpg` |
+| 9 (A) | 3.0 | Ewer: Cizhou ware, Unidentified maker, China, 1105 | Cream ewer with a long neck, trumpet mouth and thin handle | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Ewer_Cizhou_ware.jpg` |
+
+### china/tea-and-table/lacquer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 5.0 | Tea cup in carved lacquer, Unidentified maker, China, early 1500s | Round cup covered in deep carved scrolls, red-brown and black | craftsmanship-and-quality, dialogue-and-collaboration, heritage-and-tradition | `china/tea-and-table/cma_Tea_cup_in_carved_lacquer.jpg` |
+
+## china / weaving
+
+
+### china/weaving/ceramic
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 6.0 | Vase with a scene of household work, Unidentified maker, China, late 17th–early 18th century | Tall enamelled vase: figures outside a timber house, with a long poem beside them | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Vase_with_a_scene_of_household_work.jpg` |
+
+### china/weaving/painting
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.1 | Silkworms on trays, from Sericulture, Attributed to Liang Kai, early 1200s | A family feeds silkworms round a brazier in an open thatched house | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/cma_Silkworms_on_trays_from_Sericulture.jpg` |
+| 10 (A) | 5.7 | Taking cocoons off the frames, from Sericulture, Attributed to Liang Kai, early 1200s | People pick white cocoons off tall frames into baskets under a big tiled roof | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/cma_Taking_cocoons_off_the_frames_from_Sericulture.jpg` |
+| 10 (A) | 5.6 | The drawloom, from Sericulture, Attributed to Liang Kai, early 1200s | A drawloom fills a wooden house: one person weaves, one helps from a stool | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/cma_The_drawloom_from_Sericulture.jpg` |
+
+### china/weaving/print
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 6.1 | At the loom, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | A weaver works by lamplight at a floor loom while neighbours look over the fence | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_At_the_loom_from_the_Book_of_Plowing_and_Weaving.jpg` |
+| 10 (A) | 6.2 | Cutting and sewing the clothes, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | A tailor cuts cloth at a table and others sew; small shoes lie on the floor | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Cutting_and_sewing_the_clothes_from_the_Book_of_Plowing_and.jpg` |
+| 10 (A) | 6.1 | Dyeing the silk, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | Men wring and hang coloured skeins between vats and drying poles | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Dyeing_the_silk_from_the_Book_of_Plowing_and_Weaving.jpg` |
+| 10 (A) | 6.1 | Laying out the warp, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | Two women hold a long sheet of warp threads across a courtyard | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Laying_out_the_warp_from_the_Book_of_Plowing_and_Weaving.jpg` |
+| 10 (A) | 6.1 | Picking mulberry leaves, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | People climb ladders into mulberry trees and fill tall baskets | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Picking_mulberry_leaves_from_the_Book_of_Plowing_and_Weaving.jpg` |
+| 10 (A) | 6.1 | Reeling silk, from the Book of Plowing and Weaving, After Jiao Bingzhen, cut by Zhu Gui, 1696 | Women draw thread from a steaming basin of cocoons under a mat roof | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Reeling_silk_from_the_Book_of_Plowing_and_Weaving.jpg` |
+
+### china/weaving/textile
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 8.2 | Purse with boys playing, Unidentified maker, China, 10th–11th century | Brown woven silk pouch with a flap and a knotted yellow tie | craftsmanship-and-quality, teamwork-and-community, heritage-and-tradition | `china/weaving/met_Purse_with_boys_playing.jpg` |
 
 ## christmas / botanicals
 
