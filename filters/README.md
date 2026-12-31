@@ -1,6 +1,6 @@
 # filters — image toolkit for the asset library
 
-102 filters from cave painting to pixel sorting, plus layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
+105 filters from cave painting to pixel sorting, plus layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
 
 **[See every filter in the gallery](GALLERY.md).**
 
@@ -15,7 +15,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 
 | Area | Files | What it gives you |
 |---|---|---|
-| **Looks** (image → image) | 102 filters: 28 core modules here, 74 art-movement modules in `movements/`, `index.js` registry | 94 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
+| **Looks** (image → image) | 105 filters: 28 core modules here, 77 art-movement modules in `movements/`, `index.js` registry | 97 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
 | **Catalog** | `catalog.js` | group, movement, period and approximate year of every filter, for pickers and timelines |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
@@ -68,7 +68,7 @@ come out readable. Turn it off with `autoTone: false` (`autoLevels: false` for h
 
 ## Art-movement filters
 
-These 74 filters live in `movements/`, one module each, and work exactly like the core ones: `applyFilter('cubism', img, { facets: 200 })`.
+These 77 filters live in `movements/`, one module each, and work exactly like the core ones: `applyFilter('cubism', img, { facets: 200 })`.
 They share the drawing and painting tools in `artkit.js` (strokes, contours, flow fields, flat shapes, patterns, relief lighting).
 
 - **Any source works.** They set their own tonal range, so dark museum photos and black-and-white sources do not need preparing. Transparent areas are placed on white and the result is always opaque.
@@ -202,6 +202,9 @@ Also in this group, from the table above: `comic`, `posterize`.
 | `streetStencil` | Street art stencil, from the 1980s | Two or three spray layers through cut card onto a weathered concrete or brick wall, with soft overspray, drips from the heaviest areas and one red accent. | `wall` 'concrete', `accent` '#c8231c', `layers` 3, `drips` 1, `wear` 0.5 |
 | `risograph` | Risograph print, from 1986 | The image separated into two or three translucent spot inks (fluorescent pink, blue, yellow or your own), each a grainy screen on uncoated stock, slightly out of register with roller streaks. | `inks` list of colours, `paper` '#f6f1e4', `register` 1, `grain` 1, `texture` 'grain' |
 | `vaporwave` | Vaporwave, from about 2010 | The subject cast in pink-to-cyan plastic light before a sliced sunset and a neon perspective grid, with RGB split, tracking glitches and scan lines. | `sun` true, `grid` true, `split` 1, `scanlines` 0.6, `glitch` 1 |
+| `seaGlass` | Airy anime background painting, from the 2010s | A high key with no true black, teal to mint to white, smooth painted washes, fine teal line, soft glow, dappled sunlight and a few glints. | `lift` 1, `tint` 1, `colour` 0.12, `wash` 1, `lines` 1, `bloom` 1, `dapple` 1, `sparkle` 1 |
+| `blueHour` | Blue-hour silhouette illustration, from the 2010s | Deep navy shapes against a luminous cyan field, a saturated halo and thin rim light along their edges, canvas weave and torn scan lines. | `tint` 1, `colour` 0.08, `contrast` 1, `soft` 1, `halo` 1, `rim` 1, `weave` 1, `tear` 1 |
+| `phonkSleeve` | Phonk cover art, from about 2019 | Hard black-to-magenta duotone on a worn record sleeve, with glow, a light leak, grain, scratches, fold creases and a frayed pale edge. | `ink` #c608b9, `contrast` 1, `glow` 1, `leak` 1, `grain` 1, `scratches` 1, `creases` 1, `border` 1 |
 
 Also in this group, from the table above: `cyberpunk`.
 
@@ -412,7 +415,7 @@ author, licence and whether attribution or share-alike is required, plus a line 
 
 `loadImageData(urlOrElement, maxSide)` downsizes large photos before filtering (the filters are CPU-bound: around
 100–150 ms for most core filters on a 640 px image, 0.1–2.5 s for the art-movement ones and up to about 10 s for the painterly ones at 1600 px).
-`index.js` loads all 102 modules. A page that needs one or two looks can import them directly, for example `import { apply } from './filters/movements/ukiyoe.js'`. Serve over http — browsers block module imports from `file://`.
+`index.js` loads all 105 modules. A page that needs one or two looks can import them directly, for example `import { apply } from './filters/movements/ukiyoe.js'`. Serve over http — browsers block module imports from `file://`.
 
 Chain filters by passing an array: `applyFilter(['sepia', { name: 'vignette', options: { strength: 0.8 } }], img)`.
 

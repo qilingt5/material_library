@@ -120,6 +120,9 @@ const rows = {
     ['cyberpunk', 'Cyberpunk', 'from the 1980s', 1984],
     ['risograph', 'Risograph print', 'from 1986', 1986],
     ['vaporwave', 'Vaporwave', 'from about 2010', 2011],
+    ['seaGlass', 'Airy anime background painting', 'from the 2010s', 2016],
+    ['blueHour', 'Blue-hour silhouette illustration', 'from the 2010s', 2018],
+    ['phonkSleeve', 'Phonk cover art', 'from about 2019', 2020],
   ],
   digital: [
     ['plotter', 'Early computer art', 'from the 1960s', 1965],

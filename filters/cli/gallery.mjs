@@ -29,10 +29,10 @@ const SOURCES = {
 };
 const USE = {
   bust: 'cuneiform basRelief material vasepainting engraving silverpoint daguerreotype solarization cubism constructivism artDeco popArt psychedelic streetStencil vaporwave asciiArt lowpoly makie blackWhite duotone cutout papercut wallDrawing surrealism',
-  pitcher: 'deepGrain fresco illuminatedManuscript stainedglass tapestry mannerism tenebrism pastel autochrome deStijl dada risograph dither girih viennaSecession halftone glitch colorField suprematism',
+  pitcher: 'blueHour phonkSleeve deepGrain fresco illuminatedManuscript stainedglass tapestry mannerism tenebrism pastel autochrome deStijl dada risograph dither girih viennaSecession halftone glitch colorField suprematism',
   girl: 'mosaic byzantineIcon embroidery sfumato woodcut etching sketch oilpaint postImpressionism fauvism expressionism orphism artBrut opArt comic plotter stippling artNouveau azulejo kente bauhaus',
   river: 'parchment inkWash ukiyoe watercolor romanticism videoArt sepia posterize celticInterlace',
-  venice: 'impressionism pointillism paletteKnife pixelSort blueprint cyberpunk duskFlare',
+  venice: 'seaGlass impressionism pointillism paletteKnife pixelSort blueprint cyberpunk duskFlare',
   hummingbird: 'persianMiniature actionPainting memphis andeanTextile cyanotype vignette aerochrome futurism',
   coronet: 'batik artsAndCrafts linocut kintsugi adjust sharpen denoise recolor finish gouacheCutout',
   owl: 'pixelate egyptianRelief',
