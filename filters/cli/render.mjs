@@ -10,21 +10,12 @@
 // Needs the optional packages jpeg-js and pngjs (npm install inside filters/).
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { applyPreset, listPresets, recommend } from '../presets.js';
 import { applyFilter, listFilters, groups } from '../index.js';
 import { limitSize, loginLayout } from '../layout.js';
+import { repo, parseArgs, codecs, readCatalog, gatherInputs, credit } from './common.mjs';
 
-const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.resolve(here, '..', '..');
-
-// ---- args ----
-const argv = process.argv.slice(2), flags = {}, inputs = [];
-for (let i = 0; i < argv.length; i++) {
-  const a = argv[i];
-  if (a.startsWith('--')) { const k = a.slice(2); const nxt = argv[i + 1]; if (nxt === undefined || nxt.startsWith('--')) flags[k] = true; else { flags[k] = nxt; i++; } }
-  else inputs.push(a);
-}
-const WHERE = argv.reduce((acc, a, i) => (a === '--where' ? [...acc, argv[i + 1]] : acc), []);
+const { flags, inputs, where } = parseArgs(process.argv.slice(2));
 
 if (flags.help || flags.h) {
   console.log(`Usage: render.mjs [inputs...] [options]
@@ -58,50 +49,7 @@ if (flags['list-filters']) {
   process.exit(0);
 }
 
-// ---- codecs (optional deps) ----
-let jpeg, PNG;
-try { jpeg = (await import('jpeg-js')).default; PNG = (await import('pngjs')).PNG; }
-catch { console.error('Missing packages. Run: cd filters && npm install'); process.exit(1); }
-const decode = (file) => {
-  const buf = fs.readFileSync(file), ext = path.extname(file).toLowerCase();
-  if (ext === '.png') { const p = PNG.sync.read(buf); return { width: p.width, height: p.height, data: new Uint8ClampedArray(p.data) }; }
-  const j = jpeg.decode(buf, { useTArray: true, formatAsRGBA: true, maxMemoryUsageInMB: 1024 });
-  return { width: j.width, height: j.height, data: new Uint8ClampedArray(j.data) };
-};
-const encode = (img, format, quality) => {
-  const data = Buffer.from(img.data.buffer, img.data.byteOffset, img.data.byteLength);
-  if (format === 'jpg') return jpeg.encode({ data, width: img.width, height: img.height }, quality).data;
-  const p = new PNG({ width: img.width, height: img.height }); data.copy(p.data); return PNG.sync.write(p);
-};
-
-// ---- catalog ----
-function parseCsv(text) {
-  const rows = []; let row = [], cur = '', q = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (q) { if (c === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
-    else if (c === '"') q = true; else if (c === ',') { row.push(cur); cur = ''; }
-    else if (c === '\n') { row.push(cur); rows.push(row); row = []; cur = ''; } else if (c !== '\r') cur += c;
-  }
-  if (cur || row.length) { row.push(cur); rows.push(row); }
-  const head = rows.shift();
-  return rows.filter((r) => r.length === head.length).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i]])));
-}
-const catalogPath = path.resolve(flags.catalog || path.join(repo, 'assets', 'catalog.csv'));
-const catalog = fs.existsSync(catalogPath) ? parseCsv(fs.readFileSync(catalogPath, 'utf8')) : [];
-const byFile = new Map(catalog.map((r) => [path.resolve(path.dirname(catalogPath), r.file), r]));
-
-// ---- gather inputs ----
-const IMG = /\.(jpe?g|png)$/i;
-const walk = (p) => (fs.statSync(p).isDirectory() ? fs.readdirSync(p).sort().flatMap((n) => walk(path.join(p, n))) : IMG.test(p) ? [path.resolve(p)] : []);
-let files = inputs.flatMap(walk);
-if (WHERE.length) {
-  const conds = WHERE.map((w) => w.split('='));
-  const hit = catalog.filter((r) => conds.every(([k, v]) => (r[k] || '').split(';').includes(v) || r[k] === v)).map((r) => path.resolve(path.dirname(catalogPath), r.file));
-  files = inputs.length ? files.filter((f) => hit.includes(f)) : hit;
-}
-if (flags.limit) files = files.slice(0, +flags.limit);
-if (!files.length) { console.error('No input images. Give files/folders or --where.'); process.exit(1); }
+const { decode, encode } = await codecs(), catalog = readCatalog(flags.catalog), files = gatherInputs(inputs, where, catalog, flags.limit);
 if (!flags.preset && !flags.filter && !flags.recommend && !flags.login) { console.error('Choose --preset, --filter, --recommend or --login (see --help).'); process.exit(1); }
 
 // ---- render ----
@@ -109,23 +57,11 @@ const outDir = path.resolve(flags.out || 'out/filtered'); fs.mkdirSync(outDir, {
 const format = (flags.format || 'png').replace('jpeg', 'jpg'), quality = +(flags.quality || 90), maxSide = +(flags.max || 1600), seed = +(flags.seed || 1);
 const brand = flags.brand ? JSON.parse(flags.brand) : undefined;
 const [lw, lh] = flags.login && typeof flags.login === 'string' ? flags.login.split('x').map(Number) : [0, 0];
-const attributionNeeded = (lic) => /BY/i.test(lic || '') && !/CC0|public domain/i.test(lic || '');
 const manifest = fs.createWriteStream(path.join(outDir, 'manifest.jsonl'), { flags: 'a' });
-
-const credit = (file, row, label) => {
-  const rel = path.relative(repo, file);
-  const lic = row?.license || 'unknown (check assets/ATTRIBUTION.md)', share = /SA/i.test(lic) && attributionNeeded(lic);
-  return [
-    `Source asset: ${rel}`, row?.commons_title ? `Title: ${row.commons_title}` : '', `Author / credit: ${row?.author || 'see assets/ATTRIBUTION.md'}`,
-    `Licence: ${lic}`, row?.source_page ? `Source page: ${row.source_page}` : '',
-    `Modified: yes — processed with ${label} (material-library filters).`,
-    attributionNeeded(lic) ? `Attribution REQUIRED: credit the author and licence above and indicate that the image was modified.${share ? ' Share-alike: publish the result under the same licence.' : ''}` : 'Attribution not legally required (CC0 / public domain); crediting the source is still good practice.',
-  ].filter(Boolean).join('\n') + '\n';
-};
 
 let done = 0;
 for (const file of files) {
-  const row = byFile.get(file), base = path.basename(file).replace(/\.[^.]+$/, '');
+  const row = catalog.of(file), base = path.basename(file).replace(/\.[^.]+$/, '');
   let src;
   try { src = limitSize(decode(file), maxSide); } catch (e) { console.error(`skip ${path.relative(repo, file)}: ${e.message}`); continue; }
   const presetId = flags.recommend ? (recommend(row || {}, { limit: 1, brand: !!brand })[0]?.id || 'login-hero') : flags.preset;

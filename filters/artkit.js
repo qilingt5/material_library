@@ -169,9 +169,20 @@ export function gauss(src, w, h, sigma) {
   let s = 0;
   for (let i = -r; i <= r; i++) s += (k[i + r] = Math.exp(-(i * i) / (2 * sigma * sigma)));
   for (let i = 0; i < k.length; i++) k[i] /= s;
-  const a = new Float32Array(w * h), b = new Float32Array(w * h);
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = 0; for (let i = -r; i <= r; i++) v += src[y * w + clamp(x + i, 0, w - 1)] * k[i + r]; a[y * w + x] = v; }
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = 0; for (let i = -r; i <= r; i++) v += a[clamp(y + i, 0, h - 1) * w + x] * k[i + r]; b[y * w + x] = v; }
+  const a = new Float32Array(w * h), b = new Float32Array(w * h), row = new Float64Array(w), m = 2 * r + 1;
+  for (let y = 0; y < h; y++) {
+    const o = y * w;
+    for (let x = 0; x < w; x++) {
+      let v = 0;
+      if (x >= r && x + r < w) for (let i = 0, j = o + x - r; i < m; i++, j++) v += src[j] * k[i]; else for (let i = -r; i <= r; i++) v += src[o + clamp(x + i, 0, w - 1)] * k[i + r];
+      a[o + x] = v;
+    }
+  }
+  // whole rows at a time: same sums in the same order, far fewer cache misses
+  for (let y = 0; y < h; y++) {
+    row.fill(0); for (let i = -r; i <= r; i++) { const o = clamp(y + i, 0, h - 1) * w, q = k[i + r]; for (let x = 0; x < w; x++) row[x] += a[o + x] * q; }
+    b.set(row, y * w);
+  }
   return b;
 }
 

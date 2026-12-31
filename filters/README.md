@@ -21,6 +21,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
 | **Presets** | `presets.js` | 25 named recipes tied to the catalog's culture values, plus `recommend()` per asset |
 | **Speed** | `gpu.js`, `worker.js`, `workerClient.js` | WebGL2 renderer for real-time frames; worker pool for the heavy CPU looks |
+| **Templates** | `templates/`, `shapes.js`, `cli/poster-set.mjs` | one poster style as a family of 34 parts on four axes: repeatable sets for any subject, with checks and repeat prevention ([guide](TEMPLATES.md), [gallery](TEMPLATES-GALLERY.md)) |
 | **Batch** | `cli/render.mjs` | render assets by folder or catalog query, with an attribution file next to every output |
 
 ## Core filters
@@ -170,7 +171,7 @@ Also in this group, from the table above: `blueprint`, `sepia`, `halftone`, `bla
 | `dada` | Dada, 1916 to c. 1924 | The picture cut up with scissors, pieces turned, enlarged and pasted back slightly wrong as press photographs, over newsprint, coloured paper and loose letters. Every seed gives a new collage. | `pieces` 15, `chaos` 1, `letters` 1, `colour` 0.35, `word` 'DADA' |
 | `deStijl` | De Stijl, 1917 to 1931 | The picture divided by black horizontals and verticals where its content changes most, and filled with red, yellow, blue, white, grey and black. Set diagonal: true for van Doesburg's tilted Elementarism. | `cells` 150, `line` 1, `diagonal` false, `white` 0.3 |
 | `bauhaus` | Bauhaus, 1919 to 1933 | The picture rebuilt on a strict grid from circles, quarter-circles, half-squares and triangles, choosing for each cell the shape and two colours that fit best. | `cells` 24, `gap` 0, `colours` list of colours |
-| `constructivism` | Constructivism, c. 1915 to 1935 | A hard black line-screen photograph on raw stock, driven by a red disc, diagonal beams and bars behind and across the subject. | `red` '#c9281c', `ink` '#17130f', `paper` '#ecdfc3', `second` '#8f8a7c', `angle` -32, `geometry` true, `screen` 1 |
+| `constructivism` | Constructivism, c. 1915 to 1935 | A hard black line-screen photograph on raw stock, driven by a red disc, diagonal beams and bars behind and across the subject. | `red` '#c9281c', `ink` '#17130f', `paper` '#ecdfc3', `second` '#8f8a7c', `angle` -32, `geometry` true, `screen` 1, `shapes` list of shapes, `backing` '#f6ecd4', `line` null, `pitch` 105, `dots` false, `screenTurn` 0, `grain` 1, `wear` 1, `detail` 1, `contour` 1, `outline` 0, `outlineColor` null, `keyline` 0, `cuts` [], `clean` false. Ready-made settings: [TEMPLATES.md](TEMPLATES.md) |
 | `surrealism` | Surrealism, from 1924 | The subject softens and drips like warm wax onto an endless plain under a glassy gradient sky, throwing a long evening shadow. | `melt` 1, `dream` 1, `shadow` 1, `horizon` 0.66 |
 | `artDeco` | Art Deco, c. 1920 to 1940 | The subject simplified into airbrushed metallic planes, each shaded from dark to light, before a stepped sunburst, inside fine gold double rules with fanned corners. | `planes` 6, `rays` 26, `frame` true, `scheme` 'midnight', `gold` 1 |
 
@@ -369,6 +370,16 @@ pool.close();
 Runs any CPU filter, preset, transition or login layout in module workers so the page stays responsive. Results are identical to the
 main-thread output. Pass `{ transfer: true }` to move rather than copy the pixel buffer.
 
+## Poster templates
+
+```js
+import { renderTemplate, planSet, analyzeSubject } from './templates/constructivist.js';
+const subject = analyzeSubject(img);                                   // once per picture
+const posters = planSet({ count: 8 }).map((r) => renderTemplate(subject, r, { width: 1200, height: 1500 }).image);
+```
+
+Same style, different posters, the same result every time. See [TEMPLATES.md](TEMPLATES.md).
+
 ## Batch CLI
 
 ```bash
@@ -431,7 +442,7 @@ Serve the repository root (`python3 -m http.server 8765`) and open, under `/filt
 | `motion-demo.html?img=a.jpg\|b.jpg\|c.jpg` | Ken Burns, parallax, loop effects, every transition, a 3-scene timeline |
 | `gpu-demo.html?img=a.jpg\|b.jpg` | GPU vs CPU side by side, timings, worker pool |
 
-Tests: `npm test` (Node, run side by side: every filter, layout/cutout/motion/timeline/presets, and the catalog checks: metadata, documentation,
+Tests: `npm test` (Node, run side by side: every filter, layout/cutout/motion/timeline/presets, the poster templates, and the catalog checks: metadata, documentation,
 every numeric or on/off option of the art-movement filters, tiny, flat, transparent and black-and-white inputs) and `npm run test:browser` (headless Chromium via Playwright:
 GPU-vs-CPU parity, GPU glitch determinism, worker-vs-main-thread equality). The browser test needs WebGL2; in headless Linux it runs on a
 software renderer, so its timings only show relative cost — a real GPU is far faster.

@@ -8,6 +8,7 @@
   "scripts": {
     "test": "node test/run.mjs",
     "gallery": "node cli/gallery.mjs",
+    "templates": "node cli/template-gallery.mjs",
     "test:browser": "node test/browser.mjs"
   },
   "optionalDependencies": {
