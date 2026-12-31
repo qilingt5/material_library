@@ -15,7 +15,8 @@ WORLDS=[("greek-academy","Greek academy","Ancient Greek objects and sites, the G
  ("old-china","Old China","The pre-modern China set: rice fields, looms, markets, courtyards, teahouses, studies, festivals and rivers, from the Han to the late Qing."),
  ("winter-festival","Winter festival","Christmas artworks: nativity scenes, Santa, cards, winter landscapes and celebrations."),
  ("painted-world","Painted world","Paintings, prints and drawings to step into."),
- ("wilderness","Wilderness","Plants, landscapes and animals.")]
+ ("modern-world","Modern world","Photographs of our own time: streets, buildings, rooms, workshops, ships, trains, power and food."),
+ ("wilderness","Wilderness","Plants, landscapes, skies and animals.")]
 ROLES=["character","creature","backdrop","prop","hazard"]
 def L(r): return f"[`{os.path.basename(r['file'])[:40]}`](assets/{r['file']})"
 def note(r):

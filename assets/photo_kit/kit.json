@@ -1,0 +1,466 @@
+{
+ "title": "Photography kit",
+ "license": "CC0-1.0",
+ "note": "Computer-made pictures: lighting, lens, stages and shadows are physically based 3D renders, overlays are drawn from numbers. None of them is a photograph.",
+ "lighting": [
+  {
+   "file": "lighting/01-overcast.jpg",
+   "title": "Overcast sky",
+   "plan": "plans/01-overcast.svg",
+   "use": "Light from everywhere: soft, almost no shadow, true colour. Good for products, plants and details; flat for drama.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/02-window.jpg",
+   "title": "Window light",
+   "plan": "plans/02-window.svg",
+   "use": "One large source from the side: soft edges, a full range from light to dark. The most useful light there is.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/03-midday-sun.jpg",
+   "title": "Midday sun",
+   "plan": "plans/03-midday-sun.svg",
+   "use": "Small and far away: short, hard shadows and strong contrast. Blue light from the sky fills the shadows.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/04-golden-hour.jpg",
+   "title": "Golden hour",
+   "plan": "plans/04-golden-hour.svg",
+   "use": "The sun near the horizon: long shadows, warm light, cool shadows.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/05-blue-hour-lamp.jpg",
+   "title": "Blue hour and a lamp",
+   "plan": "plans/05-blue-hour-lamp.svg",
+   "use": "Dusk outside and one warm lamp: two colours of light in one picture.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/06-softbox-reflector.jpg",
+   "title": "Softbox and reflector",
+   "plan": "plans/06-softbox-reflector.svg",
+   "use": "The studio standard: main light at 45 degrees, a white card opposite lifts the shadows.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/07-clamshell.jpg",
+   "title": "Clamshell",
+   "plan": "plans/07-clamshell.svg",
+   "use": "Light from the front, above and below: even and flattering, small shadow under each form.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/08-low-key.jpg",
+   "title": "Low key",
+   "plan": "plans/08-low-key.svg",
+   "use": "One narrow light, a dark background and no fill. Shape comes from what stays black.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/09-rim.jpg",
+   "title": "Rim light",
+   "plan": "plans/09-rim.svg",
+   "use": "Two strip lights behind the subject draw its outline. Good for glass, metal and bottles.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/10-high-key.jpg",
+   "title": "High key",
+   "plan": "plans/10-high-key.svg",
+   "use": "White background, light from all sides: clean and open, for catalogues.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/11-candle.jpg",
+   "title": "Candlelight",
+   "plan": "plans/11-candle.svg",
+   "use": "A tiny warm light close by: it falls off fast, so near things glow and far things vanish.",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lighting/12-two-gels.jpg",
+   "title": "Two colour gels",
+   "plan": "plans/12-two-gels.svg",
+   "use": "Two coloured lights from opposite sides: each shadow takes the colour of the other light.",
+   "width": 1500,
+   "height": 1000
+  }
+ ],
+ "lens": [
+  {
+   "file": "lens/aperture-f1_4.jpg",
+   "title": "85 mm at f/1.4",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/aperture-f2_8.jpg",
+   "title": "85 mm at f/2.8",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/aperture-f5_6.jpg",
+   "title": "85 mm at f/5.6",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/aperture-f16.jpg",
+   "title": "85 mm at f/16",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/focal-24mm.jpg",
+   "title": "24 mm, same subject size",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/focal-35mm.jpg",
+   "title": "35 mm, same subject size",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/focal-50mm.jpg",
+   "title": "50 mm, same subject size",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/focal-85mm.jpg",
+   "title": "85 mm, same subject size",
+   "width": 1500,
+   "height": 1000
+  },
+  {
+   "file": "lens/focal-135mm.jpg",
+   "title": "135 mm, same subject size",
+   "width": 1500,
+   "height": 1000
+  }
+ ],
+ "stages": [
+  {
+   "file": "stages/ivory-arch.jpg",
+   "title": "Ivory arch and steps, low sun",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/terracotta.jpg",
+   "title": "Terracotta drums, hard sun",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/sage-window.jpg",
+   "title": "Sage plinth in window sun",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/palm-shade.jpg",
+   "title": "Sand stage under a palm",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/black-gloss.jpg",
+   "title": "Black gloss with a rim of light",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/white-high-key.jpg",
+   "title": "White on white",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/grey-seamless.jpg",
+   "title": "Grey seamless paper",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/walnut-table.jpg",
+   "title": "Walnut table, city lights behind",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/marble-counter.jpg",
+   "title": "Marble counter, soft daylight",
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "stages/two-gels.jpg",
+   "title": "Magenta and cyan",
+   "width": 1920,
+   "height": 1280
+  }
+ ],
+ "shadows": [
+  {
+   "file": "shadows/window-panes.jpg",
+   "title": "Window with glazing bars",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/tall-windows.jpg",
+   "title": "Two tall windows",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/blinds.jpg",
+   "title": "Venetian blinds",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/palm.jpg",
+   "title": "Palm fronds",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/tree.jpg",
+   "title": "Dappled tree shade",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/branch.jpg",
+   "title": "Olive branch",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/lattice.jpg",
+   "title": "Chinese lattice window",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "shadows/balusters.jpg",
+   "title": "Balusters",
+   "blend": "multiply",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  }
+ ],
+ "overlays": [
+  {
+   "file": "overlays/grain-fine.jpg",
+   "title": "Film grain, fine (ISO 100 look)",
+   "blend": "overlay",
+   "strength": 0.5,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/grain-coarse.jpg",
+   "title": "Film grain, coarse (ISO 3200 look)",
+   "blend": "overlay",
+   "strength": 0.4,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/grain-colour.jpg",
+   "title": "Film grain, colour negative",
+   "blend": "overlay",
+   "strength": 0.5,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/leak-amber.jpg",
+   "title": "Light leak, amber edge",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/leak-red.jpg",
+   "title": "Light leak, red band",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/leak-dusk.jpg",
+   "title": "Light leak, rose and violet",
+   "blend": "screen",
+   "strength": 0.7,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/bokeh-warm.jpg",
+   "title": "Bokeh, warm lights",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/bokeh-city.jpg",
+   "title": "Bokeh, city street at night",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/bokeh-cool.jpg",
+   "title": "Bokeh, cool and large",
+   "blend": "screen",
+   "strength": 0.7,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/flare-sun.jpg",
+   "title": "Lens flare, sun in the corner",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/flare-anamorphic.jpg",
+   "title": "Lens flare, blue streaks of a cinema lens",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/rays-window.jpg",
+   "title": "Sun rays through a window",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/rays-canopy.jpg",
+   "title": "Sun rays through leaves",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/motes.jpg",
+   "title": "Dust in a sunbeam",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/haze.jpg",
+   "title": "Ground haze",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/rain.jpg",
+   "title": "Rain",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/snow.jpg",
+   "title": "Falling snow",
+   "blend": "screen",
+   "strength": 0.9,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/film-dust.jpg",
+   "title": "Dust and hairs on a negative",
+   "blend": "screen",
+   "strength": 0.8,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/film-scratches.jpg",
+   "title": "Scratches on a negative",
+   "blend": "screen",
+   "strength": 0.6,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/vignette-soft.jpg",
+   "title": "Vignette, soft",
+   "blend": "multiply",
+   "strength": 1.0,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/vignette-off-centre.jpg",
+   "title": "Vignette, light from the upper left",
+   "blend": "multiply",
+   "strength": 1.0,
+   "width": 1920,
+   "height": 1280
+  },
+  {
+   "file": "overlays/vignette-24mm.jpg",
+   "title": "Natural fall-off of a 24 mm lens",
+   "blend": "multiply",
+   "strength": 1.0,
+   "width": 1920,
+   "height": 1280
+  }
+ ],
+ "boards": []
+}
