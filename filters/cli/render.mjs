@@ -13,7 +13,8 @@ import path from 'node:path';
 import { applyPreset, listPresets, recommend } from '../presets.js';
 import { applyFilter, listFilters, groups } from '../index.js';
 import { limitSize, loginLayout } from '../layout.js';
-import { repo, parseArgs, codecs, readCatalog, gatherInputs, credit } from './common.mjs';
+import { drawText } from '../text/index.js';
+import { repo, parseArgs, codecs, readCatalog, gatherInputs, credit, fontsFor } from './common.mjs';
 
 const { flags, inputs, where } = parseArgs(process.argv.slice(2));
 
@@ -25,6 +26,9 @@ if (flags.help || flags.h) {
   --recommend       pick the best preset per asset from its catalog metadata
   --where k=v       select catalog rows (repeatable), e.g. --where login_screen_fit=primary --where domain=greek
   --catalog <csv>   catalog path (default assets/catalog.csv)
+  --text <string>   letter this on every output (see cli/text.mjs for styles and fonts)
+  --text-style <s>  --text-font <id|file.ttf>  --text-position <p>  --text-opts '{"json":1}'
+  --text-under      letter before filtering, so the filter affects the lettering too
   --login WxH       fit to a login screen (smart crop/extend + text-safe gradient + contrast check)
   --side <s>        text side for --login: auto|left|right
   --frames N        render N frames for animated presets (frame number is added to the file name)
@@ -50,7 +54,14 @@ if (flags['list-filters']) {
 }
 
 const { decode, encode } = await codecs(), catalog = readCatalog(flags.catalog), files = gatherInputs(inputs, where, catalog, flags.limit);
-if (!flags.preset && !flags.filter && !flags.recommend && !flags.login) { console.error('Choose --preset, --filter, --recommend or --login (see --help).'); process.exit(1); }
+if (!flags.preset && !flags.filter && !flags.recommend && !flags.login && !flags.text) { console.error('Choose --preset, --filter, --recommend, --login or --text (see --help).'); process.exit(1); }
+let lettering = null;
+if (flags.text) {
+  const words = String(flags.text).replace(/\\n/g, '\n'), opts = { style: flags['text-style'] || 'plain', position: flags['text-position'] || 'bottom', color: 'auto', ...(flags['text-opts'] ? JSON.parse(flags['text-opts']) : {}) };
+  if (opts.style !== 'plain' && opts.color === 'auto') delete opts.color;
+  lettering = { words, opts: { ...opts, font: await fontsFor(words, opts.style, flags['text-font']) } };
+}
+const letter = (img) => drawText(img, lettering.words, lettering.opts);
 
 // ---- render ----
 const outDir = path.resolve(flags.out || 'out/filtered'); fs.mkdirSync(outDir, { recursive: true });
@@ -65,14 +76,16 @@ for (const file of files) {
   let src;
   try { src = limitSize(decode(file), maxSide); } catch (e) { console.error(`skip ${path.relative(repo, file)}: ${e.message}`); continue; }
   const presetId = flags.recommend ? (recommend(row || {}, { limit: 1, brand: !!brand })[0]?.id || 'login-hero') : flags.preset;
-  const label = flags.filter ? `filter "${flags.filter}"` : presetId ? `preset "${presetId}"` : 'login layout';
+  const label = (flags.filter ? `filter "${flags.filter}"` : presetId ? `preset "${presetId}"` : lw ? 'login layout' : 'lettering') + (lettering && (flags.filter || presetId || lw) ? ' and lettering' : '');
   const animated = presetId && listPresets().find((p) => p.id === presetId)?.animated;
   const frameCount = animated && flags.frames ? +flags.frames : 1;
   for (let f = 0; f < frameCount; f++) {
+    if (lettering && flags['text-under'] && f === 0) src = letter(src);
     let img = flags.filter ? applyFilter(flags.filter, src, { ...(flags.opts ? JSON.parse(flags.opts) : {}), frame: f, seed }) : presetId ? applyPreset(presetId, src, { frame: f, seed, brand }) : src;
     let layout = null;
     if (lw && lh) { const L = loginLayout(img, { width: lw, height: lh, side: flags.side || 'auto' }); img = L.image; layout = { side: L.side, fit: L.fit, box: L.box, contrast: L.contrast }; }
-    const tag = flags.filter || presetId || 'login', suffix = frameCount > 1 ? `_${String(f).padStart(4, '0')}` : '';
+    if (lettering && !flags['text-under']) img = letter(img);
+    const tag = flags.filter || presetId || (lw ? 'login' : 'text'), suffix = frameCount > 1 ? `_${String(f).padStart(4, '0')}` : '';
     const name = `${base}__${tag}${suffix}`, outFile = path.join(outDir, `${name}.${format}`);
     fs.writeFileSync(outFile, encode(img, format, quality));
     if (f === 0) fs.writeFileSync(path.join(outDir, `${base}__${tag}.credit.txt`), credit(file, row, label));

@@ -1,7 +1,7 @@
 {
   "name": "material-library-filters",
   "version": "1.0.0",
-  "description": "100 image filters from cave painting to pixel sorting, layout, motion, presets, WebGL2 renderer and a batch CLI for the material library (browser canvas and Node)",
+  "description": "100 image filters from cave painting to pixel sorting, an artistic text renderer, layout, motion, presets, WebGL2 renderer and a batch CLI for the material library (browser canvas and Node)",
   "type": "module",
   "main": "index.js",
   "license": "CC0-1.0",
@@ -9,7 +9,8 @@
     "test": "node test/run.mjs",
     "gallery": "node cli/gallery.mjs",
     "templates": "node cli/template-gallery.mjs",
-    "test:browser": "node test/browser.mjs"
+    "test:browser": "node test/browser.mjs",
+    "text-gallery": "node cli/text-gallery.mjs"
   },
   "optionalDependencies": {
     "jpeg-js": "^0.4.4",

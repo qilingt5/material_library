@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), SHARDS = 4;
-const parts = [['smoke.mjs'], ['modules.mjs'], ['templates.mjs'], ...Array.from({ length: SHARDS }, (_, i) => ['catalog.mjs', `${i}/${SHARDS}`])];
+const parts = [['smoke.mjs'], ['modules.mjs'], ['templates.mjs'], ['text.mjs'], ...Array.from({ length: SHARDS }, (_, i) => ['catalog.mjs', `${i}/${SHARDS}`])];
 const results = await Promise.all(parts.map(([file, ...args]) => new Promise((done) => {
   let out = ''; const p = spawn(process.execPath, [path.join(here, file), ...args]); p.stdout.on('data', (d) => { out += d; }); p.stderr.on('data', (d) => { out += d; });
   p.on('close', (code) => { const label = [file, ...args].join(' '); console.log(`--- ${label}${code ? ' FAILED' : ''}\n${out.trimEnd()}`); done([label, code]); });

@@ -29,6 +29,9 @@ import * as recolor from './palette.js';
 import * as cutout from './cutout.js';
 import * as movements from './movements/index.js';
 import { catalog } from './catalog.js';
+import { drawText } from './text/render.js';
+import { createImage } from './utils.js';
+import { flatten } from './artkit.js';
 
 export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
   oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout, ...movements };
@@ -44,18 +47,36 @@ export function listFilters({ group = null, sort = null } = {}) {
 
 /**
  * Apply one filter to an image ({width,height,data:RGBA}) and return a new image.
- * name may also be an array of names / {name, options} steps to chain filters.
+ * name may also be an array of names / {name, options} steps to chain filters; a { text, options } step
+ * letters that string onto the picture (see text/; load its fonts first).
  */
 export function applyFilter(name, img, options = {}) {
   if (Array.isArray(name)) {
     return name.reduce((cur, step) => {
       const s = typeof step === 'string' ? { name: step } : step;
+      if (s.text !== undefined) return drawText(cur, s.text, s.options);
       return applyFilter(s.name, cur, s.options);
     }, img);
   }
   const f = filters[name];
   if (!f) throw new Error(`Unknown filter "${name}". Available: ${Object.keys(filters).join(', ')}`);
   return f.apply(img, options);
+}
+
+/**
+ * Runs a filter on a transparent layer (a renderText result, a cut-out) and keeps its shape: the colours are
+ * filtered and the original transparency is put back.
+ */
+export function filterLayer(layer, name, options = {}) {
+  const { width, height, data } = layer, mean = [0, 0, 0];
+  let weight = 0;
+  for (let j = 0; j < data.length; j += 4) { const a = data[j + 3]; weight += a; for (let c = 0; c < 3; c++) mean[c] += data[j + c] * a; }
+  // see-through areas take the layer's own average colour, so edges do not pick up a foreign halo
+  const colored = applyFilter(name, flatten(layer, weight ? mean.map((v) => v / weight) : [255, 255, 255]), options), out = createImage(width, height);
+  if (colored.width !== width || colored.height !== height) throw new Error(`"${name}" changes the picture size, so it cannot filter a layer`);
+  out.data.set(colored.data);
+  for (let j = 3; j < data.length; j += 4) out.data[j] = data[j];
+  return out;
 }
 
 /**
@@ -105,6 +126,7 @@ export function applyToCanvas(canvas, name, options = {}) {
 }
 
 export { catalog, groups } from './catalog.js';
+export { renderText, drawText, prepareFonts, loadFont, loadBundledFont, bundledFonts, styles as textStyles, listStyles } from './text/index.js';
 export { presets, listPresets, applyPreset, presetSteps, recommend } from './presets.js';
 
 export default filters;

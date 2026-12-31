@@ -66,6 +66,17 @@ export function gatherInputs(inputs, where, catalog, limit) {
   return files;
 }
 
+/** --font takes bundled ids or font files (comma separated); files are loaded and replaced by the parsed font. */
+export async function fontsFor(text, style, spec) {
+  const { prepareFonts, loadFont, bundledFonts } = await import('../text/index.js');
+  const font = spec ? String(spec).split(',').map((f) => {
+    if (bundledFonts[f]) return f;
+    if (!fs.existsSync(f)) throw new Error(`No bundled font or font file called "${f}" (see text.mjs --list-fonts)`);
+    return loadFont(fs.readFileSync(f));
+  }) : null;
+  return prepareFonts(text, { style, font });
+}
+
 /** Path as written into logs and credits: relative inside this library, absolute outside it. */
 export const label = (file) => { const r = path.relative(repo, file); return r.startsWith('..') || path.isAbsolute(r) ? path.resolve(file) : r; };
 

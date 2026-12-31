@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text renderer</title>
+<style>
+  body { margin: 0; font: 14px/1.45 system-ui, sans-serif; background: #16151a; color: #eee; display: grid; grid-template-columns: 320px 1fr; min-height: 100vh; }
+  form { padding: 16px; background: #201f26; display: flex; flex-direction: column; gap: 10px; }
+  label { display: flex; flex-direction: column; gap: 4px; color: #b9b7c4; }
+  textarea, select, input, button { font: inherit; color: #eee; background: #2b2a33; border: 1px solid #454353; border-radius: 6px; padding: 6px 8px; }
+  * { box-sizing: border-box; }
+  label { min-width: 0; }
+  select, input:not([type=checkbox]):not([type=color]), textarea { width: 100%; min-width: 0; }
+  textarea { min-height: 90px; resize: vertical; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  main { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; }
+  canvas { max-width: 100%; max-height: calc(100vh - 80px); background: repeating-conic-gradient(#eeece6 0 25%, #e2dfd7 0 50%) 0 0/20px 20px; }
+  #note { color: #ffb86b; min-height: 1.4em; text-align: center; }
+  @media (max-width: 700px) { body { grid-template-columns: 1fr; } }
+</style>
+<form id="controls">
+  <label>Text <textarea id="text">春江花月夜
+Artistic type</textarea></label>
+  <div class="row">
+    <label>Style <select id="style"></select></label>
+    <label>Typeface <select id="font"></select></label>
+  </div>
+  <label>Your own font (.ttf, .otf, .ttc) <input type="file" id="fontFile" accept=".ttf,.otf,.ttc"></label>
+  <div class="row">
+    <label>Direction <select id="writing"><option value="">automatic</option><option value="horizontal">horizontal</option><option value="vertical">vertical</option></select></label>
+    <label>Shape <select id="shape"><option value="">none</option></select></label>
+  </div>
+  <div class="row">
+    <label>Curve <input type="range" id="curve" min="-180" max="180" value="0"></label>
+    <label>Seed <input type="number" id="seed" value="1"></label>
+  </div>
+  <div class="row">
+    <label>Colour <input type="color" id="color" value="#c22a1f"></label>
+    <label><span>Use this colour</span> <input type="checkbox" id="useColor"></label>
+  </div>
+  <label>Picture underneath <input type="file" id="picture" accept="image/*"></label>
+  <div class="row">
+    <label>Picture filter <select id="filter"><option value="">none</option></select></label>
+    <label>Position <select id="position"></select></label>
+  </div>
+  <button type="button" id="save">Download PNG</button>
+</form>
+<main>
+  <canvas id="out" width="900" height="900"></canvas>
+  <div id="note" role="status"></div>
+</main>
+<script type="module">
+import { renderText, drawText, prepareFonts, listStyles, bundledFonts, textShapes, loadFont } from './text/index.js';
+import { applyFilter, listFilters, loadImageData, drawToCanvas } from './index.js';
+
+const $ = (id) => document.getElementById(id), add = (select, value, label = value) => select.add(new Option(label, value));
+for (const s of listStyles()) add($('style'), s.name);
+$('style').value = 'gradient';
+add($('font'), '', "the style's own");
+for (const [id, f] of Object.entries(bundledFonts)) add($('font'), id, `${id} — ${f.about}`);
+for (const s of textShapes) add($('shape'), s);
+for (const f of listFilters({ sort: 'year' })) add($('filter'), f.name);
+for (const p of ['center', 'top', 'bottom', 'left', 'right', 'top-left', 'top-right', 'bottom-left', 'bottom-right']) add($('position'), p);
+
+let photo = null, filtered = null, own = null, turn = 0, timer = 0;
+
+async function render() {
+  const mine = ++turn, text = $('text').value, style = $('style').value;
+  try {
+    const font = await prepareFonts(text, { style, font: own || $('font').value || null });
+    if (mine !== turn) return;
+    const options = { style, font, seed: +$('seed').value || 1, curve: +$('curve').value };
+    if ($('writing').value) options.writing = $('writing').value;
+    if ($('shape').value) { options.shape = $('shape').value; delete options.writing; }
+    if ($('useColor').checked) options.color = $('color').value;
+    // the window style looks through to the picture underneath, or to a sample from the library
+    if (style === 'window') options.picture = photo || await loadImageData('../assets/art/american-landscape-and-realism/met_10150_Merced_River_Yosemite_Valley.jpg', 1200);
+    let out;
+    if (photo) {
+      const name = $('filter').value;
+      if (!filtered || filtered.name !== name) filtered = { name, image: name ? applyFilter(name, photo) : photo };
+      out = drawText(filtered.image, text, { ...options, position: $('position').value, ...(options.shape ? { boxWidth: 0.9, boxHeight: 0.9 } : {}) });
+    } else out = renderText(text, { ...options, width: 900, height: 900 });
+    drawToCanvas($('out'), out);
+    $('note').textContent = out.info.missing.length ? `No loaded font has: ${out.info.missing.join(' ')}` : out.info.overflow ? 'The text does not all fit.' : '';
+  } catch (e) { $('note').textContent = e.message; }
+}
+const soon = () => { clearTimeout(timer); timer = setTimeout(render, 180); };
+$('controls').addEventListener('input', soon);
+$('font').addEventListener('change', () => { own = null; $('fontFile').value = ''; });
+$('fontFile').addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  try { own = file ? loadFont(await file.arrayBuffer()) : null; $('note').textContent = ''; soon(); } catch (err) { $('note').textContent = err.message; }
+});
+$('picture').addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  filtered = null;
+  photo = file ? await loadImageData(URL.createObjectURL(file), 1400) : null;
+  soon();
+});
+$('save').addEventListener('click', () => $('out').toBlob((blob) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'text.png'; a.click(); URL.revokeObjectURL(a.href); }));
+render();
+</script>

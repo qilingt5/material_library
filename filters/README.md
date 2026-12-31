@@ -4,7 +4,10 @@
 
 **[See every filter in the gallery](GALLERY.md).**
 
-Dependency-free ES modules (no build step, no packages). They run in the browser (canvas) and in Node 18+.
+**Also here: [artistic typography](TEXT.md)** — render any UTF-8 string with custom typefaces and 18 styles,
+alone or on a filtered picture ([text gallery](TEXT-GALLERY.md)).
+
+ES modules with no build step and no packages to install (the text renderer includes one small vendored library). They run in the browser (canvas) and in Node 18+.
 Each filter takes an image and returns a **new** image; the input is never modified. Output is deterministic
 for a given `seed`, so a login-screen animation renders the same on every load.
 
@@ -16,6 +19,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 | Area | Files | What it gives you |
 |---|---|---|
 | **Looks** (image → image) | 105 filters: 28 core modules here, 77 art-movement modules in `movements/`, `index.js` registry | 97 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
+| **Text** | `text/`, `fonts/`, `cli/text.mjs` | a UTF-8 string drawn with custom typefaces in 18 styles; vertical and shaped text; on its own or over pictures ([guide](TEXT.md)) |
 | **Catalog** | `catalog.js` | group, movement, period and approximate year of every filter, for pickers and timelines |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
@@ -441,6 +445,7 @@ Serve the repository root (`python3 -m http.server 8765`) and open, under `/filt
 
 | Page | Shows |
 |---|---|
+| `text-demo.html` | type text, pick style, typeface and shape, put it on a filtered picture, download it |
 | `demo.html?img=../assets/...jpg[&group=modern][&only=a,b]` | every filter, or one group, on one image |
 | `glitch-demo.html` | live glitch with a slider per parameter and random seeds |
 | `layout-demo.html?img=a.jpg\|b.jpg` | cutout, login layouts with sample text and contrast result, crops |
@@ -448,7 +453,7 @@ Serve the repository root (`python3 -m http.server 8765`) and open, under `/filt
 | `gpu-demo.html?img=a.jpg\|b.jpg` | GPU vs CPU side by side, timings, worker pool |
 
 Tests: `npm test` (Node, run side by side: every filter, layout/cutout/motion/timeline/presets, the poster templates, and the catalog checks: metadata, documentation,
-every numeric or on/off option of the art-movement filters, tiny, flat, transparent and black-and-white inputs) and `npm run test:browser` (headless Chromium via Playwright:
+every numeric or on/off option of the art-movement filters, tiny, flat, transparent and black-and-white inputs, and the text renderer) and `npm run test:browser` (headless Chromium via Playwright:
 GPU-vs-CPU parity, GPU glitch determinism, worker-vs-main-thread equality). The browser test needs WebGL2; in headless Linux it runs on a
 software renderer, so its timings only show relative cost — a real GPU is far faster.
 
@@ -470,5 +475,6 @@ These are suggestions, not rules; `CULTURE_USAGE.md` and `assets/culture_tags.js
 
 ## Licence
 
-The code in this folder is CC0-1.0 (`jpeg-js` and `pngjs`, used only by the optional CLI, have their own licences). The images in `assets/` keep their own licences (see `assets/ATTRIBUTION.md`);
+The code in this folder is CC0-1.0, except `vendor/pretext/` (MIT). The fonts in `fonts/` are under the SIL Open Font
+License 1.1 ([details](TEXT.md#licences)). (`jpeg-js` and `pngjs`, used only by the optional CLI, have their own licences). The images in `assets/` keep their own licences (see `assets/ATTRIBUTION.md`);
 a filtered copy of a CC BY or CC BY-SA image is still a derivative and still needs attribution.
