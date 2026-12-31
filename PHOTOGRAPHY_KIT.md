@@ -1,6 +1,6 @@
 # Realistic photography
 
-227 real photographs in 11 subjects, and an original kit for working with photographs: 12 lighting set-ups with plans, 9 lens comparisons, 10 stages, 8 shadow layers, 22 overlays and 6 mood boards.
+273 real photographs in 12 subjects, and an original kit for working with photographs: 12 lighting set-ups with plans, 9 lens comparisons, 10 stages, 8 shadow layers, 22 overlays and 7 mood boards.
 
 ![Mood board: storm light](assets/photo_kit/boards/storm-light.jpg)
 
@@ -25,17 +25,18 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 
 | Subject | Pictures | What is there |
 |---|---|---|
-| [Landscapes](#landscapes) | 41 | Mountains, desert, coast, swamp, fields |
+| [Landscapes](#landscapes) | 42 | Mountains, desert, coast, swamp, fields |
 | [Skies and weather](#skies-and-weather) | 31 | Storm, fog, snow, sunset |
-| [Cities](#cities) | 23 | Skylines, light trails, small towns |
+| [Cities](#cities) | 24 | Skylines, light trails, small towns |
 | [Architecture](#architecture) | 36 | Towers, lighthouses, bridges, barns |
 | [Interiors](#interiors) | 31 | Kitchens, stairs, libraries, lobbies |
-| [Food and drink](#food-and-drink) | 10 | Markets, preserves, cheese |
-| [Objects](#objects) | 13 | Tools, leather, clocks, close details |
+| [Food and drink](#food-and-drink) | 17 | Markets, baking, wine, cheese |
+| [Objects](#objects) | 20 | Tools, leather, clocks, close details |
 | [Materials](#materials) | 9 | Stone, tile, metal, ice |
-| [People at work](#people-at-work) | 5 | Craft, harvest, workshops |
-| [Transport](#transport) | 11 | Boats, trucks, trains |
-| [Industry and energy](#industry-and-energy) | 17 | Wind, oil, dams, factories |
+| [People at work](#people-at-work) | 9 | Craft, harvest, workshops |
+| [Transport](#transport) | 23 | Boats, trucks, trains, open road |
+| [Industry and energy](#industry-and-energy) | 18 | Wind, oil, dams, factories |
+| [Science and technology](#science-and-technology) | 13 | Telescopes, spacecraft, laboratories |
 
 ### Landscapes
 
@@ -43,7 +44,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 |---|---|---|
 | [Sunbeam in a slot canyon, Arizona](assets/photo/landscapes/sunbeam-in-a-slot-canyon-arizona_17626.jpg) | [Storm over green cliffs, Hawaii](assets/photo/landscapes/storm-over-green-cliffs-hawaii_04477.jpg) | [Slot canyon, Page, Arizona](assets/photo/landscapes/slot-canyon-page-arizona_04237.jpg) |
 
-<details><summary>38 more</summary>
+<details><summary>39 more</summary>
 
 - [Folded green mountains, Hawaii](assets/photo/landscapes/folded-green-mountains-hawaii_04480.jpg). Steep green folds with a thin waterfall, seen from the air.
 - [Imperial Sand Dunes, California](assets/photo/landscapes/imperial-sand-dunes-california_21021.jpg). Smooth golden dunes under a clean blue sky.
@@ -62,6 +63,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 - [Curving fields and a farm, Wisconsin](assets/photo/landscapes/curving-fields-and-a-farm-wisconsin_39948.jpg). Contour strips of green around a small farm, from the air.
 - [River mouth and marsh, Maine](assets/photo/landscapes/river-mouth-and-marsh-maine_46634.jpg). Blue channel winds through rust-brown autumn marsh, from the air.
 - [Bison in snow, Yellowstone](assets/photo/landscapes/bison-in-snow-yellowstone_35526.jpg). Dark bison walks through deep snow by a pine.
+- [Banyan tree with hanging roots, Florida](assets/photo/landscapes/banyan-tree-with-hanging-roots-florida_14974.jpg). Wall of pale roots and trunks in green shade.
 - [Red butte, Sedona, Arizona](assets/photo/landscapes/red-butte-sedona-arizona_04379.jpg). Layered red butte above green desert scrub under broken cloud.
 - [Red Canyon, Utah](assets/photo/landscapes/red-canyon-utah_12852.jpg). Orange rock towers with dark pines against a deep blue sky.
 - [Mist in the Grand Canyon](assets/photo/landscapes/mist-in-the-grand-canyon_13893.jpg). Rock pinnacle and cliffs fading into pale mist.
@@ -131,7 +133,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 |---|---|---|
 | [Dusk traffic and skyline, Minneapolis](assets/photo/cities/dusk-traffic-and-skyline-minneapolis_14248.jpg) | [Dusk traffic and skyline, Atlanta](assets/photo/cities/dusk-traffic-and-skyline-atlanta_47111.jpg) | [Freeway into the sunset, Los Angeles](assets/photo/cities/freeway-into-the-sunset-los-angeles_24081.jpg) |
 
-<details><summary>20 more</summary>
+<details><summary>21 more</summary>
 
 - [Golden Gate Bridge in blue hour, San Francisco](assets/photo/cities/golden-gate-bridge-in-blue-hour-san-francisco_22872.jpg). Lit red bridge over deep blue water.
 - [Chicago towers against a red sky](assets/photo/cities/chicago-towers-against-a-red-sky_18051.jpg). Black towers under crimson cloud.
@@ -152,6 +154,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 - [Painted row of shops, Philadelphia](assets/photo/cities/painted-row-of-shops-philadelphia_14025.jpg). Pink, green and cream fronts under a dark blue sky.
 - [Waterfront, Jacksonville, Florida](assets/photo/cities/waterfront-jacksonville-florida_12203.jpg). Towers and a blue bridge beside open water.
 - [City lights above a snowy park, Saint Paul](assets/photo/cities/city-lights-above-a-snowy-park-saint-paul_12690.jpg). Lit downtown above blue evening snow.
+- [Motorway into the city, Seattle](assets/photo/cities/motorway-into-the-city-seattle_04416.jpg). Wide concrete lanes, a yellow taxi and dark towers.
 - [Main Street, Fowler, Colorado](assets/photo/cities/main-street-fowler-colorado_32763.jpg). Quiet corner of brick shops in clear sun.
 
 </details>
@@ -241,17 +244,24 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 
 ### Food and drink
 
-| ![Dried maize hung in rows, Ohio](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | ![Rows of young Swiss cheese rounds, Wisconsin](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | ![Fruit stand with painted signs, Louisiana](assets/photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg) |
+| ![Dried maize hung in rows, Ohio](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | ![Rows of young Swiss cheese rounds, Wisconsin](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | ![Twelve small pies from above, Pennsylvania](assets/photo/food-and-drink/twelve-small-pies-from-above-pennsylvania_16613.jpg) |
 |---|---|---|
-| [Dried maize hung in rows, Ohio](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | [Rows of young Swiss cheese rounds, Wisconsin](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | [Fruit stand with painted signs, Louisiana](assets/photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg) |
+| [Dried maize hung in rows, Ohio](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | [Rows of young Swiss cheese rounds, Wisconsin](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | [Twelve small pies from above, Pennsylvania](assets/photo/food-and-drink/twelve-small-pies-from-above-pennsylvania_16613.jpg) |
 
-<details><summary>7 more</summary>
+<details><summary>14 more</summary>
 
+- [Wine cellar corridor, California](assets/photo/food-and-drink/wine-cellar-corridor-california_23713.jpg). Walls of stacked bottles run to a small lamp.
+- [Three carved wine casks, California](assets/photo/food-and-drink/three-carved-wine-casks-california_23715.jpg). Round oak casks in low warm light.
 - [Jars of red preserves on a counter](assets/photo/food-and-drink/jars-of-red-preserves-on-a-counter_17492.jpg). Jars of red and green preserves on a worn counter beside yellow wood.
+- [Fruit stand with painted signs, Louisiana](assets/photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg). Rows of tomatoes, peppers and melons in warm sun.
+- [Red truck with wine barrels, California](assets/photo/food-and-drink/red-truck-with-wine-barrels-california_23704.jpg). Old red truck carries pale barrels under green trees.
+- [Apple trees with ripe fruit, Wisconsin](assets/photo/food-and-drink/apple-trees-with-ripe-fruit-wisconsin_40677.jpg). Rows of small trees with red and yellow apples in sun.
 - [Dough balls with powdered sugar](assets/photo/food-and-drink/dough-balls-with-powdered-sugar_06700.jpg). Red paper bowl of sugared fried dough in hard sun.
 - [Crates of strawberries, California](assets/photo/food-and-drink/crates-of-strawberries-california_22061.jpg). Stacked white boxes filled with red berries.
 - [Old bar with stools](assets/photo/food-and-drink/old-bar-with-stools_13973.jpg). Long dark counter lit by small warm lamps.
 - [Round red food kiosk, San Francisco](assets/photo/food-and-drink/round-red-food-kiosk-san-francisco_20649.jpg). Bright red kiosk against blue sky.
+- [Giant pumpkins outside a farm shop, Vermont](assets/photo/food-and-drink/giant-pumpkins-outside-a-farm-shop-vermont_46166.jpg). Two huge orange pumpkins before a dark red shop.
+- [Pipes in a cheese plant, Wisconsin](assets/photo/food-and-drink/pipes-in-a-cheese-plant-wisconsin_40571.jpg). Clear hoses and wire baskets on steel in a white room.
 - [Avocado and flower stand, California](assets/photo/food-and-drink/avocado-and-flower-stand-california_22062.jpg). Roadside stand under a hand-painted cloth.
 - [Farm stand with barrels](assets/photo/food-and-drink/farm-stand-with-barrels_33675.jpg). Red shed, barrels and flowers.
 
@@ -259,18 +269,25 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 
 ### Objects
 
-| ![Worn saddles and coiled rope, Texas](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | ![Chrome bird on an old car, Illinois](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | ![Old horseshoes on a beam, Texas](assets/photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg) |
+| ![Worn saddles and coiled rope, Texas](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | ![Chrome bird on an old car, Illinois](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | ![Tooled leather saddle with silver, Texas](assets/photo/objects/tooled-leather-saddle-with-silver-texas_27183.jpg) |
 |---|---|---|
-| [Worn saddles and coiled rope, Texas](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | [Chrome bird on an old car, Illinois](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | [Old horseshoes on a beam, Texas](assets/photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg) |
+| [Worn saddles and coiled rope, Texas](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | [Chrome bird on an old car, Illinois](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | [Tooled leather saddle with silver, Texas](assets/photo/objects/tooled-leather-saddle-with-silver-texas_27183.jpg) |
 
-<details><summary>10 more</summary>
+<details><summary>17 more</summary>
 
+- [Shaker ladder-back chair, New Hampshire](assets/photo/objects/shaker-ladder-back-chair-new-hampshire_48212.jpg). Slim wooden chair with a red and black woven seat in a plain corner.
+- [Old horseshoes on a beam, Texas](assets/photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg). Rusted horseshoes in low brown light.
 - [Tools and buckets in a workshop, Texas](assets/photo/objects/tools-and-buckets-in-a-workshop-texas_27110.jpg). Zinc buckets, a wheel and wooden tools on boards.
 - [Anvil and tongs in a tin shop, California](assets/photo/objects/anvil-and-tongs-in-a-tin-shop-california_23706.jpg). Bright anvil in front of racks of dark tools.
 - [Tools hung on a log wall, West Virginia](assets/photo/objects/tools-hung-on-a-log-wall-west-virginia_31784.jpg). Iron hoops, pulleys and tongs around a small window.
 - [Shelf of western boots, Texas](assets/photo/objects/shelf-of-western-boots-texas_27185.jpg). Tooled leather boots in a warm wooden shelf, close view.
 - [Room with a quilt on a frame, Iowa](assets/photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg). Quilt stretched across a plain room in window light.
 - [Waders hung on a log wall, Wyoming](assets/photo/objects/waders-hung-on-a-log-wall-wyoming_47667.jpg). Row of grey-brown rubber waders in hard sun.
+- [Painted carousel horse, North Carolina](assets/photo/objects/painted-carousel-horse-north-carolina_13028.jpg). White horse with red and gold harness under warm bulbs.
+- [Row of coloured metal chairs, Arizona](assets/photo/objects/row-of-coloured-metal-chairs-arizona_04110.jpg). Green, red and blue garden chairs in hard sun.
+- [Fishing buoys on a shingle wall, Maine](assets/photo/objects/fishing-buoys-on-a-shingle-wall-maine_46313.jpg). Small painted floats hang on grey shingles.
+- [Lobster traps and yellow buoys, Maine](assets/photo/objects/lobster-traps-and-yellow-buoys-maine_45847.jpg). Green wire traps and yellow floats on a wooden dock.
+- [Chrome front of a green vintage car](assets/photo/objects/chrome-front-of-a-green-vintage-car_12897.jpg). Deep green paint and chrome lines, close view.
 - [Shop shelves full of boots, Colorado](assets/photo/objects/shop-shelves-full-of-boots-colorado_33713.jpg). Rows of boots run into the distance.
 - [Street clock on blue sky, Alabama](assets/photo/objects/street-clock-on-blue-sky-alabama_05292.jpg). Round white clock with Roman numerals before a tower.
 - [Four-lamp street clock, Seattle](assets/photo/objects/four-lamp-street-clock-seattle_11845.jpg). Black iron clock with round lamps and a white dial.
@@ -297,33 +314,49 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 
 ### People at work
 
-| ![Blacksmith at the anvil, Alabama](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | ![Plasterers restoring a niche](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) | ![Corn harvest under broken cloud, Wisconsin](assets/photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg) |
+| ![Blacksmith at the anvil, Alabama](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | ![Combine in a wheat field, Wyoming](assets/photo/people-at-work/combine-in-a-wheat-field-wyoming_33304.jpg) | ![Plasterers restoring a niche](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) |
 |---|---|---|
-| [Blacksmith at the anvil, Alabama](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | [Plasterers restoring a niche](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) | [Corn harvest under broken cloud, Wisconsin](assets/photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg) |
+| [Blacksmith at the anvil, Alabama](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | [Combine in a wheat field, Wyoming](assets/photo/people-at-work/combine-in-a-wheat-field-wyoming_33304.jpg) | [Plasterers restoring a niche](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) |
 
-<details><summary>2 more</summary>
+<details><summary>6 more</summary>
 
+- [Corn harvest under broken cloud, Wisconsin](assets/photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg). Cut stubble rows lead to the last standing corn.
+- [Field hands picking greens, Texas](assets/photo/people-at-work/field-hands-picking-greens-texas_26865.jpg). Two people bend over a green field beside blue and red crates.
 - [Forge with anvils and barrels, Texas](assets/photo/people-at-work/forge-with-anvils-and-barrels-texas_31065.jpg). Tin shed with anvils, drill and conical hood.
+- [Workers cleaning cheese vats, Wisconsin](assets/photo/people-at-work/workers-cleaning-cheese-vats-wisconsin_40573.jpg). Two people in white spray dark racks in a bright room.
+- [Cutting maize for animal feed, Wisconsin](assets/photo/people-at-work/cutting-maize-for-animal-feed-wisconsin_40494.jpg). Tractor and harvester throw green chaff in an arc.
 - [Empty forge workshop, Texas](assets/photo/people-at-work/empty-forge-workshop-texas_30597.jpg). Anvil on a stump, tools and a hood in blue-grey light.
 
 </details>
 
 ### Transport
 
-| ![Rusted hopper cars on parallel tracks, Mississippi](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | ![Rusted truck in evening light, Texas](assets/photo/transport/rusted-truck-in-evening-light-texas_27406.jpg) | ![Fishing boats in fog, Morro Bay, California](assets/photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg) |
+| ![Rusted hopper cars on parallel tracks, Mississippi](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | ![Rusted truck in evening light, Texas](assets/photo/transport/rusted-truck-in-evening-light-texas_27406.jpg) | ![Rail yard to the horizon, California](assets/photo/transport/rail-yard-to-the-horizon-california_22486.jpg) |
 |---|---|---|
-| [Rusted hopper cars on parallel tracks, Mississippi](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | [Rusted truck in evening light, Texas](assets/photo/transport/rusted-truck-in-evening-light-texas_27406.jpg) | [Fishing boats in fog, Morro Bay, California](assets/photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg) |
+| [Rusted hopper cars on parallel tracks, Mississippi](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | [Rusted truck in evening light, Texas](assets/photo/transport/rusted-truck-in-evening-light-texas_27406.jpg) | [Rail yard to the horizon, California](assets/photo/transport/rail-yard-to-the-horizon-california_22486.jpg) |
 
-<details><summary>8 more</summary>
+<details><summary>20 more</summary>
 
+- [Steam locomotive head-on, Wisconsin](assets/photo/transport/steam-locomotive-head-on-wisconsin_12432.jpg). Black engine on the track under a tall plume of dark smoke.
+- [Open highway into the hills, Wyoming](assets/photo/transport/open-highway-into-the-hills-wyoming_38490.jpg). Yellow centre line leads to dry hills and small clouds.
+- [Fishing boats in fog, Morro Bay, California](assets/photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg). White boats and an orange skiff at a grey foggy dock.
 - [Row of rusted trucks, Colorado](assets/photo/transport/row-of-rusted-trucks-colorado_48711.jpg). Green-grey 1930s-style truck first in a dusty line.
 - [Two faded red trucks, Montana](assets/photo/transport/two-faded-red-trucks-montana_04888.jpg). Faded red trucks side by side in dry grass, blue sky.
 - [Line of old trucks at sunset, Montana](assets/photo/transport/line-of-old-trucks-at-sunset-montana_04890.jpg). Dark rounded cabs under an orange sky.
+- [Marina under snowy mountains, Alaska](assets/photo/transport/marina-under-snowy-mountains-alaska_04981.jpg). Masts and small boats on pale water, last sun on the peaks.
+- [Three-masted ship at the quay, Texas](assets/photo/transport/three-masted-ship-at-the-quay-texas_12683.jpg). White hull and high bare masts under deep blue sky.
+- [Ship channel from the air, Houston](assets/photo/transport/ship-channel-from-the-air-houston_12825.jpg). Red ship in a brown channel between long warehouses.
+- [Silver propeller plane, Wyoming](assets/photo/transport/silver-propeller-plane-wyoming_48131.jpg). Bare-metal twin-engine plane on dry ground.
+- [Locomotive blowing off steam, West Virginia](assets/photo/transport/locomotive-blowing-off-steam-west-virginia_34254.jpg). Black engine with a white burst of steam before dark firs.
+- [Little-used railway line, Texas](assets/photo/transport/little-used-railway-line-texas_28929.jpg). Old single track and a white crossing sign in dry scrub.
 - [Boats at rest, Southwest Harbor, Maine](assets/photo/transport/boats-at-rest-southwest-harbor-maine_12029.jpg). Small boats on dark still water before a pine shore.
 - [Skiffs and boathouse, Newcastle, Maine](assets/photo/transport/skiffs-and-boathouse-newcastle-maine_46274.jpg). Row boats at a stone landing on silver water.
 - [Marina at dawn, Wellfleet, Massachusetts](assets/photo/transport/marina-at-dawn-wellfleet-massachusetts_12053.jpg). Masts and reflections in soft violet light.
 - [Draft horses and covered wagon, Ohio](assets/photo/transport/draft-horses-and-covered-wagon-ohio_41525.jpg). Two heavy brown horses in harness.
 - [Fishing boats in a small harbour, New Hampshire](assets/photo/transport/fishing-boats-in-a-small-harbour-new-hampshire_46423.jpg). Teal and black work boats on calm blue water.
+- [Railway tracks into the city, Chicago](assets/photo/transport/railway-tracks-into-the-city-chicago_11967.jpg). Many tracks and old carriages run toward pale towers.
+- [Shrimp boats side by side, Louisiana](assets/photo/transport/shrimp-boats-side-by-side-louisiana_12522.jpg). Tall rigging and dark hulls on green-brown water.
+- [Worn front of an old car](assets/photo/transport/worn-front-of-an-old-car_12849.jpg). Dull black paint, chrome teeth and an old badge, close view.
 
 </details>
 
@@ -333,7 +366,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 |---|---|---|
 | [Wind turbines at violet sunset, California](assets/photo/industry-and-energy/wind-turbines-at-violet-sunset-california_15034.jpg) | [Turbines, clouds and hay bales, Iowa](assets/photo/industry-and-energy/turbines-clouds-and-hay-bales-iowa_39770.jpg) | [Oil refinery lit at dusk, Texas](assets/photo/industry-and-energy/oil-refinery-lit-at-dusk-texas_29635.jpg) |
 
-<details><summary>14 more</summary>
+<details><summary>15 more</summary>
 
 - [Two cooling towers and their reflection](assets/photo/industry-and-energy/two-cooling-towers-and-their-reflection_13019.jpg). White steam and pale towers mirrored in dark blue water.
 - [Hoover Dam from the air, Nevada](assets/photo/industry-and-energy/hoover-dam-from-the-air-nevada_17842.jpg). Pale curved dam between bare brown hills.
@@ -344,6 +377,7 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 - [Refinery and skyline, Philadelphia](assets/photo/industry-and-energy/refinery-and-skyline-philadelphia_12292.jpg). Refinery columns in warm light with city towers behind.
 - [Night lights of an industrial shore, Texas](assets/photo/industry-and-energy/night-lights-of-an-industrial-shore-texas_26663.jpg). Small coloured lamps along a dark blue horizon.
 - [Steam cloud from a power plant in winter, Colorado](assets/photo/industry-and-energy/steam-cloud-from-a-power-plant-in-winter-colorado_35862.jpg). Huge white plume above dark snowy scrub.
+- [Aircraft assembly hall, South Carolina](assets/photo/industry-and-energy/aircraft-assembly-hall-south-carolina_43939.jpg). Airliners stand nose to tail among blue and yellow platforms.
 - [Grain elevators and steel bins, Texas](assets/photo/industry-and-energy/grain-elevators-and-steel-bins-texas_29614.jpg). White concrete silo and grey bins on flat grass.
 - [Rusted water tower, Mississippi](assets/photo/industry-and-energy/rusted-water-tower-mississippi_42183.jpg). Old riveted tank on thin legs above autumn trees.
 - [Coal plant on the prairie, Wyoming](assets/photo/industry-and-energy/coal-plant-on-the-prairie-wyoming_34101.jpg). Pale plant and two stacks in wide golden grass.
@@ -352,9 +386,30 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 
 </details>
 
+### Science and technology
+
+| ![Radio telescope in a green valley, West Virginia](assets/photo/science-and-technology/radio-telescope-in-a-green-valley-west-virginia_34484.jpg) | ![Large telescope inside its dome, Texas](assets/photo/science-and-technology/large-telescope-inside-its-dome-texas_26964.jpg) | ![Edison's laboratory with glass bottles, Florida](assets/photo/science-and-technology/edisons-laboratory-with-glass-bottles-florida_13687.jpg) |
+|---|---|---|
+| [Radio telescope in a green valley, West Virginia](assets/photo/science-and-technology/radio-telescope-in-a-green-valley-west-virginia_34484.jpg) | [Large telescope inside its dome, Texas](assets/photo/science-and-technology/large-telescope-inside-its-dome-texas_26964.jpg) | [Edison's laboratory with glass bottles, Florida](assets/photo/science-and-technology/edisons-laboratory-with-glass-bottles-florida_13687.jpg) |
+
+<details><summary>10 more</summary>
+
+- [White observatory dome, Texas](assets/photo/science-and-technology/white-observatory-dome-texas_26958.jpg). Round white dome on a banded tower against dark blue sky.
+- [Observatory on a wooded hill, Texas](assets/photo/science-and-technology/observatory-on-a-wooded-hill-texas_26957.jpg). White dome above oaks under thin torn cloud.
+- [Attic laboratory with a pointed window, Boston](assets/photo/science-and-technology/attic-laboratory-with-a-pointed-window-boston_12220.jpg). Wooden workbench, stool and blue window light.
+- [Old chemical laboratory, New Jersey](assets/photo/science-and-technology/old-chemical-laboratory-new-jersey_45493.jpg). Long benches and shelves of bottles in dusty light.
+- [Moon lander in a space museum, Alabama](assets/photo/science-and-technology/moon-lander-in-a-space-museum-alabama_07824.jpg). Silver and gold lander with space suits in a dark hall.
+- [Mission control room, Houston](assets/photo/science-and-technology/mission-control-room-houston_14154.jpg). Large wall maps above desks and screens.
+- [Laboratory technicians in protective suits, Maryland](assets/photo/science-and-technology/laboratory-technicians-in-protective-suits-maryland_15699.jpg). Two people in white suits and masks work at a clean bench.
+- [Airport control tower at evening, Virginia](assets/photo/science-and-technology/airport-control-tower-at-evening-virginia_16232.jpg). Ribbed concrete tower in soft peach light.
+- [Solar panels on a flat roof, Maryland](assets/photo/science-and-technology/solar-panels-on-a-flat-roof-maryland_37176.jpg). Rows of dark panels beside a white wall, clear sky.
+- [Solar field from the air, Indiana](assets/photo/science-and-technology/solar-field-from-the-air-indiana_40842.jpg). Dark blue field of panels among trees and tanks.
+
+</details>
+
 ## With room for words
 
-24 pictures have a calm area. The [layout tool](filters/README.md) can find it and check the contrast.
+27 pictures have a calm area. The [layout tool](filters/README.md) can find it and check the contrast.
 
 - [Storm over green cliffs, Hawaii](assets/photo/landscapes/storm-over-green-cliffs-hawaii_04477.jpg)
 - [Haystack Rock, Oregon](assets/photo/landscapes/haystack-rock-oregon_15460.jpg)
@@ -380,6 +435,9 @@ All are by Carol M. Highsmith, from her archive at the Library of Congress (1980
 - [Wind turbines at violet sunset, California](assets/photo/industry-and-energy/wind-turbines-at-violet-sunset-california_15034.jpg)
 - [Line of turbines in evening light, Texas](assets/photo/industry-and-energy/line-of-turbines-in-evening-light-texas_27581.jpg)
 - [Night lights of an industrial shore, Texas](assets/photo/industry-and-energy/night-lights-of-an-industrial-shore-texas_26663.jpg)
+- [Radio telescope in a green valley, West Virginia](assets/photo/science-and-technology/radio-telescope-in-a-green-valley-west-virginia_34484.jpg)
+- [Rail yard to the horizon, California](assets/photo/transport/rail-yard-to-the-horizon-california_22486.jpg)
+- [Open highway into the hills, Wyoming](assets/photo/transport/open-highway-into-the-hills-wyoming_38490.jpg)
 
 ## Lighting
 
@@ -564,6 +622,10 @@ Five photographs, six colours measured from them, and a light and overlays that 
 
 **Fog:** `#37322A` `#496799` `#686764` `#989A9F` `#BDC8CE` `#EDEDED`
 
+![Mood board: harvest](assets/photo_kit/boards/harvest.jpg)
+
+**Harvest:** `#1D1A13` `#5D4D31` `#9A835D` `#6F8AB1` `#8E8D26` `#C5C6C1`
+
 ![Mood board: red rock](assets/photo_kit/boards/red-rock.jpg)
 
 **Red rock:** `#2A100D` `#253F91` `#633E28` `#7894BA` `#B3916A` `#DE853B`
@@ -591,7 +653,7 @@ Five photographs, six colours measured from them, and a light and overlays that 
 
 - Nearly all pictures are from the United States, and all are by one photographer. The set shows American places well and the rest of the world hardly at all.
 - There are no close portraits, because we have no model releases.
-- Food and modern laboratories are thin. The archive has few of them.
+- Work and modern laboratories are thin: the archive has few pictures of them that do not show faces.
 - Files are 2048 px on the long side. The Library of Congress keeps much larger scans: follow the source link of a picture for print work.
 
 ## Rebuild

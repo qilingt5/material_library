@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**3545 annotated images** · mean score 7.81 · tiers A/B/C = 2047/1305/193
+**3591 annotated images** · mean score 7.82 · tiers A/B/C = 2093/1305/193
 
 ## Classification summary
 
@@ -615,16 +615,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | perspectives | work-before-the-factory | object | 3 | 8.7 |
 | perspectives | work-before-the-factory | print | 6 | 9.2 |
 | photo | architecture | photograph | 36 | 8.8 |
-| photo | cities | photograph | 23 | 8.9 |
-| photo | food-and-drink | photograph | 10 | 8.7 |
-| photo | industry-and-energy | photograph | 17 | 9.0 |
+| photo | cities | photograph | 24 | 8.9 |
+| photo | food-and-drink | photograph | 17 | 8.9 |
+| photo | industry-and-energy | photograph | 18 | 9.0 |
 | photo | interiors | photograph | 31 | 8.8 |
-| photo | landscapes | photograph | 41 | 8.8 |
+| photo | landscapes | photograph | 42 | 8.8 |
 | photo | materials | photograph | 9 | 8.7 |
-| photo | objects | photograph | 13 | 8.9 |
-| photo | people-at-work | photograph | 5 | 8.8 |
+| photo | objects | photograph | 20 | 9.0 |
+| photo | people-at-work | photograph | 9 | 8.8 |
+| photo | science-and-technology | photograph | 13 | 9.0 |
 | photo | skies-and-weather | photograph | 31 | 9.0 |
-| photo | transport | photograph | 11 | 8.9 |
+| photo | transport | photograph | 23 | 8.9 |
 | plants | flowers | acanthus | 1 | 7.0 |
 | plants | flowers | agapanthus | 1 | 7.0 |
 | plants | flowers | allium | 2 | 9.0 |
@@ -7257,6 +7258,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 8.5 (A) | 7.1 | Dallas skyline at night | Lit towers against a dark violet sky | teamwork-and-community, growth-and-renewal | `photo/cities/dallas-skyline-at-night_12950.jpg` |
 | 8.5 (A) | 6.4 | Harbor bridge lights, Corpus Christi, Texas | Arched bridge with violet lamps over grass | teamwork-and-community, growth-and-renewal | `photo/cities/harbor-bridge-lights-corpus-christi-texas_29285.jpg` |
 | 8.5 (A) | 9.8 | Lakefront towers, Chicago | Line of towers behind a blue lake and beach | teamwork-and-community, growth-and-renewal | `photo/cities/lakefront-towers-chicago_14146.jpg` |
+| 8.5 (A) | 9.3 | Motorway into the city, Seattle | Wide concrete lanes, a yellow taxi and dark towers | teamwork-and-community, growth-and-renewal | `photo/cities/motorway-into-the-city-seattle_04416.jpg` |
 | 8.5 (A) | 8.3 | Painted row of shops, Philadelphia | Pink, green and cream fronts under a dark blue sky | teamwork-and-community, growth-and-renewal | `photo/cities/painted-row-of-shops-philadelphia_14025.jpg` |
 | 8.5 (A) | 8.5 | Towers at night, Houston | Two lit towers against a violet and gold sky | teamwork-and-community, growth-and-renewal | `photo/cities/towers-at-night-houston_12278.jpg` |
 | 8.5 (A) | 9.4 | Waterfront, Jacksonville, Florida | Towers and a blue bridge beside open water | teamwork-and-community, growth-and-renewal | `photo/cities/waterfront-jacksonville-florida_12203.jpg` |
@@ -7271,11 +7273,18 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 9.5 (A) | 8.2 | Dried maize hung in rows, Ohio | Dark red and cream cobs in hard side light | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg` |
 | 9.5 (A) | 4.9 | Rows of young Swiss cheese rounds, Wisconsin | Pale round cheeses fill long white racks to the horizon | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg` |
+| 9.5 (A) | 6.6 | Three carved wine casks, California | Round oak casks in low warm light | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/three-carved-wine-casks-california_23715.jpg` |
+| 9.5 (A) | 9.7 | Twelve small pies from above, Pennsylvania | Brown pies in rows on white cloth, two with chocolate cream | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/twelve-small-pies-from-above-pennsylvania_16613.jpg` |
+| 9.5 (A) | 8.2 | Wine cellar corridor, California | Walls of stacked bottles run to a small lamp | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/wine-cellar-corridor-california_23713.jpg` |
+| 9 (A) | 9.5 | Apple trees with ripe fruit, Wisconsin | Rows of small trees with red and yellow apples in sun | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/apple-trees-with-ripe-fruit-wisconsin_40677.jpg` |
 | 9 (A) | 8.3 | Fruit stand with painted signs, Louisiana | Rows of tomatoes, peppers and melons in warm sun | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg` |
 | 9 (A) | 7.0 | Jars of red preserves on a counter | Jars of red and green preserves on a worn counter beside yellow wood | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/jars-of-red-preserves-on-a-counter_17492.jpg` |
+| 9 (A) | 9.0 | Red truck with wine barrels, California | Old red truck carries pale barrels under green trees | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/red-truck-with-wine-barrels-california_23704.jpg` |
 | 8.5 (A) | 9.4 | Crates of strawberries, California | Stacked white boxes filled with red berries | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/crates-of-strawberries-california_22061.jpg` |
 | 8.5 (A) | 7.8 | Dough balls with powdered sugar | Red paper bowl of sugared fried dough in hard sun | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/dough-balls-with-powdered-sugar_06700.jpg` |
+| 8.5 (A) | 6.0 | Giant pumpkins outside a farm shop, Vermont | Two huge orange pumpkins before a dark red shop | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/giant-pumpkins-outside-a-farm-shop-vermont_46166.jpg` |
 | 8.5 (A) | 6.5 | Old bar with stools | Long dark counter lit by small warm lamps | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/old-bar-with-stools_13973.jpg` |
+| 8.5 (A) | 9.7 | Pipes in a cheese plant, Wisconsin | Clear hoses and wire baskets on steel in a white room | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/pipes-in-a-cheese-plant-wisconsin_40571.jpg` |
 | 8.5 (A) | 9.1 | Round red food kiosk, San Francisco | Bright red kiosk against blue sky | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/round-red-food-kiosk-san-francisco_20649.jpg` |
 | 8 (A) | 8.5 | Avocado and flower stand, California | Roadside stand under a hand-painted cloth | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/avocado-and-flower-stand-california_22062.jpg` |
 | 8 (A) | 9.6 | Farm stand with barrels | Red shed, barrels and flowers | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/farm-stand-with-barrels_33675.jpg` |
@@ -7291,6 +7300,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9.5 (A) | 9.4 | Turbines, clouds and hay bales, Iowa | White turbine behind two round bales under rippled blue cloud | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/turbines-clouds-and-hay-bales-iowa_39770.jpg` |
 | 9.5 (A) | 5.3 | Two cooling towers and their reflection | White steam and pale towers mirrored in dark blue water | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/two-cooling-towers-and-their-reflection_13019.jpg` |
 | 9.5 (A) | 3.2 | Wind turbines at violet sunset, California | Row of turbines in black before a small bright sun and violet sky | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/wind-turbines-at-violet-sunset-california_15034.jpg` |
+| 9 (A) | 9.1 | Aircraft assembly hall, South Carolina | Airliners stand nose to tail among blue and yellow platforms | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/aircraft-assembly-hall-south-carolina_43939.jpg` |
 | 9 (A) | 5.8 | Hoover Dam from the air, Nevada | Pale curved dam between bare brown hills | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/hoover-dam-from-the-air-nevada_17842.jpg` |
 | 9 (A) | 7.5 | Line of turbines in evening light, Texas | Turbines shrink into the distance above golden grass | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/line-of-turbines-in-evening-light-texas_27581.jpg` |
 | 9 (A) | 6.0 | Night lights of an industrial shore, Texas | Small coloured lamps along a dark blue horizon | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/night-lights-of-an-industrial-shore-texas_26663.jpg` |
@@ -7360,6 +7370,7 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9.5 (A) | 8.6 | Wind-cut dunes, Imperial County, California | Knife-sharp dune crests with curved shadows | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/wind-cut-dunes-imperial-county-california_43958.jpg` |
 | 9.5 (A) | 9.8 | Winter light on cypress trees, Mississippi | Rust-coloured trees glow in low sun over still water | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/winter-light-on-cypress-trees-mississippi_47009.jpg` |
 | 9 (A) | 8.6 | Autumn lake under cloud, Wyoming | Clouds and yellow trees reflected in a quiet lake corner | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/autumn-lake-under-cloud-wyoming_35465.jpg` |
+| 9 (A) | 9.1 | Banyan tree with hanging roots, Florida | Wall of pale roots and trunks in green shade | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/banyan-tree-with-hanging-roots-florida_14974.jpg` |
 | 9 (A) | 8.9 | Bison in snow, Yellowstone | Dark bison walks through deep snow by a pine | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/bison-in-snow-yellowstone_35526.jpg` |
 | 9 (A) | 7.2 | Boardwalk through a swamp forest, South Carolina | Curved wooden walk leads into tall grey trunks | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/boardwalk-through-a-swamp-forest-south-carolina_42832.jpg` |
 | 9 (A) | 7.5 | Burney Falls, California | Many white streams over a mossy cliff, close view | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/burney-falls-california_24014.jpg` |
@@ -7418,10 +7429,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9.5 (A) | 5.7 | Chrome bird on an old car, Illinois | Bird-shaped bonnet ornament in front of a dark red cab, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg` |
+| 9.5 (A) | 5.7 | Shaker ladder-back chair, New Hampshire | Slim wooden chair with a red and black woven seat in a plain corner | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/shaker-ladder-back-chair-new-hampshire_48212.jpg` |
+| 9.5 (A) | 7.4 | Tooled leather saddle with silver, Texas | Honey-brown leather flower pattern and a silver buckle, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/tooled-leather-saddle-with-silver-texas_27183.jpg` |
 | 9.5 (A) | 6.7 | Worn saddles and coiled rope, Texas | Two brown leather saddles and a rope in warm indoor light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg` |
 | 9 (A) | 5.1 | Anvil and tongs in a tin shop, California | Bright anvil in front of racks of dark tools | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/anvil-and-tongs-in-a-tin-shop-california_23706.jpg` |
+| 9 (A) | 5.4 | Chrome front of a green vintage car | Deep green paint and chrome lines, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/chrome-front-of-a-green-vintage-car_12897.jpg` |
+| 9 (A) | 6.4 | Fishing buoys on a shingle wall, Maine | Small painted floats hang on grey shingles | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/fishing-buoys-on-a-shingle-wall-maine_46313.jpg` |
+| 9 (A) | 9.2 | Lobster traps and yellow buoys, Maine | Green wire traps and yellow floats on a wooden dock | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/lobster-traps-and-yellow-buoys-maine_45847.jpg` |
 | 9 (A) | 4.5 | Old horseshoes on a beam, Texas | Rusted horseshoes in low brown light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg` |
+| 9 (A) | 8.7 | Painted carousel horse, North Carolina | White horse with red and gold harness under warm bulbs | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/painted-carousel-horse-north-carolina_13028.jpg` |
 | 9 (A) | 7.7 | Room with a quilt on a frame, Iowa | Quilt stretched across a plain room in window light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg` |
+| 9 (A) | 8.1 | Row of coloured metal chairs, Arizona | Green, red and blue garden chairs in hard sun | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/row-of-coloured-metal-chairs-arizona_04110.jpg` |
 | 9 (A) | 6.1 | Shelf of western boots, Texas | Tooled leather boots in a warm wooden shelf, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/shelf-of-western-boots-texas_27185.jpg` |
 | 9 (A) | 5.3 | Tools and buckets in a workshop, Texas | Zinc buckets, a wheel and wooden tools on boards | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/tools-and-buckets-in-a-workshop-texas_27110.jpg` |
 | 9 (A) | 9.1 | Tools hung on a log wall, West Virginia | Iron hoops, pulleys and tongs around a small window | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/tools-hung-on-a-log-wall-west-virginia_31784.jpg` |
@@ -7439,10 +7457,35 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
 | 9.5 (A) | 4.0 | Blacksmith at the anvil, Alabama | Smith in a cap bends over glowing iron in a dark forge; warm firelight | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg` |
+| 9.5 (A) | 8.8 | Combine in a wheat field, Wyoming | Green combine raises dust under a grey cloud ceiling | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/combine-in-a-wheat-field-wyoming_33304.jpg` |
 | 9 (A) | 9.3 | Corn harvest under broken cloud, Wisconsin | Cut stubble rows lead to the last standing corn | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg` |
+| 9 (A) | 9.4 | Field hands picking greens, Texas | Two people bend over a green field beside blue and red crates | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/field-hands-picking-greens-texas_26865.jpg` |
 | 9 (A) | 6.5 | Plasterers restoring a niche | Two workers on a scaffold finish a white arch | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/plasterers-restoring-a-niche_13206.jpg` |
+| 8.5 (A) | 8.4 | Cutting maize for animal feed, Wisconsin | Tractor and harvester throw green chaff in an arc | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/cutting-maize-for-animal-feed-wisconsin_40494.jpg` |
 | 8.5 (A) | 5.9 | Forge with anvils and barrels, Texas | Tin shed with anvils, drill and conical hood | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/forge-with-anvils-and-barrels-texas_31065.jpg` |
+| 8.5 (A) | 7.9 | Workers cleaning cheese vats, Wisconsin | Two people in white spray dark racks in a bright room | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/workers-cleaning-cheese-vats-wisconsin_40573.jpg` |
 | 8 (A) | 6.1 | Empty forge workshop, Texas | Anvil on a stump, tools and a hood in blue-grey light | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/empty-forge-workshop-texas_30597.jpg` |
+
+## photo / science-and-technology
+
+
+### photo/science-and-technology/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 6.6 | Edison's laboratory with glass bottles, Florida | Rows of amber bottles and glass under tin lamps | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/edisons-laboratory-with-glass-bottles-florida_13687.jpg` |
+| 9.5 (A) | 7.1 | Large telescope inside its dome, Texas | Dark steel telescope tilted under a yellowed dome | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/large-telescope-inside-its-dome-texas_26964.jpg` |
+| 9.5 (A) | 5.8 | Radio telescope in a green valley, West Virginia | Giant white dish above autumn trees and brown hills | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/radio-telescope-in-a-green-valley-west-virginia_34484.jpg` |
+| 9 (A) | 7.2 | Attic laboratory with a pointed window, Boston | Wooden workbench, stool and blue window light | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/attic-laboratory-with-a-pointed-window-boston_12220.jpg` |
+| 9 (A) | 6.4 | Mission control room, Houston | Large wall maps above desks and screens | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/mission-control-room-houston_14154.jpg` |
+| 9 (A) | 8.1 | Moon lander in a space museum, Alabama | Silver and gold lander with space suits in a dark hall | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/moon-lander-in-a-space-museum-alabama_07824.jpg` |
+| 9 (A) | 8.0 | Observatory on a wooded hill, Texas | White dome above oaks under thin torn cloud | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/observatory-on-a-wooded-hill-texas_26957.jpg` |
+| 9 (A) | 7.1 | Old chemical laboratory, New Jersey | Long benches and shelves of bottles in dusty light | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/old-chemical-laboratory-new-jersey_45493.jpg` |
+| 9 (A) | 7.9 | White observatory dome, Texas | Round white dome on a banded tower against dark blue sky | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/white-observatory-dome-texas_26958.jpg` |
+| 8.5 (A) | 6.7 | Airport control tower at evening, Virginia | Ribbed concrete tower in soft peach light | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/airport-control-tower-at-evening-virginia_16232.jpg` |
+| 8.5 (A) | 6.4 | Laboratory technicians in protective suits, Maryland | Two people in white suits and masks work at a clean bench | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/laboratory-technicians-in-protective-suits-maryland_15699.jpg` |
+| 8.5 (A) | 8.5 | Solar field from the air, Indiana | Dark blue field of panels among trees and tanks | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/solar-field-from-the-air-indiana_40842.jpg` |
+| 8.5 (A) | 9.6 | Solar panels on a flat roof, Maryland | Rows of dark panels beside a white wall, clear sky | innovation-and-curiosity, wisdom-and-learning | `photo/science-and-technology/solar-panels-on-a-flat-roof-maryland_37176.jpg` |
 
 ## photo / skies-and-weather
 
@@ -7490,17 +7533,29 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 
 | Score | Auto | Subject | Features | Culture use | File |
 |---|---|---|---|---|---|
+| 9.5 (A) | 7.4 | Open highway into the hills, Wyoming | Yellow centre line leads to dry hills and small clouds | freedom-and-ambition, trade-and-value | `photo/transport/open-highway-into-the-hills-wyoming_38490.jpg` |
+| 9.5 (A) | 8.5 | Rail yard to the horizon, California | A dozen tracks run through pale desert under soft cloud | freedom-and-ambition, trade-and-value | `photo/transport/rail-yard-to-the-horizon-california_22486.jpg` |
 | 9.5 (A) | 9.8 | Rusted hopper cars on parallel tracks, Mississippi | Two lines of freight cars run to the horizon under blue sky | freedom-and-ambition, trade-and-value | `photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg` |
 | 9.5 (A) | 9.0 | Rusted truck in evening light, Texas | Orange-brown truck wreck among dry weeds, low sun | freedom-and-ambition, trade-and-value | `photo/transport/rusted-truck-in-evening-light-texas_27406.jpg` |
+| 9.5 (A) | 9.2 | Steam locomotive head-on, Wisconsin | Black engine on the track under a tall plume of dark smoke | freedom-and-ambition, trade-and-value | `photo/transport/steam-locomotive-head-on-wisconsin_12432.jpg` |
 | 9 (A) | 6.5 | Fishing boats in fog, Morro Bay, California | White boats and an orange skiff at a grey foggy dock | freedom-and-ambition, trade-and-value | `photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg` |
 | 9 (A) | 9.7 | Line of old trucks at sunset, Montana | Dark rounded cabs under an orange sky | freedom-and-ambition, trade-and-value | `photo/transport/line-of-old-trucks-at-sunset-montana_04890.jpg` |
+| 9 (A) | 9.5 | Little-used railway line, Texas | Old single track and a white crossing sign in dry scrub | freedom-and-ambition, trade-and-value | `photo/transport/little-used-railway-line-texas_28929.jpg` |
+| 9 (A) | 9.4 | Locomotive blowing off steam, West Virginia | Black engine with a white burst of steam before dark firs | freedom-and-ambition, trade-and-value | `photo/transport/locomotive-blowing-off-steam-west-virginia_34254.jpg` |
+| 9 (A) | 9.4 | Marina under snowy mountains, Alaska | Masts and small boats on pale water, last sun on the peaks | freedom-and-ambition, trade-and-value | `photo/transport/marina-under-snowy-mountains-alaska_04981.jpg` |
 | 9 (A) | 9.9 | Row of rusted trucks, Colorado | Green-grey 1930s-style truck first in a dusty line | freedom-and-ambition, trade-and-value | `photo/transport/row-of-rusted-trucks-colorado_48711.jpg` |
+| 9 (A) | 9.2 | Ship channel from the air, Houston | Red ship in a brown channel between long warehouses | freedom-and-ambition, trade-and-value | `photo/transport/ship-channel-from-the-air-houston_12825.jpg` |
+| 9 (A) | 7.1 | Silver propeller plane, Wyoming | Bare-metal twin-engine plane on dry ground | freedom-and-ambition, trade-and-value | `photo/transport/silver-propeller-plane-wyoming_48131.jpg` |
+| 9 (A) | 9.4 | Three-masted ship at the quay, Texas | White hull and high bare masts under deep blue sky | freedom-and-ambition, trade-and-value | `photo/transport/three-masted-ship-at-the-quay-texas_12683.jpg` |
 | 9 (A) | 7.6 | Two faded red trucks, Montana | Faded red trucks side by side in dry grass, blue sky | freedom-and-ambition, trade-and-value | `photo/transport/two-faded-red-trucks-montana_04888.jpg` |
 | 8.5 (A) | 9.2 | Boats at rest, Southwest Harbor, Maine | Small boats on dark still water before a pine shore | freedom-and-ambition, trade-and-value | `photo/transport/boats-at-rest-southwest-harbor-maine_12029.jpg` |
 | 8.5 (A) | 8.8 | Draft horses and covered wagon, Ohio | Two heavy brown horses in harness | freedom-and-ambition, trade-and-value | `photo/transport/draft-horses-and-covered-wagon-ohio_41525.jpg` |
 | 8.5 (A) | 9.3 | Fishing boats in a small harbour, New Hampshire | Teal and black work boats on calm blue water | freedom-and-ambition, trade-and-value | `photo/transport/fishing-boats-in-a-small-harbour-new-hampshire_46423.jpg` |
 | 8.5 (A) | 9.8 | Marina at dawn, Wellfleet, Massachusetts | Masts and reflections in soft violet light | freedom-and-ambition, trade-and-value | `photo/transport/marina-at-dawn-wellfleet-massachusetts_12053.jpg` |
+| 8.5 (A) | 8.2 | Railway tracks into the city, Chicago | Many tracks and old carriages run toward pale towers | freedom-and-ambition, trade-and-value | `photo/transport/railway-tracks-into-the-city-chicago_11967.jpg` |
+| 8.5 (A) | 8.9 | Shrimp boats side by side, Louisiana | Tall rigging and dark hulls on green-brown water | freedom-and-ambition, trade-and-value | `photo/transport/shrimp-boats-side-by-side-louisiana_12522.jpg` |
 | 8.5 (A) | 8.4 | Skiffs and boathouse, Newcastle, Maine | Row boats at a stone landing on silver water | freedom-and-ambition, trade-and-value | `photo/transport/skiffs-and-boathouse-newcastle-maine_46274.jpg` |
+| 8.5 (A) | 7.1 | Worn front of an old car | Dull black paint, chrome teeth and an old badge, close view | freedom-and-ambition, trade-and-value | `photo/transport/worn-front-of-an-old-car_12849.jpg` |
 
 ## plants / flowers
 

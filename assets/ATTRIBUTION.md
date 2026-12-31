@@ -3416,6 +3416,7 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 - `photo/cities/lakefront-towers-chicago_14146.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011632340/)
 - `photo/cities/main-street-fowler-colorado_32763.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015632778/)
 - `photo/cities/midtown-towers-from-the-air-new-york-city_16916.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011635109/)
+- `photo/cities/motorway-into-the-city-seattle_04416.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630403/)
 - `photo/cities/painted-row-of-shops-philadelphia_14025.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011632219/)
 - `photo/cities/san-diego-skyline-at-dusk_25349.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013634794/)
 - `photo/cities/towers-at-night-houston_12278.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630476/)
@@ -3424,19 +3425,27 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 
 ## photo / food-and-drink
 
+- `photo/food-and-drink/apple-trees-with-ripe-fruit-wisconsin_40677.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631495/)
 - `photo/food-and-drink/avocado-and-flower-stand-california_22062.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013632519/)
 - `photo/food-and-drink/crates-of-strawberries-california_22061.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013632518/)
 - `photo/food-and-drink/dough-balls-with-powdered-sugar_06700.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010638114/)
 - `photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016632335/)
 - `photo/food-and-drink/farm-stand-with-barrels_33675.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015633691/)
 - `photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011633038/)
+- `photo/food-and-drink/giant-pumpkins-outside-a-farm-shop-vermont_46166.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017882914/)
 - `photo/food-and-drink/jars-of-red-preserves-on-a-counter_17492.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011635686/)
 - `photo/food-and-drink/old-bar-with-stools_13973.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011632167/)
+- `photo/food-and-drink/pipes-in-a-cheese-plant-wisconsin_40571.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631389/)
+- `photo/food-and-drink/red-truck-with-wine-barrels-california_23704.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013630882/)
 - `photo/food-and-drink/round-red-food-kiosk-san-francisco_20649.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013630077/)
 - `photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011632367/)
+- `photo/food-and-drink/three-carved-wine-casks-california_23715.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013630893/)
+- `photo/food-and-drink/twelve-small-pies-from-above-pennsylvania_16613.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011634806/)
+- `photo/food-and-drink/wine-cellar-corridor-california_23713.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013630891/)
 
 ## photo / industry-and-energy
 
+- `photo/industry-and-energy/aircraft-assembly-hall-south-carolina_43939.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017880843/)
 - `photo/industry-and-energy/coal-plant-on-the-prairie-wyoming_34101.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015634117/)
 - `photo/industry-and-energy/grain-elevators-and-steel-bins-texas_29614.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014633814/)
 - `photo/industry-and-energy/hoover-dam-from-the-air-nevada_17842.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011636036/)
@@ -3493,6 +3502,7 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 
 - `photo/landscapes/autumn-lake-under-cloud-wyoming_35465.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017685948/)
 - `photo/landscapes/balanced-rock-colorado_33830.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015633846/)
+- `photo/landscapes/banyan-tree-with-hanging-roots-florida_14974.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011633167/)
 - `photo/landscapes/bare-cypress-on-the-coast-california_15530.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011633723/)
 - `photo/landscapes/beach-and-dunes-oregon_13803.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631997/)
 - `photo/landscapes/bison-in-snow-yellowstone_35526.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017686009/)
@@ -3549,13 +3559,20 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 
 - `photo/objects/anvil-and-tongs-in-a-tin-shop-california_23706.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013630884/)
 - `photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630393/)
+- `photo/objects/chrome-front-of-a-green-vintage-car_12897.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631091/)
+- `photo/objects/fishing-buoys-on-a-shingle-wall-maine_46313.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017883061/)
 - `photo/objects/four-lamp-street-clock-seattle_11845.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630039/)
+- `photo/objects/lobster-traps-and-yellow-buoys-maine_45847.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017882595/)
 - `photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631311/)
 - `photo/objects/old-petrol-pump-washington-state_04666.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630650/)
+- `photo/objects/painted-carousel-horse-north-carolina_13028.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631222/)
 - `photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016630674/)
+- `photo/objects/row-of-coloured-metal-chairs-arizona_04110.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630107/)
+- `photo/objects/shaker-ladder-back-chair-new-hampshire_48212.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017884843/)
 - `photo/objects/shelf-of-western-boots-texas_27185.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631385/)
 - `photo/objects/shop-shelves-full-of-boots-colorado_33713.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015633729/)
 - `photo/objects/street-clock-on-blue-sky-alabama_05292.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010637144/)
+- `photo/objects/tooled-leather-saddle-with-silver-texas_27183.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631383/)
 - `photo/objects/tools-and-buckets-in-a-workshop-texas_27110.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631310/)
 - `photo/objects/tools-hung-on-a-log-wall-west-virginia_31784.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015631859/)
 - `photo/objects/waders-hung-on-a-log-wall-wyoming_47667.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017884298/)
@@ -3564,10 +3581,30 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 ## photo / people-at-work
 
 - `photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010637749/)
+- `photo/people-at-work/combine-in-a-wheat-field-wyoming_33304.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015633319/)
 - `photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631369/)
+- `photo/people-at-work/cutting-maize-for-animal-feed-wisconsin_40494.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631312/)
 - `photo/people-at-work/empty-forge-workshop-texas_30597.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015630833/)
+- `photo/people-at-work/field-hands-picking-greens-texas_26865.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631065/)
 - `photo/people-at-work/forge-with-anvils-and-barrels-texas_31065.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015631301/)
 - `photo/people-at-work/plasterers-restoring-a-niche_13206.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631400/)
+- `photo/people-at-work/workers-cleaning-cheese-vats-wisconsin_40573.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631391/)
+
+## photo / science-and-technology
+
+- `photo/science-and-technology/airport-control-tower-at-evening-virginia_16232.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011634425/)
+- `photo/science-and-technology/attic-laboratory-with-a-pointed-window-boston_12220.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630417/)
+- `photo/science-and-technology/edisons-laboratory-with-glass-bottles-florida_13687.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631881/)
+- `photo/science-and-technology/laboratory-technicians-in-protective-suits-maryland_15699.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011633892/)
+- `photo/science-and-technology/large-telescope-inside-its-dome-texas_26964.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631164/)
+- `photo/science-and-technology/mission-control-room-houston_14154.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011632348/)
+- `photo/science-and-technology/moon-lander-in-a-space-museum-alabama_07824.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010639638/)
+- `photo/science-and-technology/observatory-on-a-wooded-hill-texas_26957.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631157/)
+- `photo/science-and-technology/old-chemical-laboratory-new-jersey_45493.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017882242/)
+- `photo/science-and-technology/radio-telescope-in-a-green-valley-west-virginia_34484.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015634500/)
+- `photo/science-and-technology/solar-field-from-the-air-indiana_40842.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016631660/)
+- `photo/science-and-technology/solar-panels-on-a-flat-roof-maryland_37176.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2016648246/)
+- `photo/science-and-technology/white-observatory-dome-texas_26958.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631158/)
 
 ## photo / skies-and-weather
 
@@ -3610,12 +3647,24 @@ The cleaning and rest — [CC0 1.0](https://creativecommons.org/publicdomain/zer
 - `photo/transport/fishing-boats-in-a-small-harbour-new-hampshire_46423.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017883171/)
 - `photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013632574/)
 - `photo/transport/line-of-old-trucks-at-sunset-montana_04890.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630870/)
+- `photo/transport/little-used-railway-line-texas_28929.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014633129/)
+- `photo/transport/locomotive-blowing-off-steam-west-virginia_34254.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2015634270/)
 - `photo/transport/marina-at-dawn-wellfleet-massachusetts_12053.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630249/)
+- `photo/transport/marina-under-snowy-mountains-alaska_04981.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630960/)
+- `photo/transport/open-highway-into-the-hills-wyoming_38490.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017688382/)
+- `photo/transport/rail-yard-to-the-horizon-california_22486.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2013632943/)
+- `photo/transport/railway-tracks-into-the-city-chicago_11967.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630163/)
 - `photo/transport/row-of-rusted-trucks-colorado_48711.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017885341/)
 - `photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017878960/)
 - `photo/transport/rusted-truck-in-evening-light-texas_27406.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2014631606/)
+- `photo/transport/ship-channel-from-the-air-houston_12825.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631019/)
+- `photo/transport/shrimp-boats-side-by-side-louisiana_12522.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630716/)
+- `photo/transport/silver-propeller-plane-wyoming_48131.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017884762/)
 - `photo/transport/skiffs-and-boathouse-newcastle-maine_46274.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2017883022/)
+- `photo/transport/steam-locomotive-head-on-wisconsin_12432.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630627/)
+- `photo/transport/three-masted-ship-at-the-quay-texas_12683.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011630877/)
 - `photo/transport/two-faded-red-trucks-montana_04888.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2010630868/)
+- `photo/transport/worn-front-of-an-old-car_12849.jpg` — Carol M. Highsmith — [No known restrictions](https://hdl.loc.gov/loc.pnp/res.482.high) — [source](https://www.loc.gov/item/2011631043/)
 
 ## plants / flowers
 

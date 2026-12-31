@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**3545 images, 1324 MB.**
+**3591 images, 1343 MB.**
 
 ## Contents
 
@@ -134,16 +134,17 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | perspectives | thinkers-and-reformers | 12 |
 | perspectives | work-before-the-factory | 11 |
 | photo | architecture | 36 |
-| photo | cities | 23 |
-| photo | food-and-drink | 10 |
-| photo | industry-and-energy | 17 |
+| photo | cities | 24 |
+| photo | food-and-drink | 17 |
+| photo | industry-and-energy | 18 |
 | photo | interiors | 31 |
-| photo | landscapes | 41 |
+| photo | landscapes | 42 |
 | photo | materials | 9 |
-| photo | objects | 13 |
-| photo | people-at-work | 5 |
+| photo | objects | 20 |
+| photo | people-at-work | 9 |
+| photo | science-and-technology | 13 |
 | photo | skies-and-weather | 31 |
-| photo | transport | 11 |
+| photo | transport | 23 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -204,7 +205,7 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 - CC0 1.0: 2630
 - No known restrictions (Library of Congress): 322
-- No known restrictions: 249
+- No known restrictions: 295
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50

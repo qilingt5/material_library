@@ -12,6 +12,7 @@ BOARDS={
 "red-rock":("Red rock","Hard sun on warm stone. The shadow carries the shape.",["17626","21021","04237","12852","43958"],"03-midday-sun","leak-amber, vignette-off-centre"),
 "fog":("Fog","No black, no white. Three greys and one dark shape.",["22117","25634","36316","20729","23650"],"01-overcast","haze, grain-fine"),
 "rust-and-work":("Rust and work","Low light from one side on iron, leather and wood.",["05914","27542","27406","27111","36679"],"08-low-key","grain-coarse, film-dust"),
+"harvest":("Harvest","Food in the place it comes from: field, barn, cellar, table.",["33304","41517","16613","23715","40677"],"04-golden-hour","leak-amber, grain-fine"),
 }
 W,H,M,G=2400,1500,80,20; PAPER=(244,241,234); INK=(28,27,25); SOFT=(104,100,92)
 def font(n,s): return ImageFont.truetype(os.path.join(F,f"PlayfairDisplay-{n}.ttf"),s)

@@ -29,8 +29,8 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Old China (`old-china`) | 5 | 2 | 53 | 87 | 0 | 147 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
-| Modern world (`modern-world`) | 2 | 0 | 121 | 32 | 0 | 155 |
-| Wilderness (`wilderness`) | 0 | 159 | 124 | 162 | 17 | 462 |
+| Modern world (`modern-world`) | 5 | 0 | 149 | 46 | 0 | 200 |
+| Wilderness (`wilderness`) | 0 | 159 | 125 | 162 | 17 | 463 |
 
 ## Greek academy
 
@@ -546,14 +546,17 @@ Paintings, prints and drawings to step into.
 Photographs of our own time: streets, buildings, rooms, workshops, ships, trains, power and food.
 
 
-**character** (top 2 of 2)
+**character** (top 5 of 5)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`combine-in-a-wheat-field-wyoming_33304.j`](assets/photo/people-at-work/combine-in-a-wheat-field-wyoming_33304.jpg) | Combine in a wheat field, Wyoming | 9.5 |  |
 | [`blacksmith-at-the-anvil-alabama_05914.jp`](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | Blacksmith at the anvil, Alabama | 9.5 |  |
+| [`field-hands-picking-greens-texas_26865.j`](assets/photo/people-at-work/field-hands-picking-greens-texas_26865.jpg) | Field hands picking greens, Texas | 9 |  |
 | [`plasterers-restoring-a-niche_13206.jpg`](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) | Plasterers restoring a niche | 9 |  |
+| [`workers-cleaning-cheese-vats-wisconsin_4`](assets/photo/people-at-work/workers-cleaning-cheese-vats-wisconsin_40573.jpg) | Workers cleaning cheese vats, Wisconsin | 8.5 |  |
 
-**backdrop** (top 6 of 121)
+**backdrop** (top 6 of 149)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
@@ -561,19 +564,19 @@ Photographs of our own time: streets, buildings, rooms, workshops, ships, trains
 | [`turbines-clouds-and-hay-bales-iowa_39770`](assets/photo/industry-and-energy/turbines-clouds-and-hay-bales-iowa_39770.jpg) | Turbines, clouds and hay bales, Iowa | 9.5 |  |
 | [`iron-spiral-stair-in-a-law-library-iowa_`](assets/photo/interiors/iron-spiral-stair-in-a-law-library-iowa_39676.jpg) | Iron spiral stair in a law library, Iowa | 9.5 |  |
 | [`law-library-balconies-iowa-state-capitol`](assets/photo/interiors/law-library-balconies-iowa-state-capitol_39677.jpg) | Law library balconies, Iowa State Capitol | 9.5 |  |
+| [`open-highway-into-the-hills-wyoming_3849`](assets/photo/transport/open-highway-into-the-hills-wyoming_38490.jpg) | Open highway into the hills, Wyoming | 9.5 |  |
 | [`angular-titanium-museum-at-night-denver_`](assets/photo/architecture/angular-titanium-museum-at-night-denver_48766.jpg) | Angular titanium museum at night, Denver | 9.5 |  |
-| [`rusted-hopper-cars-on-parallel-tracks-mi`](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | Rusted hopper cars on parallel tracks, Mississippi | 9.5 |  |
 
-**prop** (top 6 of 32)
+**prop** (top 6 of 46)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
+| [`shaker-ladder-back-chair-new-hampshire_4`](assets/photo/objects/shaker-ladder-back-chair-new-hampshire_48212.jpg) | Shaker ladder-back chair, New Hampshire | 9.5 |  |
+| [`wine-cellar-corridor-california_23713.jp`](assets/photo/food-and-drink/wine-cellar-corridor-california_23713.jpg) | Wine cellar corridor, California | 9.5 |  |
+| [`tooled-leather-saddle-with-silver-texas_`](assets/photo/objects/tooled-leather-saddle-with-silver-texas_27183.jpg) | Tooled leather saddle with silver, Texas | 9.5 |  |
 | [`worn-saddles-and-coiled-rope-texas_27542`](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | Worn saddles and coiled rope, Texas | 9.5 |  |
 | [`rows-of-young-swiss-cheese-rounds-wiscon`](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | Rows of young Swiss cheese rounds, Wisconsin | 9.5 |  |
 | [`chrome-bird-on-an-old-car-illinois_04406`](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | Chrome bird on an old car, Illinois | 9.5 |  |
-| [`dried-maize-hung-in-rows-ohio_41517.jpg`](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | Dried maize hung in rows, Ohio | 9.5 |  |
-| [`room-with-a-quilt-on-a-frame-iowa_39856.`](assets/photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg) | Room with a quilt on a frame, Iowa | 9 |  |
-| [`blue-white-ice-wall-colorado_48597.jpg`](assets/photo/materials/blue-white-ice-wall-colorado_48597.jpg) | Blue-white ice wall, Colorado | 9 |  |
 
 ## Wilderness
 
@@ -591,7 +594,7 @@ Plants, landscapes, skies and animals.
 | [`cc0_Velvet_purple_coronet_Boissonneaua_j`](assets/animals/birds/cc0_Velvet_purple_coronet_Boissonneaua_jardini.jpg) | Velvet-purple coronet (Boissonneaua jardini) on a red ginger flower | 9 |  |
 | [`cc0_Snowy_egret_in_T_rcoles_River.jpg`](assets/animals/birds/cc0_Snowy_egret_in_T_rcoles_River.jpg) | Snowy egret (Egretta thula) wading, Tárcoles River | 9 |  |
 
-**backdrop** (top 6 of 124)
+**backdrop** (top 6 of 125)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
