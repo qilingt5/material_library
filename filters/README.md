@@ -1,6 +1,6 @@
 # filters — image toolkit for the asset library
 
-100 filters from cave painting to pixel sorting, plus layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
+102 filters from cave painting to pixel sorting, plus layout, motion, presets, a WebGL2 renderer, a worker pool and a batch CLI for restyling and animating the library's images.
 
 **[See every filter in the gallery](GALLERY.md).**
 
@@ -15,7 +15,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 
 | Area | Files | What it gives you |
 |---|---|---|
-| **Looks** (image → image) | 100 filters: 28 core modules here, 72 art-movement modules in `movements/`, `index.js` registry | 92 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
+| **Looks** (image → image) | 102 filters: 28 core modules here, 74 art-movement modules in `movements/`, `index.js` registry | 94 looks from prehistory to generative art, and 8 tools such as `sharpen`, `adjust` and `cutout` (tables below) |
 | **Catalog** | `catalog.js` | group, movement, period and approximate year of every filter, for pickers and timelines |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
@@ -68,7 +68,7 @@ come out readable. Turn it off with `autoTone: false` (`autoLevels: false` for h
 
 ## Art-movement filters
 
-These 72 filters live in `movements/`, one module each, and work exactly like the core ones: `applyFilter('cubism', img, { facets: 200 })`.
+These 74 filters live in `movements/`, one module each, and work exactly like the core ones: `applyFilter('cubism', img, { facets: 200 })`.
 They share the drawing and painting tools in `artkit.js` (strokes, contours, flow fields, flat shapes, patterns, relief lighting).
 
 - **Any source works.** They set their own tonal range, so dark museum photos and black-and-white sources do not need preparing. Transparent areas are placed on white and the result is always opaque.
@@ -154,6 +154,8 @@ Also in this group, from the table above: `watercolor`.
 | `autochrome` | Autochrome colour plate, 1907 to the 1930s | A mosaic of orange, green and violet starch grains lit from behind, soft focus, deep glowing colour and a darkened plate edge. | `grain` 1, `softness` 1, `saturation` 1.15, `plate` true |
 | `solarization` | Surrealist darkroom solarisation, from 1929 | The print is re-exposed during development, so light tones fold back into dark, a pale Mackie line runs along every contour and the surface turns metallic. | `fold` 0.62, `line` 1, `depth` 0.8, `toning` 'silver', `grain` 0.4 |
 | `aerochrome` | False-colour infrared film, from the 1940s | Living green turns crimson and candy pink, skies go deep teal, reds shift to yellow-green. Black-and-white sources get the palette by tone. | `strength` 1, `hue` 0.94, `glow` 0.5, `grain` 0.35 |
+| `duskFlare` | Faded-film sunset photography, from the 2010s | Blacks lifted to plum, rose-brown mid-tones and peach highlights, light blooming from the brightest area, thin amber flare streaks and fine dust. | `fade` 1, `tint` 1, `colour` 0.22, `bloom` 1, `streaks` 1, `angle` -20, `dust` 1, `grain` 1 |
+| `deepGrain` | Cinematic grain grade, from the 2010s | Heavy colourless grain, a deep uneven vignette, crunchy local contrast and pale sage highlights, with colour muted except teal and amber. | `grain` 1, `size` 1, `vignette` 1, `clarity` 1, `saturation` 0.72, `accent` 1, `split` 1 |
 
 Also in this group, from the table above: `blueprint`, `sepia`, `halftone`, `blackWhite`, `duotone`.
 
@@ -410,7 +412,7 @@ author, licence and whether attribution or share-alike is required, plus a line 
 
 `loadImageData(urlOrElement, maxSide)` downsizes large photos before filtering (the filters are CPU-bound: around
 100–150 ms for most core filters on a 640 px image, 0.1–2.5 s for the art-movement ones and up to about 10 s for the painterly ones at 1600 px).
-`index.js` loads all 100 modules. A page that needs one or two looks can import them directly, for example `import { apply } from './filters/movements/ukiyoe.js'`. Serve over http — browsers block module imports from `file://`.
+`index.js` loads all 102 modules. A page that needs one or two looks can import them directly, for example `import { apply } from './filters/movements/ukiyoe.js'`. Serve over http — browsers block module imports from `file://`.
 
 Chain filters by passing an array: `applyFilter(['sepia', { name: 'vignette', options: { strength: 0.8 } }], img)`.
 

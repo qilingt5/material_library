@@ -17,7 +17,7 @@ const spread = (img) => { let lo = 765, hi = 0; for (let i = 0; i < img.data.len
 // ---- whole-catalog checks (first shard only) ----
 if (part === 0) {
   const readme = fs.readFileSync(path.join(here, '..', 'README.md'), 'utf8'), files = fs.readdirSync(path.join(here, '..', 'movements')).filter((f) => f !== 'index.js').map((f) => f.replace('.js', ''));
-  check('catalog size', () => assert.equal(names.length, 100));
+  check('catalog size', () => assert.equal(names.length, 102));
   check('registry and metadata cover the same filters', () => assert.deepEqual([...names].sort(), Object.keys(catalog).sort()));
   check('every file in movements/ is registered', () => assert.deepEqual(files.filter((f) => !filters[f]), []));
   check('names are unique and match their key', () => { for (const n of names) assert.equal(filters[n].name, n); });
