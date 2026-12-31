@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**3318 annotated images** · mean score 7.74 · tiers A/B/C = 1820/1305/193
+**3545 annotated images** · mean score 7.81 · tiers A/B/C = 2047/1305/193
 
 ## Classification summary
 
@@ -614,6 +614,17 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | perspectives | work-before-the-factory | drawing | 1 | 8.0 |
 | perspectives | work-before-the-factory | object | 3 | 8.7 |
 | perspectives | work-before-the-factory | print | 6 | 9.2 |
+| photo | architecture | photograph | 36 | 8.8 |
+| photo | cities | photograph | 23 | 8.9 |
+| photo | food-and-drink | photograph | 10 | 8.7 |
+| photo | industry-and-energy | photograph | 17 | 9.0 |
+| photo | interiors | photograph | 31 | 8.8 |
+| photo | landscapes | photograph | 41 | 8.8 |
+| photo | materials | photograph | 9 | 8.7 |
+| photo | objects | photograph | 13 | 8.9 |
+| photo | people-at-work | photograph | 5 | 8.8 |
+| photo | skies-and-weather | photograph | 31 | 9.0 |
+| photo | transport | photograph | 11 | 8.9 |
 | plants | flowers | acanthus | 1 | 7.0 |
 | plants | flowers | agapanthus | 1 | 7.0 |
 | plants | flowers | allium | 2 | 9.0 |
@@ -7175,6 +7186,321 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | 9 (A) | 8.5 | Nova Reperta: the invention of the windmill, Jan Collaert I, after Jan van der Straet, ca. 1600 | Men and loaded horses bring grain to two windmills | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Nova_Reperta_the_invention_of_the_windmill.jpg` |
 | 9 (A) | 8.6 | The Industrious 'Prentice a Favorite, and Entrusted by his Master (plate 4), William Hogarth, 1747 | Master leans on the apprentice's shoulder in a counting office above a row of looms | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_The_Industrious_Prentice_a_Favorite_and_Entrusted_by_his_Mas.jpg` |
 | 9 (A) | 6.4 | Women spinning, weaving and sewing, Master FG, mid-16th century | Long frieze-like engraving of women at looms, spindles and needlework | craftsmanship-and-quality, heritage-and-tradition | `perspectives/work-before-the-factory/met_Women_spinning_weaving_and_sewing.jpg` |
+
+## photo / architecture
+
+
+### photo/architecture/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 4.8 | Angular titanium museum at night, Denver | Sharp metal planes under a dark blue sky | trust-and-stability, craftsmanship-and-quality | `photo/architecture/angular-titanium-museum-at-night-denver_48766.jpg` |
+| 9.5 (A) | 8.2 | Curved glass towers from below | Blue glass grid and gold bands against the sky | trust-and-stability, craftsmanship-and-quality | `photo/architecture/curved-glass-towers-from-below_17769.jpg` |
+| 9.5 (A) | 8.7 | Dome from below, Library of Congress | Gold coffers in rings around a small bright eye | trust-and-stability, craftsmanship-and-quality | `photo/architecture/dome-from-below-library-of-congress_02067.jpg` |
+| 9.5 (A) | 5.7 | Golden Gate Bridge tower and fog, San Francisco | Red tower and cables above dark water, fog on the far side | trust-and-stability, craftsmanship-and-quality | `photo/architecture/golden-gate-bridge-tower-and-fog-san-francisco_22116.jpg` |
+| 9.5 (A) | 6.7 | Inside a covered bridge | White light at the end of crossed timber beams | trust-and-stability, craftsmanship-and-quality | `photo/architecture/inside-a-covered-bridge_15543.jpg` |
+| 9 (A) | 8.3 | Bass Harbor Head lighthouse, Maine | White lighthouse above pink granite and pines | trust-and-stability, craftsmanship-and-quality | `photo/architecture/bass-harbor-head-lighthouse-maine_12151.jpg` |
+| 9 (A) | 5.6 | Cape Hatteras lighthouse, North Carolina | Black and white spiral tower against dark blue | trust-and-stability, craftsmanship-and-quality | `photo/architecture/cape-hatteras-lighthouse-north-carolina_14783.jpg` |
+| 9 (A) | 9.9 | Closed iron bridge, West Virginia | Plank deck and rusted trusses lead into green woods | trust-and-stability, craftsmanship-and-quality | `photo/architecture/closed-iron-bridge-west-virginia_31680.jpg` |
+| 9 (A) | 7.1 | Covered bridge and autumn field, Vermont | Dark timber mouth frames a sunlit field | trust-and-stability, craftsmanship-and-quality | `photo/architecture/covered-bridge-and-autumn-field-vermont_13282.jpg` |
+| 9 (A) | 9.4 | Double porch stair | White rails curl around a stairwell on a wooden porch | trust-and-stability, craftsmanship-and-quality | `photo/architecture/double-porch-stair_05174.jpg` |
+| 9 (A) | 5.7 | Frost Bank Tower at dusk, Austin, Texas | Folded glass crown lit against deep blue | trust-and-stability, craftsmanship-and-quality | `photo/architecture/frost-bank-tower-at-dusk-austin-texas_27700.jpg` |
+| 9 (A) | 9.1 | Lighthouse and palms, Point Vicente, California | White tower between palms above the sea | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-and-palms-point-vicente-california_12140.jpg` |
+| 9 (A) | 8.7 | Lighthouse and wind-bent trees in fog, California | Red roof and two wide cypresses on a grey sky | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-and-wind-bent-trees-in-fog-california_25634.jpg` |
+| 9 (A) | 7.1 | Lighthouse in snow, Eagle Harbor, Michigan | Red-brick lighthouse on snowy rocks in blue light | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-in-snow-eagle-harbor-michigan_14795.jpg` |
+| 9 (A) | 9.8 | Lighthouse on a long headland, Point Arena, California | Tiny white tower on brown cliffs over rough sea | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-on-a-long-headland-point-arena-california_21757.jpg` |
+| 9 (A) | 9.2 | Red barn in golden grass | Red barn and old fence under a teal sky | trust-and-stability, craftsmanship-and-quality | `photo/architecture/red-barn-in-golden-grass_12776.jpg` |
+| 9 (A) | 4.4 | Rose Island Light at blue hour, Rhode Island | Lit windows on a dark blue shore | trust-and-stability, craftsmanship-and-quality | `photo/architecture/rose-island-light-at-blue-hour-rhode-island_13098.jpg` |
+| 8.5 (A) | 8.4 | Alabama State Capitol, Montgomery | White dome and columns between dark trees | trust-and-stability, craftsmanship-and-quality | `photo/architecture/alabama-state-capitol-montgomery_07064.jpg` |
+| 8.5 (A) | 9.8 | Brick church and tower, Columbus, Indiana | Plain brick tower and long low hall behind lawn | trust-and-stability, craftsmanship-and-quality | `photo/architecture/brick-church-and-tower-columbus-indiana_40982.jpg` |
+| 8.5 (A) | 8.9 | Fountain Place, Dallas, Texas | Green glass prism between darker towers | trust-and-stability, craftsmanship-and-quality | `photo/architecture/fountain-place-dallas-texas_27888.jpg` |
+| 8.5 (A) | 8.7 | Glass hall on a lawn, Columbus, Indiana | Curved glass building behind wide green grass | trust-and-stability, craftsmanship-and-quality | `photo/architecture/glass-hall-on-a-lawn-columbus-indiana_18670.jpg` |
+| 8.5 (A) | 9.7 | Ivy-covered terrace, Savannah, Georgia | Iron steps and brick path under old trees | trust-and-stability, craftsmanship-and-quality | `photo/architecture/ivy-covered-terrace-savannah-georgia_43563.jpg` |
+| 8.5 (A) | 9.2 | Lattice covered bridge, Alabama | Open timber lattice under a tin roof | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lattice-covered-bridge-alabama_08905.jpg` |
+| 8.5 (A) | 9.7 | Lighthouse and cypress, Montara, California | Small white lighthouse behind a field of flowers | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-and-cypress-montara-california_12162.jpg` |
+| 8.5 (A) | 8.0 | Lighthouse and keeper's house | White tower and shingled house on flat grass, deep blue sky | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-and-keepers-house_15336.jpg` |
+| 8.5 (A) | 9.3 | Lighthouse on stilts, Solomons, Maryland | Six-sided house on iron legs over still water | trust-and-stability, craftsmanship-and-quality | `photo/architecture/lighthouse-on-stilts-solomons-maryland_12136.jpg` |
+| 8.5 (A) | 7.4 | Nantucket harbour lighthouse, Massachusetts | Short white lighthouse with a red porch roof | trust-and-stability, craftsmanship-and-quality | `photo/architecture/nantucket-harbour-lighthouse-massachusetts_12149.jpg` |
+| 8.5 (A) | 7.1 | Pale stair hall with patterned floor | Blue-grey stone stair, triangles in the floor | trust-and-stability, craftsmanship-and-quality | `photo/architecture/pale-stair-hall-with-patterned-floor_17716.jpg` |
+| 8.5 (A) | 9.2 | Red covered bridge over a river, Connecticut | Long red bridge above fast brown water | trust-and-stability, craftsmanship-and-quality | `photo/architecture/red-covered-bridge-over-a-river-connecticut_20180.jpg` |
+| 8.5 (A) | 9.5 | Red covered bridge, West Cornwall, Connecticut | Red boards and dark opening in low sun | trust-and-stability, craftsmanship-and-quality | `photo/architecture/red-covered-bridge-west-cornwall-connecticut_19061.jpg` |
+| 8.5 (A) | 9.5 | Red steel canopy, Columbus, Indiana | Bright red frame over a grey block building | trust-and-stability, craftsmanship-and-quality | `photo/architecture/red-steel-canopy-columbus-indiana_18662.jpg` |
+| 8.5 (A) | 8.2 | Rippled glass entrance, Jackson, Mississippi | Round pale glass drum above wide steps | trust-and-stability, craftsmanship-and-quality | `photo/architecture/rippled-glass-entrance-jackson-mississippi_46890.jpg` |
+| 8.5 (A) | 8.3 | Rose Island Light, Rhode Island | House-like lighthouse on a small green island | trust-and-stability, craftsmanship-and-quality | `photo/architecture/rose-island-light-rhode-island_12147.jpg` |
+| 8.5 (A) | 9.4 | Small modern office block, Denver | Dark block with tilted white and yellow corner | trust-and-stability, craftsmanship-and-quality | `photo/architecture/small-modern-office-block-denver_48761.jpg` |
+| 8.5 (A) | 8.8 | Weathered grey barn, autumn hills | Leaning board barn before dark firs | trust-and-stability, craftsmanship-and-quality | `photo/architecture/weathered-grey-barn-autumn-hills_47427.jpg` |
+| 8 (A) | 9.3 | Office towers, Los Angeles | Brown and white towers rise behind palms and hedge | trust-and-stability, craftsmanship-and-quality | `photo/architecture/office-towers-los-angeles_17669.jpg` |
+
+## photo / cities
+
+
+### photo/cities/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.7 | Dusk traffic and skyline, Atlanta | Curved light trails under a violet and orange sky | teamwork-and-community, growth-and-renewal | `photo/cities/dusk-traffic-and-skyline-atlanta_47111.jpg` |
+| 9.5 (A) | 7.7 | Dusk traffic and skyline, Minneapolis | White and red light trails lead to dark towers | teamwork-and-community, growth-and-renewal | `photo/cities/dusk-traffic-and-skyline-minneapolis_14248.jpg` |
+| 9.5 (A) | 7.3 | Freeway into the sunset, Los Angeles | S-curve of lights under heavy orange cloud | teamwork-and-community, growth-and-renewal | `photo/cities/freeway-into-the-sunset-los-angeles_24081.jpg` |
+| 9.5 (A) | 5.8 | Golden Gate Bridge in blue hour, San Francisco | Lit red bridge over deep blue water | teamwork-and-community, growth-and-renewal | `photo/cities/golden-gate-bridge-in-blue-hour-san-francisco_22872.jpg` |
+| 9 (A) | 5.7 | Arched bridge at dusk, Columbus, Ohio | Single white arch mirrored in the river | teamwork-and-community, growth-and-renewal | `photo/cities/arched-bridge-at-dusk-columbus-ohio_41467.jpg` |
+| 9 (A) | 5.5 | Avenue to the Capitol at dusk, Washington, D.C. | Light trails lead to the lit white dome | teamwork-and-community, growth-and-renewal | `photo/cities/avenue-to-the-capitol-at-dusk-washington-d-c_12970.jpg` |
+| 9 (A) | 9.6 | Bridges and Manhattan from the air | Two bridges over a wide river, towers in haze | teamwork-and-community, growth-and-renewal | `photo/cities/bridges-and-manhattan-from-the-air_13008.jpg` |
+| 9 (A) | 9.7 | Central Park from the air, New York City | Dark green park cut into a grid of buildings | teamwork-and-community, growth-and-renewal | `photo/cities/central-park-from-the-air-new-york-city_14394.jpg` |
+| 9 (A) | 5.0 | Chicago reflected in the lake at dusk | Tall frame of towers with lights on dark water | teamwork-and-community, growth-and-renewal | `photo/cities/chicago-reflected-in-the-lake-at-dusk_18069.jpg` |
+| 9 (A) | 5.1 | Chicago towers against a red sky | Black towers under crimson cloud | teamwork-and-community, growth-and-renewal | `photo/cities/chicago-towers-against-a-red-sky_18051.jpg` |
+| 9 (A) | 7.3 | Dallas in blue hour | Lit towers and streets from a high viewpoint | teamwork-and-community, growth-and-renewal | `photo/cities/dallas-in-blue-hour_27971.jpg` |
+| 9 (A) | 9.0 | Midtown towers from the air, New York City | Dense grey towers, long shadows | teamwork-and-community, growth-and-renewal | `photo/cities/midtown-towers-from-the-air-new-york-city_16916.jpg` |
+| 9 (A) | 6.8 | San Diego skyline at dusk | Low line of towers across still water | teamwork-and-community, growth-and-renewal | `photo/cities/san-diego-skyline-at-dusk_25349.jpg` |
+| 9 (A) | 6.4 | Zakim Bridge at night, Boston | Lit cables and a curved ramp of light trails | teamwork-and-community, growth-and-renewal | `photo/cities/zakim-bridge-at-night-boston_12041.jpg` |
+| 8.5 (A) | 9.0 | City lights above a snowy park, Saint Paul | Lit downtown above blue evening snow | teamwork-and-community, growth-and-renewal | `photo/cities/city-lights-above-a-snowy-park-saint-paul_12690.jpg` |
+| 8.5 (A) | 7.8 | Clouds over Philadelphia | City under tall broken cloud, seen from above | teamwork-and-community, growth-and-renewal | `photo/cities/clouds-over-philadelphia_15367.jpg` |
+| 8.5 (A) | 7.1 | Dallas skyline at night | Lit towers against a dark violet sky | teamwork-and-community, growth-and-renewal | `photo/cities/dallas-skyline-at-night_12950.jpg` |
+| 8.5 (A) | 6.4 | Harbor bridge lights, Corpus Christi, Texas | Arched bridge with violet lamps over grass | teamwork-and-community, growth-and-renewal | `photo/cities/harbor-bridge-lights-corpus-christi-texas_29285.jpg` |
+| 8.5 (A) | 9.8 | Lakefront towers, Chicago | Line of towers behind a blue lake and beach | teamwork-and-community, growth-and-renewal | `photo/cities/lakefront-towers-chicago_14146.jpg` |
+| 8.5 (A) | 8.3 | Painted row of shops, Philadelphia | Pink, green and cream fronts under a dark blue sky | teamwork-and-community, growth-and-renewal | `photo/cities/painted-row-of-shops-philadelphia_14025.jpg` |
+| 8.5 (A) | 8.5 | Towers at night, Houston | Two lit towers against a violet and gold sky | teamwork-and-community, growth-and-renewal | `photo/cities/towers-at-night-houston_12278.jpg` |
+| 8.5 (A) | 9.4 | Waterfront, Jacksonville, Florida | Towers and a blue bridge beside open water | teamwork-and-community, growth-and-renewal | `photo/cities/waterfront-jacksonville-florida_12203.jpg` |
+| 8 (A) | 8.2 | Main Street, Fowler, Colorado | Quiet corner of brick shops in clear sun | teamwork-and-community, growth-and-renewal | `photo/cities/main-street-fowler-colorado_32763.jpg` |
+
+## photo / food-and-drink
+
+
+### photo/food-and-drink/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 8.2 | Dried maize hung in rows, Ohio | Dark red and cream cobs in hard side light | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg` |
+| 9.5 (A) | 4.9 | Rows of young Swiss cheese rounds, Wisconsin | Pale round cheeses fill long white racks to the horizon | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg` |
+| 9 (A) | 8.3 | Fruit stand with painted signs, Louisiana | Rows of tomatoes, peppers and melons in warm sun | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/fruit-stand-with-painted-signs-louisiana_14844.jpg` |
+| 9 (A) | 7.0 | Jars of red preserves on a counter | Jars of red and green preserves on a worn counter beside yellow wood | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/jars-of-red-preserves-on-a-counter_17492.jpg` |
+| 8.5 (A) | 9.4 | Crates of strawberries, California | Stacked white boxes filled with red berries | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/crates-of-strawberries-california_22061.jpg` |
+| 8.5 (A) | 7.8 | Dough balls with powdered sugar | Red paper bowl of sugared fried dough in hard sun | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/dough-balls-with-powdered-sugar_06700.jpg` |
+| 8.5 (A) | 6.5 | Old bar with stools | Long dark counter lit by small warm lamps | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/old-bar-with-stools_13973.jpg` |
+| 8.5 (A) | 9.1 | Round red food kiosk, San Francisco | Bright red kiosk against blue sky | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/round-red-food-kiosk-san-francisco_20649.jpg` |
+| 8 (A) | 8.5 | Avocado and flower stand, California | Roadside stand under a hand-painted cloth | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/avocado-and-flower-stand-california_22062.jpg` |
+| 8 (A) | 9.6 | Farm stand with barrels | Red shed, barrels and flowers | growth-and-renewal, teamwork-and-community | `photo/food-and-drink/farm-stand-with-barrels_33675.jpg` |
+
+## photo / industry-and-energy
+
+
+### photo/industry-and-energy/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 7.9 | Oil refinery lit at dusk, Texas | Golden lamps on towers and a round tank under deep blue sky | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/oil-refinery-lit-at-dusk-texas_29635.jpg` |
+| 9.5 (A) | 9.4 | Turbines, clouds and hay bales, Iowa | White turbine behind two round bales under rippled blue cloud | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/turbines-clouds-and-hay-bales-iowa_39770.jpg` |
+| 9.5 (A) | 5.3 | Two cooling towers and their reflection | White steam and pale towers mirrored in dark blue water | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/two-cooling-towers-and-their-reflection_13019.jpg` |
+| 9.5 (A) | 3.2 | Wind turbines at violet sunset, California | Row of turbines in black before a small bright sun and violet sky | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/wind-turbines-at-violet-sunset-california_15034.jpg` |
+| 9 (A) | 5.8 | Hoover Dam from the air, Nevada | Pale curved dam between bare brown hills | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/hoover-dam-from-the-air-nevada_17842.jpg` |
+| 9 (A) | 7.5 | Line of turbines in evening light, Texas | Turbines shrink into the distance above golden grass | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/line-of-turbines-in-evening-light-texas_27581.jpg` |
+| 9 (A) | 6.0 | Night lights of an industrial shore, Texas | Small coloured lamps along a dark blue horizon | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/night-lights-of-an-industrial-shore-texas_26663.jpg` |
+| 9 (A) | 6.1 | Old bottling line, Texas | Green bottles move past steel machinery in dark light | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/old-bottling-line-texas_30553.jpg` |
+| 9 (A) | 9.9 | Refinery and skyline, Philadelphia | Refinery columns in warm light with city towers behind | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/refinery-and-skyline-philadelphia_12292.jpg` |
+| 9 (A) | 8.4 | Rusted steam shovel, Alabama | Bright red-brown machine under a deep blue sky | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/rusted-steam-shovel-alabama_12518.jpg` |
+| 9 (A) | 7.2 | Single white turbine in maize, Iowa | Tall turbine against bright cloud, green maize below | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/single-white-turbine-in-maize-iowa_39777.jpg` |
+| 9 (A) | 8.1 | Steam cloud from a power plant in winter, Colorado | Huge white plume above dark snowy scrub | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/steam-cloud-from-a-power-plant-in-winter-colorado_35862.jpg` |
+| 8.5 (A) | 6.3 | Coal plant on the prairie, Wyoming | Pale plant and two stacks in wide golden grass | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/coal-plant-on-the-prairie-wyoming_34101.jpg` |
+| 8.5 (A) | 7.2 | Grain elevators and steel bins, Texas | White concrete silo and grey bins on flat grass | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/grain-elevators-and-steel-bins-texas_29614.jpg` |
+| 8.5 (A) | 7.8 | Piano factory workshop, New York City | Long benches under belts and lamps, big windows | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/piano-factory-workshop-new-york-city_13056.jpg` |
+| 8.5 (A) | 8.6 | Rusted water tower, Mississippi | Old riveted tank on thin legs above autumn trees | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/rusted-water-tower-mississippi_42183.jpg` |
+| 8.5 (A) | 8.0 | White turbines in the desert, California | Row of turbines over pale sand and shrubs, blue sky | innovation-and-curiosity, sustainability-and-nature | `photo/industry-and-energy/white-turbines-in-the-desert-california_22929.jpg` |
+
+## photo / interiors
+
+
+### photo/interiors/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 8.7 | Iron spiral stair in a law library, Iowa | White lace-like iron stair among wooden shelves | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/iron-spiral-stair-in-a-law-library-iowa_39676.jpg` |
+| 9.5 (A) | 9.0 | Law library balconies, Iowa State Capitol | Iron galleries, tall shelves and green lamps | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/law-library-balconies-iowa-state-capitol_39677.jpg` |
+| 9 (A) | 7.5 | Curved marble staircase | Iron rail sweeps along a veined marble wall | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/curved-marble-staircase_10973.jpg` |
+| 9 (A) | 9.7 | Grand hotel lobby, Washington, D.C. | Marble columns, palms and gold light | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/grand-hotel-lobby-washington-d-c_14199.jpg` |
+| 9 (A) | 8.3 | Historic atrium lobby, Denver | Galleries of arches around a warm lit lobby | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/historic-atrium-lobby-denver_48689.jpg` |
+| 9 (A) | 7.5 | Hotel lobby, Colorado Springs | Panelled ceiling, chandelier and velvet chairs | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/hotel-lobby-colorado-springs_48677.jpg` |
+| 9 (A) | 9.3 | Iron spiral stair to an attic, Savannah, Georgia | Black iron steps turn between rough stone walls | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/iron-spiral-stair-to-an-attic-savannah-georgia_25798.jpg` |
+| 9 (A) | 9.4 | Long post-office hall, Ohio | Round lamps repeat over a dark shining floor | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/long-post-office-hall-ohio_25859.jpg` |
+| 9 (A) | 9.0 | Looking down a square stairwell, Dothan, Alabama | Railings repeat inward around a narrow shaft | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/looking-down-a-square-stairwell-dothan-alabama_36548.jpg` |
+| 9 (A) | 9.0 | Marble gallery with palms | Long pale hall with arches, lamps and polished floor | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/marble-gallery-with-palms_13461.jpg` |
+| 9 (A) | 9.4 | Old stove and kettle | Enamel stove, kettle and pans before patterned paper | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/old-stove-and-kettle_46696.jpg` |
+| 9 (A) | 8.3 | Oval skylight in a white hall | Blue glass oval in a coffered plaster ceiling | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/oval-skylight-in-a-white-hall_06471.jpg` |
+| 9 (A) | 6.6 | Oval stair over a star floor | Curved stair above a dark star set in pale stone | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/oval-stair-over-a-star-floor_16205.jpg` |
+| 9 (A) | 5.8 | Plain farmhouse kitchen, Ohio | Round table with cloth, black range, two windows | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/plain-farmhouse-kitchen-ohio_41487.jpg` |
+| 9 (A) | 5.4 | Sunlight in a Shaker village kitchen | Hard window light on a dark wooden worktop | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/sunlight-in-a-shaker-village-kitchen_16912.jpg` |
+| 9 (A) | 7.3 | Theatre ticket booth, Birmingham, Alabama | Brass and red velvet booth on patterned tile | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/theatre-ticket-booth-birmingham-alabama_05134.jpg` |
+| 9 (A) | 6.3 | White farmhouse kitchen | White cupboards, sink and lace curtain in soft window light | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/white-farmhouse-kitchen_43334.jpg` |
+| 9 (A) | 7.2 | Wood-panelled library room | Glass bookcases and long tables under a small chandelier | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/wood-panelled-library-room_18428.jpg` |
+| 8.5 (A) | 6.4 | Bright hall of a public library, Fort Wayne, Indiana | White trusses and long window light on a polished floor | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/bright-hall-of-a-public-library-fort-wayne-indiana_41099.jpg` |
+| 8.5 (A) | 5.7 | Cafe corner with red neon curve | Teal walls, wooden stools and a red light ring | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/cafe-corner-with-red-neon-curve_16136.jpg` |
+| 8.5 (A) | 8.6 | Green-trimmed breakfast corner | White chairs at a small table in window light | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/green-trimmed-breakfast-corner_13389.jpg` |
+| 8.5 (A) | 7.2 | Iron stove on a brick hearth | Black stove, baskets and churn against white wall | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/iron-stove-on-a-brick-hearth_16575.jpg` |
+| 8.5 (A) | 6.5 | Papered kitchen with checked cloth | Table laid under a window, brick chimney and stove | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/papered-kitchen-with-checked-cloth_37229.jpg` |
+| 8.5 (A) | 6.8 | Stair hall and fireside room | Dark handrail frames a white room with a lit fire | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/stair-hall-and-fireside-room_16230.jpg` |
+| 8.5 (A) | 7.8 | Stair landing and arched window | Plain grey stair beside a tall window | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/stair-landing-and-arched-window_10867.jpg` |
+| 8.5 (A) | 6.7 | White tablecloth and plate rack | Plain dining room with one oil lamp | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/white-tablecloth-and-plate-rack_30942.jpg` |
+| 8.5 (A) | 7.3 | Worn mint-green kitchen, Old Havana, Cuba | Old stove, fridge and stairs in cool light | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/worn-mint-green-kitchen-old-havana-cuba_06374.jpg` |
+| 8.5 (A) | 6.0 | Yellow sitting room | Sunlit yellow sofa, plants and picture frames | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/yellow-sitting-room_17779.jpg` |
+| 8 (A) | 6.9 | Carpeted wooden staircase | Glass-sided stair turning in a panelled hall | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/carpeted-wooden-staircase_15612.jpg` |
+| 8 (A) | 6.3 | Empty open-plan office | Low grey partitions and glass under flat ceiling light | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/empty-open-plan-office_16135.jpg` |
+| 8 (A) | 7.9 | Hotel lobby with escalators | White curved balconies and escalators under skylights | craftsmanship-and-quality, wisdom-and-learning | `photo/interiors/hotel-lobby-with-escalators_17411.jpg` |
+
+## photo / landscapes
+
+
+### photo/landscapes/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 10 (A) | 3.5 | Sunbeam in a slot canyon, Arizona | One hard beam of sun falls through red rock to the sand | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/sunbeam-in-a-slot-canyon-arizona_17626.jpg` |
+| 9.5 (A) | 8.7 | Folded green mountains, Hawaii | Steep green folds with a thin waterfall, seen from the air | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/folded-green-mountains-hawaii_04480.jpg` |
+| 9.5 (A) | 6.9 | Imperial Sand Dunes, California | Smooth golden dunes under a clean blue sky | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/imperial-sand-dunes-california_21021.jpg` |
+| 9.5 (A) | 6.8 | Sand ripples to the horizon, Colorado | Regular grey ripples fill the frame under blue sky | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/sand-ripples-to-the-horizon-colorado_48444.jpg` |
+| 9.5 (A) | 3.8 | Slot canyon, Page, Arizona | Smooth curved sandstone walls lit from above, sand floor | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/slot-canyon-page-arizona_04237.jpg` |
+| 9.5 (A) | 7.2 | Storm over green cliffs, Hawaii | Low clouds roll over steep green ridges; soft grey light | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/storm-over-green-cliffs-hawaii_04477.jpg` |
+| 9.5 (A) | 8.6 | Wind-cut dunes, Imperial County, California | Knife-sharp dune crests with curved shadows | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/wind-cut-dunes-imperial-county-california_43958.jpg` |
+| 9.5 (A) | 9.8 | Winter light on cypress trees, Mississippi | Rust-coloured trees glow in low sun over still water | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/winter-light-on-cypress-trees-mississippi_47009.jpg` |
+| 9 (A) | 8.6 | Autumn lake under cloud, Wyoming | Clouds and yellow trees reflected in a quiet lake corner | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/autumn-lake-under-cloud-wyoming_35465.jpg` |
+| 9 (A) | 8.9 | Bison in snow, Yellowstone | Dark bison walks through deep snow by a pine | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/bison-in-snow-yellowstone_35526.jpg` |
+| 9 (A) | 7.2 | Boardwalk through a swamp forest, South Carolina | Curved wooden walk leads into tall grey trunks | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/boardwalk-through-a-swamp-forest-south-carolina_42832.jpg` |
+| 9 (A) | 7.5 | Burney Falls, California | Many white streams over a mossy cliff, close view | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/burney-falls-california_24014.jpg` |
+| 9 (A) | 6.9 | Curving fields and a farm, Wisconsin | Contour strips of green around a small farm, from the air | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/curving-fields-and-a-farm-wisconsin_39948.jpg` |
+| 9 (A) | 10.0 | Cypress swamp, Mississippi | Pale trunks stand in green still water under fresh leaves | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/cypress-swamp-mississippi_42705.jpg` |
+| 9 (A) | 9.2 | Dunes above green grass, Colorado | Dark-shaded dunes rise behind a bright green plain | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/dunes-above-green-grass-colorado_48443.jpg` |
+| 9 (A) | 9.4 | Fallen redwoods in Fern Canyon, California | Mossy trunks lie across a gravel creek between fern walls | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/fallen-redwoods-in-fern-canyon-california_22265.jpg` |
+| 9 (A) | 5.9 | Overcast sunset at Monterey, California | Thin orange line under heavy violet cloud over calm surf | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/overcast-sunset-at-monterey-california_22984.jpg` |
+| 9 (A) | 6.8 | River mouth and marsh, Maine | Blue channel winds through rust-brown autumn marsh, from the air | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/river-mouth-and-marsh-maine_46634.jpg` |
+| 9 (A) | 7.3 | Snowy ridge mirrored in a lake, Colorado | Snow peaks and dark firs reflected in still water | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/snowy-ridge-mirrored-in-a-lake-colorado_37749.jpg` |
+| 9 (A) | 9.5 | Sun in the cypress swamp, Mississippi | Sunlit trunks and their reflections in dark water | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/sun-in-the-cypress-swamp-mississippi_42717.jpg` |
+| 8.5 (A) | 9.8 | Balanced Rock, Colorado | Huge red boulder on a narrow base beside a juniper | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/balanced-rock-colorado_33830.jpg` |
+| 8.5 (A) | 7.4 | Bare cypress on the coast, California | Twisted dead tree in front of grey rocks and sea | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/bare-cypress-on-the-coast-california_15530.jpg` |
+| 8.5 (A) | 8.6 | Creek path in Fern Canyon, California | Gravel creek bed between tall green ferns and trees | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/creek-path-in-fern-canyon-california_21800.jpg` |
+| 8.5 (A) | 9.6 | Dead tree in Death Valley, California | Grey twisted wood on cracked pale sand, mountains behind | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/dead-tree-in-death-valley-california_23896.jpg` |
+| 8.5 (A) | 8.9 | Driftwood on an autumn river, Connecticut | Big bleached root in dark water, yellow hills and red floats | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/driftwood-on-an-autumn-river-connecticut_20284.jpg` |
+| 8.5 (A) | 9.2 | Hay rolls in a mown field, South Carolina | Round bales before dark trees and an old barn | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/hay-rolls-in-a-mown-field-south-carolina_44221.jpg` |
+| 8.5 (A) | 5.3 | Haystack Rock, Oregon | Great dark sea stack on a wide pale beach | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/haystack-rock-oregon_15460.jpg` |
+| 8.5 (A) | 9.2 | Log cabin under a red butte, Colorado | Old cabin and a big cottonwood below a red tower of rock | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/log-cabin-under-a-red-butte-colorado_34758.jpg` |
+| 8.5 (A) | 7.2 | Mist in the Grand Canyon | Rock pinnacle and cliffs fading into pale mist | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/mist-in-the-grand-canyon_13893.jpg` |
+| 8.5 (A) | 8.4 | Red butte, Sedona, Arizona | Layered red butte above green desert scrub under broken cloud | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/red-butte-sedona-arizona_04379.jpg` |
+| 8.5 (A) | 9.6 | Red Canyon, Utah | Orange rock towers with dark pines against a deep blue sky | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/red-canyon-utah_12852.jpg` |
+| 8.5 (A) | 9.8 | Rock window at Arches, Utah | Natural arch frames the sky in pinkish sandstone | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/rock-window-at-arches-utah_11924.jpg` |
+| 8.5 (A) | 5.8 | Sea cliffs at dusk, California | Dark cliffs and white surf in low violet light | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/sea-cliffs-at-dusk-california_13822.jpg` |
+| 8.5 (A) | 6.7 | Striped fields from the air, Pennsylvania | Long bands of brown and green fields to the horizon | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/striped-fields-from-the-air-pennsylvania_15332.jpg` |
+| 8.5 (A) | 7.6 | Waterfall in Yosemite, California | White fall down a grey granite wall behind dark firs | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/waterfall-in-yosemite-california_25259.jpg` |
+| 8 (A) | 7.4 | Beach and dunes, Oregon | Pale dunes run along a long straight surf line, high view | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/beach-and-dunes-oregon_13803.jpg` |
+| 8 (A) | 9.5 | Boulders and sea, California | Weathered pale boulders in front of blue sea and cloud | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/boulders-and-sea-california_16968.jpg` |
+| 8 (A) | 6.9 | Cattle by the Pacific, California | Brown cattle graze dry golden grass above the sea | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/cattle-by-the-pacific-california_22970.jpg` |
+| 8 (A) | 8.6 | Cottonwood on a dune, Indiana | Small tree on a sandy rise with lake and thin cloud | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/cottonwood-on-a-dune-indiana_40805.jpg` |
+| 8 (A) | 8.3 | Pale rock pillars, canyon view | Worn cream and orange pillars drop into a wide valley | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/pale-rock-pillars-canyon-view_15500.jpg` |
+| 8 (A) | 7.3 | Ranch gate and corral, Wyoming | Tall timber gate beside a dirt yard, one peak behind, wide sky | sustainability-and-nature, resilience-and-endurance | `photo/landscapes/ranch-gate-and-corral-wyoming_47604.jpg` |
+
+## photo / materials
+
+
+### photo/materials/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 7.5 | Blue-white ice wall, Colorado | Frozen falls and icicles between snowy rocks | craftsmanship-and-quality, creativity-and-arts | `photo/materials/blue-white-ice-wall-colorado_48597.jpg` |
+| 9 (A) | 8.9 | Concrete facade from below, Washington, D.C. | Deep-set windows and board-marked concrete run up to the sky | craftsmanship-and-quality, creativity-and-arts | `photo/materials/concrete-facade-from-below-washington-d-c_18504.jpg` |
+| 9 (A) | 8.2 | Pierced iron lighthouse stair, New York State | Fans of pierced iron treads in dark red tone | craftsmanship-and-quality, creativity-and-arts | `photo/materials/pierced-iron-lighthouse-stair-new-york-state_15257.jpg` |
+| 8.5 (A) | 5.0 | Brown clay floor tiles, Georgia | Square and small patterned tiles in warm brown | craftsmanship-and-quality, creativity-and-arts | `photo/materials/brown-clay-floor-tiles-georgia_25942.jpg` |
+| 8.5 (A) | 8.2 | Cast metal grille, Ohio | Leaf-pattern grille in a pale stone frame | craftsmanship-and-quality, creativity-and-arts | `photo/materials/cast-metal-grille-ohio_25854.jpg` |
+| 8.5 (A) | 9.4 | Rough limestone blocks, Texas | Warm split-faced stone in even daylight | craftsmanship-and-quality, creativity-and-arts | `photo/materials/rough-limestone-blocks-texas_27545.jpg` |
+| 8.5 (A) | 9.9 | Rounded stones set in a wall, California | Large pink and grey field stones in hard sun | craftsmanship-and-quality, creativity-and-arts | `photo/materials/rounded-stones-set-in-a-wall-california_23596.jpg` |
+| 8.5 (A) | 6.6 | Veined marble and carved plaster | Cream and grey marble panels in a gilded frame | craftsmanship-and-quality, creativity-and-arts | `photo/materials/veined-marble-and-carved-plaster_02749.jpg` |
+| 8.5 (A) | 7.9 | Weathered limestone with mason's marks, Texas | Grey and tan blocks with small cut initials | craftsmanship-and-quality, creativity-and-arts | `photo/materials/weathered-limestone-with-masons-marks-texas_27539.jpg` |
+
+## photo / objects
+
+
+### photo/objects/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.7 | Chrome bird on an old car, Illinois | Bird-shaped bonnet ornament in front of a dark red cab, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg` |
+| 9.5 (A) | 6.7 | Worn saddles and coiled rope, Texas | Two brown leather saddles and a rope in warm indoor light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg` |
+| 9 (A) | 5.1 | Anvil and tongs in a tin shop, California | Bright anvil in front of racks of dark tools | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/anvil-and-tongs-in-a-tin-shop-california_23706.jpg` |
+| 9 (A) | 4.5 | Old horseshoes on a beam, Texas | Rusted horseshoes in low brown light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/old-horseshoes-on-a-beam-texas_27111.jpg` |
+| 9 (A) | 7.7 | Room with a quilt on a frame, Iowa | Quilt stretched across a plain room in window light | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg` |
+| 9 (A) | 6.1 | Shelf of western boots, Texas | Tooled leather boots in a warm wooden shelf, close view | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/shelf-of-western-boots-texas_27185.jpg` |
+| 9 (A) | 5.3 | Tools and buckets in a workshop, Texas | Zinc buckets, a wheel and wooden tools on boards | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/tools-and-buckets-in-a-workshop-texas_27110.jpg` |
+| 9 (A) | 9.1 | Tools hung on a log wall, West Virginia | Iron hoops, pulleys and tongs around a small window | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/tools-hung-on-a-log-wall-west-virginia_31784.jpg` |
+| 9 (A) | 7.5 | Waders hung on a log wall, Wyoming | Row of grey-brown rubber waders in hard sun | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/waders-hung-on-a-log-wall-wyoming_47667.jpg` |
+| 8.5 (A) | 9.4 | Four-lamp street clock, Seattle | Black iron clock with round lamps and a white dial | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/four-lamp-street-clock-seattle_11845.jpg` |
+| 8.5 (A) | 6.2 | Shop shelves full of boots, Colorado | Rows of boots run into the distance | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/shop-shelves-full-of-boots-colorado_33713.jpg` |
+| 8.5 (A) | 7.4 | Street clock on blue sky, Alabama | Round white clock with Roman numerals before a tower | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/street-clock-on-blue-sky-alabama_05292.jpg` |
+| 8 (A) | 8.4 | Old petrol pump, Washington State | White pump with a coiled black hose in dry grass | craftsmanship-and-quality, heritage-and-tradition | `photo/objects/old-petrol-pump-washington-state_04666.jpg` |
+
+## photo / people-at-work
+
+
+### photo/people-at-work/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 4.0 | Blacksmith at the anvil, Alabama | Smith in a cap bends over glowing iron in a dark forge; warm firelight | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg` |
+| 9 (A) | 9.3 | Corn harvest under broken cloud, Wisconsin | Cut stubble rows lead to the last standing corn | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/corn-harvest-under-broken-cloud-wisconsin_40551.jpg` |
+| 9 (A) | 6.5 | Plasterers restoring a niche | Two workers on a scaffold finish a white arch | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/plasterers-restoring-a-niche_13206.jpg` |
+| 8.5 (A) | 5.9 | Forge with anvils and barrels, Texas | Tin shed with anvils, drill and conical hood | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/forge-with-anvils-and-barrels-texas_31065.jpg` |
+| 8 (A) | 6.1 | Empty forge workshop, Texas | Anvil on a stump, tools and a hood in blue-grey light | craftsmanship-and-quality, teamwork-and-community | `photo/people-at-work/empty-forge-workshop-texas_30597.jpg` |
+
+## photo / skies-and-weather
+
+
+### photo/skies-and-weather/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 6.6 | Dunes under a dark storm shelf, Colorado | Pale dunes and snow peaks under heavy cloud at last light | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/dunes-under-a-dark-storm-shelf-colorado_37583.jpg` |
+| 9.5 (A) | 6.4 | Pastel sunset on a lake, New Hampshire | Pink and turquoise clouds mirrored in still water | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/pastel-sunset-on-a-lake-new-hampshire_48294.jpg` |
+| 9.5 (A) | 8.6 | Pier at dusk, Avila Beach, California | Long pier with lamps under a blue to orange sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/pier-at-dusk-avila-beach-california_24286.jpg` |
+| 9.5 (A) | 5.8 | Prairie track at sunset, Colorado | Two wheel tracks lead to the last light under dark cloud | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/prairie-track-at-sunset-colorado_33677.jpg` |
+| 9.5 (A) | 9.3 | Storm above the Firehole River, Yellowstone | River bends through golden grass under a dark cloud bank | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/storm-above-the-firehole-river-yellowstone_35417.jpg` |
+| 9.5 (A) | 9.9 | Storm light on prairie, Wyoming | Lit yellow grass under dark cloud | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/storm-light-on-prairie-wyoming_34156.jpg` |
+| 9 (A) | 6.9 | Cabin in deep snow, Colorado | Snow up to the eaves of an old log barn, blue sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/cabin-in-deep-snow-colorado_37050.jpg` |
+| 9 (A) | 5.0 | Desert dusk near Barstow, California | Feathered gold and blue clouds over a black horizon | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/desert-dusk-near-barstow-california_22687.jpg` |
+| 9 (A) | 4.3 | Fog around the Golden Gate Bridge, San Francisco | White fog bank behind one red tower above green water | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/fog-around-the-golden-gate-bridge-san-francisco_20729.jpg` |
+| 9 (A) | 5.8 | Fog over a winter valley, Colorado | Mountain fades into grey fog above bare trees and snow | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/fog-over-a-winter-valley-colorado_36316.jpg` |
+| 9 (A) | 7.4 | Grain elevator under storm cloud, Wyoming | Wet road, small elevator and a heavy grey ceiling | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/grain-elevator-under-storm-cloud-wyoming_32921.jpg` |
+| 9 (A) | 4.6 | Hazy sun over the Blue Ridge, Virginia | Orange sun and layers of dark hills | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/hazy-sun-over-the-blue-ridge-virginia_16130.jpg` |
+| 9 (A) | 9.1 | Lone pine under lifting cloud, Wyoming | Wind-shaped tree on a sage plain, bright grey sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/lone-pine-under-lifting-cloud-wyoming_35452.jpg` |
+| 9 (A) | 7.4 | Pine branches in fog, California | Pine in soft grey fog, only near branches sharp | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/pine-branches-in-fog-california_23650.jpg` |
+| 9 (A) | 7.5 | Pink evening on ski hills, Colorado | Snow slopes glow pink above a small town | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/pink-evening-on-ski-hills-colorado_36902.jpg` |
+| 9 (A) | 4.0 | Power poles at sunset, Iowa | Poles and wires in black against an amber sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/power-poles-at-sunset-iowa_39690.jpg` |
+| 9 (A) | 5.3 | Red sunset in a small harbour, Rhode Island | Boats in silhouette on orange water | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/red-sunset-in-a-small-harbour-rhode-island_11959.jpg` |
+| 9 (A) | 10.0 | Snowy forest road, California | Straight white road between snow-dusted pines | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/snowy-forest-road-california_23212.jpg` |
+| 9 (A) | 7.6 | Storm cloud over a dirt road, Wyoming | One wide flat cloud above a red gravel road | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/storm-cloud-over-a-dirt-road-wyoming_32825.jpg` |
+| 9 (A) | 7.5 | Storm over mud flats, Colorado | Blue-black sky, sunlit grass and a windy tree by the water | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/storm-over-mud-flats-colorado_38504.jpg` |
+| 9 (A) | 6.7 | Sunlit sand under violet clouds, Nebraska | Bright dunes against a very dark sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/sunlit-sand-under-violet-clouds-nebraska_11993.jpg` |
+| 9 (A) | 8.6 | Weathered barns in snow, Colorado | Two brown barns against white hills and grey sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/weathered-barns-in-snow-colorado_36104.jpg` |
+| 9 (A) | 2.7 | Windmill at sunset, Colorado | Farm windmill in black against a red sky | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/windmill-at-sunset-colorado_18071.jpg` |
+| 8.5 (A) | 6.6 | Cloud shadows over farmland, Hawaii | Bright cumulus above green hills and red fields, aerial | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/cloud-shadows-over-farmland-hawaii_04483.jpg` |
+| 8.5 (A) | 7.3 | Evening light before a storm, Colorado | Low sun on dry grass hills under blue-grey cloud | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/evening-light-before-a-storm-colorado_34994.jpg` |
+| 8.5 (A) | 5.7 | Fog on a coastal hill, California | Low fog cuts off the top of a dark green hill | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/fog-on-a-coastal-hill-california_21794.jpg` |
+| 8.5 (A) | 6.0 | Fog over a forested cliff, California | Grey fog drifts across dark trees and rock | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/fog-over-a-forested-cliff-california_23659.jpg` |
+| 8.5 (A) | 8.7 | Rain cloud over the plain, Wyoming | Tall frame of rain cloud above a tiny tower | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/rain-cloud-over-the-plain-wyoming_32854.jpg` |
+| 8.5 (A) | 5.2 | River mist at daybreak, West Virginia | Pale fog lies over an autumn river | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/river-mist-at-daybreak-west-virginia_34469.jpg` |
+| 8.5 (A) | 5.5 | Rural sunset, Mississippi | Sun on the horizon beside a line of power poles | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/rural-sunset-mississippi_46931.jpg` |
+| 8.5 (A) | 9.0 | Winter valley, Colorado | High-contrast snow peaks around a dark forested valley | freedom-and-ambition, transformation-and-change | `photo/skies-and-weather/winter-valley-colorado_35851.jpg` |
+
+## photo / transport
+
+
+### photo/transport/photograph
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 9.8 | Rusted hopper cars on parallel tracks, Mississippi | Two lines of freight cars run to the horizon under blue sky | freedom-and-ambition, trade-and-value | `photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg` |
+| 9.5 (A) | 9.0 | Rusted truck in evening light, Texas | Orange-brown truck wreck among dry weeds, low sun | freedom-and-ambition, trade-and-value | `photo/transport/rusted-truck-in-evening-light-texas_27406.jpg` |
+| 9 (A) | 6.5 | Fishing boats in fog, Morro Bay, California | White boats and an orange skiff at a grey foggy dock | freedom-and-ambition, trade-and-value | `photo/transport/fishing-boats-in-fog-morro-bay-california_22117.jpg` |
+| 9 (A) | 9.7 | Line of old trucks at sunset, Montana | Dark rounded cabs under an orange sky | freedom-and-ambition, trade-and-value | `photo/transport/line-of-old-trucks-at-sunset-montana_04890.jpg` |
+| 9 (A) | 9.9 | Row of rusted trucks, Colorado | Green-grey 1930s-style truck first in a dusty line | freedom-and-ambition, trade-and-value | `photo/transport/row-of-rusted-trucks-colorado_48711.jpg` |
+| 9 (A) | 7.6 | Two faded red trucks, Montana | Faded red trucks side by side in dry grass, blue sky | freedom-and-ambition, trade-and-value | `photo/transport/two-faded-red-trucks-montana_04888.jpg` |
+| 8.5 (A) | 9.2 | Boats at rest, Southwest Harbor, Maine | Small boats on dark still water before a pine shore | freedom-and-ambition, trade-and-value | `photo/transport/boats-at-rest-southwest-harbor-maine_12029.jpg` |
+| 8.5 (A) | 8.8 | Draft horses and covered wagon, Ohio | Two heavy brown horses in harness | freedom-and-ambition, trade-and-value | `photo/transport/draft-horses-and-covered-wagon-ohio_41525.jpg` |
+| 8.5 (A) | 9.3 | Fishing boats in a small harbour, New Hampshire | Teal and black work boats on calm blue water | freedom-and-ambition, trade-and-value | `photo/transport/fishing-boats-in-a-small-harbour-new-hampshire_46423.jpg` |
+| 8.5 (A) | 9.8 | Marina at dawn, Wellfleet, Massachusetts | Masts and reflections in soft violet light | freedom-and-ambition, trade-and-value | `photo/transport/marina-at-dawn-wellfleet-massachusetts_12053.jpg` |
+| 8.5 (A) | 8.4 | Skiffs and boathouse, Newcastle, Maine | Row boats at a stone landing on silver water | freedom-and-ambition, trade-and-value | `photo/transport/skiffs-and-boathouse-newcastle-maine_46274.jpg` |
 
 ## plants / flowers
 

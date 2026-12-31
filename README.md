@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**3318 images, 1238 MB.**
+**3545 images, 1324 MB.**
 
 ## Contents
 
@@ -133,6 +133,17 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | perspectives | safety-and-work-posters | 11 |
 | perspectives | thinkers-and-reformers | 12 |
 | perspectives | work-before-the-factory | 11 |
+| photo | architecture | 36 |
+| photo | cities | 23 |
+| photo | food-and-drink | 10 |
+| photo | industry-and-energy | 17 |
+| photo | interiors | 31 |
+| photo | landscapes | 41 |
+| photo | materials | 9 |
+| photo | objects | 13 |
+| photo | people-at-work | 5 |
+| photo | skies-and-weather | 31 |
+| photo | transport | 11 |
 | plants | flowers | 66 |
 | plants | flowers_quality | 60 |
 | plants | grasses | 34 |
@@ -165,6 +176,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Twelve Greek myths:** Tantalus, Prometheus, Odysseus, Sisyphus, Icarus, Charon, Penelope, Orestes, the Trojan Horse, the ship of Theseus, Oedipus and Orpheus. Original artwork in `assets/myths_kit/` (framed plates, copperplate engravings, three-step panels in Greek vase technique, friezes, login backgrounds, transparent elements, posters, patterns, animated loops and mood boards) and historical works in `assets/myths/`; see `MYTHS_KIT.md`.
 
+**Realistic photography:** modern colour photographs in `assets/photo/` (landscapes, skies, cities, architecture, interiors, food, objects, materials, work, transport, industry and science) and an original kit in `assets/photo_kit/`: twelve lighting set-ups with plans, aperture and focal-length comparisons, empty product stages, shadow layers, film and light overlays and mood boards; see `PHOTOGRAPHY_KIT.md`.
+
 **Everyday life in pre-modern China (中國前現代「封建社會」日常生活):** a day in twelve double-hours, twelve kinds of vernacular building, and how everyday things changed from the Han to the Qing. Original artwork in `assets/china_kit/` (framed plates, ink rubbings, labelled house cards, then-and-now cards, people, transparent objects, backgrounds, posters, patterns, animated loops and mood boards) and historical works in `assets/china/`; see `CHINA_KIT.md` (English) or `CHINA_KIT.zh-Hant.md` (繁體中文).
 
 **Outline of National History, after Qian Mu (錢穆《國史大綱》):** the eight parts of his 1940 book as a visual set. Original artwork in `assets/guoshi_kit/` (framed plates, ink rubbings, eight scholars, idea cards with his view and the reply, charts, posters, transparent objects, backgrounds, patterns, animated loops and mood boards) and historical works from Shang bronzes to the late Qing in `assets/guoshi/`; see `GUOSHI_KIT.md` (English) or `GUOSHI_KIT.zh-Hant.md` (繁體中文).
@@ -191,11 +204,11 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 - CC0 1.0: 2630
 - No known restrictions (Library of Congress): 322
+- No known restrictions: 249
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
 - CC BY-SA 3.0: 50
 - Public domain: 29
-- No known restrictions: 22
 - CC BY 3.0: 6
 - CC BY 4.0: 5
 - CC BY 2.5: 5

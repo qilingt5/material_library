@@ -16,6 +16,6 @@ def main():
     "shadows":[entry(f"shadows/{k}.jpg",title=v[0],blend="multiply",strength=0.8) for k,v in SC.SHADOWS.items()],
     "overlays":[entry(f"overlays/{k}.jpg",title=t,blend=m,strength=s) for k,(t,m,s,f) in OV.JOBS.items()]}
     for k in ("lighting","lens","stages","shadows","overlays"): kit[k]=[e for e in kit[k] if e]
-    b=os.path.join(K,"boards"); kit["boards"]=[entry(f"boards/{f}",title=f[:-4].replace("-"," ")) for f in sorted(os.listdir(b))] if os.path.isdir(b) else []
+    b=os.path.join(K,"boards"); kit["boards"]=[entry(f"boards/{f}",title=f[:-4].replace("-"," ")) for f in sorted(os.listdir(b)) if f.endswith(".jpg")] if os.path.isdir(b) else []
     json.dump(kit,open(os.path.join(K,"kit.json"),"w"),indent=1,ensure_ascii=False); print({k:len(v) for k,v in kit.items() if isinstance(v,list)})
 if __name__=="__main__": main()

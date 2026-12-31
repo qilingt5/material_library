@@ -13,7 +13,8 @@ def edges(im):
         for row in a[:int(len(a)*0.05)]:
             if row.mean()<9 and np.percentile(row,97)<22: n+=1
             else: break
-        out.append(n+3 if n>1 else 0)
+        cap=int(len(a)*0.05); jump=1<n<cap-6 and a[n+2:n+6].mean()-a[max(0,n-3):n].mean()>10 # a film edge ends suddenly; a dark subject does not
+        out.append(n+3 if jump else 0)
     return out
 def slug(s): return re.sub(r"[^a-z0-9]+","-",s.lower().replace("'","")).strip("-")[:60].rstrip("-")
 def main(keep,notes,loc,big):
@@ -28,7 +29,7 @@ def main(keep,notes,loc,big):
         ow,oh=json.load(open(f"{big}/{no}.json")); made.add(p); date=re.sub(r"[\[\]]","",m["date"]).strip(" .")
         man.append({"file":f,"group":"photo","subject":c,"title":m["title"].strip("[]") if m["title"].count("[")==1 and m["title"].startswith("[") else m["title"],"source_page":m["page"],"source_file":f"https://tile.loc.gov/image-services/iiif/service:pnp:highsm:{int(no)//100*100:05d}:{no}/full/!2048,2048/0/default.jpg","license":"No known restrictions","license_url":"https://hdl.loc.gov/loc.pnp/res.482.high",
             "author":"Carol M. Highsmith","credit":CREDIT,"description":m["title"]+(" (black film edge trimmed)" if crop else ""),"orig_width":ow,"orig_height":oh,"width":im.width,"height":im.height,"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest(),"category":"Library of Congress, Carol M. Highsmith Archive","source":"Library of Congress Prints & Photographs","artist":"Carol M. Highsmith","date_text":date,"digital_id":"highsm "+no})
-        ann.append({"file":f,"score":float(score),"class":f"photo/{c}/photograph","subject":subject,"features":features,"tags":[c,"photograph","modern","realistic"]+[x for x in tags.split(",") if x]+["relevance:core"]})
+        ann.append({"file":f,"score":float(score),"class":f"photo/{c}/photograph","subject":subject,"features":features,"tags":list(dict.fromkeys([c,"photograph","modern","realistic"]+[x for x in tags.split(",") if x]+["relevance:core"]))})
     for d,_,fs in os.walk(A+"/photo"):
         for x in fs:
             if os.path.join(d,x) not in made: print("left over, not in the notes:",os.path.join(d,x))

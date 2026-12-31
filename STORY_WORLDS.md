@@ -29,7 +29,8 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Old China (`old-china`) | 5 | 2 | 53 | 87 | 0 | 147 |
 | Winter festival (`winter-festival`) | 9 | 0 | 31 | 41 | 0 | 81 |
 | Painted world (`painted-world`) | 68 | 0 | 325 | 78 | 25 | 496 |
-| Wilderness (`wilderness`) | 0 | 159 | 52 | 162 | 17 | 390 |
+| Modern world (`modern-world`) | 2 | 0 | 121 | 32 | 0 | 155 |
+| Wilderness (`wilderness`) | 0 | 159 | 124 | 162 | 17 | 462 |
 
 ## Greek academy
 
@@ -540,9 +541,43 @@ Paintings, prints and drawings to step into.
 | [`met_36493_Ejiri_in_Suruga_Province_Sunsh`](assets/art/ukiyo-e/met_36493_Ejiri_in_Suruga_Province_Sunsh_Ejiri_from_the_series_Thirty_six_Views_.jpg) | Hokusai, Ejiri in Suruga Province (windy field) | 9 |  |
 | [`met_10497_View_from_Mount_Holyoke_Northa`](assets/art/american-landscape-and-realism/met_10497_View_from_Mount_Holyoke_Northampton_Massachusetts_after_a_Thunderstorm.jpg) | Cole, The Oxbow (View from Mount Holyoke after a Thunderstorm) | 9 |  |
 
+## Modern world
+
+Photographs of our own time: streets, buildings, rooms, workshops, ships, trains, power and food.
+
+
+**character** (top 2 of 2)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`blacksmith-at-the-anvil-alabama_05914.jp`](assets/photo/people-at-work/blacksmith-at-the-anvil-alabama_05914.jpg) | Blacksmith at the anvil, Alabama | 9.5 |  |
+| [`plasterers-restoring-a-niche_13206.jpg`](assets/photo/people-at-work/plasterers-restoring-a-niche_13206.jpg) | Plasterers restoring a niche | 9 |  |
+
+**backdrop** (top 6 of 121)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`dusk-traffic-and-skyline-atlanta_47111.j`](assets/photo/cities/dusk-traffic-and-skyline-atlanta_47111.jpg) | Dusk traffic and skyline, Atlanta | 9.5 |  |
+| [`turbines-clouds-and-hay-bales-iowa_39770`](assets/photo/industry-and-energy/turbines-clouds-and-hay-bales-iowa_39770.jpg) | Turbines, clouds and hay bales, Iowa | 9.5 |  |
+| [`iron-spiral-stair-in-a-law-library-iowa_`](assets/photo/interiors/iron-spiral-stair-in-a-law-library-iowa_39676.jpg) | Iron spiral stair in a law library, Iowa | 9.5 |  |
+| [`law-library-balconies-iowa-state-capitol`](assets/photo/interiors/law-library-balconies-iowa-state-capitol_39677.jpg) | Law library balconies, Iowa State Capitol | 9.5 |  |
+| [`angular-titanium-museum-at-night-denver_`](assets/photo/architecture/angular-titanium-museum-at-night-denver_48766.jpg) | Angular titanium museum at night, Denver | 9.5 |  |
+| [`rusted-hopper-cars-on-parallel-tracks-mi`](assets/photo/transport/rusted-hopper-cars-on-parallel-tracks-mississippi_36679.jpg) | Rusted hopper cars on parallel tracks, Mississippi | 9.5 |  |
+
+**prop** (top 6 of 32)
+
+| File | Subject | Score | Note |
+|---|---|---|---|
+| [`worn-saddles-and-coiled-rope-texas_27542`](assets/photo/objects/worn-saddles-and-coiled-rope-texas_27542.jpg) | Worn saddles and coiled rope, Texas | 9.5 |  |
+| [`rows-of-young-swiss-cheese-rounds-wiscon`](assets/photo/food-and-drink/rows-of-young-swiss-cheese-rounds-wisconsin_14173.jpg) | Rows of young Swiss cheese rounds, Wisconsin | 9.5 |  |
+| [`chrome-bird-on-an-old-car-illinois_04406`](assets/photo/objects/chrome-bird-on-an-old-car-illinois_04406.jpg) | Chrome bird on an old car, Illinois | 9.5 |  |
+| [`dried-maize-hung-in-rows-ohio_41517.jpg`](assets/photo/food-and-drink/dried-maize-hung-in-rows-ohio_41517.jpg) | Dried maize hung in rows, Ohio | 9.5 |  |
+| [`room-with-a-quilt-on-a-frame-iowa_39856.`](assets/photo/objects/room-with-a-quilt-on-a-frame-iowa_39856.jpg) | Room with a quilt on a frame, Iowa | 9 |  |
+| [`blue-white-ice-wall-colorado_48597.jpg`](assets/photo/materials/blue-white-ice-wall-colorado_48597.jpg) | Blue-white ice wall, Colorado | 9 |  |
+
 ## Wilderness
 
-Plants, landscapes and animals.
+Plants, landscapes, skies and animals.
 
 
 **creature** (top 6 of 159)
@@ -556,16 +591,16 @@ Plants, landscapes and animals.
 | [`cc0_Velvet_purple_coronet_Boissonneaua_j`](assets/animals/birds/cc0_Velvet_purple_coronet_Boissonneaua_jardini.jpg) | Velvet-purple coronet (Boissonneaua jardini) on a red ginger flower | 9 |  |
 | [`cc0_Snowy_egret_in_T_rcoles_River.jpg`](assets/animals/birds/cc0_Snowy_egret_in_T_rcoles_River.jpg) | Snowy egret (Egretta thula) wading, Tárcoles River | 9 |  |
 
-**backdrop** (top 6 of 52)
+**backdrop** (top 6 of 124)
 
 | File | Subject | Score | Note |
 |---|---|---|---|
-| [`Brakelund_Burial_Ground_1.jpg`](assets/plants/trees/Brakelund_Burial_Ground_1.jpg) | Rime-frosted pines in Brakelund, Sweden | 9 |  |
-| [`Albizia_saman_trunk_leaning_over_the_wat`](assets/plants/trees/Albizia_saman_trunk_leaning_over_the_water_on_a_Mekong_bank_in_sunshine_at_golden_hour_2.jpg) | Rain tree trunk over the Mekong at golden hour (Albizia saman) | 9 |  |
-| [`D_lmen_B_rnste_Waldweg_2015_4649.jpg`](assets/plants/trees/D_lmen_B_rnste_Waldweg_2015_4649.jpg) | Beech avenue in autumn light, Börnste | 9 |  |
-| [`Beilstein_Kaisersbach_Oberes_H_llw_ldle_`](assets/plants/trees/Beilstein_Kaisersbach_Oberes_H_llw_ldle_Birnbaum_mit_Blick_ber_Schmidbachtal_1.jpg) | Pear tree in snowy field at dusk, Beilstein | 8 |  |
-| [`Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dl`](assets/plants/trees/Bad_Rappenau_Bonfeld_M_hlberg_Eiche_s_dlich_vom_Weg_im_November_mit_Gegenlicht.jpg) | Golden oak in November backlight, Bonfeld | 8 |  |
-| [`Bad_Wimpfen_LSG_Altenberg_Mittelberg_Str`](assets/plants/trees/Bad_Wimpfen_LSG_Altenberg_Mittelberg_Streuobstwiese_mit_Raureif.jpg) | Frosty orchard meadow, Bad Wimpfen | 8 |  |
+| [`sunbeam-in-a-slot-canyon-arizona_17626.j`](assets/photo/landscapes/sunbeam-in-a-slot-canyon-arizona_17626.jpg) | Sunbeam in a slot canyon, Arizona | 10 |  |
+| [`sand-ripples-to-the-horizon-colorado_484`](assets/photo/landscapes/sand-ripples-to-the-horizon-colorado_48444.jpg) | Sand ripples to the horizon, Colorado | 9.5 |  |
+| [`winter-light-on-cypress-trees-mississipp`](assets/photo/landscapes/winter-light-on-cypress-trees-mississippi_47009.jpg) | Winter light on cypress trees, Mississippi | 9.5 |  |
+| [`dunes-under-a-dark-storm-shelf-colorado_`](assets/photo/skies-and-weather/dunes-under-a-dark-storm-shelf-colorado_37583.jpg) | Dunes under a dark storm shelf, Colorado | 9.5 |  |
+| [`pastel-sunset-on-a-lake-new-hampshire_48`](assets/photo/skies-and-weather/pastel-sunset-on-a-lake-new-hampshire_48294.jpg) | Pastel sunset on a lake, New Hampshire | 9.5 |  |
+| [`prairie-track-at-sunset-colorado_33677.j`](assets/photo/skies-and-weather/prairie-track-at-sunset-colorado_33677.jpg) | Prairie track at sunset, Colorado | 9.5 |  |
 
 **prop** (top 6 of 162)
 

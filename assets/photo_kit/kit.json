@@ -462,5 +462,48 @@
    "height": 1280
   }
  ],
- "boards": []
+ "boards": [
+  {
+   "file": "boards/blue-hour.jpg",
+   "title": "blue hour",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "boards/fog.jpg",
+   "title": "fog",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "boards/overlay-demo.jpg",
+   "title": "overlay demo",
+   "width": 2380,
+   "height": 2920
+  },
+  {
+   "file": "boards/red-rock.jpg",
+   "title": "red rock",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "boards/rust-and-work.jpg",
+   "title": "rust and work",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "boards/storm-light.jpg",
+   "title": "storm light",
+   "width": 2400,
+   "height": 1500
+  },
+  {
+   "file": "boards/window-morning.jpg",
+   "title": "window morning",
+   "width": 2400,
+   "height": 1500
+  }
+ ]
 }
