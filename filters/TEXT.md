@@ -118,10 +118,13 @@ overflowed its shape.
   `vendor/pretext/`): language-aware break points, Chinese and Japanese punctuation rules, soft hyphens, and the
   line-by-line widths that shaped text needs.
 - Pretext measures through a canvas and does not draw. `text/breaking.js` answers its measuring calls with widths
-  from our own font reader (restoring the page's `OffscreenCanvas` afterwards), so lines are broken on exactly the
-  widths that get drawn, in Node too.
+  from our own font reader, so lines are broken on exactly the widths that get drawn, in Node too. Pretext would
+  also follow the quirks of whichever browser it runs in and the page's language; both are pinned (to Chromium's
+  rules and no language), so a string wraps the same everywhere. The page's `OffscreenCanvas` and `navigator` are
+  swapped for the duration of the call and put back.
 - **Everything else is this library's code:** reading fonts, kerning and ligatures, vertical writing, turning
-  outlines into pixels, and the styles. No canvas is used to draw, so Node and browsers give the same pixels.
+  outlines into pixels, and the styles. No canvas is used to draw. Node and Chromium give identical pixels;
+  Firefox and Safari have not been run.
 
 ## Limits
 

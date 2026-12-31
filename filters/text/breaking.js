@@ -1,23 +1,32 @@
 // Line breaking, done by Pretext (vendor/pretext): it knows where each language lets a line end. It asks a canvas
-// for text widths; here the widths come from our own font reader, so what is measured is exactly what is drawn,
-// in Node as in the browser.
-import { prepareWithSegments, layoutNextLine, layoutWithLines, clearCache } from '../vendor/pretext/layout.js';
+// for text widths; here the widths come from our own font reader, so what is measured is exactly what is drawn.
+// Pretext also follows the rules of whichever browser it finds itself in and of the page's language. Lettering is
+// drawn here, not by the browser, so both are pinned: the same string breaks the same way everywhere.
+import { prepareWithSegments, layoutNextLine, layoutWithLines, clearCache, setLocale } from '../vendor/pretext/layout.js';
 
 const FONT = '16px "material-library-text"';
+const RULES = { userAgent: 'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36', vendor: '', platform: '', language: '' };
 let measure = () => 0;
+setLocale(''); // no page language
 
 class MeasuringCanvas {
   getContext() { return { font: FONT, measureText: (text) => ({ width: measure(text) }) }; }
 }
 
-/** Runs fn with Pretext measuring through `widthOf`. The page's own OffscreenCanvas is put back afterwards. */
+/** Sets a global for the duration of one synchronous call; returns what puts the old one back. */
+function swap(name, value) {
+  const before = Object.getOwnPropertyDescriptor(globalThis, name);
+  Object.defineProperty(globalThis, name, { value, configurable: true, writable: true });
+  return () => { if (before) Object.defineProperty(globalThis, name, before); else delete globalThis[name]; };
+}
+
+/** Runs fn with Pretext measuring through `widthOf` under the pinned rules, then restores the page's globals. */
 function measuringWith(widthOf, fn) {
-  const before = Object.getOwnPropertyDescriptor(globalThis, 'OffscreenCanvas');
-  Object.defineProperty(globalThis, 'OffscreenCanvas', { value: MeasuringCanvas, configurable: true, writable: true });
+  const restore = [swap('OffscreenCanvas', MeasuringCanvas), swap('navigator', RULES)];
   measure = widthOf;
   try { clearCache(); return fn(); } finally {
     clearCache();
-    if (before) Object.defineProperty(globalThis, 'OffscreenCanvas', before); else delete globalThis.OffscreenCanvas;
+    restore.forEach((put) => put());
   }
 }
 

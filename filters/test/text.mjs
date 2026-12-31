@@ -145,6 +145,18 @@ renderText('one two three four five six', { font: 'abril', size: 30, maxWidth: 1
 assert.equal(globalThis.OffscreenCanvas, PageCanvas); if (had) Object.defineProperty(globalThis, 'OffscreenCanvas', had); else delete globalThis.OffscreenCanvas; assert.equal(typeof globalThis.OffscreenCanvas, had ? 'function' : 'undefined'); ok('OffscreenCanvas is restored after breaking lines');
 assert.ok(lines(at('soft\u00adware engi\u00adneering', { maxLength: 320, fonts: [play] })).some((l) => l.endsWith('-'))); ok('soft hyphens show only where a line breaks');
 
+const breaksAs = (userAgent) => execFileSync(process.execPath, ['--input-type=module', '-e', `
+  Object.defineProperty(globalThis, 'navigator', { value: { userAgent: '${userAgent}', vendor: '', platform: 'MacIntel', language: 'en' }, configurable: true });
+  const { breakParagraph } = await import('${new URL('../text/breaking.js', import.meta.url).href}');
+  const width = (t) => [...t].length * 50;
+  const out = [];
+  for (let max = 150; max <= 900; max += 75) for (const t of ['Hello, world (again) at 3.14 https://a.b/c-d?x=1', 'ひらがなとカタカナ、ゃゅょっーの禁則。『本』です。']) out.push(breakParagraph(t, width, max, false).lines);
+  console.log(JSON.stringify(out) + (navigator.platform === 'MacIntel' ? '' : ' navigator changed'));
+`], { encoding: 'utf8' });
+const chromeBreaks = breaksAs('Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36');
+assert.equal(breaksAs('Mozilla/5.0 (X11; rv:140.0) Gecko/20100101 Firefox/140.0'), chromeBreaks);
+assert.equal(breaksAs('Mozilla/5.0 (Macintosh) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15'), chromeBreaks); ok('lines break the same under every browser identity');
+
 // ---- no font given: the same faces prepareFonts picks ----
 
 await prepareFonts('山高水長', { style: 'ink' });
