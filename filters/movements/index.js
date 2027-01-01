@@ -12,6 +12,7 @@ export * as blueHour from './blueHour.js';
 export * as phonkSleeve from './phonkSleeve.js';
 export * as seaGlass from './seaGlass.js';
 export * as deepGrain from './deepGrain.js';
+export * as emberGlow from './emberGlow.js';
 export * as duskFlare from './duskFlare.js';
 export * as azulejo from './azulejo.js';
 export * as basRelief from './basRelief.js';

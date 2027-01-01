@@ -28,7 +28,7 @@ const SOURCES = {
   horse: ['greek/04_geometric_dark_age/terracotta/met_252377_Terracotta_head_of_a_horse.jpg', 'Terracotta head of a horse, Greek, The Met', 'https://www.metmuseum.org/art/collection/search/252377', { x: 0.5, y: 0.5, side: 1 }],
 };
 const USE = {
-  bust: 'cuneiform basRelief material vasepainting engraving silverpoint daguerreotype solarization cubism constructivism artDeco popArt psychedelic streetStencil vaporwave asciiArt lowpoly makie blackWhite duotone cutout papercut wallDrawing surrealism',
+  bust: 'emberGlow cuneiform basRelief material vasepainting engraving silverpoint daguerreotype solarization cubism constructivism artDeco popArt psychedelic streetStencil vaporwave asciiArt lowpoly makie blackWhite duotone cutout papercut wallDrawing surrealism',
   pitcher: 'blueHour phonkSleeve deepGrain fresco illuminatedManuscript stainedglass tapestry mannerism tenebrism pastel autochrome deStijl dada risograph dither girih viennaSecession halftone glitch colorField suprematism',
   girl: 'mosaic byzantineIcon embroidery sfumato woodcut etching sketch oilpaint postImpressionism fauvism expressionism orphism artBrut opArt comic plotter stippling artNouveau azulejo kente bauhaus',
   river: 'parchment inkWash ukiyoe watercolor romanticism videoArt sepia posterize celticInterlace',

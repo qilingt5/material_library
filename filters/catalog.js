@@ -84,6 +84,7 @@ const rows = {
     ['duotone', 'Duotone print', '20th century', 1950],
     ['duskFlare', 'Faded-film sunset photography', 'from the 2010s', 2014],
     ['deepGrain', 'Cinematic grain grade', 'from the 2010s', 2016],
+    ['emberGlow', 'Firelight night photography', 'from the 2010s', 2017],
   ],
   modern: [
     ['fauvism', 'Fauvism', 'c. 1905 to 1908', 1905],
