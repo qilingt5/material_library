@@ -27,9 +27,10 @@ import * as finish from './finish.js';
 import * as colorMatch from './colorMatch.js';
 import * as recolor from './palette.js';
 import * as cutout from './cutout.js';
+import * as figure from './figure.js';
 
 export const filters = { blackWhite, sketch, cyberpunk, parchment, halftone, sepia, duotone, pixelate, posterize, vignette, comic, glitch,
-  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout };
+  oilpaint, watercolor, engraving, mosaic, stainedglass, lowpoly, blueprint, vasepainting, material, sharpen, denoise, adjust, finish, colorMatch, recolor, cutout, figure };
 
 /** [{ name, description, defaults }, ...] */
 export function listFilters() {
@@ -99,5 +100,11 @@ export function applyToCanvas(canvas, name, options = {}) {
 }
 
 export { presets, listPresets, applyPreset, presetSteps, recommend } from './presets.js';
+
+/**
+ * Loads the chart engine (charts/index.js) only when it is needed, because it carries a font and a world map.
+ *   const { drawChart } = await loadCharts();  applyFilter('halftone', drawChart('volcano', data).toImage());
+ */
+export const loadCharts = () => import('./charts/index.js');
 
 export default filters;

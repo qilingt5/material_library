@@ -21,6 +21,10 @@ def lic(x): return f"[{x['license']}]({x['license_url']})"
 assert len({anchor(x) for x in F})==len(F)
 assert {x["theme"] for x in F}=={t for t,_,_ in THEMES}
 n=len(F); nl=collections.Counter(x["license"] for x in F); web=[x for x in F if x["changes"].startswith("PMC")]
+# Which chart in filters/charts draws each form. Forms that are not listed need images, 3D or hand drawing.
+def draw(x):
+    c=DRAW.get(x['form']); return f"\n- **Draw this form:** `{c}` in the [chart toolkit](filters/CHARTS.md)" if c else ''
+DRAW={"ridgeline":"ridgeline","raincloud":"raincloud","violin-and-ecdf":"ecdf","half-violin-strip":"raincloud","jitter-with-median":"raincloud","violin":"raincloud","scatter-with-smooth":"scatter","scatter-with-regression":"scatter","scatter-with-marginals":"scatter","small-multiple-regression":"scatter","ordination":"scatter","ordination-spider":"scatter","small-multiples":"smallMultiples","highlighted-line":"line","direct-labelled-curves":"line","line-with-ribbon":"line","stacked-panels":"line","stacked-area":"stackedArea","model-effects":"line","raster-with-rate":"eventRaster","lollipop-composite":"lollipop","lollipop":"lollipop","lollipop-two-sided":"lollipop","waterfall":"waterfall","swimmer":"swimmer","forest-plot":"forest","funnel-plot":"funnel","cumulative-incidence":"survival","kaplan-meier":"survival","correlation-triangle":"heatmap","clustered-heatmap":"heatmap","discrete-matrix":"heatmap","annotated-grid":"heatmap","rank-heatmap":"heatmap","dot-matrix":"dotMatrix","upset":"upset","composite-bars":"bars","sankey":"sankey","alluvial":"sankey","sunburst":"sunburst","network-series":"network","circular-tree":"tree","circular-dendrogram":"tree","tree-with-icon-table":"tree","circos-links":"chord","chord-with-boxplot":"chord","wind-rose":"rose","rose-small-multiples":"rose","polar-histogram":"rose","radar":"radar","radar-grid":"radar","choropleth-with-points":"map","field-with-contour":"field","section-small-multiples":"field","manhattan":"manhattan","mirrored-manhattan":"manhattan","manhattan-broken-axis":"manhattan","volcano":"volcano","bubble-volcano":"volcano","method-comparison":"scatter","phase-diagram":"phase","region-map":"phase","energy-and-phase":"phase","spectrogram":"field","spectrogram-composite":"field","swimlane-workflow":"flowchart","inclusion-flowchart":"flowchart"}
 o=[f"""# Scientific figures: plotting and design review
 
 **{n} published figures** in `assets/science_figures/`, from {len({x['pmcid'] for x in F})} articles in {len({x['journal'] for x in F})} journals ({min(x['year'] for x in F)}–{max(x['year'] for x in F)}). Each one is reviewed for how it is plotted, why the design works and what to avoid when copying it.
@@ -94,6 +98,10 @@ o.append(f"""
 - **Image quality:** {n-len(web)} figures are cropped from the article PDF. The other {len(web)} are PMC's smaller web versions, about 650 to 760 pixels wide: {"; ".join(f"[{x['subject']}](#{anchor(x)})" for x in web)}.
 - **Data:** `assets/science_figures/reviews.json` holds every review with its caption, citation, DOI and licence. Scores run from 1 to 10 and rate the figure as a design reference.
 
+## Draw figures like these
+
+The image toolkit can draw the main chart form of {sum(x['form'] in DRAW for x in F)} of these {n} figures from your own data, as editable SVG or as an image: see [filters/CHARTS.md](filters/CHARTS.md). Each review below names the chart to use.
+
 ## Licence and credit
 
 {nl['CC BY 4.0']} figures are CC BY 4.0 and {nl['CC0 1.0']} are CC0 1.0. Articles with non-commercial, no-derivatives or share-alike terms were left out. **For CC BY figures, give the authors, article, licence link and a note of any change you make.** Ready-made lines are below each figure and in `assets/ATTRIBUTION.md`. All figures here were saved as JPEG, and most were cropped from a PDF.
@@ -117,7 +125,7 @@ for t,name,q in THEMES:
 
 - **Plotting approach:** {x['approach']}
 - **Why it works:** {x['rationale']}
-- **Watch out:** {x['watch_out']}
+- **Watch out:** {x['watch_out']}{draw(x)}
 
 <sub>{x['authors'].rstrip('.')}. {x['article']}. <i>{x['journal']}</i> {x['year']}, {x['figure']}. <a href="{doi}">{x['doi']}</a>. <a href="{x['license_url']}">{x['license']}</a>. Changes: {x['changes']}.</sub>
 """)

@@ -13,7 +13,8 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 
 | Area | Files | What it gives you |
 |---|---|---|
-| **Looks** (image → image) | 28 filter modules, `index.js` registry | sketch, black-and-white, cyberpunk, parchment, halftone, glitch, oil paint, watercolour, engraving, mosaic, stained glass, low-poly, blueprint, Greek vase painting, gold/bronze/marble, and more (table below) |
+| **Charts** (data → figure) | `charts/`, guide in [CHARTS.md](CHARTS.md) | 31 scientific chart types as SVG or as an image that any filter can take |
+| **Looks** (image → image) | 29 filter modules, `index.js` registry | sketch, black-and-white, cyberpunk, parchment, halftone, glitch, oil paint, watercolour, engraving, mosaic, stained glass, low-poly, blueprint, Greek vase painting, gold/bronze/marble, and more (table below) |
 | **Layout** | `layout.js`, `cutout.js`, `compose.js` | smart crop, subject cutout, text-safe zones with a contrast guarantee, one-call login layout, blend modes |
 | **Motion** | `motion.js`, `timeline.js` | Ken Burns, single-photo parallax, looping effects, 11 transitions, a scene sequencer |
 | **Presets** | `presets.js` | 25 named recipes tied to the catalog's culture values, plus `recommend()` per asset |
@@ -51,6 +52,7 @@ the browser's `ImageData`, so canvas pixels can be passed straight in.
 | `finish.js` | `finish` | Rounded corners, border, soft drop shadow (keeps transparency, grows the canvas) | `radius`, `border`, `shadow`, `shadowBlur`, `shadowOffsetY` |
 | `palette.js` | `recolor` | Maps tone through a brand palette; exports `dominantColors(img, k)` | `palette`, `blend`, `preserveLuma` |
 | `colorMatch.js` | `colorMatch` | Colour transfer so a set of assets shares one colour family (needs `reference`) | `reference`, `strength`, `luminance` |
+| `figure.js` | `figure` | Redraws a picture like a journal figure (`ridgeline`, `contour`, `heatmap`, `dots`) | `mode`, `scale`, `invert`, `size`, `levels`, `overlap` |
 | `cutout.js` | `cutout` | Removes a plain/gradient backdrop, returns soft alpha; exports `matte()` | `tolerance`, `step`, `shrink`, `feather`, `keepLargest` |
 
 Every module exports `name`, `description`, `defaults`, `apply(img, options)` and a default object with the same fields,
@@ -216,7 +218,7 @@ node cli/render.mjs some.jpg --preset innovation-glitch --frames 48 --seed 7 --o
 
 Inputs are files, folders, or catalog rows selected with `--where key=value` (repeatable). Every output gets a `.credit.txt` with the source,
 author, licence and whether attribution or share-alike is required, plus a line in `manifest.jsonl` (preset, size, layout box, contrast).
-`--help` lists all options.
+`--help` lists all options. The same command draws charts from CSV or JSON (`--chart`), see [CHARTS.md](CHARTS.md).
 
 ## Use in the browser
 
@@ -261,9 +263,10 @@ Serve the repository root (`python3 -m http.server 8765`) and open, under `/filt
 | `glitch-demo.html` | live glitch with a slider per parameter and random seeds |
 | `layout-demo.html?img=a.jpg\|b.jpg` | cutout, login layouts with sample text and contrast result, crops |
 | `motion-demo.html?img=a.jpg\|b.jpg\|c.jpg` | Ken Burns, parallax, loop effects, every transition, a 3-scene timeline |
+| `chart-demo.html` | every chart type with editable data, options, themes and SVG/PNG download |
 | `gpu-demo.html?img=a.jpg\|b.jpg` | GPU vs CPU side by side, timings, worker pool |
 
-Tests: `npm test` (Node: every filter, then layout/cutout/motion/timeline/presets) and `npm run test:browser` (headless Chromium via Playwright:
+Tests: `npm test` (Node: every filter, then layout/cutout/motion/timeline/presets, then every chart) and `npm run test:browser` (headless Chromium via Playwright:
 GPU-vs-CPU parity, GPU glitch determinism, worker-vs-main-thread equality). The browser test needs WebGL2; in headless Linux it runs on a
 software renderer, so its timings only show relative cost — a real GPU is far faster.
 
@@ -285,5 +288,5 @@ These are suggestions, not rules; `CULTURE_USAGE.md` and `assets/culture_tags.js
 
 ## Licence
 
-The code in this folder is CC0-1.0 (`jpeg-js` and `pngjs`, used only by the optional CLI, have their own licences). The images in `assets/` keep their own licences (see `assets/ATTRIBUTION.md`);
+The code in this folder is CC0-1.0 (`jpeg-js` and `pngjs`, used only by the optional CLI, have their own licences). `charts/font.js` holds letter shapes from Inter (SIL Open Font License 1.1) and `charts/world.js` holds public-domain Natural Earth outlines. The images in `assets/` keep their own licences (see `assets/ATTRIBUTION.md`);
 a filtered copy of a CC BY or CC BY-SA image is still a derivative and still needs attribution.

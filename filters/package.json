@@ -1,12 +1,12 @@
 {
   "name": "material-library-filters",
-  "version": "1.0.0",
-  "description": "Image filters, layout, motion, presets, WebGL2 renderer and a batch CLI for the material library (browser canvas and Node)",
+  "version": "1.1.0",
+  "description": "Image filters, scientific charts, layout, motion, presets, WebGL2 renderer and a batch CLI for the material library (browser canvas and Node)",
   "type": "module",
   "main": "index.js",
   "license": "CC0-1.0",
   "scripts": {
-    "test": "node test/smoke.mjs && node test/modules.mjs",
+    "test": "node test/smoke.mjs && node test/modules.mjs && node test/charts.mjs",
     "test:browser": "node test/browser.mjs"
   },
   "optionalDependencies": {

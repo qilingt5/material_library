@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific charts</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f6f4; --panel: #fff; --ink: #191919; --soft: #5c5c5c; --line: #d9d9d6; --on: #257de0; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17181a; --panel: #202225; --ink: #f0f0ee; --soft: #b3b3b0; --line: #3a3c40; --on: #5aa0f0; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--ink); display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: 100vh; }
+  nav { border-right: 1px solid var(--line); padding: 16px 12px; max-height: 100vh; overflow: auto; position: sticky; top: 0; }
+  h1 { font-size: 17px; margin: 0 8px 12px; } nav h2 { font-size: 12px; color: var(--soft); font-weight: 600; margin: 14px 8px 4px; }
+  nav button { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; font: inherit; padding: 4px 8px; border-radius: 5px; cursor: pointer; }
+  nav button:hover { background: var(--line); } nav button[aria-current=true] { background: var(--on); color: #fff; }
+  :focus-visible { outline: 2px solid var(--on); outline-offset: 1px; }
+  main { padding: 16px 20px 40px; max-width: 1180px; } .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; margin: 12px 0; }
+  label { font-size: 12px; color: var(--soft); display: grid; gap: 3px; } select, .row button, textarea { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 6px 9px; } .row button { cursor: pointer; }
+  #stage { border: 1px solid var(--line); border-radius: 6px; overflow: auto; background: var(--panel); } #stage svg, #stage canvas { display: block; width: 100%; height: auto; }
+  #q { margin: 0; font-size: 16px; } #warn { color: #a34300; margin: 8px 0; white-space: pre-line; } @media (prefers-color-scheme: dark) { #warn { color: #ffb27a; } }
+  .edit { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } textarea { width: 100%; height: 260px; font: 12px/1.45 ui-monospace, monospace; resize: vertical; }
+  #tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--bg); padding: 4px 8px; border-radius: 4px; font-size: 12px; max-width: 320px; display: none; z-index: 5; }
+  @media (max-width: 760px) { body { grid-template-columns: 1fr; } nav { position: static; max-height: 220px; border-right: 0; border-bottom: 1px solid var(--line); } .edit { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav aria-label="Chart types"><h1>Scientific charts</h1><div id="list"></div></nav>
+<main>
+  <p id="q"></p>
+  <div class="row">
+    <label>Size<select id="size"><option value="double">Two columns, 183 mm</option><option value="single">One column, 89 mm</option><option value="slide">Slide</option></select></label>
+    <label>Theme<select id="theme"><option>light</option><option>dark</option><option>grey</option></select></label>
+    <label>Image filter on top<select id="filter"><option value="">None</option></select></label>
+    <button id="svg">Save SVG</button><button id="png">Save PNG, 300 dpi</button>
+  </div>
+  <div id="stage"></div><p id="warn" role="status"></p>
+  <div class="edit">
+    <label>Data: JSON, or CSV with a header row<textarea id="data" spellcheck="false"></textarea></label>
+    <label>Options: title, subtitle, note, axis labels and chart settings<textarea id="opts" spellcheck="false"></textarea></label>
+  </div>
+</main>
+<div id="tip"></div>
+<script type="module">
+import { charts, samples, drawChart, fromTable, parseCSV } from './charts/index.js';
+import { listFilters, applyFilter, drawToCanvas } from './index.js';
+const $ = (id) => document.getElementById(id), THEMES = { distributions: 'Distributions', relationships: 'Relationships', 'time-series': 'Change over time', 'intervals-and-evidence': 'Effects and evidence', 'matrices-and-heatmaps': 'Grids and heatmaps', 'sets-flows-and-parts': 'Sets, flows and parts', 'networks-and-trees': 'Networks and trees', circular: 'Circular', 'genome-scale': 'Genome scale', 'fields-and-phases': 'Fields and phases', maps: 'Maps', schematics: 'Flowcharts' };
+const NAMES = { ecdf: 'Cumulative share (ECDF)', upset: 'UpSet', phase: 'Phase diagram', meta: 'Meta-analysis', rose: 'Wind rose', embedding: 'Embedding (UMAP, t-SNE)' }, words = (n) => NAMES[n] || (n[0].toUpperCase() + n.slice(1)).replace(/([a-z])([A-Z])/g, (_, a, b) => `${a} ${b.toLowerCase()}`);
+let current, chart, timer;
+for (const [t, title] of Object.entries(THEMES)) { const h = document.createElement('h2'); h.textContent = title; $('list').append(h); for (const [n, s] of Object.entries(samples)) if (charts[s.type].theme === t) { const b = document.createElement('button'); b.textContent = words(n); b.dataset.n = n; b.onclick = () => pick(n); $('list').append(b); } }
+for (const f of listFilters()) if (!['colorMatch', 'cutout'].includes(f.name)) $('filter').add(new Option(words(f.name), f.name));
+function pick(n) { current = n; const s = samples[n]; for (const b of document.querySelectorAll('nav button')) b.setAttribute('aria-current', b.dataset.n === n); $('q').textContent = charts[s.type].question; $('data').value = pack(s.data); $('opts').value = JSON.stringify(s.options, null, 2); history.replaceState(null, '', '#' + n); draw(); }
+const pack = (d) => JSON.stringify(d, null, 1).replace(/\[\s+((?:-?[\d.e+-]+|null|"[^"]*")(?:,\s+(?:-?[\d.e+-]+|null|"[^"]*"))*)\s+\]/g, (_, m) => `[${m.replace(/,\s+/g, ', ')}]`);
+function read() { const t = $('data').value.trim(), type = samples[current].type; if (/^[[{]/.test(t)) return JSON.parse(t); const d = fromTable(type, parseCSV(t)); return d; }
+function draw() {
+  $('warn').textContent = ''; try {
+    chart = drawChart(samples[current].type, read(), { ...JSON.parse($('opts').value || '{}'), size: $('size').value, theme: $('theme').value });
+    const f = $('filter').value; $('stage').textContent = ''; $('stage').style.maxWidth = $('size').value === 'single' ? '560px' : '';
+    if (f) { const c = document.createElement('canvas'); drawToCanvas(c, applyFilter(f, chart.toImage({ scale: 2 }))); c.setAttribute('role', 'img'); c.setAttribute('aria-label', words(current)); $('stage').append(c); }
+    else { const svg = new DOMParser().parseFromString(chart.toSVG({ outlines: true }), 'image/svg+xml').documentElement; $('stage').append(document.importNode(svg, true)); }
+    $('warn').textContent = chart.warnings.join('\n');
+  } catch (e) { $('warn').textContent = `Could not draw this: ${e.message}`; }
+  window.__drawn = current;
+}
+const later = () => { clearTimeout(timer); timer = setTimeout(draw, 350); }; for (const i of ['size', 'theme', 'filter']) $(i).onchange = draw; $('data').oninput = later; $('opts').oninput = later;
+$('stage').onpointermove = (e) => { const m = e.target.closest?.('path, rect, circle, line, polygon, polyline, g'), t = m?.querySelector(':scope > title') || m?.closest('g')?.querySelector(':scope > title'); const q = $('tip'); if (!t) { q.style.display = 'none'; return; } q.textContent = t.dataset?.text || t.textContent; q.style.display = 'block'; q.style.left = Math.min(innerWidth - q.offsetWidth - 8, e.clientX + 14) + 'px'; q.style.top = Math.min(innerHeight - q.offsetHeight - 8, e.clientY + 14) + 'px'; };
+$('stage').onpointerleave = () => { $('tip').style.display = 'none'; };
+const save = (blob, ext) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${current}.${ext}`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+$('svg').onclick = () => save(new Blob([chart.toSVG({ physical: true, outlines: true })], { type: 'image/svg+xml' }), 'svg');
+$('png').onclick = () => { let i = chart.toImage({ dpi: 300 }); if ($('filter').value) i = applyFilter($('filter').value, i); drawToCanvas(document.createElement('canvas'), i).toBlob((b) => save(b, 'png')); };
+addEventListener('hashchange', () => { const n = location.hash.slice(1); if (samples[n] && n !== current) pick(n); });
+pick(samples[location.hash.slice(1)] ? location.hash.slice(1) : 'raincloud');
+</script>
+</body>
+</html>
