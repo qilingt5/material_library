@@ -2,7 +2,7 @@
 
 Visual quality score (1–10) assigned by reviewing each image: sharpness, exposure, composition, subject clarity, resolution and usefulness as a reference/asset. **A** ≥ 8 (excellent), **B** 6–7.5 (good), **C** < 6 (usable with caveats, or off-topic). `auto` is an independent objective score (resolution + sharpness + exposure). Full machine-readable data: `assets/catalog.csv` / `assets/catalog.json`.
 
-**2753 annotated images** · mean score 7.41 · tiers A/B/C = 1266/1294/193
+**2853 annotated images** · mean score 7.43 · tiers A/B/C = 1338/1322/193
 
 ## Classification summary
 
@@ -578,6 +578,93 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 | scenes | laboratory | interior-print | 11 | 7.2 |
 | scenes | library | interior-photograph | 27 | 7.1 |
 | scenes | library | interior-print | 2 | 7.0 |
+| science_figures | circular | chord-with-boxplot | 1 | 8.5 |
+| science_figures | circular | circos-links | 1 | 8.5 |
+| science_figures | circular | circular-manhattan | 1 | 8.5 |
+| science_figures | circular | polar-histogram | 1 | 8.0 |
+| science_figures | circular | radar | 1 | 6.5 |
+| science_figures | circular | radar-grid | 1 | 8.0 |
+| science_figures | circular | rose-small-multiples | 1 | 8.0 |
+| science_figures | circular | synteny | 1 | 8.0 |
+| science_figures | circular | wind-rose | 1 | 7.5 |
+| science_figures | distributions | half-violin-strip | 1 | 8.5 |
+| science_figures | distributions | jitter-with-median | 1 | 7.5 |
+| science_figures | distributions | raincloud | 3 | 8.0 |
+| science_figures | distributions | ridgeline | 1 | 9.0 |
+| science_figures | distributions | violin | 2 | 7.2 |
+| science_figures | distributions | violin-and-ecdf | 1 | 9.0 |
+| science_figures | distributions | violin-with-image-maps | 1 | 8.0 |
+| science_figures | embeddings | embedding-with-heatmap | 1 | 8.0 |
+| science_figures | embeddings | image-embedding | 1 | 8.0 |
+| science_figures | embeddings | method-comparison | 1 | 8.0 |
+| science_figures | fields-and-phases | conceptual-landscape | 1 | 9.0 |
+| science_figures | fields-and-phases | energy-and-phase | 1 | 8.5 |
+| science_figures | fields-and-phases | phase-diagram | 2 | 8.2 |
+| science_figures | fields-and-phases | region-map | 1 | 8.0 |
+| science_figures | fields-and-phases | spectrogram | 1 | 7.5 |
+| science_figures | fields-and-phases | spectrogram-composite | 1 | 9.0 |
+| science_figures | genome-scale | bubble-volcano | 1 | 8.0 |
+| science_figures | genome-scale | manhattan | 1 | 9.0 |
+| science_figures | genome-scale | manhattan-broken-axis | 1 | 7.5 |
+| science_figures | genome-scale | mirrored-manhattan | 1 | 8.0 |
+| science_figures | genome-scale | volcano | 1 | 8.0 |
+| science_figures | intervals-and-evidence | cumulative-incidence | 1 | 9.0 |
+| science_figures | intervals-and-evidence | forest-plot | 2 | 8.8 |
+| science_figures | intervals-and-evidence | funnel-plot | 2 | 7.5 |
+| science_figures | intervals-and-evidence | kaplan-meier | 1 | 8.5 |
+| science_figures | intervals-and-evidence | lollipop | 1 | 7.5 |
+| science_figures | intervals-and-evidence | lollipop-composite | 1 | 9.0 |
+| science_figures | intervals-and-evidence | lollipop-two-sided | 1 | 7.0 |
+| science_figures | intervals-and-evidence | predictive-check | 1 | 8.0 |
+| science_figures | intervals-and-evidence | swimmer | 1 | 8.0 |
+| science_figures | intervals-and-evidence | waterfall | 2 | 8.5 |
+| science_figures | maps | bathymetry | 1 | 8.5 |
+| science_figures | maps | choropleth-with-points | 1 | 7.5 |
+| science_figures | maps | direction-map | 1 | 8.5 |
+| science_figures | maps | field-with-contour | 1 | 8.5 |
+| science_figures | maps | heat-map-grid | 1 | 8.5 |
+| science_figures | maps | multi-layer-map | 1 | 8.5 |
+| science_figures | maps | section-small-multiples | 1 | 8.5 |
+| science_figures | matrices-and-heatmaps | annotated-grid | 1 | 9.0 |
+| science_figures | matrices-and-heatmaps | clustered-heatmap | 3 | 7.8 |
+| science_figures | matrices-and-heatmaps | correlation-triangle | 2 | 8.5 |
+| science_figures | matrices-and-heatmaps | discrete-matrix | 1 | 8.5 |
+| science_figures | matrices-and-heatmaps | dot-matrix | 1 | 8.0 |
+| science_figures | matrices-and-heatmaps | rank-heatmap | 1 | 7.5 |
+| science_figures | networks-and-trees | circular-dendrogram | 1 | 7.0 |
+| science_figures | networks-and-trees | circular-tree | 1 | 8.0 |
+| science_figures | networks-and-trees | facing-trees | 1 | 8.5 |
+| science_figures | networks-and-trees | network-series | 1 | 8.0 |
+| science_figures | networks-and-trees | spatial-tree | 1 | 8.5 |
+| science_figures | networks-and-trees | tree-with-icon-table | 1 | 9.0 |
+| science_figures | networks-and-trees | tree-with-images | 1 | 7.5 |
+| science_figures | relationships | ordination | 1 | 7.5 |
+| science_figures | relationships | ordination-spider | 1 | 7.0 |
+| science_figures | relationships | scatter-with-marginals | 2 | 8.0 |
+| science_figures | relationships | scatter-with-regression | 1 | 8.0 |
+| science_figures | relationships | scatter-with-smooth | 1 | 9.0 |
+| science_figures | relationships | small-multiple-regression | 1 | 7.0 |
+| science_figures | schematics | annotated-pipeline | 1 | 8.5 |
+| science_figures | schematics | inclusion-flowchart | 1 | 7.5 |
+| science_figures | schematics | quadrant | 1 | 7.5 |
+| science_figures | schematics | summary-model | 1 | 8.5 |
+| science_figures | schematics | swimlane-workflow | 1 | 8.0 |
+| science_figures | sets-flows-and-parts | alluvial | 1 | 7.5 |
+| science_figures | sets-flows-and-parts | composite-bars | 1 | 8.5 |
+| science_figures | sets-flows-and-parts | network-to-sankey | 1 | 7.0 |
+| science_figures | sets-flows-and-parts | sankey | 2 | 8.2 |
+| science_figures | sets-flows-and-parts | sunburst | 1 | 7.5 |
+| science_figures | sets-flows-and-parts | treemap | 1 | 7.0 |
+| science_figures | sets-flows-and-parts | upset | 2 | 8.0 |
+| science_figures | time-series | direct-labelled-curves | 1 | 8.5 |
+| science_figures | time-series | highlighted-line | 1 | 7.5 |
+| science_figures | time-series | line-with-inset | 1 | 7.5 |
+| science_figures | time-series | line-with-ribbon | 1 | 7.5 |
+| science_figures | time-series | model-effects | 1 | 8.5 |
+| science_figures | time-series | raster-with-rate | 1 | 8.5 |
+| science_figures | time-series | small-multiples | 1 | 9.5 |
+| science_figures | time-series | stacked-area | 1 | 8.0 |
+| science_figures | time-series | stacked-panels | 1 | 8.5 |
 
 ## ai / automata
 
@@ -6475,3 +6562,577 @@ Visual quality score (1–10) assigned by reviewing each image: sharpness, expos
 |---|---|---|---|---|---|
 | 7 (B) | 7.3 | Bodleian Library interior (Loggan engraving) | Two panoramic engraved views of long galleried halls | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_dm4vncd8_bodleian_library_interior_loggan_engraving.jpg` |
 | 7 (B) | 7.5 | Scholar in a library (engraving) | Large covered table with globes before walls of books | wisdom-and-learning, heritage-and-tradition | `scenes/library/wellcome_wfkx3dq6_scholar_in_a_library_engraving.jpg` |
+
+## science_figures / circular
+
+
+### science_figures/circular/chord-with-boxplot
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | Movement of Salmonella between world regions | A chord diagram coloured by source region beside box plots of time spent in each, in the same colours. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc10547704_Movement_of_Salmonella_between_world_regions.jpg` |
+
+### science_figures/circular/circos-links
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.3 | One genetic variant linked to forty proteins | A chromosome ring with black links from a single locus to each protein gene, and red and blue only for the named ones. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc9192739_One_genetic_variant_linked_to_forty_proteins.jpg` |
+
+### science_figures/circular/circular-manhattan
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 3.8 | Two genome scans as concentric rings | Two Manhattan plots on inner and outer rings around one chromosome axis, in greys with a red threshold circle. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc8055541_Two_genome_scans_as_concentric_rings.jpg` |
+
+### science_figures/circular/polar-histogram
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Nerve direction in four whisker types | Three-dimensional reconstructions above polar histograms drawn inside the same anatomical outline, with a summary index at the right. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc12216610_Nerve_direction_in_four_whisker_types.jpg` |
+
+### science_figures/circular/radar
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 6.5 (B) | 5.1 | Policy scores on nine criteria | Four overlaid radar outlines with different markers over nine axes. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc12753081_Policy_scores_on_nine_criteria.jpg` |
+
+### science_figures/circular/radar-grid
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.4 | Information carried by touch-sensor types | A grid of radar charts, by feature across and density down, each with a dotted ring for the combined total, plus bars below. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc9762576_Information_carried_by_touch_sensor_types.jpg` |
+
+### science_figures/circular/rose-small-multiples
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | GPS direction error at six test points | Six grey rose diagrams with the same scale, one per location. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc6638960_GPS_direction_error_at_six_test_points.jpg` |
+
+### science_figures/circular/synteny
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Matching chromosomes of two catfish species | Two genomes face each other on a circle, with ribbons joining matching genes and one colour per chromosome. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc9270728_Matching_chromosomes_of_two_catfish_species.jpg` |
+
+### science_figures/circular/wind-rose
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.1 | Annual wind rose for a research area | Sixteen directions with bar length for frequency and stacked colour for wind speed. | wisdom-and-learning, innovation-and-curiosity | `science_figures/circular/pmc6170549_Annual_wind_rose_for_a_research_area.jpg` |
+
+## science_figures / distributions
+
+
+### science_figures/distributions/half-violin-strip
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 3.3 | S-phase percentages across twelve student-run replicates | One narrow facet per replicate with points, a large median dot and a half-violin; colour runs from blue to green through time. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc10868854_S_phase_percentages_across_twelve_student_run_replicates.jpg` |
+
+### science_figures/distributions/jitter-with-median
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.7 | Root-order dissimilarity as jittered points with medians | Faded jittered points behind a solid centre marker with standard-error bars for three groups. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc8055976_Root_order_dissimilarity_as_jittered_points_with_medians.jpg` |
+
+### science_figures/distributions/raincloud
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.4 | Raincloud of entropy by surgical adhesion grade | Half-violin, box plot and jittered points for three ordered grades in a single hue, with one comparison bracket. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc11198761_Raincloud_of_entropy_by_surgical_adhesion_grade.jpg` |
+| 8 (A) | 4.0 | Heritability across six phenotype definitions | Rainclouds for six methods in a green, blue and red family palette, where related methods share a hue. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc11661606_Heritability_across_six_phenotype_definitions.jpg` |
+| 8 (A) | 5.3 | Classifier accuracy as rainclouds and trend lines | Half-violin, box and raw points per condition, with group means joined across algorithms and a dashed chance line at 50%. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc9192640_Classifier_accuracy_as_rainclouds_and_trend_lines.jpg` |
+
+### science_figures/distributions/ridgeline
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.6 | Ridgeline of mismatch counts by SNP distance | Six density curves share one x-axis, offset vertically by SNP distance, ordered 0 to 5 and filled with a sequential viridis ramp. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc10924453_Ridgeline_of_mismatch_counts_by_SNP_distance.jpg` |
+
+### science_figures/distributions/violin
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.6 | Stop-codon scores, treated against control | Violins with median and quartile lines, treatment in orange and control in grey, split by a divider with a zero line. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc7544508_Stop_codon_scores_treated_against_control.jpg` |
+| 7 (B) | 5.1 | Two outlined violins of class balance | Two unfilled violins with the sample size written in each axis label. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc11065424_Two_outlined_violins_of_class_balance.jpg` |
+
+### science_figures/distributions/violin-and-ecdf
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Change-point estimates under rising noise: violins and ECDFs | Horizontal violins stacked by noise level beside cumulative step curves in the same colours, with the true change point as a dashed line in both. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc10795988_Change_point_estimates_under_rising_noise_violins_and_ECDFs.jpg` |
+
+### science_figures/distributions/violin-with-image-maps
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 6.3 | Cell areas as tissue maps, violins and a size-DNA scatter | Segmented tissue is coloured by cell area beside violins with every cell drawn as a dot, then a scatter of cell area against nuclear signal. | wisdom-and-learning, innovation-and-curiosity | `science_figures/distributions/pmc12599956_Cell_areas_as_tissue_maps_violins_and_a_size_DNA_scatter.jpg` |
+
+## science_figures / embeddings
+
+
+### science_figures/embeddings/embedding-with-heatmap
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Two states of tumour cells from one patient | A labelled two-group t-SNE beside a heatmap of the genes that separate them, grouped by pathway. | wisdom-and-learning, innovation-and-curiosity | `science_figures/embeddings/pmc6520360_Two_states_of_tumour_cells_from_one_patient.jpg` |
+
+### science_figures/embeddings/image-embedding
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | Materials arranged by human judgement | t-SNE maps whose points are photographs of the samples with coloured borders, beside similarity matrices. | wisdom-and-learning, innovation-and-curiosity | `science_figures/embeddings/pmc12614792_Materials_arranged_by_human_judgement.jpg` |
+
+### science_figures/embeddings/method-comparison
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.1 | Cancer types under three embedding methods | PCA and two t-SNE maps in columns and two inputs in rows, each with a silhouette score printed below. | wisdom-and-learning, innovation-and-curiosity | `science_figures/embeddings/pmc11157742_Cancer_types_under_three_embedding_methods.jpg` |
+
+## science_figures / fields-and-phases
+
+
+### science_figures/fields-and-phases/conceptual-landscape
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 3.6 | Tipping points in a declining ecosystem | Ball-in-valley landscapes stand above a state curve, with dotted lines linking each landscape to its point and icons for species. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc10796024_Tipping_points_in_a_declining_ecosystem.jpg` |
+
+### science_figures/fields-and-phases/energy-and-phase
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.9 | Energy curves and phase map of a superconductor | A family of energy curves coloured by field strength, with the same colours as dots on the phase diagram. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc11696495_Energy_curves_and_phase_map_of_a_superconductor.jpg` |
+
+### science_figures/fields-and-phases/phase-diagram
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.0 | Field-temperature phase diagram of Ce3Bi4Pd3 | Measured boundaries with error bars over tinted phase regions, and a second measure on the right axis. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc6889157_Field_temperature_phase_diagram_of_Ce3Bi4Pd3.jpg` |
+| 8 (A) | 4.8 | Droplet types by size and dopant level | Every observation as a coloured symbol, with three theory curves drawn across as boundaries. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc5789817_Droplet_types_by_size_and_dopant_level.jpg` |
+
+### science_figures/fields-and-phases/region-map
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.7 | Microbe resilience regions and response curves | A parameter plane split into coloured regions, next to curves that reuse the same colours and labels. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc6170546_Microbe_resilience_regions_and_response_curves.jpg` |
+
+### science_figures/fields-and-phases/spectrogram
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.2 | Spectrogram of willow tit calls | Greyscale time-frequency plot with few ticks and no frame. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc5493917_Spectrogram_of_willow_tit_calls.jpg` |
+
+### science_figures/fields-and-phases/spectrogram-composite
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.8 | Katydid ears tuned to bat calls | An ear-gain curve turned on its side to share the frequency axis with four spectrograms, and a dashed line at zero gain. | wisdom-and-learning, innovation-and-curiosity | `science_figures/fields-and-phases/pmc9519150_Katydid_ears_tuned_to_bat_calls.jpg` |
+
+## science_figures / genome-scale
+
+
+### science_figures/genome-scale/bubble-volcano
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.5 | Protein partners of six Rab proteins | Six volcano plots where bubble size adds a third measure and known partners are red or blue. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/genome-scale/pmc6639074_Protein_partners_of_six_Rab_proteins.jpg` |
+
+### science_figures/genome-scale/manhattan
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 2.5 | Genome scan for Raynaud's phenomenon | Pale alternating chromosomes with saturated colour and diamonds only on significant regions, each named. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/genome-scale/pmc10570309_Genome_scan_for_Raynaud_s_phenomenon.jpg` |
+
+### science_figures/genome-scale/manhattan-broken-axis
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.4 | Genome scan across 45 traits | Two alternating colours with a broken y-axis to fit very strong signals. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/genome-scale/pmc7902658_Genome_scan_across_45_traits.jpg` |
+
+### science_figures/genome-scale/mirrored-manhattan
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.1 | Body-shape genome scan before and after correction | Two scans mirrored around one chromosome axis. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/genome-scale/pmc11065275_Body_shape_genome_scan_before_and_after_correction.jpg` |
+
+### science_figures/genome-scale/volcano
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.8 | Runx3 target genes | Volcano plot with grey background genes, two colours for direction and labels coloured by gene group. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/genome-scale/pmc11729954_Runx3_target_genes.jpg` |
+
+## science_figures / intervals-and-evidence
+
+
+### science_figures/intervals-and-evidence/cumulative-incidence
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.1 | Cervical lesions in vaccine-targeted and earlier cohorts | Rising cumulative incidence steps with confidence bands, and a table of people at risk and events under the same time axis. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc11743916_Cervical_lesions_in_vaccine_targeted_and_earlier_cohorts.jpg` |
+
+### science_figures/intervals-and-evidence/forest-plot
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.3 | Gene effects on three COVID-19 outcomes | Grouped forest plot with one block per gene, three ordered outcomes each, a line at 1 and the exact numbers in columns on the right. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc10550956_Gene_effects_on_three_COVID_19_outcomes.jpg` |
+| 8.5 (A) | 4.5 | Meta-analysis of workplace deaths among migrant workers | Classic forest plot: study squares with intervals, a diamond for the pooled estimate, log axis and heterogeneity printed below. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc11868777_Meta_analysis_of_workplace_deaths_among_migrant_workers.jpg` |
+
+### science_figures/intervals-and-evidence/funnel-plot
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.6 | Funnel plot with filled-in missing studies | Effect against standard error with an inverted axis, a white funnel on grey, and open circles for imputed studies. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc7029938_Funnel_plot_with_filled_in_missing_studies.jpg` |
+| 7 (B) | 4.7 | Paired funnel plots for two resistance outcomes | Two funnels with matching axes, shown side by side in greyscale. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc11661791_Paired_funnel_plots_for_two_resistance_outcomes.jpg` |
+
+### science_figures/intervals-and-evidence/kaplan-meier
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.0 | Survival after surgery by recurrence and risk score | Two Kaplan-Meier panels with curves labelled directly, one p-value each and the number at risk below. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc5935683_Survival_after_surgery_by_recurrence_and_risk_score.jpg` |
+
+### science_figures/intervals-and-evidence/lollipop
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.7 | Mutation counts along the AP4B1 protein | Lollipop heights count the reports at each position, above a bar of protein domains. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc7071676_Mutation_counts_along_the_AP4B1_protein.jpg` |
+
+### science_figures/intervals-and-evidence/lollipop-composite
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.4 | Extreme events facing penguin species | Mirrored densities above; below, one row per species with stacked shares and a min-max line, sea to the left and land to the right of zero. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc12547633_Extreme_events_facing_penguin_species.jpg` |
+
+### science_figures/intervals-and-evidence/lollipop-two-sided
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.9 | THPO variants above and below the gene model | Two disease groups sit on opposite sides of the same gene track, in black and red. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc9762605_THPO_variants_above_and_below_the_gene_model.jpg` |
+
+### science_figures/intervals-and-evidence/predictive-check
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.1 | Predictive check of a drug-concentration model | Observed points and percentile lines over shaded model predictions on a log axis, with survival checks beside it. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc6351525_Predictive_check_of_a_drug_concentration_model.jpg` |
+
+### science_figures/intervals-and-evidence/swimmer
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.0 | Time on treatment for 45 patients | One horizontal bar per patient sorted by duration, with event symbols and a header band marking the two treatment phases. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc10762051_Time_on_treatment_for_45_patients.jpg` |
+
+### science_figures/intervals-and-evidence/waterfall
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.1 | Best tumour-size change per patient | One bar per patient sorted from growth to shrinkage, coloured by clinical benefit, with labelled response thresholds. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc10924203_Best_tumour_size_change_per_patient.jpg` |
+| 8 (A) | 4.7 | Tumour shrinkage by HER2 mutation type | Sorted bars coloured by mutation subtype, with threshold lines and a results table set inside the empty corner. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/intervals-and-evidence/pmc9422117_Tumour_shrinkage_by_HER2_mutation_type.jpg` |
+
+## science_figures / maps
+
+
+### science_figures/maps/bathymetry
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.7 | Gas-hydrate zone on the Black Sea floor | Shaded sea-floor relief with depth colours, mapped limits, gas-flare dots, a locator map and a zoomed inset. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc5760725_Gas_hydrate_zone_on_the_Black_Sea_floor.jpg` |
+
+### science_figures/maps/choropleth-with-points
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.4 | Cities and regions committed to climate action | Country shading by share with a dot for each actor. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc7648009_Cities_and_regions_committed_to_climate_action.jpg` |
+
+### science_figures/maps/direction-map
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.2 | Ancestor locations for four plant samples | Lines from each sample to its inferred ancestors on a plain map, with a small polar histogram at the origin. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc11658769_Ancestor_locations_for_four_plant_samples.jpg` |
+
+### science_figures/maps/field-with-contour
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.1 | Rain rate around Hurricane Harvey | Filled rain classes with distance rings, a pink rain boundary and a line from storm centre to peak rain. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc11166980_Rain_rate_around_Hurricane_Harvey.jpg` |
+
+### science_figures/maps/heat-map-grid
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.7 | Species richness of mammals and birds | Six world maps in two columns by animal and three rows by measure, with zoom boxes over small hotspots. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc7545165_Species_richness_of_mammals_and_birds.jpg` |
+
+### science_figures/maps/multi-layer-map
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.4 | Energy import options for Europe | World and regional choropleths in one viridis scale, with inset charts, network lines and a cost distribution. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc12162880_Energy_import_options_for_Europe.jpg` |
+
+### science_figures/maps/section-small-multiples
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 6.0 | Monthly ocean current cross-sections | Twelve monthly depth sections with velocity as colour, density as black contours and key speeds in white. | wisdom-and-learning, innovation-and-curiosity | `science_figures/maps/pmc10762209_Monthly_ocean_current_cross_sections.jpg` |
+
+## science_figures / matrices-and-heatmaps
+
+
+### science_figures/matrices-and-heatmaps/annotated-grid
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.2 | Catalyst screen with structures in the cells | A grid of molecular structures whose cell colour shows selectivity on a diverging scale, with the value printed and grey for missing. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc10590410_Catalyst_screen_with_structures_in_the_cells.jpg` |
+
+### science_figures/matrices-and-heatmaps/clustered-heatmap
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.4 | Amino-acid frequencies in protein regions | Clustered heatmap on both axes with a single-hue purple scale. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc6675126_Amino_acid_frequencies_in_protein_regions.jpg` |
+| 8 (A) | 5.2 | Lipid changes after bacterial infection | Row-scaled heatmap with clustered columns, a pathway colour bar on the left and stars for significance in the cells. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc9307755_Lipid_changes_after_bacterial_infection.jpg` |
+| 7.5 (B) | 5.0 | Sample correlation across three embryonic tissues | A 120-sample correlation heatmap with a dendrogram and small tissue drawings on the main branches. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc6860989_Sample_correlation_across_three_embryonic_tissues.jpg` |
+
+### science_figures/matrices-and-heatmaps/correlation-triangle
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.3 | Correlation triangle for pleiotropy measures | Lower triangle with a diverging orange-blue scale centred on zero and the rounded value printed in every cell. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc10030035_Correlation_triangle_for_pleiotropy_measures.jpg` |
+| 8.5 (A) | 5.1 | CUT&Tag reproducibility and efficiency | Annotated correlation triangle above, and directly labelled efficiency curves against sequencing depth below. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc6488672_CUT_Tag_reproducibility_and_efficiency.jpg` |
+
+### science_figures/matrices-and-heatmaps/discrete-matrix
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.9 | Which precursor pairs react, and at what temperature | Triangular matrix in five ordered blue steps, with star, circle and cross symbols for the product formed. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc10618174_Which_precursor_pairs_react_and_at_what_temperature.jpg` |
+
+### science_figures/matrices-and-heatmaps/dot-matrix
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.6 | Muscle-marker expression by cell cluster | Dot size shows the share of cells and colour strength shows mean expression, with three sample hues in each cluster row. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc8691832_Muscle_marker_expression_by_cell_cluster.jpg` |
+
+### science_figures/matrices-and-heatmaps/rank-heatmap
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.0 | Receptor level, virus load and disease ranks by animal | All measures converted to ranks on one colour scale, with thick lines separating three groups of columns. | wisdom-and-learning, innovation-and-curiosity | `science_figures/matrices-and-heatmaps/pmc11742018_Receptor_level_virus_load_and_disease_ranks_by_animal.jpg` |
+
+## science_figures / networks-and-trees
+
+
+### science_figures/networks-and-trees/circular-dendrogram
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.6 | Dendrogram of 161 mouse samples | Circular dendrogram with coloured main branches and coloured sample names. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc9833826_Dendrogram_of_161_mouse_samples.jpg` |
+
+### science_figures/networks-and-trees/circular-tree
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.4 | Global syphilis genomes with location rings | A circular tree of 726 genomes ringed by coloured strips for continent, country and lineage. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc8612932_Global_syphilis_genomes_with_location_rings.jpg` |
+
+### science_figures/networks-and-trees/facing-trees
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | Two competing flowering-plant family trees | Two trees face each other with the same group names, and coloured lines trace which study supports which shape. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc8555322_Two_competing_flowering_plant_family_trees.jpg` |
+
+### science_figures/networks-and-trees/network-series
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.8 | Soil microbe networks from grassland to forest | Four networks in the same style, ordered by vegetation, with node colour for organism group and size for connections. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc6127325_Soil_microbe_networks_from_grassland_to_forest.jpg` |
+
+### science_figures/networks-and-trees/spatial-tree
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.7 | Spread of West Nile virus across North America | A dated family tree drawn on a grey map, with nodes coloured by year and curved lines showing direction, plus inset charts of speed. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc7648063_Spread_of_West_Nile_virus_across_North_America.jpg` |
+
+### science_figures/networks-and-trees/tree-with-icon-table
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 4.8 | Sex-determination evidence across bivalves | A simple tree whose rows extend into a table of icons, one column per type of evidence, with zebra striping. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc10588774_Sex_determination_evidence_across_bivalves.jpg` |
+
+### science_figures/networks-and-trees/tree-with-images
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | Fish family tree with species pictures | A seven-tip tree with a scale bar and a cut-out picture beside each name. | wisdom-and-learning, innovation-and-curiosity | `science_figures/networks-and-trees/pmc5530312_Fish_family_tree_with_species_pictures.jpg` |
+
+## science_figures / relationships
+
+
+### science_figures/relationships/ordination
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 3.6 | PCA of samples before and after spaceflight | Two-colour PCA with variance explained in the axis titles and large plain markers. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc11166948_PCA_of_samples_before_and_after_spaceflight.jpg` |
+
+### science_figures/relationships/ordination-spider
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.2 | Diet ordination with lines to site centroids | Each individual is joined to its group centroid, so each group becomes a star. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc10170347_Diet_ordination_with_lines_to_site_centroids.jpg` |
+
+### science_figures/relationships/scatter-with-marginals
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.5 | Promoter occupancy against initiation time in fly and mouse | Transparent points with filled marginal densities on the top and right, in two colours. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc12048509_Promoter_occupancy_against_initiation_time_in_fly_and_mouse.jpg` |
+| 8 (A) | 5.4 | Brain connections by distance and similarity in four species | Four scatter panels with density curves in both margins, purple for present and teal for absent, and a small brain outline per species. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc6456226_Brain_connections_by_distance_and_similarity_in_four_species.jpg` |
+
+### science_figures/relationships/scatter-with-regression
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 4.0 | Hormone level against body condition in three stick-nest rat populations | Scatter with one regression line and grey confidence band per population, in three viridis colours that differ in lightness. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc10716640_Hormone_level_against_body_condition_in_three_stick_nest_rat.jpg` |
+
+### science_figures/relationships/scatter-with-smooth
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9 (A) | 5.5 | Urban-rural hypertension gap against development | Bubble scatter with fitted curves and confidence ribbons on top; fitted prevalence for each setting below, for two predictors. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc9410549_Urban_rural_hypertension_gap_against_development.jpg` |
+
+### science_figures/relationships/small-multiple-regression
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 4.6 | Six EEG measures against age | Six equal scatter panels with the same x-axis and one red fit each, plus a head diagram marking the electrodes. | wisdom-and-learning, innovation-and-curiosity, trust-and-stability | `science_figures/relationships/pmc9410707_Six_EEG_measures_against_age.jpg` |
+
+## science_figures / schematics
+
+
+### science_figures/schematics/annotated-pipeline
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.8 | Spine-image pipeline with human checks | A two-row pipeline that alternates images with steps, green for automated and blue for manual. | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `science_figures/schematics/pmc8553749_Spine_image_pipeline_with_human_checks.jpg` |
+
+### science_figures/schematics/inclusion-flowchart
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.0 | Trial screening flowchart | Boxes with counts at each step, exclusions to the right, and a thicker frame on the final set. | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `science_figures/schematics/pmc10030018_Trial_screening_flowchart.jpg` |
+
+### science_figures/schematics/quadrant
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.0 | Plastics by origin and biodegradability | A two-by-two grid with tinted cells for the plastic families, plus a small nested-circle note. | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `science_figures/schematics/pmc10170345_Plastics_by_origin_and_biodegradability.jpg` |
+
+### science_figures/schematics/summary-model
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.0 | Brain routes for recognising objects | Two tasks in rows and three time windows in columns, with active regions filled green in the same small network. | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `science_figures/schematics/pmc8354632_Brain_routes_for_recognising_objects.jpg` |
+
+### science_figures/schematics/swimlane-workflow
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 3.1 | Workflow for sequencing circular RNA | A flowchart in four shaded lanes for preparation, assay, alignment and identification. | wisdom-and-learning, innovation-and-curiosity, dialogue-and-collaboration | `science_figures/schematics/pmc8553830_Workflow_for_sequencing_circular_RNA.jpg` |
+
+## science_figures / sets-flows-and-parts
+
+
+### science_figures/sets-flows-and-parts/alluvial
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.9 | Food-web groups over six time points | Grey alluvial flows between labelled groups along a dated axis, with fading for units that enter or leave. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc5493920_Food_web_groups_over_six_time_points.jpg` |
+
+### science_figures/sets-flows-and-parts/composite-bars
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.1 | Peptides found by mass-spectrometry method | Bars, UpSet plot and two stacked-share charts that use one colour per instrument throughout. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc10937930_Peptides_found_by_mass_spectrometry_method.jpg` |
+
+### science_figures/sets-flows-and-parts/network-to-sankey
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.1 | From a knowledge graph to two drug pathways | A dense network with two boxed zooms, each redrawn as a Sankey of paths from drug to disease. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc8906585_From_a_knowledge_graph_to_two_drug_pathways.jpg` |
+
+### science_figures/sets-flows-and-parts/sankey
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.6 | Fates of tetraploid cells through two divisions | Two-step Sankey with widths by cell count, and each ribbon labelled with percentage and count. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc7250578_Fates_of_tetraploid_cells_through_two_divisions.jpg` |
+| 8 (A) | 4.7 | Where sequencing reads are lost during filtering | A single arrow that loses a branch at each filter step, with the percentage printed on each. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc6196402_Where_sequencing_reads_are_lost_during_filtering.jpg` |
+
+### science_figures/sets-flows-and-parts/sunburst
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 2.7 | Agreement between AI and radiologist readings | Four rings split the cases by AI result, human result, action taken and final agreement. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc8870572_Agreement_between_AI_and_radiologist_readings.jpg` |
+
+### science_figures/sets-flows-and-parts/treemap
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7 (B) | 5.3 | Disease reports by ICD-11 chapter | Area-coded rectangles for each chapter with the full names in a key above. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc12753082_Disease_reports_by_ICD_11_chapter.jpg` |
+
+### science_figures/sets-flows-and-parts/upset
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.3 | Gene overlaps across stages and populations | PCA above an UpSet plot: sorted bars for each overlap, a dot matrix for membership and side bars for set size. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc10166500_Gene_overlaps_across_stages_and_populations.jpg` |
+| 7.5 (B) | 3.1 | Bacterial genera shared by milk, blood and faeces | A basic UpSet plot of three sets with counts on every bar. | wisdom-and-learning, innovation-and-curiosity | `science_figures/sets-flows-and-parts/pmc9432762_Bacterial_genera_shared_by_milk_blood_and_faeces.jpg` |
+
+## science_figures / time-series
+
+
+### science_figures/time-series/direct-labelled-curves
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.0 | Protein degradation curves with direct labels | Raw points with fitted curves, each labelled at its end in the matching colour, and a drawing of the substrate above each panel. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc6981147_Protein_degradation_curves_with_direct_labels.jpg` |
+
+### science_figures/time-series/highlighted-line
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.8 | Body-size records through 170 years of research | Coloured regional series behind a thick black global line, with labels at the line ends and small distribution icons by the axis. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc12614791_Body_size_records_through_170_years_of_research.jpg` |
+
+### science_figures/time-series/line-with-inset
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 5.1 | Fish shape disparity through time with an inset | Step lines for three subfamilies and the whole family, with an inset that enlarges the small values. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc9682303_Fish_shape_disparity_through_time_with_an_inset.jpg` |
+
+### science_figures/time-series/line-with-ribbon
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 7.5 (B) | 4.6 | Cortical stripe measures with significance marks | Mean lines with ribbons, grey for the comparison and a colour for the focus group; stars sit on lines linking the two curves. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc9995117_Cortical_stripe_measures_with_significance_marks.jpg` |
+
+### science_figures/time-series/model-effects
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.2 | Predicted chance of leaving by learning progress | Model predictions at plus and minus one standard deviation, with ribbons, split into early and late sampling. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc11527316_Predicted_chance_of_leaving_by_learning_progress.jpg` |
+
+### science_figures/time-series/raster-with-rate
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 5.2 | Spike rasters with smoothed firing rate | Twelve panels with one dot per spike in trial rows, a red smoothed rate on top and dashed lines marking the choice period. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc7029944_Spike_rasters_with_smoothed_firing_rate.jpg` |
+
+### science_figures/time-series/small-multiples
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 9.5 (A) | 5.4 | Pressure response to 25 volcanic eruptions | A five-by-five grid of identical panels with median line, 5-95% band and sample ensemble members; fill colour encodes eruption size. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc10550830_Pressure_response_to_25_volcanic_eruptions.jpg` |
+
+### science_figures/time-series/stacked-area
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8 (A) | 5.2 | SARS-CoV-2 mutations by variant and continent | Stacked areas for the totals above, and small multiples by variant and by continent below. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc10868779_SARS_CoV_2_mutations_by_variant_and_continent.jpg` |
+
+### science_figures/time-series/stacked-panels
+
+| Score | Auto | Subject | Features | Culture use | File |
+|---|---|---|---|---|---|
+| 8.5 (A) | 4.3 | Global HIV incidence, prevalence, deaths and treatment | Four stacked panels on one shared time axis, each with its own y-scale, the same three colours and 95% uncertainty bands. | wisdom-and-learning, innovation-and-curiosity | `science_figures/time-series/pmc6934077_Global_HIV_incidence_prevalence_deaths_and_treatment.jpg` |

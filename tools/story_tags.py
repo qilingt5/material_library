@@ -22,6 +22,7 @@ def tags(f):
     if dom=="finance":
         role="character" if form.startswith("portrait") else ("backdrop" if form in("interior-print","painting","print","photograph") and orient=="landscape" and cat in("markets-and-exchanges","banking-and-saving","trade-and-industry") else "prop")
         return {"file":f,"story_world":"trading-floor","story_role":role}
+    if dom=="science_figures": return {"file":f,"story_world":"laboratory","story_role":"prop"}
     if dom=="scenes": return {"file":f,"story_world":cat,"story_role":"backdrop"}
     if dom=="people":
         world="greek-academy" if r.get("person") in GREEK_PEOPLE else FIELD_WORLD.get(r.get("person_field",cat),"library")

@@ -35,7 +35,7 @@ for k,lab,_ in WORLDS:
 for k,lab,desc in WORLDS:
     out.append(f"\n## {lab}\n\n{desc}\n")
     for role in ROLES:
-        rs=sorted(by[k][role],key=lambda r:(bool(note(r)),-r["quality_score"],-r["megapixels"],r["file"]))[:6]
+        rs=sorted(by[k][role],key=lambda r:(r["domain"]=="science_figures",bool(note(r)),-r["quality_score"],-r["megapixels"],r["file"]))[:6]
         if not rs: continue
         out.append(f"\n**{role}** (top {len(rs)} of {len(by[k][role])})\n\n| File | Subject | Score | Note |\n|---|---|---|---|")
         for r in rs: out.append(f"| {L(r)} | {r['subject'].replace('|','/')} | {r['quality_score']:g} | {note(r)} |")

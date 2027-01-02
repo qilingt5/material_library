@@ -8,27 +8,27 @@ The tags are rule-generated from each image's class, subject, features and tags 
 
 | Scenario | Meaning | Assets |
 |---|---|---|
-| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2711 |
+| `corporate-culture` | Default: values, history, onboarding, recognition, internal communications | 2811 |
 | `risk-management;market-conditions` | Depicts hazardous terrain (mire, swamp, desert, precipitous cliff in fog, dangerous wetland wildlife): use for risk-management and market-condition scenes, such as risk dashboards, volatility reports and scenario planning | 17 |
 
 ## Culture values and where they apply
 
 | Value | Typical applications | Assets |
 |---|---|---|
-| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 772 |
+| `wisdom-and-learning` | login-screen, learning-and-development-portal, onboarding-welcome, values-page | 872 |
 | `integrity-and-ethics` | code-of-conduct-page, ethics-training, values-page | 170 |
-| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 336 |
+| `dialogue-and-collaboration` | team-collaboration-page, town-hall-opener, workshop-slides | 341 |
 | `leadership-and-vision` | leadership-message, annual-report-cover, keynote-opener | 275 |
 | `craftsmanship-and-quality` | quality-and-product-page, brand-story, careers-page | 880 |
 | `heritage-and-tradition` | about-us-history-timeline, anniversary-materials, brand-story | 900 |
-| `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 509 |
+| `trust-and-stability` | security-and-compliance-page, investor-relations-page, governance-slides | 534 |
 | `excellence-and-achievement` | awards-and-recognition, sales-kickoff, milestone-celebration | 202 |
 | `growth-and-renewal` | onboarding-welcome, new-year-message, sustainability-report, wellbeing-page | 278 |
 | `resilience-and-endurance` | business-continuity-comms, change-management-sequence, long-service-recognition | 377 |
 | `teamwork-and-community` | team-banner, internal-newsletter, volunteering-page | 391 |
 | `transformation-and-change` | change-management-sequence, transformation-programme-intro | 59 |
 | `creativity-and-arts` | innovation-lab-events, culture-and-events-page, employee-engagement-campaign | 1108 |
-| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 526 |
+| `innovation-and-curiosity` | innovation-programme, research-and-development-page, learning-and-development-portal | 626 |
 | `trade-and-value` | finance-and-value-slides, market-overview-slides, procurement-and-partnership-page | 325 |
 | `freedom-and-ambition` | careers-page, vision-statement-sequence, keynote-opener | 260 |
 | `risk-awareness-and-resilience` | risk-management-dashboard, scenario-planning-slides, crisis-simulation-training, market-volatility-report | 219 |
@@ -356,6 +356,11 @@ Historical images in `assets/christmas/` and original artwork in `assets/christm
 ## Economics and finance set
 
 `assets/finance/` holds **304** images and `assets/finance_kit/` holds original SVG artwork (see `FINANCE_KIT.md`). Coins, notes and banking map to `trust-and-stability`; markets and trade to `growth-and-renewal`; insurance to `risk-awareness-and-resilience`; accounting to `integrity-and-ethics`; portraits to `leadership-and-vision`. Images on the slave trade or poll taxes are tagged `sensitive-content` and need context.
+
+
+## Scientific figure references
+
+`assets/science_figures/` holds **100** charts and diagrams from published articles (see `SCIENCE_FIGURES.md`). They map to `wisdom-and-learning` and `innovation-and-curiosity` and serve as design references for reports and training slides. Do not use them as login screens, always show the credit line, and do not present their data as your own.
 
 
 ## AI and geometry sets

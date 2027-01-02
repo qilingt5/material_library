@@ -20,7 +20,7 @@ The tags are assigned by rules (`tools/story_tags.py`) from each image's domain,
 | Courtroom (`courtroom`) | 27 | 0 | 50 | 21 | 0 | 98 |
 | Battlefield (`battlefield`) | 11 | 0 | 110 | 15 | 0 | 136 |
 | Mathematics maze (`mathematics-maze`) | 27 | 0 | 20 | 112 | 0 | 159 |
-| Laboratory (`laboratory`) | 89 | 0 | 46 | 32 | 0 | 167 |
+| Laboratory (`laboratory`) | 89 | 0 | 46 | 132 | 0 | 267 |
 | Library (`library`) | 110 | 0 | 31 | 9 | 0 | 150 |
 | Concert hall (`concert-hall`) | 46 | 0 | 15 | 2 | 0 | 63 |
 | Trading floor (`trading-floor`) | 55 | 0 | 28 | 221 | 0 | 304 |
@@ -208,7 +208,7 @@ Scientists and their apparatus.
 | [`loc_2014646471_chemistry_laboratory_at_t`](assets/scenes/laboratory/loc_2014646471_chemistry_laboratory_at_tuskegee_institute_c_.jpg) | Chemistry laboratory at Tuskegee Institute, c.1902 | 8 |  |
 | [`loc_2001705795_howard_university_bacteri`](assets/scenes/laboratory/loc_2001705795_howard_university_bacteriology_class_c_1900.jpg) | Howard University bacteriology class, c.1900 | 8 |  |
 
-**prop** (top 6 of 32)
+**prop** (top 6 of 132)
 
 | File | Subject | Score | Note |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 
 An image asset library of openly licensed images: plants and insects from Wikimedia Commons, and a chronological ancient-Greek set from The Met Open Access (CC0).
 
-**2753 images, 1006 MB.**
+**2853 images, 1033 MB.**
 
 ## Contents
 
@@ -99,6 +99,19 @@ An image asset library of openly licensed images: plants and insects from Wikime
 | scenes | concert-hall | 15 |
 | scenes | laboratory | 33 |
 | scenes | library | 29 |
+| science_figures | circular | 9 |
+| science_figures | distributions | 10 |
+| science_figures | embeddings | 3 |
+| science_figures | fields-and-phases | 7 |
+| science_figures | genome-scale | 5 |
+| science_figures | intervals-and-evidence | 13 |
+| science_figures | maps | 7 |
+| science_figures | matrices-and-heatmaps | 9 |
+| science_figures | networks-and-trees | 7 |
+| science_figures | relationships | 7 |
+| science_figures | schematics | 5 |
+| science_figures | sets-flows-and-parts | 9 |
+| science_figures | time-series | 9 |
 
 - `assets/plants/` — flowers (incl. roses), trees, forests, fruit, plus incidental insects; `assets/plants/grasses/` — grasses (Poaceae)
 - `assets/animals/` — `mammals/`, `birds/`, `reptiles/`, `amphibians/` (CC0 iNaturalist photos via GBIF)
@@ -124,6 +137,8 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 **Hip-hop set:** `assets/hiphop/` holds graffiti and murals, DJ and production gear, event flyers and fashion; see `TOPICS_GALLERY.md`.
 
+**Scientific figures:** `assets/science_figures/` holds 100 charts and diagrams from published articles (CC BY 4.0 or CC0, credit required), each reviewed for its plotting approach, design rationale and weak points; see `SCIENCE_FIGURES.md`.
+
 **Scene backdrops:** `assets/scenes/` holds library, concert-hall and laboratory views for story and slide backgrounds.
 
 **Story worlds:** every asset also carries `story_world` and `story_role` for infinite-flow narratives (see `STORY_WORLDS.md`).
@@ -132,15 +147,15 @@ An image asset library of openly licensed images: plants and insects from Wikime
 
 ## Licences
 
-- CC0 1.0: 2120
+- CC0 1.0: 2122
 - No known restrictions (Library of Congress): 277
 - CC BY-SA 4.0: 123
 - Public Domain Mark: 112
+- CC BY 4.0: 103
 - CC BY-SA 3.0: 50
 - No known restrictions: 22
 - Public domain: 19
 - CC BY 3.0: 6
-- CC BY 4.0: 5
 - CC BY 2.5: 5
 - CC0: 4
 - CC BY-SA 2.5: 4

@@ -290,6 +290,14 @@ def culture(f):
         if has(tg,r"near-duplicate"): note.append("another impression or view of the same subject is in the library")
         if has(tg,r"satire"): note.append("satirical: check tone before use")
         if cat=="paper-money": note.append("reproduction of currency: check local rules before printing at or near actual size")
+    elif dom=="science_figures":
+        tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: evidence and open knowledge")
+        add("wisdom-and-learning"); add("innovation-and-curiosity")
+        if cat in("intervals-and-evidence","relationships","genome-scale"): add("trust-and-stability")
+        if cat=="schematics": add("dialogue-and-collaboration")
+        note.append("design reference from a published article: credit authors, article and licence, and do not present its data as your own")
+        if r["license"].startswith("CC BY"): note.append("CC BY: attribution and a note of changes are required")
+        if has(tg,r"counter-example|red-green|rainbow-scale|diverging-misuse|too-many-colours"): note.append("contains a design weakness: read the review before copying the style")
     elif dom=="scenes":
         tg=" ".join(a["tags"]); hist=("legacy-and-continuity","company-history: places of learning, research and performance")
         if cat=="library": add("wisdom-and-learning"); add("heritage-and-tradition")
